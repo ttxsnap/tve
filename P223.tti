@@ -1,30 +1,30 @@
 DE,TVE Internacional HD
 PN,22301
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]     P5D]^ThPE]GLIGA ENDESA FEMENINAD]
 OL,2,T]Gtve P5DG^TjPE]GTEMPORADA 2025/2026 D]
 OL,3,D]     P5D]P   "######################!
-OL,5,CM       JORNADA 12E 12-12-2026
+OL,5,CM       JORNADA 13E 19-12-2026
 OL,7,D]C      Encuentros          Resultados
-OL,9,GInnova-TSN     Estudiantes    86 70 AF
-OL,10,EBaxi Ferrol    Duran M.E.     72 59 AF
-OL,12,GCadi La Seu    C.Zaragoza     51 63 AF
-OL,13,ECelta F.       Spar Girona    71 101 AF
-OL,15,GLointek G.     Impulso 360    85 68 AF
-OL,16,EKutxabank A    Valencia BC    58 98 AF
-OL,18,GP.Avenida      Azulmarino     62 91 AF
-OL,19,EEuskotren      Hozono G.J.    62 71 AF
+OL,9,GAzulmarino     Lointek G.      -  - A
+OL,10,EC.Zaragoza     Baxi Ferrol     -  - A
+OL,12,GCelta F.       P.Avenida       -  - A
+OL,13,EDuran M.E.     Estudiantes     -  - A
+OL,15,GHozono G.J.    Kutxabank A     -  - A
+OL,16,EImpulso 360    Euskotren       -  - A
+OL,18,GSpar Girona    Innova-TSN      -  - A
+OL,19,EValencia BC    Cadi La Seu     -  - A
 OL,21,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
 OL,24,A  Euroliga Femenina  BLiga Guerreras
-OL,26,@rdISrptDBDrt
+OL,26,@uDBDrp{dISrt
 FL,227,299,100,100,1FF,1FF
 PN,22302
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,E]GMCLASIFICACION LIGA ENDESA FEMENINA
 OL,3, GFechaC13-12-2026

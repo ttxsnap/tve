@@ -1,7 +1,7 @@
 DE,TVE Internacional HD
 PN,45301
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,A]MGRNE/RADIO 3        Pj GViernes
 OL,4,G00.00FFrank T presenta.
@@ -16,7 +16,7 @@ OL,20,G11.00F180 grados.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
 PN,45302
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,A]MGRNE/RADIO 3        Pj GViernes
 OL,4,G12.00FBandeja de entrada Radio 3.

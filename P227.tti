@@ -1,16 +1,16 @@
 DE,TVE Internacional HD
 PN,22701
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,Wuppp0E    Baloncesto Femenino    W`pppz
 OL,2,UZo?Y js!5jjs$7kj  57sjs5 Zo?Y
 OL,3,UZ*%Y */,$/-.*/ %/-.*/,$/%/-.*/ % Z*%
 OL,4,E]GGrupo EP 5G                RESULTADO
 OL,6,CDia 16/12/2026            EJORNADA 1
-OL,7,GCasademont   - Estrella Roja C   -   A
-OL,8,GKibirkstis Vi- Galatasaray   C   -   A
-OL,9,GBasket Landes- Beretta F.    C   -   A
+OL,7,GKibirkstis Vi- Galatasaray   C 70-72 AF
+OL,8,GBasket Landes- Beretta F.    C 54-55 AF
+OL,9,GCasademont   - Estrella Roja C 93-42 AF
 OL,10,CDia 06/01/2027            EJORNADA 2
 OL,11,GEstrella Roja- Basket Landes C   -   A
 OL,12,GBeretta F.   - Kibirkstis Vi C   -   A
@@ -29,20 +29,20 @@ OL,26,@nDABrtrDABrtwDGNrw
 FL,223,221,228,225,1FF,1FF
 PN,22702
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,Wuppp0E    Baloncesto Femenino    W`pppz
 OL,2,UZo?Y js!5jjs$7kj  57sjs5 Zo?Y
 OL,3,UZ*%Y */,$/-.*/ %/-.*/,$/%/-.*/ % Z*%
 OL,4,E]GGrupo FP 5G                RESULTADO
 OL,6,CDia 16/12/2026            EJORNADA 1
-OL,7,GFenerbahce   - T.Bourges     C   -   A
-OL,8,GValencia B.  - Emlak Konut S C   -   A
-OL,9,GFlammes      - USK Praga     C   -   A
+OL,7,GFenerbahce   - T.Bourges     C 87-58 AF
+OL,8,GValencia B.  - Emlak Konut S C 88-64 AF
+OL,9,GFlammes      - USK Praga     C 84-73 AF
 OL,10,CDia 06/01/2027            EJORNADA 2
-OL,11,GT.Bourges    - Flammes       C   -   A
+OL,11,GEmlak Konut S- Fenerbahce    C   -   A
 OL,12,GUSK Praga    - Valencia B.   C   -   A
-OL,13,GEmlak Konut S- Fenerbahce    C   -   A
+OL,13,GT.Bourges    - Flammes       C   -   A
 OL,15,E]GClasificacionG J. G. P.  F.   C.  Pt.
 OL,16,GFenerbahce Saf  12 11  1 1011  753  23
 OL,17,GBasket Landes   12  8  4  828  780  20

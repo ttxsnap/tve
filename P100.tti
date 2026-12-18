@@ -1,7 +1,7 @@
 DE,TVE Internacional HD
 PN,10001
 SC,0000
-PS,8258
+PS,8250
 CT,8,T
 OL,1,D]]W|||GEdicion 14.097 (C)TVEWh|| |h||
 OL,2,D]]W  jw! jw!k7jw!oz%k7j7   "}h7~}
@@ -14,7 +14,39 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDPrision provisional para Freire.146@
+OL,12,G]MDCopa Rey: sorteo de octavos.....136@
+OL,13,
+OL,14,S||||||||||||||||||^V|||||||||||||||||||
+OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
+OL,16,C]DIndices.......300F]D
+OL,17,C]DEl Tiempo.....301F]DGaceta Sordo.800
+OL,18,C]DProgramas TVE.400F]DSubtitulos...888
+OL,19,C]DSorteos.......460F]D
+OL,20,C]DTrafico.......600F]AIndice A-Z...860
+OL,21,S//////////////////^V///////////////////
+OL,22,G]MDProgramacion diaria de RNE......451
+OL,23,
+OL,24,APag.+BInternacionalCDeportesFP.Pagina
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@idFMrwnDCFrpWrdoDLXrzxdACrdzdM[rt|dBErp
+OL,26,AWrd~DGNrwhDABrparp
+FL,103,120,135,101,7FF,100
+PN,10002
+SC,0000
+PS,8250
+CT,8,T
+OL,1,D]]W|||GEdicion 14.097 (C)TVEWh|| |h||
+OL,2,D]]W  jw! jw!k7jw!oz%k7j7   "}h7~}
+OL,3,D]]W / *-$/,*-$*%*-$/*%*%*-/  W/,*/"/,,
+OL,4,Q||||||||||||||||||^R|||||||||||||||||||
+OL,5,A]C    NOTICIAS     B]A    DEPORTES
+OL,6,A]GP.Pagina......101B]DIndice.......200
+OL,7,A]GNacional......102B]DFutbol.......201
+OL,8,A]GInternacional.120B]DQuiniela.....210
+OL,9,A]GDeportes......135B]DBaloncesto...220
+OL,10,A]CComicios 29-N.700B]DMotor........230
+OL,11,Q/^/////////////////R///////////////////
+OL,12,G]MDEuroliga: sigue mala racha Barca139@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -28,12 +60,12 @@ OL,22,C]MDEstrenos de Cine............]G337
 OL,23,
 OL,24,APag.+BInternacionalCDeportesFP.Pagina
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@idFMrwnDCFrpWrdoDLXrztdDIrwxdACrdzdM[rt
+OL,26,@idFMrwnDCFrpWrdoDLXrztDQb{qxdACrdzdM[rt
 OL,26,A|dBErpWrdhDABrparp
 FL,103,120,135,101,7FF,100
-PN,10002
+PN,10003
 SC,0000
-PS,8258
+PS,8250
 CT,8,T
 OL,1,D]]W|||GEdicion 14.097 (C)TVEWh|| |h||
 OL,2,D]]W  jw! jw!k7jw!oz%k7j7   "}h7~}
@@ -46,7 +78,7 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MD3 arrestos financ. irreg. Alvise103@
+OL,12,G]MDVox defiende legalidad contratos103@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -63,9 +95,9 @@ OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@idFMrwnDCFrpWrdoDLXrzxdACrdzdM[rt|dBErp
 OL,26,AWrd
 FL,101,200,300,888,7FF,100
-PN,10003
+PN,10004
 SC,0000
-PS,8258
+PS,8250
 CT,8,T
 OL,1,D]]W|||GEdicion 14.097 (C)TVEWh|| |h||
 OL,2,D]]W  jw! jw!k7jw!oz%k7j7   "}h7~}
@@ -78,7 +110,7 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDBuxade: para afectar negociacion105@
+OL,12,G]MDGobierno da PP/Vox documentacion106@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -95,9 +127,9 @@ OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@idFMrwnDCFrpWrdoDLXrztDQbrwxdACrdzdM[rt
 OL,26,A|dBErpWrd~dJUrthDABrparp
 FL,103,120,135,101,7FF,100
-PN,10004
+PN,10005
 SC,0000
-PS,8258
+PS,8250
 CT,8,T
 OL,1,D]]W|||GEdicion 14.097 (C)TVEWh|| |h||
 OL,2,D]]W  jw! jw!k7jw!oz%k7j7   "}h7~}
@@ -110,7 +142,7 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDDGT: 23,9 mill. viajes Navidad..112@
+OL,12,G]MDB.Espana mantiene crecimiento...112@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -124,12 +156,12 @@ OL,22,A]MGDGT: situacion de la red viaria.600
 OL,23,
 OL,24,APag.+BInternacionalCDeportesFP.Pagina
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@idFMrwnDCFrpWrdoDLXrzxdACrdzdM[rt|dBErp
-OL,26,AWrd~DHPrwhDABrparp
+OL,26,@idFMrwnDCFrpWrdoDLXrztDEJTwxdACrdzdM[rt
+OL,26,A|dBErpWrd~DHPrwhDABrparp
 FL,103,120,135,101,7FF,100
-PN,10005
+PN,10006
 SC,0000
-PS,8258
+PS,8250
 CT,8,T
 OL,1,D]]W|||GEdicion 14.097 (C)TVEWh|| |h||
 OL,2,D]]W  jw! jw!k7jw!oz%k7j7   "}h7~}
@@ -159,9 +191,9 @@ OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@idFMrwnDCFrpWrdoDLXrztDEJrwxdACrdzdM[rt
 OL,26,A|dBErpWrd~dKWrwhDABrparp
 FL,103,120,135,101,7FF,100
-PN,10006
+PN,10007
 SC,0000
-PS,8258
+PS,8250
 CT,8,T
 OL,1,D]]W|||GEdicion 14.097 (C)TVEWh|| |h||
 OL,2,D]]W  jw! jw!k7jw!oz%k7j7   "}h7~}
@@ -174,7 +206,7 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MD14 muertos tragedia Lampedusa...134@
+OL,12,G]MDLagarde: proxima subida, de Cos.130@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -188,38 +220,6 @@ OL,22,B]DAgrosfera G]DCotizacion Semanal
 OL,23,B]T######### G]DMercados Agricolas.A580
 OL,24,APag.+BInternacionalCDeportesFP.Pagina
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@idFMrwnDCFrpWrdoDLXrzxdACrdzdM[rt{dBErp
-OL,26,A|dKWrd~DLXrwDN\rthDABrparp
-FL,103,120,135,101,7FF,100
-PN,10007
-SC,0000
-PS,8258
-CT,8,T
-OL,1,D]]W|||GEdicion 14.097 (C)TVEWh|| |h||
-OL,2,D]]W  jw! jw!k7jw!oz%k7j7   "}h7~}
-OL,3,D]]W / *-$/,*-$*%*-$/*%*%*-/  W/,*/"/,,
-OL,4,Q||||||||||||||||||^R|||||||||||||||||||
-OL,5,A]C    NOTICIAS     B]A    DEPORTES
-OL,6,A]GP.Pagina......101B]DIndice.......200
-OL,7,A]GNacional......102B]DFutbol.......201
-OL,8,A]GInternacional.120B]DQuiniela.....210
-OL,9,A]GDeportes......135B]DBaloncesto...220
-OL,10,A]CComicios 29-N.700B]DMotor........230
-OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDCopa Rey: sorteo de octavos.....136@
-OL,13,
-OL,14,S||||||||||||||||||^V|||||||||||||||||||
-OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
-OL,16,C]DIndices.......300F]D
-OL,17,C]DEl Tiempo.....301F]DGaceta Sordo.800
-OL,18,C]DProgramas TVE.400F]DSubtitulos...888
-OL,19,C]DSorteos.......460F]D
-OL,20,C]DTrafico.......600F]AIndice A-Z...860
-OL,21,S//////////////////^V///////////////////
-OL,22,G]MDProgramacion diaria de RNE......451
-OL,23,
-OL,24,APag.+BInternacionalCDeportesFP.Pagina
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@idFMrwnDCFrpWrdoDLXrzxdACrdzdM[rt|dBErp
-OL,26,AWrd~DGNrwhDABrparp
+OL,26,@idFMrwnDCFrpWrdoDLXrztdGOrwxdACrdzdM[rt
+OL,26,A{dBErp|dKWrd~DLXrwDN\rthDABrparp
 FL,103,120,135,101,7FF,100

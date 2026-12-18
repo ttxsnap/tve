@@ -1,31 +1,32 @@
 DE,TVE Internacional HD
 PN,20701
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]     P5
 OL,2,T]Gtve P5 GHORARIOS FUTBOLCHYPERMOTION G
 OL,3,D]     P5
-OL,5,C]AENCUENTROS         G]DJORNADA NoA18
-OL,8,GAlmeria     Albacete     Vie 11 20:30h
-OL,9,FLeganes     AD Ceuta     Sab 12 14:00h
-OL,10,GCadiz       Sabadell     Sab 12 16:15h
-OL,12,FReal Oviedo R.Socied.B   Sab 12 18:30h
-OL,13,GLas Palmas  Celta F.     Sab 12 21:00h
-OL,14,FEibar       Sporting G.  Dom 13 14:00h
-OL,16,GGranada     Girona       Dom 13 16:15h
-OL,17,FMallorca    Burgos       Dom 13 18:30h
-OL,18,GCordoba     Castellon    Dom 13 18:30h
-OL,20,FValladolid  Tenerife     Dom 13 21:00h
-OL,21,GEldense     FC Andorra   Lun 14 20:30h
+OL,5,C]AENCUENTROS         G]DJORNADA NoA19
+OL,8,GSabadell    Las Palmas   Sab 19 14:00h
+OL,9,FAD Ceuta    Eibar        Sab 19 16:15h
+OL,10,GR.Socied.B  Cordoba      Sab 19 18:30h
+OL,12,FBurgos      Girona       Sab 19 18:30h
+OL,13,GAlmeria     Valladolid   Sab 19 21:00h
+OL,14,FAlbacete    Mallorca     Dom 20 14:00h
+OL,16,GTenerife    Real Oviedo  Dom 20 16:15h
+OL,17,FFC Andorra  Cadiz        Dom 20 18:30h
+OL,18,GSporting G. Leganes      Dom 20 18:30h
+OL,20,FCastellon   Granada      Dom 20 21:00h
+OL,21,GCelta F.    Eldense      Lun 21 20:30h
 OL,23,B]DMas informacion en RTVE.es/depoD 1/2
 OL,24,ALa Quiniela
-OL,26,@jdJUrjmDQboupDCFrtqDCFrr[rprDABrp[rptdM
-OL,26,A[rpudM[rpzDABrwTrwDBDrpPrw
+OL,26,@jdJUrjmDQboupdM[rpqdM[rprDGNrw[rptdM[rp
+OL,26,AuDCFrt[rpyDGNrpzDIRrr|DDHrwDBDrpPrw
+OL,26,B
 FL,212,100,100,100,1FF,1FF
 PN,20702
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,A]     P5
 OL,2,Q]Gtve P5 GHORARIOS FUTBOLCLIGA F G

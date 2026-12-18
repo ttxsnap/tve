@@ -1,46 +1,29 @@
 DE,TVE Internacional HD
-PN,60301
-SC,0001
-PS,C248
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
+PN,60300
+SC,0000
+PS,8240
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA2: Madrid - Barcelona
-OL,3,S########### BActualizado:   18/12 17:50
+OL,3,S########### BActualizado:   18/12 23:40
+OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  MADRID               BC  6   4 INCI
-OL,8,FM  MADRID               BF  8   9 INCI
-OL,9,CM  MADRID               BC  9   9 INCI
-OL,10,FM  ALCALA HENARES       @F 25  25 INCI
-OL,11,CM  ALCALA HENARES       BC 28  25 INCI
-OL,12,FGU ALOVERA              @F 45  45 INCI
-OL,13,CGU GUADALAJARA          @C 52  52 INCI
-OL,14,FGU TORIJA               @F 70 100 NIEB
-OL,15,CZ  ZARAGOZA             @C313 313 INCI
-OL,16,FZ  ALFAJARIN            @F339 339 INCI
-OL,17,CHU FRAGA                @C438 436 INCI
-OL,18,FL  CERVERA              @F519 519 INCI
-OL,19,CB  ARGENCOLA            @C536 535 INCI
-OL,20,EB  JORBA                EE542 545 INCI
+OL,7,CM  MADRID               @C  4   4 INCI
+OL,8,FM  ALCALA HENARES       @F 33  33 INCI
+OL,9,CSO ARCOS JALON          @C157 157 INCI
+OL,10,FSO ARCOS JALON          @F163 163 INCI
+OL,11,CZ  ALFAJARIN            @C339 339 INCI
+OL,12,FHU FRAGA                @F438 436 INCI
+OL,13,CB  ARGENCOLA            @C536 535 INCI
+OL,14,EB  JORBA                EE542 545 INCI
+OL,15,
+OL,16,FB  JORBA                @F546 545 INCI
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdmdHQrgrdDIr`sdDIr`xdEKrd{dDI{a
-OL,26,A
-PN,60302
-SC,0002
-PS,C248
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
-OL,2,C]T u%e5j  A]CA2: Madrid - Barcelona
-OL,3,S########### BActualizado:   18/12 17:50
-OL,5, PR       POBLACION       N KMI KMF  C
-OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CB  JORBA                BC545 546 INCI
-OL,8,FB  JORBA                @F546 545 INCI
-OL,9,CB  S.ANDREU BARCA       @C595 595 INCI
-OL,11,CB  CASTELLBISBAL        BC596 600 INCI
-OL,12,FB  S.FELIU LLOBREGAT    @F604 604 INCI
-OL,13,CB  S.JOAN DESPI         @C604 604 INCI
-OL,14,FB  ODENA                BF605 609 INCI
-OL,15,CB  CORNELLA LLOBREGAT   BC609 605 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdmdHQrgudGOrdvDBDqgwdEKq`
+OL,26,@idJUrg]rdmdHQrgpdDIr`qdFMrgrdFMrgsdEKrd
+OL,26,AudDI{a

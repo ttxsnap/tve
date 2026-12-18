@@ -1,7 +1,7 @@
 DE,TVE Internacional HD
 PN,32401
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
@@ -23,7 +23,7 @@ OL,26,@jDSfrgoDQbrr
 FL,325,100,100,100,1FF,1FF
 PN,32402
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION

@@ -1,7 +1,7 @@
 DE,TVE Internacional HD
 PN,23201
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]     P5       W| |
 OL,2,D]Gtve P5        W/p   ]DMotoGP  ]
@@ -32,7 +32,7 @@ OL,26,AvdISrgydCGrp{DEJrt
 FL,100,100,231,233,1FF,1FF
 PN,23202
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]     P5       W| |
 OL,2,D]Gtve P5        W/p   ]DMoto2  ]
@@ -63,7 +63,7 @@ OL,26,A{DCFrp
 FL,100,100,231,233,1FF,1FF
 PN,23203
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]     P5       W| |
 OL,2,D]Gtve P5        W/p   ]DMoto3 ]

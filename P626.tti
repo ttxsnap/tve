@@ -4,18 +4,17 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
 OL,2,C]T u%e5j  A]CLA RIOJA
-OL,3,S########### BActualizado:   18/12 17:40
-OL,4,
+OL,3,S########### BActualizado:   18/12 23:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CAP68   CENICERO         @C104 104 INCI
-OL,8,FAP68   CENICERO         @F104 104 INCI
-OL,9,CN120   HORMILLA         @C 28  30 INCI
+OL,7,CLO20   LOGRONO          @C  9   9 INCI
+OL,8,FN120   HORMILLA         @F 28  30 INCI
+OL,9,CN232   AUSEJO           @C373 373 INCI
 OL,10,FLR115  ARNEDILLO        @F 14  14 INCI
 OL,11,CLR134  CALAHORRA        @C 10  11 INCI
 OL,12,FLR204  VILLAR TORRE     @F  9   9 INCI
 OL,13,CLR255  ALBELDA IREGUA   @C  9  11 INCI
-OL,14,
+OL,14,FLR311  ZARRATON         @F  5   5 INCI
 OL,15,
 OL,16,
 OL,17,
@@ -26,4 +25,5 @@ OL,21,
 OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
-OL,26,@idJUrg_rdmdISrg
+OL,26,@idJUrg_rdmdISrgodFMTgvDGNrg
+FL,1FF,1FF,1FF,1FF,1FF,1FF

@@ -1,124 +1,71 @@
 DE,TVE Internacional HD
 PN,61901
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 1/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 1/11
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
+OL,3,S########### BActualizado:   18/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA2     CERVERA          @C519 519 INCI
-OL,8,FA2     ARGENCOLA        @F536 535 INCI
-OL,9,AA2     JORBA            EA542 545 INCI
-OL,11,CA2     JORBA            BC545 546 INCI
-OL,12,FA2     JORBA            @F546 545 INCI
-OL,13,CA2     S.ANDREU BARCA   @C595 595 INCI
-OL,15,CA2     CASTELLBISBAL    BC596 600 INCI
-OL,16,FA2     S.FELIU LLOBREGAT@F604 604 INCI
-OL,17,CA2     S.JOAN DESPI     @C604 604 INCI
-OL,18,FA2     ODENA            BF605 609 INCI
-OL,19,CA2     CORNELLA LLOBREGABC609 605 INCI
-OL,20,FA7     TARRAGONA        @F1159 1159 IN
-OL,21,CN2     MATARO           @C647 656 INCI
+OL,7,CA2     ARGENCOLA        @C536 535 INCI
+OL,8,EA2     JORBA            EE542 545 INCI
+OL,10,FA2     JORBA            @F546 545 INCI
+OL,11,CN2     MATARO           @C647 656 INCI
+OL,12,FN2     S.POL MAR        @F664 664 INCI
+OL,13,CN2     MACANET SELVA    @C689 700 INCI
+OL,14,FN2     PONT MOLINS      @F761 762 INCI
+OL,15,CN2     LA JONQUERA      @C776 777 INCI
+OL,16,FAP2    MONTBLANC        @F191 192 INCI
+OL,17,CAP2    CABRA CAMP       @C205 205 INCI
+OL,18,FAP7    VILADASENS       @F 44  48 INCI
+OL,19,CAP7    LA POBLA MONTORNE@C230 230 INCI
+OL,20,FAP7    ALTAFULLA        @F233 233 INCI
+OL,21,CB10    S.ADRIA BESOS    @C  5   1 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgpdFM{aydISrdzDDHqg
-OL,26,A{dGOq`}dFMrg
+OL,26,@idJUrg_rdjDJTTgmdISrgodFM{asdFMrguDEJ{a
+OL,26,A{DLXqb}DGNq`Sqg
 PN,61902
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 2/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 2/11
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
+OL,3,S########### BActualizado:   18/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN2     S.POL MAR        @C664 664 INCI
-OL,8,FN2     PINEDA MAR       @F668 668 INCI
-OL,9,CN2     MACANET SELVA    @C689 700 INCI
-OL,10,FN2     PONT MOLINS      @F761 762 INCI
-OL,11,CN2     LA JONQUERA      @C776 777 INCI
-OL,12,FA27    LA POBLA MAFUMET @F  8   8 INCI
-OL,13,CAP2    VINAIXA          @C178 178 INCI
-OL,14,FAP2    MONTBLANC        @F191 192 INCI
-OL,15,CAP2    BARBERA CONCA    @C200 200 INCI
-OL,16,FAP2    CABRA CAMP       @F205 205 INCI
-OL,17,CAP7    GARRIGAS         @C 35  35 INCI
-OL,18,FAP7    GARRIGAS         @F 35  35 INCI
-OL,19,CAP7    VILADASENS       @C 44  48 INCI
-OL,20,FAP7    AIGUAVIVA        @F 68  68 INCI
-OL,21,CAP7    S.CUGAT VALLES   @C160 160 INCI
+OL,8,FB20    BARCELONA        @F 16  18 INCI
+OL,9,CB40    VILADECAVALLS    @C  5   6 INCI
+OL,10,FC12    AMPOSTA          @F  7   0 INCI
+OL,11,CC12    XERTA            @C 29  30 INCI
+OL,12,FC13    TALARN           @F 91  91 INCI
+OL,13,CC13    SALAS PALLARS    @C 92  92 INCI
+OL,14,EC13    LLAVORSI         EE142 142 INCI
+OL,15,CC14    BASSELLA         @C131 132 INCI
+OL,16,FC16    BERGA            @F 96 100 INCI
+OL,17,CC16    BAGA             @C118 118 INCI
+OL,18,FC17    BARCELONA        @F  0  32 INCI
+OL,19,CC17    PARETS VALLES    @C 15  15 INCI
+OL,20,FC17    GRANOLLERS       @F 18  20 INCI
+OL,21,CC17    CANOVELLES       @C 21  25 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgqDEJ{awDGNq`yDGNq`
-OL,26,AzDGNq`}DJTqb
+OL,26,@idJUrg_rdjDJTTgmdISrgudEKq`vdGOrdydEKq`
+OL,26,A{dISqb
 PN,61903
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 3/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 3/11
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
+OL,3,S########### BActualizado:   18/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CAP7    LA POBLA MONTORNE@C230 230 INCI
-OL,8,FAP7    ALTAFULLA        @F233 233 INCI
-OL,9,CAP7    TARRAGONA        @C243 243 INCI
-OL,10,FB10    S.COLOMA GRAMENETBF  0   3 INCI
-OL,11,CB10    S.ADRIA BESOS    @C  5   1 INCI
-OL,12,FB10    BARCELONA        BF 10  15 INCI
-OL,14,FB20    BARCELONA        BF 13   7 INCI
-OL,15,CB20    BARCELONA        @C 16  18 INCI
-OL,16,FB20    S.COLOMA GRAMENETBF 17  19 INCI
-OL,17,CB23    MOLINS REI       @C 11  11 INCI
-OL,18,FB30    BARBERA VALLES   BF 10   8 INCI
-OL,19,CB40    VILADECAVALLS    @C  5   6 INCI
-OL,20,FC12    AMPOSTA          @F  7   0 INCI
-OL,21,CC12    XERTA            @C 29  30 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgoDLXqbsDGNq`SqgzDG
-OL,26,ANq`Tqb
-PN,61904
-SC,0004
-PS,C248
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 4/14
-OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CC13    TALARN           @C 91  91 INCI
-OL,8,FC13    SALAS PALLARS    @F 92  92 INCI
-OL,9,AC13    LLAVORSI         EA142 142 INCI
-OL,10,FC14    BASSELLA         @F131 132 INCI
-OL,11,CC16    CASTELLBELL I EL @C 41  41 INCI
-OL,12,FC16    SALLENT          @F 63  63 INCI
-OL,13,CC16    BERGA            @C 96 100 INCI
-OL,14,FC16    BAGA             @F118 118 INCI
-OL,15,CC17    BARCELONA        @C  0  32 INCI
-OL,16,FC17    PARETS VALLES    @F 15  15 INCI
-OL,17,CC17    GRANOLLERS       @C 18  20 INCI
-OL,18,FC17    LLICA D'AMUNT    @F 19  19 INCI
-OL,19,CC17    CANOVELLES       @C 21  25 INCI
-OL,20,FC17    FIGARO-MONTMANY  @F 31  32 INCI
-OL,21,CC17    FIGARO-MONTMANY  @C 33  42 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgpdEKq`qdGOrdvdEKq`
-OL,26,AxdISqbzdEK{aLq`|dFMrg}dFMrg
-PN,61905
-SC,0005
-PS,C248
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 5/14
-OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CC25    MANRESA          @C130 131 INCI
-OL,8,FC25    S.JULIA VILATORTA@F192 192 INCI
-OL,9,CC25    ARBUCIES         @C212 212 INCI
-OL,10,FC25    ARBUCIES         @F213 211 INCI
-OL,11,CC25    ARBUCIES         @C214 214 INCI
-OL,12,FC25    VILOBI D'ONYAR   @F232 232 INCI
+OL,7,CC17    FIGARO-MONTMANY  @C 31  32 INCI
+OL,8,FC17    FIGARO-MONTMANY  @F 33  42 INCI
+OL,9,CC17    TAGAMANENT       @C 34  34 INCI
+OL,10,FC25    MANRESA          @F130 131 INCI
+OL,11,CC25    S.JULIA VILATORTA@C192 192 INCI
+OL,12,FC25    ARBUCIES         @F213 211 INCI
 OL,13,CC25    RIUDELLOTS SELVA @C237 244 INCI
 OL,15,CC26    L'ESPUNYOLA      @C136 137 INCI
 OL,16,FC26    RIPOLL           @F194 198 INCI
@@ -128,157 +75,130 @@ OL,19,CC31    BADALONA         @C210 212 INCI
 OL,20,FC31    BADALONA         @F211 215 INCI
 OL,21,CC31    TORROELLA MONTGRI@C350 352 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgpDGNq`qdEKrjrdEKrj
-OL,26,AsdEKrjtdFMrd}DLXrd
+OL,26,@idJUrg_rdjDJTTgmdISrgodFMrgpdFMrgsDGNq`
+OL,26,AtdEKrj}DLXrd
+PN,61904
+SC,0004
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 4/11
+OL,2,C]T u%e5j  A]CCATALUNA
+OL,3,S########### BActualizado:   18/12 23:40
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CC32    CORNELLA LLOBREGA@C 59  63 INCI
+OL,8,FC35    PARETS VALLES    @F 28  29 INCI
+OL,9,CC35    GRANOLLERS       @C 31  31 INCI
+OL,10,FC35    GRANOLLERS       @F 40  53 INCI
+OL,11,CC35    S.CELONI         @C 55  57 INCI
+OL,12,FC35    S.CELONI         @F 55  57 INCI
+OL,13,CC37    S.MARGARIDA MONTB@C 64  65 INCI
+OL,14,FC38    S.PAU SEGURIES   @F  4   5 INCI
+OL,15,CC55    ESPARREGUERA     @C  8   9 INCI
+OL,16,FC55    S.VICENC CASTELLE@F 19  20 INCI
+OL,17,CC55    S.VICENC CASTELLE@C 20  22 INCI
+OL,18,FC55    S.JOAN VILATORRAD@F 37  40 INCI
+OL,19,CC58    VACARISSES       @C 30  31 INCI
+OL,20,FC59    MOLLET VALLES    @F  0  10 INCI
+OL,21,CC59    S.PERPETUA MOGODA@C  3   4 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdjDJTTgmdISrgodGOq`pdISqbvdHQrj
+OL,26,AxdGO{aydGO{a|dISqb}DGNqb
+PN,61905
+SC,0005
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 5/11
+OL,2,C]T u%e5j  A]CCATALUNA
+OL,3,S########### BActualizado:   18/12 23:40
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CC59    S.PERPETUA MOGODA@C  3   3 INCI
+OL,8,FC59    PALAU-SOLITA I PL@F 10  13 INCI
+OL,9,CC59    CALDES MONTBUI   @C 13  14 INCI
+OL,10,FC59    S.FELIU CODINES  @F 20  25 INCI
+OL,11,CC60    ARGENTONA        @C  0   5 INCI
+OL,12,FC60    LA ROCA VALLES   @F  8   9 INCI
+OL,13,CC60    LA ROCA VALLES   @C  8   9 INCI
+OL,14,FC65    LLAGOSTERA       @F  9  20 INCI
+OL,15,CC66    PALAFRUGELL      @C  0  34 INCI
+OL,16,FC66    CORNELLA TERRI   @F 42  57 INCI
+OL,17,CB124   SABADELL         @C  3   4 INCI
+OL,18,FB140   BARBERA VALLES   @F  2   0 INCI
+OL,19,CB224   PIERA            @C  7   9 INCI
+OL,20,FB224   S.ESTEVE SESROVIR@F 19  20 INCI
+OL,21,CB225   CASTELLBISBAL    @C  0   1 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdjDJTTgmdISrgoDGNqbpdISq`tDJTqb
+OL,26,AuDJTqbxdGOq`zDGNq`Tqb
 PN,61906
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 6/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 6/11
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
+OL,3,S########### BActualizado:   18/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CC32    S.BOI LLOBREGAT  BC 53  55 INCI
-OL,8,FC32    CORNELLA LLOBREGA@F 59  63 INCI
-OL,9,CC32    TEIA             @C 88  88 INCI
-OL,10,FC32    S.VICENC MONTALT @F107 107 INCI
-OL,11,CC32    ARENYS MAR       @C110 110 INCI
-OL,12,FC33    BARCELONA        @F 78  82 INCI
-OL,13,CC35    PARETS VALLES    @C 28  29 INCI
-OL,14,FC35    GRANOLLERS       @F 31  31 INCI
-OL,15,CC35    GRANOLLERS       @C 40  53 INCI
-OL,16,FC35    S.CELONI         @F 55  57 INCI
-OL,17,CC35    S.CELONI         @C 55  57 INCI
-OL,18,FC37    S.MARGARIDA MONTB@F 64  65 INCI
-OL,19,CC38    S.PAU SEGURIES   @C  4   5 INCI
-OL,20,FC55    ESPARREGUERA     @F  8   9 INCI
-OL,21,CC55    S.VICENC CASTELLE@C 19  20 INCI
+OL,7,CB231   ELS HOSTALETS PIE@C 14  15 INCI
+OL,8,FB402   GUARDIOLA BERGUED@F  1   2 INCI
+OL,9,CB402   LA POBLA LILLET  @C  8   8 INCI
+OL,11,CB431   S.FELIU SASSERRA @C 63  64 INCI
+OL,12,FB433   ORISTA           @F 10  15 INCI
+OL,13,CB502   CABRERA MAR      @C  1   1 INCI
+OL,14,FC152   LA VALL D'EN BAS @F 42  49 INCI
+OL,15,CC155   POLINYA          @C  4   5 INCI
+OL,16,FC233   LA GRANADELLA    @F 22  35 INCI
+OL,17,CC250   QUART            @C  3   6 INCI
+OL,18,FC352   LA ROCA VALLES   @F 22  23 INCI
+OL,19,CN150   SABADELL         @C 11  11 INCI
+OL,20,FN150   SABADELL         @F 14  14 INCI
+OL,21,CN150   TERRASSA         @C 15  15 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgpdGOq`qdEKq`rdGO{a
-OL,26,AudISqb{dHQrj}dGO{a
+OL,26,@idJUrg_rdjDJTTgmdISrgtdFMq`wDGNq`zDJTqb
+OL,26,A
 PN,61907
 SC,0007
-PS,C248
+PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 7/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 7/11
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
+OL,3,S########### BActualizado:   18/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CC55    S.VICENC CASTELLE@C 20  22 INCI
-OL,8,FC55    S.JOAN VILATORRAD@F 37  40 INCI
-OL,9,CC58    BARCELONA        @C  1   0 INCI
-OL,10,FC58    SABADELL         @F 11  11 INCI
-OL,11,CC58    S.QUIRZE VALLES  @C 13  13 INCI
-OL,12,FC58    VACARISSES       @F 30  31 INCI
-OL,13,CC59    MOLLET VALLES    @C  0  10 INCI
-OL,14,FC59    S.PERPETUA MOGODA@F  3   4 INCI
-OL,15,CC59    S.PERPETUA MOGODA@C  3   3 INCI
-OL,16,FC59    PALAU-SOLITA I PL@F 10  13 INCI
-OL,17,CC59    PALAU-SOLITA I PLBC 10   7 INCI
-OL,18,FC59    CALDES MONTBUI   @F 13  14 INCI
-OL,19,CC59    S.FELIU CODINES  @C 20  25 INCI
-OL,20,FC60    ARGENTONA        @F  0   5 INCI
-OL,21,CC60    LA ROCA VALLES   @C  8   9 INCI
+OL,7,CN154   PUIGCERDA        @C  0   8 INCI
+OL,8,FN260   VALLFOGONA RIPOLL@F100 102 INCI
+OL,9,CN260   VALLFOGONA RIPOLL@C100 102 INCI
+OL,10,FN260   S.JOAN LES ABADES@F111 111 INCI
+OL,11,CN340   TARRAGONA        @C1157 1157 IN
+OL,12,FN340   EL VENDRELL      @F1186 1188 IN
+OL,13,CN340   L'ARBOC          @C1203 1203 IN
+OL,14,FT203   EL CATLLAR       @F  0   3 INCI
+OL,15,CT331   ULLDECONA        @C  1  16 INCI
+OL,16,FC1311  S.ESTEVE SARGA   @F  0   3 INCI
+OL,17,CC1311  TREMP            @C 17  17 INCI
+OL,18,FGI501  AGULLANA         @F  0   6 INCI
+OL,19,CGI505  LA VAJOL         @C  0   4 INCI
+OL,20,FGI542  ANGLES           @F  0  22 INCI
+OL,21,CGI612  EL PORT SELVA    @C  0   8 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgodGO{asdJUqbudISqb
-OL,26,AvDGNqbwDGNqbxdISq`ydISq`}DJTqb
+OL,26,@idJUrg_rdjDJTTgmdISrgoDHPq`uDGN{a|DFLqb
+OL,26,A
 PN,61908
 SC,0008
-PS,C248
+PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 8/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 8/11
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
+OL,3,S########### BActualizado:   18/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CC60    LA ROCA VALLES   @C  8   9 INCI
-OL,8,FC62    SAGAS            @F 27  27 INCI
-OL,9,CC65    LLAGOSTERA       @C  9  20 INCI
-OL,10,FC66    PALAFRUGELL      @F  0  34 INCI
-OL,11,CC66    CORNELLA TERRI   @C 42  57 INCI
-OL,12,FB124   SABADELL         @F  3   4 INCI
-OL,13,CB140   BARBERA VALLES   @C  2   0 INCI
-OL,14,FB224   PIERA            @F  7   9 INCI
-OL,15,CB224   S.ESTEVE SESROVIR@C 19  20 INCI
-OL,16,FB225   CASTELLBISBAL    @F  0   1 INCI
-OL,17,CB231   ELS HOSTALETS PIE@C 14  15 INCI
-OL,18,FB402   GUARDIOLA BERGUED@F  1   2 INCI
-OL,19,CB402   LA POBLA LILLET  @C  8   8 INCI
-OL,21,CB431   S.FELIU SASSERRA @C 63  64 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgoDJTqbpdEKq`sdGOq`
-OL,26,AuDGNq`Tqb
-PN,61909
-SC,0009
-PS,C248
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 9/14
-OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CB433   ORISTA           @C 10  15 INCI
-OL,8,FB502   CABRERA MAR      @F  1   1 INCI
-OL,9,CC152   LA VALL D'EN BAS @C 42  49 INCI
-OL,10,FC155   POLINYA          @F  4   5 INCI
-OL,11,CC155   MONTCADA I REIXAC@C  8   8 INCI
-OL,12,FC233   LA GRANADELLA    @F 22  35 INCI
-OL,13,CC250   QUART            @C  3   6 INCI
-OL,14,FC352   LA ROCA VALLES   @F 22  23 INCI
-OL,15,CN150   SABADELL         @C 11  11 INCI
-OL,16,FN150   SABADELL         @F 14  14 INCI
-OL,17,CN150   TERRASSA         @C 15  15 INCI
-OL,18,FN154   PUIGCERDA        @F  0   8 INCI
-OL,19,CN260   VALLFOGONA RIPOLL@C100 102 INCI
-OL,20,FN260   VALLFOGONA RIPOLL@F100 102 INCI
-OL,21,CN260   S.JOAN LES ABADES@C107 107 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgodFMq`rDGNq`vDJTqb
-OL,26,AzDHPq`
-PN,61910
-SC,0010
-PS,C248
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD10/14
-OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN260   S.JOAN LES ABADES@C111 111 INCI
-OL,8,FN340   TARRAGONA        @F1157 1157 IN
-OL,9,CN340   EL VENDRELL      @C1186 1188 IN
-OL,10,FN340   L'ARBOC          @F1203 1203 IN
-OL,11,CT203   EL CATLLAR       @C  0   3 INCI
-OL,12,FT315   REUS             @F  3   3 INCI
-OL,13,CT331   ULLDECONA        @C  1  16 INCI
-OL,14,FC1311  S.ESTEVE SARGA   @F  0   3 INCI
-OL,15,CC1311  TREMP            @C 17  17 INCI
-OL,16,FC241c  S.MARTI TOUS     @F  6   6 INCI
-OL,17,CGI501  AGULLANA         @C  0   6 INCI
-OL,18,FGI505  LA VAJOL         @F  0   4 INCI
-OL,19,CGI542  ANGLES           @C  0  22 INCI
-OL,20,FGI612  EL PORT SELVA    @F  0   8 INCI
-OL,21,CGI614  ROSES            @C  0  16 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgrDGN{axDGNrd{DFLqb
-OL,26,A
-PN,61911
-SC,0011
-PS,C248
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD11/14
-OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CGI622  S.MORI           @C  7   7 INCI
-OL,8,FGI632  LA TALLADA D'EMPO@F  0   7 INCI
-OL,9,CGI665  CASTELL-PLATJA D'@C  0   0 INCI
-OL,10,FGI673  CALDES MALAVELLA @F  1   2 INCI
-OL,11,CGI682  LLORET MAR       @C  9   9 INCI
-OL,12,FAP7R25 MARTORELL        @F  0   0 INCI
+OL,7,CGI614  ROSES            @C  0  16 INCI
+OL,8,FGI622  S.MORI           @F  7   7 INCI
+OL,9,CGI632  LA TALLADA D'EMPO@C  0   7 INCI
+OL,10,FGI665  CASTELL-PLATJA D'@F  0   0 INCI
+OL,11,CGI673  CALDES MALAVELLA @C  1   2 INCI
+OL,12,FGI682  LLORET MAR       @F  9   9 INCI
 OL,13,CBP1103 MARGANELL        @C  1   8 INCI
 OL,14,FBP1103 MARGANELL        @F  1   8 INCI
 OL,15,CBP1432 S.FELIU CODINES  @C 17  22 INCI
@@ -291,13 +211,13 @@ OL,21,ABV1604 PARETS VALLES    EA  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdjDJTTgmdISrg{dKWqb|DJTqb}dISqb
 OL,26,A
-PN,61912
-SC,0012
-PS,C248
+PN,61909
+SC,0009
+PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD12/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 9/11
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
+OL,3,S########### BActualizado:   18/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CBV1604 PARETS VALLES    @C  2   2 INCI
@@ -318,13 +238,13 @@ OL,21,CTV2006 AIGUAMURCIA      @C  2   2 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdjDJTTgmdISrgodISqbrDHPrdsDHPrd
 OL,26,AudFMqgvDJTqbwDJTqb}DGNrj
-PN,61913
-SC,0013
-PS,C248
+PN,61910
+SC,0010
+PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD13/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD10/11
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
+OL,3,S########### BActualizado:   18/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CTV2441 AIGUAMURCIA      @C  0   0 INCI
@@ -333,34 +253,35 @@ OL,9,CTV3025 L'AMETLLA MAR    @C  0   1 INCI
 OL,10,FTV3146 TARRAGONA        @F  0   0 INCI
 OL,11,CTV3319 ULLDECONA        @C  2  14 INCI
 OL,12,FTV3322 ULLDECONA        @F  0   4 INCI
-OL,13,CTV3421 MAS BARBERANS    @C 14  29 INCI
-OL,14,FGIP6022S.CLIMENT SESCEBE@F  0   2 INCI
-OL,15,CGIV4011RIBES FRESER     @C  0   7 INCI
-OL,16,FGIV4714CAMPELLES        @F  0   4 INCI
-OL,17,CGIV5145CORNELLA TERRI   @C  0   3 INCI
-OL,18,FGIV5146CORNELLA TERRI   @F  0   1 INCI
-OL,19,CGIV5147BANYOLES         @C  0   8 INCI
-OL,20,FGIV5232TORTELLA         @F  0   5 INCI
-OL,21,CGIV5263RIBES FRESER     @C  0   5 INCI
+OL,13,ATV3409 CAMARLES         EA  3   4 INCI
+OL,14,FTV3421 MAS BARBERANS    @F 14  29 INCI
+OL,15,CGIP6022S.CLIMENT SESCEBE@C  0   2 INCI
+OL,16,FGIV4011RIBES FRESER     @F  0   7 INCI
+OL,17,CGIV4714CAMPELLES        @C  0   4 INCI
+OL,18,FGIV5145CORNELLA TERRI   @F  0   3 INCI
+OL,19,CGIV5146CORNELLA TERRI   @C  0   1 INCI
+OL,20,FGIV5147BANYOLES         @F  0   8 INCI
+OL,21,CGIV5232TORTELLA         @C  0   5 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgoDGNrjydGOq`zdGOq`
-OL,26,A|dGOq`
-PN,61914
-SC,0014
-PS,C248
+OL,26,@idJUrg_rdjDJTTgmdISrgoDGNrjzdGOq`{dGOq`
+OL,26,A}dGOq`
+PN,61911
+SC,0011
+PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD14/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD11/11
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   18/12 17:50
+OL,3,S########### BActualizado:   18/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CGIV5265VILALLONGA TER   @C  0   5 INCI
-OL,8,FGIV5313S.GREGORI        @F  0   4 INCI
-OL,9,CGIV5341RIUDELLOTS SELVA @C  0   4 INCI
-OL,10,FGIV6322ALBONS           @F  0   0 INCI
-OL,11,CGIV6542PALAFRUGELL      @C  0   4 INCI
-OL,12,FGIV6621CASTELL-PLATJA D'@F  0   3 INCI
-OL,13,CGIV6703QUART            @C  0  17 INCI
-OL,14,FGIV6708CELRA            @F  0   2 INCI
+OL,7,CGIV5263RIBES FRESER     @C  0   5 INCI
+OL,8,FGIV5265VILALLONGA TER   @F  0   5 INCI
+OL,9,CGIV5313S.GREGORI        @C  0   4 INCI
+OL,10,FGIV5341RIUDELLOTS SELVA @F  0   4 INCI
+OL,11,CGIV6322ALBONS           @C  0   0 INCI
+OL,12,FGIV6542PALAFRUGELL      @F  0   4 INCI
+OL,13,CGIV6621CASTELL-PLATJA D'@C  0   3 INCI
+OL,14,FGIV6703QUART            @F  0  17 INCI
+OL,15,CGIV6708CELRA            @C  0   2 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgvDFLq`
+OL,26,@idJUrg_rdjDJTTgmdISrgwDFLq`

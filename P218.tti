@@ -1,7 +1,7 @@
 DE,TVE Internacional HD
 PN,21801
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]     P5GPREMIER LEAGUEG]Qpppp|pppp D]
 OL,2,D]Gtve P5GINGLESA       G]Q####/#### D]
@@ -30,14 +30,14 @@ OL,26,@ldKWrtxDGNrghdN]rz
 FL,214,216,219,100,1FF,1FF
 PN,21802
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]     P5 GCALCIO        G]R|| Q|| T]
 OL,2,D]Gtve P5 GLIGA ITALIANA G]R// Q// T]
 OL,3,T///////*///////////////////////////////
 OL,4,A] GJornada 16 P 5G   Dia 18-12-2026
-OL,5,FFrosinone      - Lazio         BV-18A
-OL,6,GLecce          - Inter M.      BV-18A
+OL,5,FFrosinone      - Lazio         C 2-6 AF
+OL,6,GLecce          - Inter M.      C 1-5 AF
 OL,7,FMilan          - Como          BS-19A
 OL,8,GRoma           - Juventus      BS-19A
 OL,9,FSassuolo       - Parma         BS-19A
@@ -47,8 +47,8 @@ OL,12,GGenoa          - Udinese       BD-20A
 OL,13,FTorino         - Cagliari      BD-20A
 OL,14,GVenezia        - Monza         BD-20A
 OL,16,D]CCLASIFICACIONFJ.GG.FE.GP. FF.GC.BPTS
-OL,17,B1FLazio         15 12  3  0  34 13  39
-OL,18,B2GInter M.      15 10  4  1  43 24  34
+OL,17,B1FLazio         16 13  3  0  40 15  42
+OL,18,B2GInter M.      16 11  4  1  48 25  37
 OL,19,B3FMilan         15 10  4  1  31 15  34
 OL,20,B4GRoma          15 10  3  2  41 14  33
 OL,21,B5FComo          15 10  2  3  25 13  32
@@ -66,7 +66,7 @@ OL,2,D]Gtve P5D]GLIGA ALEMANA  ]Q T]
 OL,3,D]     P5D]G              ]S////// T]
 OL,4,T#######"###############################
 OL,5,A] GJornada 14 P 5G   Dia 18-12-2026
-OL,6,GB. Munich      - Werder Bremen BV-18A
+OL,6,GB. Munich      - Werder Bremen C 2-0 AF
 OL,7,FAugsburgo      - SC Paderborn  BS-19A
 OL,8,GLeverkusen     - Eintrach F.   BS-19A
 OL,9,FSV 07 Elversb  - Hamburger SV  BS-19A
@@ -77,9 +77,9 @@ OL,13,FSchalke 04     - B.M'gladbach  BD-20A
 OL,14,GUnion Berlin   - Hoffenheim    BD-20A
 OL,16,D]CCLASIFICACIONFJ.GG.FE.GP. FF.GC.BPTS
 OL,17,B1FBorussia D.   13  9  3  1  23 11  30
-OL,18,B2GLeverkusen    13  9  1  3  32 19  28
-OL,19,B3FFriburgo      13  8  3  2  28 14  27
-OL,20,B4GB. Munich     13  7  5  1  32 13  26
+OL,18,B2GB. Munich     14  8  5  1  34 13  29
+OL,19,B3FLeverkusen    13  9  1  3  32 19  28
+OL,20,B4GFriburgo      13  8  3  2  28 14  27
 OL,21,B5FLeipzig       13  7  1  5  36 23  22
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/4
@@ -88,7 +88,7 @@ OL,26,@mdKWrtxDGNrghdN]rz
 FL,214,216,219,100,1FF,1FF
 PN,21804
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]     P5 GLIGUE 1      ^G]T|W|Q|| T]
 OL,2,D]Gtve P5 GLIGA FRANCESA^G]T/W/Q// T]
@@ -106,7 +106,7 @@ OL,13,FRennes         - Monaco        C 4-2 AF
 OL,14,G               -                      A
 OL,16,D]CCLASIFICACIONFJ.GG.FE.GP. FF.GC.BPTS
 OL,17,B1FPSG           14 11  2  1  31 12  35
-OL,18,B2GMarsella      14  9  0  5  29 18  27
+OL,18,B2GMarsella      14  9  0  5  29 18  26
 OL,19,B3FParis FC      14  7  3  4  21 13  24
 OL,20,B4GLyon          14  7  2  5  20 15  23
 OL,21,B5FMonaco        14  6  5  3  21 18  23

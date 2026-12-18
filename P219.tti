@@ -1,47 +1,47 @@
 DE,TVE Internacional HD
 PN,21901
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]     P5D]^ThPC]D   FUTBOL SALA     ]
 OL,2,T]Gtve P5DG^TjPC]APRIMERA  DIVISION D]
 OL,3,D]     P5D]P   "####################!
-OL,5,CM       JORNADA 12 B 12-12-2026
+OL,5,CM       JORNADA 13 B 18-12-2026
 OL,7,T]C       Encuentros         Resultados
-OL,9,GElPozo Murcia  Valdepenas FS   C 2-2 AF
-OL,10,FPalma Futsal   Barcelona       C 6-2 AF
-OL,12,GJaen Paraiso   Peniscola       C 5-3 AF
-OL,13,FParrulo Ferrol Jimbee Cartag.  C 2-1 AF
-OL,15,GCatgas Energia Noia Portus     C 2-0 AF
-OL,16,FCordoba P.H.   Magna Xota      C 4-2 AF
-OL,18,GManzanares FS  Inter JP        C 3-7 AF
-OL,19,FW.Zaragoza     El Ejido FS     C 3-6 AF
+OL,9,GInter JP       Parrulo Ferrol  C 5-0 AF
+OL,10,FPeniscola      Catgas Energia  C 3-3 AF
+OL,12,GJimbee Cartag. Palma Futsal    S-19A
+OL,13,FNoia Portus    Cordoba P.H.    S-19A
+OL,15,GEl Ejido FS    Manzanares FS   S-19A
+OL,16,FValdepenas FS  Jaen Paraiso    S-19A
+OL,18,GBarcelona      W.Zaragoza      D-20A
+OL,19,FElPozo Murcia  Magna Xota      D-20A
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
 OL,24,A Liga FB BaloncestoC MotorF Balonmano
-OL,26,@iDKVrjjdPargqdKWTwtdACrrJrtRTwSrtwdFMrt
-OL,26,AxDABrw
+OL,26,@iDKVrjjdPargrdACTwDrt\rtudHQrwxDDHTwRrr
+OL,26,AYrt
 FL,210,220,230,236,7FF,100
 PN,21902
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,T]MGCLASIFICACION FUTBOL SALA 1a DIV
-OL,3,GFechaC13-12-2026
+OL,3,GFechaC20-12-2026
 OL,4,D]CEquipo        JU GA EM PE FAV CON PUN
 OL,6,FPalma Futsal   12 12  0  0  67  27  36
-OL,7,GBarcelona      11  8  2  1  55  21  26
-OL,8,FInter JP       12  8  1  3  50  26  25
+OL,7,GInter JP       13  9  1  3  55  26  28
+OL,8,FBarcelona      11  8  2  1  55  21  26
 OL,9,GJaen Paraiso   12  8  1  3  45  29  25
-OL,10,FParrulo Ferrol 12  7  2  3  40  37  23
+OL,10,FParrulo Ferrol 13  7  2  4  40  42  23
 OL,11,GEl Ejido FS    12  7  1  4  48  35  22
 OL,12,FManzanares FS  12  5  3  4  49  48  18
 OL,13,GValdepenas FS  12  4  5  3  34  36  17
 OL,14,FElPozo Murcia  12  4  4  4  43  42  16
-OL,15,GPeniscola      12  4  2  6  34  41  14
+OL,15,GPeniscola      13  4  3  6  37  44  15
 OL,16,FJimbee Cartag. 12  4  2  6  30  38  14
 OL,17,GCordoba P.H.   12  3  2  7  32  45  11
-OL,18,FCatgas Energia 12  2  2  8  25  50   8
+OL,18,FCatgas Energia 13  2  3  8  28  53   9
 OL,19,GNoia Portus    11  2  1  8  25  39   7
 OL,20,FMagna Xota     12  2  1  9  24  58   7
 OL,21,GW.Zaragoza     12  0  1 11  28  57   1

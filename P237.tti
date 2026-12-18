@@ -4,16 +4,16 @@ SC,0000
 PS,8240
 OL,1,D]MGCLASIFICACION LIGA ASOBAL BALONMANO
 OL,2,
-OL,3,GFechaC13-12-2026
+OL,3,GFechaC19-12-2026
 OL,4,D]C EQUIPOS     JU GA EM PE FAV CON PUN
 OL,5,
 OL,6,BFC Barcelona   13 13  0  0 521 356  26\
 OL,7,CIrudek Bidasoa 13 10  1  2 437 405  21\
 OL,8,EBM Logrono LR  13  9  2  2 442 425  20\
 OL,9,EAt.Valladolid  13  8  2  3 417 389  18\
-OL,10,FCaserio Ciudad 13  7  3  3 398 407  17\
-OL,11,GFraikin Gran.  13  7  2  4 423 421  16\
-OL,12,FBathco BM Torr 13  7  1  5 405 364  15\
+OL,10,FBathco BM Torr 14  8  1  5 445 395  17\
+OL,11,GCaserio Ciudad 13  7  3  3 398 407  17\
+OL,12,FFraikin Gran.  14  7  2  5 454 461  16\
 OL,13,GEon Alicante   13  7  0  6 379 402  14\
 OL,14,FREBI B. Cuenca 13  5  2  6 398 415  12\
 OL,15,GAngel Ximenez  13  4  2  7 380 405  10\
@@ -26,5 +26,5 @@ OL,21,AViveros Herol  13  1  1 11 390 469   3\
 OL,22,
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,ABalonmano Europeo
-OL,26,@idGOrgpdDITwrDCFrtuDABrwwd@Ar`Jrr
+OL,26,@idGOrgpdDITwsDCFrtuDABrwwd@Ar`Jrr
 FL,238,100,100,100,1FF,1FF
