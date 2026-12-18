@@ -31,7 +31,7 @@ OL,26,@odLYrgqDIRrbtDCFrb}DHPrghdACr`
 FL,600,6FF,6FF,6FF,7FF,100
 PN,59802
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,Q0|||   0|||   0|||    ?###############o
 OL,2,Q5ps   5    5ps    5G  Servicio   Qj
@@ -62,7 +62,7 @@ OL,26,AzDEJrgZou|DCFrbhdACr`
 FL,600,5FF,5FF,5FF,5FF,100
 PN,59803
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,Q0|||   0|||   0|||    ?###############o
 OL,2,Q5ps   5    5ps    5G  Servicio   Qj
@@ -154,7 +154,7 @@ OL,26,A_ou
 FL,600,5FF,5FF,5FF,5FF,100
 PN,59806
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,Q0|||   0|||   0|||    ?###############o
 OL,2,Q5ps   5    5ps    5G  Servicio   Qj

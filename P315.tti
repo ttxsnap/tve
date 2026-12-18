@@ -23,8 +23,8 @@ OL,17, el  resto.  Heladas debiles a moderadas
 OL,18, en  el  Pirineo.  Viento flojo variable
 OL,19, con predominio de componente sur.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 7F -1 W5GPamplona   A 8F  2
-OL,23, Lekaroz  A11F  4 W5GTudela     A12F  3
+OL,22, Isaba    A 6F -2 W5GPamplona   A 9F  3
+OL,23, Lekaroz  A12F  3 W5GTudela     A11F  4
 OL,26,@jDSfrgqDKVTwrDABrpvDFLrt^rtwDJTrpyDKVrr
 OL,26,A
 FL,100,100,100,100,1FF,1FF
@@ -42,16 +42,16 @@ OL,7, ocasionalmente acompanados de tormenta,
 OL,8, que podran ser mas intensos en la mitad
 OL,9, norte. Cota de nieve por encima de 2000
 OL,10, metros  bajando hasta situarse en torno
-OL,11, a  1200-1400  metros.  Temperaturas  en
-OL,12, ascenso,  que  podra ser notable en las
-OL,13, maximas. Heladas debiles en el Pirineo.
-OL,14, Viento de sur flojo a moderado, girando
-OL,15, al  final  a  suroeste y oeste a partir
-OL,16, del   mediodia.  Probables  rachas  muy
-OL,17, fuertes en el tercio norte.
+OL,11, a  1000-1100  metros  al final del dia.
+OL,12, Temperaturas en ascenso, mas marcado en
+OL,13, las  maximas.  Heladas  debiles  en  el
+OL,14, Pirineo.   Viento   de   sur   flojo  a
+OL,15, moderado,  mas  intenso  en  el  tercio
+OL,16, norte, con probables rachas muy fuertes
+OL,17, en zonas altas.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 9F -1 W5GPamplona   A13F  5
-OL,23, Lekaroz  A15F  6 W5GTudela     A17F  8
-OL,26,@jDSfrgmdLYrroDKVTwpdDIrpQrptDJTrpuDABrp
-OL,26,ASrrxdFMrt
+OL,22, Isaba    A10F -1 W5GPamplona   A14F  5
+OL,23, Lekaroz  A15F  5 W5GTudela     A16F  8
+OL,26,@jDSfrgmdLYrroDKVTwpdDIrpQrpsdRerttdM[rp
+OL,26,AudCGrpZrrwdFMrp
 FL,100,100,100,100,1FF,1FF

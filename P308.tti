@@ -22,10 +22,10 @@ OL,16, vertiente   sur  durante  el  dia,  que
 OL,17, podrian   ser  moderadas.  Temperaturas
 OL,18, minimas  con pocos cambios, maximas con
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A22F 16 W5GLas Palmas A22F 18
-OL,21, P.RosarioA22F 17 W5GS.S.Gomera A23F 18
-OL,22, S.C.PalmaA20F 14 W5GTenerife   A22F 18
-OL,23, Valverde A17F 12 W5G
+OL,20, Arrecife A22F 16 W5GLas Palmas A22F 17
+OL,21, P.RosarioA22F 15 W5GS.S.Gomera A23F 19
+OL,22, S.C.PalmaA20F 18 W5GTenerife   A22F 17
+OL,23, Valverde A18F 13 W5G
 OL,26,@jDSfrgmdGOrpodO_rrpdParttDCFrtvDABrrxDP
 OL,26,A`rtydBErtzDABrt^rp
 FL,100,100,100,100,1FF,1FF
@@ -39,23 +39,23 @@ OL,3,D]Qb1n5oj=jn1j=*-|   G19/dic/26
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
 OL,5, En las islas mas orientales, intervalos
 OL,6, nubosos que tienden a nuboso durante la
-OL,7, primera   mitad  del  dia,  cuando  son
-OL,8, probables    precipitaciones   debiles.
-OL,9, Durante la tarde se espera que se abran
-OL,10, claros.  En  las islas montanosas, poco
-OL,11, nuboso  que tiende a nuboso a partir de
-OL,12, la  manana  y  intervalos  al final del
-OL,13, dia.  Probables precipitaciones debiles
-OL,14, en  el  norte  durante la primera mitad
-OL,15, del  dia y en zonas de la vertiente sur
-OL,16, durante las horas centrales y la tarde.
-OL,17, Temperaturas  con pocos cambios. Viento
-OL,18, entre  flojo  y  moderado de componente
+OL,7, primera  mitad  del dia, acompanados de
+OL,8, precipitaciones  debiles, sin descartar
+OL,9, que   sean   moderadas   en  Lanzarote.
+OL,10, Durante la tarde se espera que se abran
+OL,11, algunos    claros.    En    las   islas
+OL,12, montanosas,  poco  nuboso  que tiende a
+OL,13, nuboso   a   partir   de  la  manana  y
+OL,14, intervalos  al final del dia. Probables
+OL,15, precipitaciones  debiles  en  el norte,
+OL,16, especialmente  a  partir  de  las horas
+OL,17, centrales  cuando  no  se  descarta que
+OL,18, sean    moderadas    en    las    islas
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Arrecife A23F 16 W5GLas Palmas A23F 18
 OL,21, P.RosarioA22F 17 W5GS.S.Gomera A22F 17
 OL,22, S.C.PalmaA21F 15 W5GTenerife   A22F 18
-OL,23, Valverde A18F 11 W5G
-OL,26,@jDSfrgmdGOrpoDLXrtpdParrrdN]TwtdCGTwuDA
-OL,26,ABrtbrrwdCGrt
+OL,23, Valverde A17F 13 W5G
+OL,26,@jDSfrgmdGOrpoDKVrt`TwpdISrrtDCFTwudPaTw
+OL,26,AvdM[rtwdISrr
 FL,100,100,100,100,1FF,1FF

@@ -23,24 +23,24 @@ OL,26,@jDSfrgoDABrr|DKVrr}DDHrwdBErt
 FL,100,100,100,100,1FF,1FF
 PN,31602
 SC,0002
-PS,8240
+PS,C248
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
 OL,3,A]Tjj5,5  , o~5  j=n  G19/dic/26
 OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
-OL,6, Intervalos nubosos, con precipitaciones
-OL,7, debiles  en  el  interior, probables de
-OL,8, manera  dispersa en el litoral. Cota de
-OL,9, nieve   bajando  a  unos  1400-1600  m.
-OL,10, Temperaturas    en    ascenso.   Viento
-OL,11, moderado a fuerte del oeste, con rachas
-OL,12, muy  fuertes  en  el  interior  y zonas
-OL,13, expuestas del litoral.
+OL,6, Cielo   nuboso,   con   precipitaciones
+OL,7, debiles  en  el interior, sin descartar
+OL,8, de  manera  aislada en el litoral. Cota
+OL,9, de  nieve  bajando  por la tarde a unos
+OL,10, 1400-1600  m.  Temperaturas en ascenso.
+OL,11, Viento moderado a fuerte del oeste, con
+OL,12, rachas  muy  fuertes  en  el interior y
+OL,13, zonas expuestas del litoral.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Alicante A21F 12 W5GDenia      A21F 11
+OL,20, Alicante A21F 12 W5GDenia      A20F 10
 OL,21, CastellonA20F 12 W5GValencia   A21F 12
-OL,22, Elche    A21F 11 W5GVinaros    A19F 11
-OL,23, Gandia   A21F 12 W5GAlcoy      A17F  8
+OL,22, Elche    A22F 11 W5GVinaros    A19F 10
+OL,23, Gandia   A22F 12 W5GAlcoy      A18F  9
 OL,26,@jDSfrgoDABrr|DKVrr}DDHrwdBErt
 FL,100,100,100,100,1FF,1FF

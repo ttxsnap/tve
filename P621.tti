@@ -5,225 +5,120 @@ PS,C248
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/5
 OL,2,C]T u%e5j  A]CGALICIA
-OL,3,S########### BActualizado:   18/12 14:10
+OL,3,S########### BActualizado:   18/12 17:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA6     GUITIRIZ         @C538 480 INCI
-OL,8,FA6     BETANZOS         @F569 569 INCI
-OL,9,CA8     LOURENZA         @C536 536 INCI
-OL,10,FA52    VERIN            @F162 160 INCI
-OL,11,CA52    CUALEDRO         @C173 172 INCI
-OL,12,FA52    TRASMIRAS        @F178 170 INCI
+OL,7,CA6     BEGONTE          @C522 522 INCI
+OL,8,FA6     GUITIRIZ         @F538 480 INCI
+OL,9,CA6     GUITIRIZ         @C539 539 INCI
+OL,10,FA6     BETANZOS         @F569 569 INCI
+OL,11,CA52    VERIN            @C162 160 INCI
+OL,12,FA52    CUALEDRO         @F173 172 INCI
 OL,13,CA52    TRASMIRAS        @C178 170 INCI
-OL,14,FA52    RIBADAVIA        @F253 254 INCI
-OL,15,CA52    MELON            @C266 264 INCI
-OL,16,FA52    O PORRINO        @F305 305 INCI
-OL,17,CAP9    OROSO            @C 51  51 INCI
-OL,18,FAP9    OROSO            @F 51  51 INCI
-OL,19,CAP9    PONTEVEDRA       @C128 129 INCI
-OL,20,FAP9    PONTEVEDRA       @F128 129 INCI
-OL,21,CAP9    PONTEVEDRA       @C129 128 INCI
+OL,14,FA52    TRASMIRAS        @F178 170 INCI
+OL,15,CA52    RIBADAVIA        @C253 254 INCI
+OL,16,FA52    MELON            @F266 264 INCI
+OL,17,CA54    LUGO             @C  0   0 INCI
+OL,18,FA54    SANTIAGO COMPOSTE@F 89  89 INCI
+OL,19,CA55    VIGO             @C  1   1 INCI
+OL,20,FA55    VIGO             @F  1   1 INCI
+OL,21,CA55    TUI              @C 25  25 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgqdGOr`rdEKrdwdEKrgxdGOTg
-OL,26,A
+OL,26,@idJUrg_rdmdISrgsdEKrdxdEKrg
 PN,62102
 SC,0002
 PS,C248
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/5
 OL,2,C]T u%e5j  A]CGALICIA
-OL,3,S########### BActualizado:   18/12 14:10
+OL,3,S########### BActualizado:   18/12 17:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CAP9    PONTEVEDRA       @C129 128 INCI
-OL,8,FAP9    MOS              @F162 162 INCI
-OL,9,CAC11   A CORUNA         @C  1   2 INCI
-OL,10,FAC14   A CORUNA         @F  2   4 INCI
-OL,11,CAG53   MASIDE           @C 80  82 INCI
-OL,12,FAG53   MASIDE           @F 80  82 INCI
-OL,13,CAG53   PUNXIN           @C 82  80 INCI
-OL,14,FAP9F   MINO             @F 11   8 INCI
-OL,15,CAP9F   PONTEDEUME       @C 17  18 INCI
-OL,16,FAP9F   PONTEDEUME       @F 19  17 INCI
-OL,17,CAP9F   CABANAS          @C 24  22 INCI
-OL,18,FFE12   NARON            @F  0   0 INCI
-OL,19,CFE14   FENE             @C  2   3 INCI
-OL,20,FFE14   FENE             @F  3   2 INCI
-OL,21,CN120   RIBADAVIA        @C595 596 INCI
+OL,7,CAP9    BARRO            @C121 121 INCI
+OL,8,FAP9    PONTEVEDRA       @F128 129 INCI
+OL,9,CAP9    PONTEVEDRA       @C128 129 INCI
+OL,10,FAP9    PONTEVEDRA       @F129 128 INCI
+OL,11,CAP9    PONTEVEDRA       @C129 128 INCI
+OL,12,FAP9    VILABOA          @F143 143 INCI
+OL,13,CAC11   A CORUNA         @C  1   2 INCI
+OL,14,FAC14   A CORUNA         @F  2   4 INCI
+OL,15,CAG53   MASIDE           @C 80  82 INCI
+OL,16,FAG53   MASIDE           @F 80  82 INCI
+OL,17,CAG53   PUNXIN           @C 82  80 INCI
+OL,18,FAG55   ARTEIXO          @F 16  16 INCI
+OL,19,CAP9F   BERGONDO         @C  1   1 INCI
+OL,20,FAP9F   BERGONDO         @F  2   2 INCI
+OL,21,CAP9F   PONTEDEUME       @C 17  18 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgqDGNTgrDGNTguDFLrdvDEJTg
-OL,26,AzdEKrg
+OL,26,@idJUrg_rdmdISrguDGNTgvDGNTgyDFLrd
 PN,62103
 SC,0003
 PS,C248
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/5
 OL,2,C]T u%e5j  A]CGALICIA
-OL,3,S########### BActualizado:   18/12 14:10
+OL,3,S########### BActualizado:   18/12 17:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN525   CUALEDRO         @C181 194 INCI
-OL,8,FN525   XUNQUEIRA AMBIA  @F211 210 INCI
-OL,9,CN550   CULLEREDO        @C  8   8 INCI
-OL,10,FN550   CAMBRE           @F 11  11 INCI
-OL,11,CN550   SANTIAGO COMPOSTE@C 54  54 INCI
-OL,12,FN550   SANTIAGO COMPOSTE@F 55  55 INCI
-OL,13,CN550   REDONDELA        @C137 138 INCI
-OL,14,FN550   REDONDELA        @F138 137 INCI
-OL,15,CN554   VILABOA          @C  3   5 INCI
-OL,16,FN554   VILABOA          @F  5   3 INCI
-OL,17,CVG20   VIGO             @C  0   0 INCI
-OL,18,FVG20   VIGO             @F  0   0 INCI
-OL,19,CVG20   VIGO             @C  4   4 INCI
-OL,20,FVG20   VIGO             @F 13  13 INCI
-OL,21,CAC112  NARON            @C  4   4 INCI
+OL,7,CAP9F   PONTEDEUME       @C 19  17 INCI
+OL,8,FAP9F   CABANAS          @F 24  22 INCI
+OL,9,CFE14   FENE             @C  2   3 INCI
+OL,10,FFE14   FENE             @F  3   2 INCI
+OL,11,CN120   RIBADAVIA        @C595 596 INCI
+OL,12,FN525   CUALEDRO         @F181 194 INCI
+OL,13,CN536   CARBALLEDA VALDEO@C 42  42 INCI
+OL,14,FN536   CARBALLEDA VALDEO@F 42  42 INCI
+OL,15,CN550   CULLEREDO        @C  8   8 INCI
+OL,16,FVG20   VIGO             @F  1   1 INCI
+OL,17,CVG20   VIGO             @C  4   4 INCI
+OL,18,FAC404  ZAS              @F 20  20 INCI
+OL,19,CAC552  ARTEIXO          @C 12  11 INCI
+OL,20,FAC862  ORTIGUEIRA       @F 52  52 INCI
+OL,21,CCG1.5  ROIS             @C 17  17 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpdJUrd}dEKrg
+OL,26,@idJUrg_rdmdISrg
 PN,62104
 SC,0004
 PS,C248
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  4/5
 OL,2,C]T u%e5j  A]CGALICIA
-OL,3,S########### BActualizado:   18/12 14:10
+OL,3,S########### BActualizado:   18/12 17:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CAC552  ARTEIXO          @C 12  11 INCI
-OL,8,FAC862  ORTIGUEIRA       @F 52  52 INCI
-OL,9,CCG1.5  ROIS             @C 17  17 INCI
-OL,10,FLU933  MONFORTE LEMOS   @F  2   2 INCI
-OL,11,COU533  VIANA DO BOLO    @C  9   9 INCI
-OL,12,FOU533  VIANA DO BOLO    @F  9   9 INCI
-OL,13,COU540  VEREA            @C 34  39 INCI
-OL,14,FOU540  BANDE            @F 39  34 INCI
-OL,15,CPO221  MORANA           @C  2   2 INCI
-OL,16,FPO331  GONDOMAR         @F 12  12 INCI
-OL,17,CPO331  GONDOMAR         @C 12  12 INCI
-OL,18,FPO550  CAMBADOS         @F  5   5 INCI
-OL,19,CDP0905 IRIXOA           @C 10  10 INCI
-OL,20,FDP1106 BOIRO            @F  0   0 INCI
-OL,21,CDP3109 CULLEREDO        @C  3   3 INCI
+OL,7,CCG1.5  LOUSAME          @C 21  21 INCI
+OL,8,FLU540  VIVEIRO          @F  1   1 INCI
+OL,9,COU533  VIANA DO BOLO    @C  9   9 INCI
+OL,10,FOU533  VIANA DO BOLO    @F  9   9 INCI
+OL,11,COU540  VEREA            @C 34  39 INCI
+OL,12,FOU540  BANDE            @F 39  34 INCI
+OL,13,CPO331  GONDOMAR         @C 12  12 INCI
+OL,14,FPO331  GONDOMAR         @F 12  12 INCI
+OL,15,CPO510  O PORRINO        @C  4   4 INCI
+OL,16,FVG4.3  VILAGARCIA AROUSA@F  6   6 INCI
+OL,17,CDP1702 CAMBRE           @C  2   2 INCI
+OL,18,FDP3109 CULLEREDO        @F  3   3 INCI
+OL,19,CDP5903 TRAZO            @C 14  14 INCI
+OL,20,FEP0503 MORANA           @F  2   3 INCI
+OL,21,CEP0503 MORANA           @C  3   2 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgwDFLTg
+OL,26,@idJUrg_rdmdISrgwdGOTgxDHPrd|DFLTg}DFLTg
+OL,26,A
 PN,62105
 SC,0005
 PS,C248
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  5/5
 OL,2,C]T u%e5j  A]CGALICIA
-OL,3,S########### BActualizado:   18/12 14:10
+OL,3,S########### BActualizado:   18/12 17:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CDP5404 NARON            @C  2   2 INCI
-OL,8,FDP5903 TRAZO            @F 14  14 INCI
-OL,9,CEP0503 MORANA           @C  2   3 INCI
-OL,10,FEP0503 MORANA           @F  3   2 INCI
-OL,11,CEP2900 REDONDELA        @C  0   0 INCI
-OL,12,EEP5001 A CANIZA         EE  0   2 INCI
-OL,13,AEP5001 A CANIZA         EA  2   0 INCI
-OL,14,FEP9203 SANXENXO         @F  2   2 INCI
-OL,15,AEP9407 BARRO            EA  4   4 INCI
-OL,16,FOU0461 O CARBALLINO     @F  0   0 INCI
-OL,17,AOU0904 VIANA DO BOLO    EA  4   8 INCI
-OL,18,EOU0904 VIANA DO BOLO    EE  6   8 INCI
-OL,19,CLUP1611CASTROVERDE      @C109 109 INCI
-OL,20,ELUP1801CHANTADA         EE 14  14 INCI
+OL,7,AEP5001 A CANIZA         EA  0   2 INCI
+OL,8,EEP5001 A CANIZA         EE  2   0 INCI
+OL,9,AEP9407 BARRO            EA  4   4 INCI
+OL,10,EOU0904 VIANA DO BOLO    EE  4   8 INCI
+OL,11,AOU0904 VIANA DO BOLO    EA  6   8 INCI
+OL,12,FLUP1611CASTROVERDE      @F109 109 INCI
+OL,13,ALUP1801CHANTADA         EA 14  14 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgodEKrgqDFLTgrDFLTgtDFLTg
-OL,26,AuDFLTgxDIRTg
-PN,62106
-SC,0006
-PS,C248
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  6/9
-OL,2,C]T u%e5j  A]CGALICIA
-OL,3,S########### BActualizado:   18/12 14:00
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CVG20   VIGO             @C 13  13 INCI
-OL,8,FAC112  NARON            @F  4   4 INCI
-OL,9,CAC552  ARTEIXO          @C 12  11 INCI
-OL,10,FAC862  ORTIGUEIRA       @F 52  52 INCI
-OL,11,CCG1.5  ROIS             @C 17  17 INCI
-OL,12,FLU234  LUGO             @F  2   2 INCI
-OL,13,COU104  MACEDA           @C  0   5 INCI
-OL,14,FOU104  MACEDA           @F  5   0 INCI
-OL,15,COU533  VIANA DO BOLO    @C  9   9 INCI
-OL,16,FOU533  VIANA DO BOLO    @F  9   9 INCI
-OL,17,COU537  S.CIBRAO DAS VINA@C  0   3 INCI
-OL,18,FOU537  O PEREIRO AGUIAR @F  3   0 INCI
-OL,19,COU540  VEREA            @C 34  39 INCI
-OL,20,FOU540  BANDE            @F 39  34 INCI
-OL,21,COU933  A RUA            @C 54  57 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpdEKrgydKWTg}dEKrj
-PN,62107
-SC,0007
-PS,C248
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  7/9
-OL,2,C]T u%e5j  A]CGALICIA
-OL,3,S########### BActualizado:   18/12 14:00
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CPO221  MORANA           @C  2   2 INCI
-OL,8,FPO331  GONDOMAR         @F 12  12 INCI
-OL,9,CPO331  GONDOMAR         @C 12  12 INCI
-OL,10,FPO546  PONTEVEDRA       @F  3   3 INCI
-OL,11,CPO546  PONTEVEDRA       @C  3   3 INCI
-OL,12,FPO550  CAMBADOS         @F  5   5 INCI
-OL,13,CPO801  CRECENTE         @C  9   9 INCI
-OL,14,FDP0905 IRIXOA           @F 10  10 INCI
-OL,15,CDP1106 BOIRO            @C  0   0 INCI
-OL,16,FDP3109 CULLEREDO        @F  3   3 INCI
-OL,17,CDP5404 NARON            @C  2   2 INCI
-OL,18,FDP5903 TRAZO            @F 14  14 INCI
-OL,19,CEP0011 PONTEVEDRA       @C  2   3 INCI
-OL,20,FEP0011 PONTEVEDRA       @F  3   2 INCI
-OL,21,CEP0503 MORANA           @C  2   3 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDFLTgydEKrg}DFLTg
-PN,62108
-SC,0008
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  8/9
-OL,2,C]T u%e5j  A]CGALICIA
-OL,3,S########### BActualizado:   18/12 14:00
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CEP0503 MORANA           @C  3   2 INCI
-OL,8,FEP2900 REDONDELA        @F  0   0 INCI
-OL,9,CEP4006 SALVATERRA MINO  @C  4   4 INCI
-OL,10,EEP5001 A CANIZA         EE  0   2 INCI
-OL,11,AEP5001 A CANIZA         EA  2   0 INCI
-OL,12,FEP9203 SANXENXO         @F  2   2 INCI
-OL,13,AEP9407 BARRO            EA  4   4 INCI
-OL,14,FOU0461 O CARBALLINO     @F  0   0 INCI
-OL,15,AOU0904 VIANA DO BOLO    EA  4   8 INCI
-OL,16,EOU0904 VIANA DO BOLO    EE  6   8 INCI
-OL,17,CLUP1611CASTROVERDE      @C109 109 INCI
-OL,18,ELUP1801CHANTADA         EE 14  14 INCI
-OL,19,CLUP2007FOZ              @C  0   4 INCI
-OL,20,FLUP2007FOZ              @F  4   0 INCI
-OL,21,CLUP2207XERMADE          @C  7  11 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDFLTgqdJUTgrDFLTgsDFLTg
-OL,26,AvDIRTg
-PN,62109
-SC,0009
-PS,C248
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  9/9
-OL,2,C]T u%e5j  A]CGALICIA
-OL,3,S########### BActualizado:   18/12 14:00
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CLUP2207GUITIRIZ         @C 11   7 INCI
-OL,8,FLUP3103MONDONEDO        @F  0   8 INCI
-OL,9,CLUP3801OUROL            @C  0   5 INCI
-OL,10,FLUP3801OUROL            @F  5   0 INCI
-OL,11,CLUP4806A PONTENOVA      @C  2   7 INCI
-OL,12,FLUP4806RIOTORTO         @F  7   2 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpdFMTg
+OL,26,@idJUrg_rdmdISrgoDFLTgpDFLTg

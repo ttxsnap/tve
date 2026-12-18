@@ -32,7 +32,7 @@ OL,26,B
 FL,6FF,6FF,6FF,6FF,7FF,100
 PN,45902
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,A]GRecepcion por Satelite emision RTVE
 OL,2, ]DParametros RecepcionC  ]D  AMERICA
@@ -62,7 +62,7 @@ OL,26,AndKWoupDHPrwsdEKrwtDHPrwuDFLrtvDGNrwyDH
 OL,26,BPrwzdFMrw{dFMrw
 PN,45903
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,A]GRecepcion por Satelite emision RTVE
 OL,2, ]DParametros RecepcionC  ]D  AMERICA
@@ -92,7 +92,7 @@ OL,26,ApDHPrwsdEKrwtDHPrwuDFLrtvDGNrwyDHPrwzdF
 OL,26,BMrw{dFMrw
 PN,45904
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,A]GRecepcion por Satelite emision RTVE
 OL,2, ]DParametros RecepcionC]DASIA/OCEANIA
@@ -122,7 +122,7 @@ OL,26,ApDHPrwsdEKrwtDHPrwuDFLrtvDGNrwzdFMrw{dF
 OL,26,BMrw
 PN,45905
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,A]GRecepcion por Satelite emision RTVE
 OL,2, ]DParametros Recepcion  C]D  AFRICA

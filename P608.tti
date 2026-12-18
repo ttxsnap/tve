@@ -3,91 +3,65 @@ PN,60801
 SC,0001
 PS,C248
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/4
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/3
 OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
-OL,3,S########### BActualizado:   18/12 14:10
+OL,3,S########### BActualizado:   18/12 17:50
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,C   LA LLOSA             @C289 289 INCI
-OL,8,F   ALMENARA             @F290 290 INCI
+OL,7,CV  SAGUNT/SAGUNTO       @C299 299 INCI
+OL,8,FV  SAGUNT/SAGUNTO       @F299 299 INCI
 OL,9,CV  SAGUNT/SAGUNTO       @C300 300 INCI
 OL,10,FV  SAGUNT/SAGUNTO       @F305 305 INCI
-OL,11,CV  SAGUNT/SAGUNTO       @C305 305 INCI
-OL,12,FV  PUCOL                @F307 307 INCI
-OL,13,CV  EL PUIG S.MARIA      @C311 311 INCI
-OL,14,FV  MUSEROS              BF315 316 INCI
-OL,15,CV  BETERA               @C317 317 INCI
-OL,16,FV  BETERA               BF318 323 INCI
-OL,17,CV  VALENCIA             @C321 321 INCI
-OL,18,FV  PATERNA              @F323 323 INCI
-OL,19,CV  PICASSENT            @C356 356 INCI
-OL,20,FV  BENIFAIO             @F362 362 INCI
-OL,21,CV  CARLET               BC369 374 INCI
+OL,11,CV  PUCOL                @C308 308 INCI
+OL,12,FV  MUSEROS              @F313 313 INCI
+OL,13,CV  BETERA               @C320 320 INCI
+OL,14,FV  BETERA               BF320 323 INCI
+OL,15,CV  TORRENT              @C344 344 INCI
+OL,16,FV  BENIFAIO             @F362 362 INCI
+OL,17,CV  CARLET               @C367 367 INCI
+OL,18,FV  GUADASSUAR           @F375 377 INCI
+OL,19,CV  BENEIXIDA            @C388 388 INCI
+OL,20,FV  L'OLLERIA            @F409 408 INCI
+OL,21,CA  MONFORTE CID         @C507 507 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdjdO_rpmdHQrgtDCF{awdBErbxdBErb
-OL,26,AydCGqb|dEKrg
+OL,26,@idJUrg]rdjdO_rpmdHQrgsDCF{audBErbvdBErb
+OL,26,AxdEKrg
 PN,60802
 SC,0002
 PS,C248
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/4
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/3
 OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
-OL,3,S########### BActualizado:   18/12 14:10
+OL,3,S########### BActualizado:   18/12 17:50
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CV  L'ALCUDIA            @C374 374 INCI
-OL,8,FV  L'ALCUDIA            @F374 374 INCI
-OL,9,CV  L'ALCUDIA            @C374 374 INCI
-OL,10,FV  GUADASSUAR           @F375 377 INCI
-OL,11,CV  XATIVA               @C392 392 INCI
-OL,12,FV  CANALS               @F407 411 INCI
-OL,13,CV  L'OLLERIA            @C409 408 INCI
-OL,14,FV  AIELO MALFERIT       BF410 409 INCI
-OL,15,CA  CASTALLA             @C474 474 INCI
-OL,16,FA  ELX/ELCHE            @F521 521 INCI
-OL,17,CA  CREVILLENT           @C526 526 INCI
-OL,18,FA  CREVILLENT           @F527 528 INCI
-OL,19,CA  CREVILLENT           @C528 527 INCI
-OL,20,FA  CREVILLENT           @F528 529 INCI
-OL,21,CA  CREVILLENT           @C529 529 INCI
+OL,7,CA  CREVILLENT           @C527 528 INCI
+OL,8,FA  CREVILLENT           @F528 527 INCI
+OL,9,CA  CREVILLENT           @C528 529 INCI
+OL,10,FA  CREVILLENT           @F529 529 INCI
+OL,11,CA  CREVILLENT           @C529 532 INCI
+OL,12,FA  S.ISIDRO             @F532 529 INCI
+OL,13,AA  COX                  EA541 541 INCI
+OL,14,FMU SANTOMERA            @F555 555 INCI
+OL,15,CMU LIBRILLA             @C594 594 INCI
+OL,16,FMU TOTANA               @F613 613 INCI
+OL,17,CAL EL EJIDO             @C828 828 INCI
+OL,18,FAL ADRA                 @F846 846 INCI
+OL,19,CGR MOTRIL               @C898 898 INCI
+OL,20,FMA VELEZ-MALAGA         @F946 946 INCI
+OL,21,CMA MIJAS                @C1023 1023 IN
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdjdO_rpmdHQrgodDIrjpdDIrjqdDIrj
-OL,26,AsdBEq`
+OL,26,@idJUrg]rdjdO_rpmdHQrg|dBErbKr`
 PN,60803
 SC,0003
 PS,C248
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  3/4
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  3/3
 OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
-OL,3,S########### BActualizado:   18/12 14:10
+OL,3,S########### BActualizado:   18/12 17:50
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA  CREVILLENT           @C529 532 INCI
-OL,8,FA  S.ISIDRO             @F532 529 INCI
-OL,9,CA  S.ISIDRO             @C534 534 INCI
-OL,10,EA  COX                  EE541 541 INCI
-OL,11,CMU MURCIA               BC565 567 INCI
-OL,12,FMU LORCA                @F632 632 INCI
-OL,13,CGR ALBUNOL              @C852 920 INCI
-OL,14,FGR RUBITE               @F869 870 INCI
-OL,15,CGR MOLVIZAR             @C906 909 INCI
-OL,16,FMA MIJAS                BF1019 1014 IN
-OL,17,CMA MIJAS                BC1019 1017 IN
-OL,18,FMA MARBELLA             @F1046 1046 IN
-OL,19,CMA MARBELLA             BC1048 1050 IN
-OL,20,FMA MARBELLA             BF1053 1052 IN
-OL,21,CCA S.ROQUE              @C1102 1120 IN
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdjdO_rpmdHQrguDDHTgwDDHrd
-PN,60804
-SC,0004
-PS,C248
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  4/4
-OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
-OL,3,S########### BActualizado:   18/12 14:10
-OL,5, PR       POBLACION       N KMI KMF  C
-OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CCA ALGECIRAS            @C1118 1118 IN
+OL,7,CCA S.ROQUE              @C1102 1120 IN
+OL,8,FT  TARRAGONA            @F1159 1159 IN
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg]rdjdO_rpmdHQrg

@@ -24,7 +24,7 @@ OL,18, debiles en zonas elevadas de la Sierra.
 OL,19, Vientos flojos a moderados del suroeste
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A12F  5 W5GMadrid     A11F  7
-OL,22, Buitrago A 8F -4 W5GNavacerradaA 9F  1
+OL,22, Buitrago A10F -2 W5GNavacerradaA 9F  2
 OL,23, Getafe   A11F  6 W5G
 OL,26,@jDSfrgpDABrpqDABrrrdCGTw`rtfrpsDABrrvdC
 OL,26,AGTwzDABrr
@@ -37,25 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G19/dic/26
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
-OL,5, Cielos  nubosos o cubiertos, abriendose
-OL,6, por   la  tarde  claros  intermitentes.
-OL,7, Probables  brumas  y  nieblas dispersas
-OL,8, matinales  y  vespertinas en la Sierra.
-OL,9, Precipitaciones,  debiles  y  dispersas
-OL,10, por   la  manana  y  mas  frecuentes  e
-OL,11, intensas por la tarde. Cota de nieve en
-OL,12, descenso  para quedar al final del dia,
-OL,13, en  torno  a  1300 metros en la Sierra.
-OL,14, Las   temperaturas   minimas,   que  se
-OL,15, esperan     al     final    del    dia,
-OL,16, experimentaran  un aumento en la Sierra
-OL,17, y se mantendran sin cambios o en ligero
-OL,18, descenso   en  el  resto.  Temperaturas
-OL,19, maximas  en aumento. Heladas debiles en
+OL,5, Cielos   cubiertos   abriendose  claros
+OL,6, esporadicos  durante la tarde. Brumas y
+OL,7, nieblas    matinales    y   vespertinas
+OL,8, dispersas en la Sierra. Precipitaciones
+OL,9, que  seran mas frecuentes e intensas en
+OL,10, las  horas  centrales  y  que pueden ir
+OL,11, acompanadas de alguna tormenta dispersa
+OL,12, y  ocasional. Cota de nieve en descenso
+OL,13, para  alcanzar 1300 metros al final del
+OL,14, dia  en la Sierra. Temperaturas minimas
+OL,15, con  cambios ligeros, que se esperan al
+OL,16, final  del dia. Temperaturas maximas en
+OL,17, aumento,  menos  acusado  en la Sierra.
+OL,18, Heladas  debiles  y  dispersas en zonas
+OL,19, elevadas    de   la   Sierra.   Vientos
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aranjuez A15F  5 W5GMadrid     A13F  6
-OL,22, Buitrago A12F  0 W5GNavacerradaA11F  2
-OL,23, Getafe   A14F  5 W5G
-OL,26,@jDSfrgmDQbrrqDJTrrrdFMTwWrptdRertvdKWrt
-OL,26,AwdRertxdFMrpyDGNrp{DABrp_rr
+OL,21, Aranjuez A14F  6 W5GMadrid     A13F  6
+OL,22, Buitrago A11F  1 W5GNavacerradaA10F  2
+OL,23, Getafe   A14F  4 W5G
+OL,26,@jDSfrgmDMZrrnDCFrpqdDIrpMrpsdCGTwvDABrt
+OL,26,AbrtxdFMrt_rpzdEKrr
 FL,100,100,100,100,1FF,1FF

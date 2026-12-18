@@ -1,61 +1,24 @@
 DE,TVE Internacional HD
-PN,60701
+PN,60700
 SC,0000
 PS,8240
-CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA6: Madrid - A Coruna
-OL,3,S########### BActualizado:   18/12 14:10
+OL,3,S########### BActualizado:   18/12 17:50
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  MADRID               BC 12  17 INCI
-OL,8,FM  LAS ROZAS MADRID     BF 16  13 INCI
-OL,9,CM  LAS ROZAS MADRID     @C 20  34 NIEB
-OL,10,FM  LAS ROZAS MADRID     @F 27  27 INCI
-OL,11,CM  TORRELODONES         @C 27  27 INCI
-OL,12,FLE TORRE BIERZO         @F355 351 INCI
-OL,13,CLE VEGA VALCARCE        @C429 430 INCI
+OL,7,CM  MADRID               @C  8   8 INCI
+OL,8,FM  MADRID               BF 10   8 INCI
+OL,9,CM  MADRID               BC 14  17 INCI
+OL,10,FM  LAS ROZAS MADRID     BF 16  14 INCI
+OL,11,CLE TORRE BIERZO         @C355 351 INCI
+OL,12,FLE VEGA VALCARCE        @F429 430 INCI
+OL,13,CLU BEGONTE              @C522 522 INCI
 OL,14,FLU GUITIRIZ             @F538 480 INCI
-OL,15,CC  BETANZOS             @C569 569 INCI
+OL,15,CLU GUITIRIZ             @C539 539 INCI
+OL,16,FC  BETANZOS             @F569 569 INCI
+OL,17,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg]rdjdPaTwmdHQrg
 FL,1FF,1FF,1FF,1FF,1FF,1FF
-PN,60702
-SC,0001
-PS,C248
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
-OL,2,C]T u%e5j  A]CA6: Madrid - A Coruna
-OL,3,S########### BActualizado:   18/12 14:00
-OL,5, PR       POBLACION       N KMI KMF  C
-OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  MADRID               @C 12  13 INCI
-OL,8,FM  MADRID               BF 12  17 INCI
-OL,9,CM  LAS ROZAS MADRID     BC 16  13 INCI
-OL,10,FM  LAS ROZAS MADRID     @F 20  34 NIEB
-OL,11,CM  LAS ROZAS MADRID     @C 27  27 INCI
-OL,12,FM  TORRELODONES         @F 27  27 INCI
-OL,13,CLE BRAZUELO             @C339 335 INCI
-OL,14,FLE TORRE BIERZO         @F355 351 INCI
-OL,15,CLE VILLAFRANCA BIERZO   @C407 430 INCI
-OL,16,FLE VEGA VALCARCE        @F429 430 INCI
-OL,17,CLE VEGA VALCARCE        @C430 407 INCI
-OL,18,FLU PEDRAFITA DO CEBREIRO@F430 438 INCI
-OL,19,CLU AS NOGAIS            @C438 430 INCI
-OL,20,FLU LUGO                 @F491 491 INCI
-OL,21,CLU GUITIRIZ             @C538 480 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdjdPaTwmdHQrg
-PN,60703
-SC,0002
-PS,C248
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
-OL,2,C]T u%e5j  A]CA6: Madrid - A Coruna
-OL,3,S########### BActualizado:   18/12 14:00
-OL,5, PR       POBLACION       N KMI KMF  C
-OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CC  BETANZOS             @C569 569 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdjdPaTwmdHQrg
