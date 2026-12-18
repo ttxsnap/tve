@@ -1,0 +1,63 @@
+DE,TVE Internacional HD
+PN,32601
+SC,0001
+PS,C248
+CT,8,T
+OL,1,TQ B          W`||t        G  1/2
+OL,2,T]GtveF \           ^G]Q,,,,,H,,,,,_IP{
+OL,3,TR  ,,,,,,,,,,W"//'R,,,,,,,,,,,,,
+OL,4,           TEMPERATURAS EN EUROPA DIA 19
+OL,5,E]GCIUDADES     MAX. MIN.  SITUACION
+OL,6,@]GAmsterdam
+OL,7,C]DAtenas
+OL,8,@]GBerlin
+OL,9,C]DBratislava
+OL,10,@]GBruselas
+OL,11,C]DCopenhague
+OL,12,@]GEstocolmo
+OL,13,C]DGinebra
+OL,14,@]GLisboa
+OL,15,C]DLondres
+OL,16,@]GMoscu
+OL,17,C]DOslo
+OL,18,@]GParis
+OL,19,C]DPraga
+OL,20,@]GRoma
+OL,21,C]DVarsovia
+OL,22,@]GViena
+OL,23,C]DZurich
+OL,24,ATIEMPO EN LAS CC.AA.BTIEMPO EN LA MAR
+OL,26,@mDQbrgndACr`pdCGrtxdCGrzzDCFrtDBDrz
+OL,26,A
+FL,305,327,100,100,1FF,1FF
+PN,32602
+SC,0002
+PS,C248
+CT,8,T
+OL,1,TQ B          W`||t        G  2/2
+OL,2,T]GtveF \           ^G]Q,,,,,H,,,,,_IP{
+OL,3,TR,,,,,,,,,,,,W"//'R,,,,,,,,,,,,,
+OL,4, F       TEMPERATURAS EN EL MUNDO,DIA 19
+OL,5,A]GCIUDADES      MAX. MIN. SITUACION
+OL,6,@]GArgel
+OL,7,F]DAsuncion
+OL,8,@]GBagdad
+OL,9,F]DBrisbane
+OL,10,@]GBuenos Aires
+OL,11,F]DC. Panama
+OL,12,@]GLa Habana
+OL,13,F]DLos Angeles
+OL,14,@]GMontreal
+OL,15,F]DNueva York
+OL,16,@]GPekin
+OL,17,F]DQuito
+OL,18,@]GRio Janeiro
+OL,19,F]DSan Jose CR
+OL,20,@]GSantiago Chile
+OL,21,F]DSanto Domingo
+OL,22,@]GTokio
+OL,23,F]DWashington
+OL,24,ATIEMPO EN LAS CC.AA.BTIEMPO EN LA MAR
+OL,26,@mDQbrgodDIrwsdEKrpudCGr`xDCFrtzDBDrt{DE
+OL,26,AJrr
+FL,305,327,100,100,1FF,1FF

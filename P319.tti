@@ -1,0 +1,48 @@
+DE,TVE Internacional HD
+PN,31901
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
+OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
+OL,3,A]Pn1n5  , n5,1, /l4  G18/dic/26
+OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
+OL,6, Intervalos  nubosos aumentando a partir
+OL,7, de  la  manana a cubierto con lluvias y
+OL,8, chubascos  que  por  la noche pueden ir
+OL,9, acompanados  de  tormenta. Temperaturas
+OL,10, con   pocos  cambios,  o  nocturnas  en
+OL,11, ascenso.  Viento  moderado  del oeste y
+OL,12, suroeste  con  intervalos  de  fuerte y
+OL,13, rachas de 50 a 70 km/h.
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, Ibiza    A18F 13 W5GP.Mallorca A18F 10
+OL,22, LlucmajorA17F 12 W5GMenorca    A18F 12
+OL,23, Mahon    A17F 12 W5GSa Pobla   A18F  8
+OL,26,@jDSfrgodEKTwqdCGTwDBDrw
+FL,100,100,100,100,1FF,1FF
+PN,31902
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
+OL,3,A]Pn1n5  , n5,1, /l4  G19/dic/26
+OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
+OL,6, Intervalos nubosos sin descartar alguna
+OL,7, precipitacion    debil,   ocasional   y
+OL,8, aislada,  aumentando por la noche a muy
+OL,9, nuboso     con     algunos    chubascos
+OL,10, ocasionales  que podrian ir acompanados
+OL,11, de  tormenta.  Temperaturas en ascenso.
+OL,12, Viento  moderado  a  fuerte del oeste y
+OL,13, suroeste con rachas que pueden alcanzar
+OL,14, los  70 km/h a partir de mediodia y los
+OL,15, 90 a 100 km/h en cumbres y cabos.
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, Ibiza    A18F 13 W5GP.Mallorca A19F 14
+OL,22, LlucmajorA19F 14 W5GMenorca    A19F 12
+OL,23, Mahon    A18F 12 W5GSa Pobla   A20F 11
+OL,26,@jDSfrgoDFLrwSrrrDKVrtcTwvDP`rtDBDrw
+OL,26,A
+FL,100,100,100,100,1FF,1FF

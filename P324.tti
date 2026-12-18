@@ -1,0 +1,46 @@
+DE,TVE Internacional HD
+PN,32401
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
+OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
+OL,3,E]Pjmo55jj,15 jj,5S"22 G18/dic/26
+OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
+OL,6, Cielos  muy nubosos con precipitaciones
+OL,7, moderadas   generalizadas,   abriendose
+OL,8, algunos    claros    por    la   tarde.
+OL,9, Temperaturas  en descenso, sin cambios.
+OL,10, Vientos    flojos    a   moderados   de
+OL,11, componente     oeste,    ocasionalmente
+OL,12, fuertes  y  sin  descartar  rachas  muy
+OL,13, fuertes en cotas altas.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, CartagenaA18F  8 W5GYecla      A13F  3
+OL,23, Murcia   A18F  5 W5GLorca      A16F  4
+OL,24,ATEMPERATURAS EN LAS CC.AA.
+OL,26,@jDSfrgoDQbrr
+FL,325,100,100,100,1FF,1FF
+PN,32402
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
+OL,3,E]Pjmo55jj,15 jj,5S"22 G19/dic/26
+OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
+OL,6, Cielos  nubosos,  con  probabilidad  de
+OL,7, precipitaciones  debiles en el interior
+OL,8, durante   la   tarde.  Temperaturas  en
+OL,9, ascenso, notable para las minimas en el
+OL,10, litoral.  Vientos  flojos de componente
+OL,11, oeste,   arreciando   y  con  probables
+OL,12, rachas  muy  fuertes en zonas altas del
+OL,13, interior  y  en  el  litoral durante la
+OL,14, segunda mitad del dia.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, CartagenaA20F 13 W5GYecla      A17F  5
+OL,23, Murcia   A22F 10 W5GLorca      A21F  9
+OL,24,ATEMPERATURAS EN LAS CC.AA.
+OL,26,@jDSfrgodISrrqDN\rtvDJTrt
+FL,325,100,100,100,1FF,1FF

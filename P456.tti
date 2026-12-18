@@ -1,0 +1,61 @@
+DE,TVE Internacional HD
+PN,45601
+SC,0001
+PS,C248
+CT,8,T
+OL,1,A]MGRNE/RADIO EXTERIOR Pj GViernes
+OL,4,G00.00FEmissao em Portugues.
+OL,6,G01.00FMarca Espana.
+OL,7,G01.30FEn clave Turismo.
+OL,9,G02.00FHora America.
+OL,10,G03.00FA golpe de bit.
+OL,12,G03.30FEuropa abierta.
+OL,13,G04.00FEl despertador de RNE.
+OL,15,G06.00FLas mananas de RNE.
+OL,16,G09.04FCelebrando Espana.
+OL,18,G09.30FCultura con N.
+OL,19,G10.04FMarca Espana.
+OL,21,D]C* Boletines RNE de 5' a lo largo del
+OL,22,D]C  dia.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/3
+OL,26,@lDFLtpYsrndHQTwqDGNrrwdFMTwxDKVTwzdISTg
+OL,26,A{dHQTw~DCFrt
+PN,45602
+SC,0002
+PS,C248
+CT,8,T
+OL,1,A]MGRNE/RADIO EXTERIOR Pj GViernes
+OL,4,G10.30FA golpe de bit.
+OL,6,G11.04FEn clave Turismo.
+OL,7,G11.30FLa hinchada.
+OL,9,G12.04FEmision en arabe.
+OL,10,G13.04FEspanoles en la mar.
+OL,12,G14.00F7 dias.
+OL,13,G14.30F14 horas.
+OL,15,G15.04FHora America.
+OL,16,G16.05FEuropa abierta.
+OL,18, 16.30FCultura con N.
+OL,19,G17.04FAfrica hoy.
+OL,21,D]C* Boletines RNE de 5' a lo largo del
+OL,22,D]C  dia.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/3
+OL,26,@qDFLrwRrprdEKTwtDEJrtwDGNrrzdISTg{dCGr`
+OL,26,A~DCFrt
+PN,45603
+SC,0003
+PS,C248
+CT,8,T
+OL,1,A]MGRNE/RADIO EXTERIOR Pj GViernes
+OL,4,G17.30FA golpe de bit.
+OL,6,G18.04FEn clave Turismo.
+OL,7,G18.30FLa hinchada.
+OL,9,G19.04FLo mejor de la semana.
+OL,10,G19.30FTablero global.
+OL,12,G20.00F24 horas.
+OL,13,G22.00FEmision en arabe.
+OL,15,G23.00FEspanoles en la mar.
+OL,16,G23.55FGolosinas.
+OL,21,D]C* Boletines RNE de 5' a lo largo del
+OL,22,D]C  dia.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/3
+OL,26,@uDFLrwRrpwdEKTw~DCFrt

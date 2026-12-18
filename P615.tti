@@ -1,0 +1,76 @@
+DE,TVE Internacional HD
+PN,61501
+SC,0001
+PS,C248
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
+OL,2,C]T u%e5j  A]CCANARIAS
+OL,3,S########### BActualizado:   18/12 14:10
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CFV1    LA OLIVA         @C  9  10 INCI
+OL,8,FFV2    PUERTO ROSARIO   @F  7   9 INCI
+OL,9,CFV2    ANTIGUA          @C  9   7 INCI
+OL,10,FFV2    PAJARA           @F 64  66 INCI
+OL,11,CGC1    S.BARTOLOME TIRAJ@C 32  32 INCI
+OL,12,FLP3    BRENA ALTA       @F 15  15 INCI
+OL,13,CLZ1    ARRECIFE         @C  0   0 INCI
+OL,14,FTF1    S.CRUZ TENERIFE  @F  3   3 INCI
+OL,15,CTF1    G]IMAR           @C 30  30 INCI
+OL,16,FTF1    ARONA            @F 67  67 INCI
+OL,17,CTF1    ARONA            @C 69  69 INCI
+OL,18,FTF5    S.CRISTOBAL LAGUN@F  6   6 INCI
+OL,19,CTF5    S.URSULA         @C 29  29 INCI
+OL,20,FTF5    LA OROTAVA       @F 35  35 INCI
+OL,21,CTF5    GARACHICO        @C 61  62 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgrdDIr`sDIRrbtdEKTgwDEJrd
+OL,26,AzdGOrg{DEJrj
+PN,61502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
+OL,2,C]T u%e5j  A]CCANARIAS
+OL,3,S########### BActualizado:   18/12 14:10
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CTF5    EL TANQUE        @C 62  61 INCI
+OL,8,FTF5    EL TANQUE        @F 62  61 INCI
+OL,9,CFV10   PUERTO ROSARIO   @C  2   3 INCI
+OL,10,FFV10   LA OLIVA         @F 31  31 INCI
+OL,11,CFV30   TUINEJE          @C 36  37 INCI
+OL,12,FGC41   TELDE            @F 22  22 INCI
+OL,13,CLZ10   HARIA            @C 16  21 INCI
+OL,14,FLZ10   HARIA            @F 16  21 INCI
+OL,15,CTF82   EL TANQUE        @C  9   9 INCI
+OL,16,FTF82   EL TANQUE        @F  9   9 INCI
+OL,17,CFV104  LA OLIVA         @C 15  18 INCI
+OL,18,FFV104  LA OLIVA         @F 15  18 INCI
+OL,19,CFV602  PAJARA           @C  0   1 INCI
+OL,20,FFV602  PAJARA           @F  1   0 INCI
+OL,21,CGC292  S.MARIA GUIA GRAN@C  0   0 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgudEKrdvdEKrd{dDIr`|dDIr`
+OL,26,A}dFMrdRrd
+PN,61503
+SC,0003
+PS,C248
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
+OL,2,C]T u%e5j  A]CCANARIAS
+OL,3,S########### BActualizado:   18/12 14:10
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,AGC605  TEJEDA           EA  0   5 INCI
+OL,8,FTF152  S.CRISTOBAL LAGUN@F  0   0 INCI
+OL,9,CTF1VE  EL ROSARIO       @C  1   1 INCI
+OL,10,FTF324  LA OROTAVA       @F  0   0 INCI
+OL,11,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
+OL,12,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
+OL,13,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
+OL,14,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
+OL,15,CTF436  BUENAVISTA NORTE @C 10  20 INCI
+OL,16,ETF445  BUENAVISTA NORTE EE  4   4 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgpdGOrg

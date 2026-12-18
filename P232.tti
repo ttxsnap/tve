@@ -1,0 +1,94 @@
+DE,TVE Internacional HD
+PN,23201
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]     P5       W| |
+OL,2,D]Gtve P5        W/p   ]DMotoGP  ]
+OL,3,T///////*///////////////////////////////
+OL,4,A]CGP Valencia         G]A29-11-2026  A]
+OL,5,A]GClasificacion de Carrera
+OL,6,D]G  PILOTOS   P5GPAIS/EQUIPO   TIEMPO
+OL,7,C 1 R.Fernandez FESP/APRILIA  B40:46.900
+OL,8,C 2 M.Marquez   FESP/DUCATI     B+02.200
+OL,9,C 3 P.Acosta    FESP/KTM        B+02.418
+OL,10,G 4 M.Bezzecchi FITA/APRILIA    B+03.660
+OL,11,C 5 J.Martin    FESP/APRILIA    B+07.555
+OL,12,G 6 Ai Ogura    FJPN/APRILIA    B+10.309
+OL,13,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,14,B]D     CLASIFICACION GENERAL
+OL,15,A]G         Mundial de MotoGP
+OL,16,D]G  PILOTOS   P5GPAIS/EQUIPO P5GPUNTOS
+OL,17,C 1 M.Marquez   FESP/DUCATI        B459
+OL,18,G 2 M.Bezzecchi FITA/APRILIA       B419
+OL,19,C 3 J.Martin    FESP/APRILIA       B416
+OL,20,C 4 P.Acosta    FESP/KTM           B334
+OL,21,G 5 Ai Ogura    FJPN/APRILIA       B325
+OL,22,G 6 GiannantonioFITA/DUCATI        B310
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/3
+OL,24,A Moto2B Moto3C CalendarioF Superbikes
+OL,26,@iDABP~CP~DP~EP~mDGNrwoDEJrppdCGrpsDEJrt
+OL,26,AvdISrgydCGrp{DEJrt
+FL,100,100,231,233,1FF,1FF
+PN,23202
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]     P5       W| |
+OL,2,D]Gtve P5        W/p   ]DMoto2  ]
+OL,3,T///////*///////////////////////////////
+OL,4,A]CGP E.ROMAGNA        G]A29-11-2026  A]
+OL,5,A]GClasificacion de Carrera
+OL,6,D]G  PILOTOS   P5GPAIS/EQUIPO   TIEMPO
+OL,7,G 1 S. Agius    FAUS/KALEX    B34:09.493
+OL,8,C 2 Alex Escrig FESP/FORWARD    B+02.157
+OL,9,G 3 C.Veijer    FNED/KALEX      B+04.908
+OL,10,C 4 Izan GuevaraFESP/BOSCOSCURO  B+05.33
+OL,11,C 5 M. Gonzalez FESP/KALEX      B+06.859
+OL,12,G 6 Luca LunettaFITA/BOSCOSCURO  B+09.05
+OL,13,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,14,B]D     CLASIFICACION GENERAL
+OL,15,A]G         Mundial de Moto2
+OL,16,D]G  PILOTOS   P5GPAIS/EQUIPO P5GPUNTOS
+OL,17,C 1 M. Gonzalez FESP/KALEX         B297.
+OL,18,C 2 Izan GuevaraFESP/BOSCOSCURO    B295
+OL,19,C 3 Ivan Ortola FESP/KALEX         B230.
+OL,20,C 4 D.Holgado   FESP/KALEX         B225
+OL,21,G 5 David AlonsoFCOL/KALEX         B217
+OL,22,G 6 S. Agius    FAUS/KALEX         B216
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/3
+OL,24,A MotoGPB Moto3C CalendarioF Superbikes
+OL,26,@iDABP~CP~DP~EP~mDGNrwsdEKrpvdISrgydEKrp
+OL,26,A{DCFrp
+FL,100,100,231,233,1FF,1FF
+PN,23203
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]     P5       W| |
+OL,2,D]Gtve P5        W/p   ]DMoto3 ]
+OL,3,T///////*///////////////////////////////
+OL,4,A]CGP Valencia         G]A29-11-2026  A]
+OL,5,A]GClasificacion de Carrera
+OL,6,D]G  PILOTOS   P5GPAIS/EQUIPO   TIEMPO
+OL,7,C 1 D.Almansa   FESP/KTM      B32:36.808
+OL,8,C 2 Alvaro CarpeFESP/KTM        B+00.337
+OL,9,C 3 M.Quiles    FESP/KTM        B+00.386
+OL,10,C 4 Brian UriartFESP/KTM        B+00.480
+OL,11,G 5 Rico Lucas AFFIN/KTM        B+00.923
+OL,12,G 6 Marco MorellFARG/KTM        B+10.995
+OL,13,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,14,B]D     CLASIFICACION GENERAL
+OL,15,A]G         Mundial de Moto3
+OL,16,D]G  PILOTOS   P5GPAIS/EQUIPO P5GPUNTOS
+OL,17,C 1 M.Quiles    FESP/KTM           B433
+OL,18,C 2 D.Almansa   FESP/KTM           B291
+OL,19,C 3 Alvaro CarpeFESP/KTM           B244
+OL,20,C 4 Brian UriartFESP/KTM           B230
+OL,21,C 5 A.Fernandez FESP/HONDA         B202
+OL,22,G 6 Marco MorellFARG/KTM           B151
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/3
+OL,24,A MotoGPB Moto2C CalendarioF Superbikes
+OL,26,@iDABP~CP~DP~EP~mDGNrwpDBDr`vdISrg{DBDr`
+OL,26,A}DEJrp
+FL,100,100,231,233,1FF,1FF

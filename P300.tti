@@ -1,0 +1,60 @@
+DE,TVE Internacional HD
+PN,30001
+SC,0001
+PS,C258
+CT,8,T
+OL,1,D] n    S<,lh,,4<,lh,<4<lh,,4<lh,,4<,l
+OL,2,D]Gtve  Su2kj {55bnj 555jj 55jj 55u2k
+OL,3,D]/     S-,.*,,%-..*-.%-.*,,%-.*,,%-,.
+OL,4,Wppppppppppppppppppppppppppppppppppppppp
+OL,5,A]GEl Tiempo..................301  \Q,,(
+OL,6,A]GPrediccion por CC.AA.......305  \Qj
+OL,7,A]GOferta Publica de Empleo...390  \Q//*
+OL,8,Wsssssssssssssssssssssssssssssssssssssss
+OL,9,A]GLoterias y Sorteos.........460  \R,,(
+OL,10,A]GBolsa......................500  \Rj
+OL,11,A]G                                \R//*
+OL,12,Wsssssssssssssssssssssssssssssssssssssss
+OL,13,A]GRiesgo de Incendios........540  \S,,(
+OL,14,A]GOtros Servicios............555  \Sj
+OL,15,A]GMercados Agricolas.........590  \S//*
+OL,16,Wsssssssssssssssssssssssssssssssssssssss
+OL,17,A]G                                \V,,(
+OL,18,A]GDGT: Situacion Red Viaria..600  \Vj
+OL,19,A]G                                \V//*
+OL,20,Wsssssssssssssssssssssssssssssssssssssss
+OL,21,D]S<,lh,,4<,lh,<4<lh,,4<lh,,4<,l
+OL,22,D]Su2kj {55bnj 555jj 55jj 55u2k  Gtve
+OL,23,D]S-,.*,,%-..*-.%-.*,,%-.*,,%-,. HG 1/2
+OL,24,AEl TiempoBLoteriasCLa BolsaFTrafico
+OL,26,@idACTwndEKrwodEKrzqDDHrtwdGOrtzdGOrwhDH
+OL,26,APrt_rp
+FL,301,460,500,600,7FF,100
+PN,30002
+SC,0002
+PS,C258
+CT,8,T
+OL,1,D] n   W<,<|l,l,l,l,l,ll<<<|<<<,<|l,l,l
+OL,2,D]Gtve W5{52j5bnb5b`!55v455{52j5jj
+OL,3,D] /   W-,-/.-/..,.-/,..---/---,-/.-/,.
+OL,4,Wppppppppppppppppppppppppppppppppppppppp
+OL,5,D]GProgramacion TVE...........400  \Q||h
+OL,6,D]GCine en TVE................430  \Q||h
+OL,7,D]GSeries en TVE..............367  \Qj
+OL,8,D]GRadio Nacional.............451  \Qj
+OL,9,Wsssssssssssssssssssssssssssssssssssssss
+OL,10,D]GAgenda de Ocio.............336  \R,,(
+OL,11,D]GRanking Cartelera..........354  \Rj
+OL,12,D]DRincon de la Buena Mesa....355  \Rj
+OL,13,Wsssssssssssssssssssssssssssssssssssssss
+OL,14,D]GDiscos.....................360  \S,,(
+OL,15,D]GLibros.....................363  \Sj
+OL,16,D]G                                \S//*
+OL,17,Wsssssssssssssssssssssssssssssssssssssss
+OL,18,D]CDefensora del Espectador...499  \V,,(
+OL,19,D]G                                \Vj
+OL,20,Wsssssssssssssssssssssssssssssssssssssss
+OL,21,D]W<,<|l,l,l,l,l,ll<<<|<<<,<|l,l,l
+OL,22,D]W5{52j5bnb5b`!55v455{52j5jjG tve
+OL,23,D]W-,-/.-/..,.-/,..---/---,-/.-/,.G 2/2
+OL,26,@idACTwmdFMrwtdCGrw

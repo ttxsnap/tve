@@ -1,0 +1,69 @@
+DE,TVE Internacional HD
+PN,60201
+SC,0000
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
+OL,2,C]T u%e5j  A]CA1: Madrid - Irun
+OL,3,S########### BActualizado:   18/12 14:10
+OL,4,
+OL,5, PR       POBLACION       N KMI KMF  C
+OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CM  MADRID               @C  9 100 LLUV
+OL,8,FM  MADRID               @F 12  17 INCI
+OL,9,CM  MADRID               @C 12  17 INCI
+OL,10,FM  MADRID               BF 12   9 INCI
+OL,11,CM  ALCOBENDAS           BC 14  13 INCI
+OL,12,FM  ALCOBENDAS           BF 16  18 INCI
+OL,13,CM  ALCOBENDAS           @C 17  14 INCI
+OL,14,FM  ALCOBENDAS           @F 17  14 INCI
+OL,15,CM  S.SEBASTIAN REYES    BC 18  17 INCI
+OL,16,FM  S.SEBASTIAN REYES    @F 21  21 INCI
+OL,17,CM  CABANILLAS SIERRA    @C 55  65 NIEB
+OL,18,FM  CABANILLAS SIERRA    @F 56  51 INCI
+OL,19,CBU LERMA                @C202 203 INCI
+OL,20,FVI IRUNA OKA/IRUNA OCA  AF340 340 INCI
+OL,21,CVI ELBURGO/BURGELU      @C362 362 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg]rdjdN]rzmdHQrgwdFMr`xdFMr`|dCGTg
+OL,26,AQTg
+FL,1FF,1FF,1FF,1FF,1FF,1FF
+PN,60202
+SC,0001
+PS,C248
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
+OL,2,C]T u%e5j  A]CA1: Madrid - Irun
+OL,3,S########### BActualizado:   18/12 14:00
+OL,5, PR       POBLACION       N KMI KMF  C
+OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CM  MADRID               @C  9 100 LLUV
+OL,8,FM  MADRID               @F 12  17 INCI
+OL,9,CM  MADRID               @C 12  17 INCI
+OL,10,FM  MADRID               BF 12   9 INCI
+OL,11,CM  ALCOBENDAS           @C 14  14 INCI
+OL,12,FM  ALCOBENDAS           BF 14  13 INCI
+OL,13,CM  ALCOBENDAS           BC 16  18 INCI
+OL,14,FM  ALCOBENDAS           @F 17  14 INCI
+OL,15,CM  ALCOBENDAS           @C 17  14 INCI
+OL,16,FM  S.SEBASTIAN REYES    BF 19  16 INCI
+OL,17,CM  S.SEBASTIAN REYES    @C 21  21 INCI
+OL,18,FM  EL MOLAR             @F 42  44 INCI
+OL,19,CM  CABANILLAS SIERRA    @C 55  65 NIEB
+OL,20,FM  CABANILLAS SIERRA    @F 56  51 INCI
+OL,21,CBU LERMA                @C202 203 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg]rdjdN]rzmdHQrgxdFMr`ydFMr`
+PN,60203
+SC,0002
+PS,C248
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
+OL,2,C]T u%e5j  A]CA1: Madrid - Irun
+OL,3,S########### BActualizado:   18/12 14:00
+OL,5, PR       POBLACION       N KMI KMF  C
+OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CVI IRUNA OKA/IRUNA OCA  AC340 340 INCI
+OL,8,FVI ELBURGO/BURGELU      @F362 362 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg]rdjdN]rzmdHQrgodCGTgQTg

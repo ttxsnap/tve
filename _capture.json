@@ -1,0 +1,21 @@
+{
+ "service": "TVE Internacional HD",
+ "pid": 3525,
+ "pages": 413,
+ "subpages": 668,
+ "hex_pages": [],
+ "saved": "2026-12-18T13:14:09+0000",
+ "header": {
+  "page": "100",
+  "raw": "100\u0007TVE-EUROPA V-18-DIC\u000314:13:58"
+ },
+ "x26_pages": 659,
+ "rolling_pages": [
+  "100"
+ ],
+ "data_pages": {},
+ "dvr_overflows": 0,
+ "cn_db": 31.33,
+ "mhz": 322,
+ "kept_missing": {}
+}

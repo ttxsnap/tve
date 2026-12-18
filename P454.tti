@@ -1,0 +1,105 @@
+DE,TVE Internacional HD
+PN,45401
+SC,0001
+PS,C248
+CT,8,T
+OL,1,A]MGRNE/RADIO 5        Pj GViernes
+OL,3,A]GTodo Noticias       Pj
+OL,5,G00.05FEl ultimo tren.
+OL,6,G02.05FLunaticas en RNE.
+OL,7,G03.57FAlborada.
+OL,8, 04.05FEl despertador de RNE.
+OL,9,G06.00FLas mananas de RNE.
+OL,10,G07.25FInformativo Local.
+OL,11,G07.45FInformativo Territorial.
+OL,12,G08.30FMas cerca:
+OL,13,G08.45F-Informativo Local.
+OL,14,G09.34F-Trafico.
+OL,15,G09.47F-Cronica internacional.
+OL,16,G10.04F-Informativo Territorial.
+OL,17,G10.06F-Trafico. / El tiempo.
+OL,18,G10.08FMas cerca.
+OL,19,G10.17F-Canal Europa.
+OL,20,G10.22F-El espanol urgente con FundeuRAE
+OL,21,D]C* Boletines RNE de 5' a lo largo del
+OL,22,D]C  dia.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/4
+OL,26,@mDEJrznDEJrpqdFMTwtDDHrpvDEJrpwDEJrwyDE
+OL,26,AJrpzDDHrp|dGOTwcrr~DCFrt
+PN,45402
+SC,0002
+PS,C248
+CT,8,T
+OL,1,A]MGRNE/RADIO 5        Pj GViernes
+OL,3,A]GTodo Noticias       Pj
+OL,5,G10.27F-Rebobinando.
+OL,6,G10.34F-Trafico. / La bolsa.
+OL,7,G10.47F-Reportajes Emisoras.
+OL,8,G10.52F-Palabra de arte.
+OL,9,G10.57F-Sin rodeos.
+OL,10,G11.04F-Informativo Territorial.
+OL,11,G11.06F-Trafico. / El tiempo.
+OL,12,G11.25F-Escenas flamencas.
+OL,13,G11.47F-Palabra de arte.
+OL,14,G11.57F-mil mundos en Radio 5.
+OL,15,G12.04F-Informativo Territorial.
+OL,16,G12.06F-Trafico. / El tiempo.
+OL,17,G12.20F-Protegemos tu privacidad.
+OL,18,G12.25F-Extravaganza.
+OL,19,G12.35F-Trafico.
+OL,21,D]C* Boletines RNE de 5' a lo largo del
+OL,22,D]C  dia.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/4
+OL,26,@nDEJrpsDEJrpxDEJrp{DEJrp~DCFrt
+PN,45403
+SC,0003
+PS,C248
+CT,8,T
+OL,1,A]MGRNE/RADIO 5        Pj GViernes
+OL,3,A]GTodo Noticias       Pj
+OL,5,G12.36FEl vestuario en Radio 5.
+OL,6,G13.04F-Informativo Territorial.
+OL,7,G13.06F-Trafico. / El tiempo.
+OL,8,G13.15FReservado para 5.
+OL,9,G13.22FMundo rural.
+OL,10,G13.25FCinco pistas.
+OL,11,G13.30FInformativo Territorial
+OL,12,G13.35FInformativo Local.
+OL,13,G13.40FRueda De Emisoras Territoriales.
+OL,14,G14.00F14 horas:
+OL,15,G15.04F-Trafico. / El tiempo.
+OL,16,G15.05FCuidate con Radio 5.
+OL,17,G15.34F-Trafico. / El tiempo.
+OL,18,G15.36FCuidate con Radio 5.
+OL,19,G16.04FInformativo Territorial.
+OL,21,D]C* Boletines RNE de 5' a lo largo del
+OL,22,D]C  dia.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/4
+OL,26,@oDEJrpwDEJrpxdDIrtyDEJrpzdDIrt~DCFrt
+OL,26,A
+PN,45404
+SC,0004
+PS,C248
+CT,8,T
+OL,1,A]MGRNE/RADIO 5        Pj GViernes
+OL,3,A]GTodo Noticias       Pj
+OL,5,G16.06FTrafico. / El tiempo.
+OL,6,G16.08FEl ojo critico.
+OL,7,G17.06F-Trafico. / El tiempo.
+OL,8,G17.08FFin de mes.
+OL,9,G18.08FCinco continentes.
+OL,10,G18.35FDe pelicula en Radio 5.
+OL,11,G18.40FCanal Europa.
+OL,12,G18.45FRebobinando.
+OL,13,G18.47FEl vestuario en Radio 5.
+OL,14,G19.06FTrafico. / El Tiempo.
+OL,15,G19.08FRueda de Emisora Territorial.
+OL,16,G19.22FPara que veas.
+OL,17,G19.22FRebobinando.
+OL,18,G19.30F24 horas.
+OL,19,G23.30FMente abierta.
+OL,21,D]C* Boletines RNE de 5' a lo lardo del
+OL,22,D]C  dia.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/4
+OL,26,@mdDIrpnDHPrtoDEJrprdFMrtvdDIrp~DCFrt
+OL,26,A

@@ -1,0 +1,152 @@
+DE,TVE Internacional HD
+PN,45901
+SC,0001
+PS,C248
+CT,8,T
+OL,1,A]GRecepcion por Satelite emision RTVE
+OL,2, ]DParametros RecepcionC  ]D  EUROPA
+OL,3,W,,,,,,,,,,,,,,,,,,,<,,,,,,,,,,,,,,,,,,,
+OL,4,F                  W5F
+OL,5,FSatelite          W5FHOT BIRD 138
+OL,6, Posicion orbital  W5G13o Este
+OL,7,FTranspondedor     W5F80
+OL,8, Banda de difusion W5GKu
+OL,9,FFrecuencia bajada W5F12.302,88 Mhz.
+OL,10,                   W5G
+OL,11, Polarizacion      W5GVertical
+OL,12,FNorma transmision W5FMPEG-44/DVB-52
+OL,13, Velocidad simbolosW5G27,5 MS/s
+OL,14,                   W5F
+OL,15,FTipo modulacion   W5G8PSK
+OL,16, FEC               W5F3/4
+OL,17,FRoll of (estimado)W5G30%
+OL,18,                   W5G
+OL,19, Veloc.Informacion W5G12 Mb/s
+OL,20,FTipo de recepcion W5FLibre
+OL,21, Hbb.TV            W5GSI
+OL,22,F                  W5G
+OL,23,W,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,G 1/5
+OL,26,@iDEJrwTrr_rwjDCFrpUrwmDBDrrndCGrwXoupDH
+OL,26,APrwsdEKrwtDHPrwuDFLrtwDGNrw{DHPrw|DHPrw
+OL,26,B
+FL,6FF,6FF,6FF,6FF,7FF,100
+PN,45902
+SC,0002
+PS,C248
+CT,8,T
+OL,1,A]GRecepcion por Satelite emision RTVE
+OL,2, ]DParametros RecepcionC  ]D  AMERICA
+OL,3,W,,,,,,,,,,,,,,,,,,,<,,,,,,,,,,,,,,,,,,,
+OL,4,FSatelite          W5FHISPASAT 1E
+OL,5, Posicion orbital  W5G30o Oeste
+OL,6,FTranspondedor     W5FNo 133
+OL,7, Ancho banca ocupadW5G27,5 Msps
+OL,8,FBanda de difusion W5FKu
+OL,9, Frecuencia bajada W5G12.052 Mhz.
+OL,10,F                  W5G
+OL,11,FPolarizacion      W5GVertical
+OL,12, Norma transmision W5FDVB
+OL,13,FVelocidad simbolosW5G27,5 Msps.
+OL,14, Tipo modulacion   W5GQPSK
+OL,15,FFEC               W5F3/4
+OL,16,                   W5G
+OL,17, Veloc.Informacion W5G38,015 Mbps
+OL,18,FIdentificacion redW5F51
+OL,19, Identificacion de W5G
+OL,20, flujo transporte  W5F1
+OL,21,                   W5F
+OL,22,FNombre proveedor  W5GTSA
+OL,23,W,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,G 2/5
+OL,26,@iDEJrwTrr_rwjDCFrpUrw`rblDBDrrmdCGrwXou
+OL,26,AndKWoupDHPrwsdEKrwtDHPrwuDFLrtvDGNrwyDH
+OL,26,BPrwzdFMrw{dFMrw
+PN,45903
+SC,0003
+PS,C248
+CT,8,T
+OL,1,A]GRecepcion por Satelite emision RTVE
+OL,2, ]DParametros RecepcionC  ]D  AMERICA
+OL,3,W,,,,,,,,,,,,,,,,,,,<,,,,,,,,,,,,,,,,,,,
+OL,4,FSatelite          W5FINTELSAT GALAXY 23
+OL,5, Posicion orbital  W5G121o Oeste
+OL,6,FTranspondedor     W5F24C
+OL,7, Ancho banca ocupadW5G
+OL,8,FBanda de difusion W5FC
+OL,9, Frecuencia bajada W5G4.191,35 Mhz.
+OL,10,F                  W5G
+OL,11,FPolarizacion      W5GVertical
+OL,12, Norma transmision W5FDVB
+OL,13,FVelocidad simbolosW5G11,068 Msps.
+OL,14, Tipo modulacion   W5GQPSK
+OL,15,FFEC               W5F5/6
+OL,16,                   W5G
+OL,17, Veloc.Informacion W5G17 Mbps
+OL,18,FIdentificacion redW5F781
+OL,19, Identificacion de W5G
+OL,20, flujo transporte  W5F4096
+OL,21,                   W5F
+OL,22,FNombre proveedor  W5GOVERON
+OL,23,W,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,G 3/5
+OL,26,@iDEJrwTrr_rwjDCFrpUrw`rblDBDrrmdCGrwYou
+OL,26,ApDHPrwsdEKrwtDHPrwuDFLrtvDGNrwyDHPrwzdF
+OL,26,BMrw{dFMrw
+PN,45904
+SC,0004
+PS,C248
+CT,8,T
+OL,1,A]GRecepcion por Satelite emision RTVE
+OL,2, ]DParametros RecepcionC]DASIA/OCEANIA
+OL,3,W,,,,,,,,,,,,,,,,,,,<,,,,,,,,,,,,,,,,,,,
+OL,4,FSatelite          W5FASIASAT 5
+OL,5, Posicion orbital  W5G100,5o Este
+OL,6,FTranspondedor     W5FC10H
+OL,7, Ancho banca ocupadW5G12 Mhz
+OL,8,FBanda de difusion W5FC
+OL,9, Frecuencia bajada W5G4.000 Mhz
+OL,10,F                  W5G
+OL,11,FPolarizacion      W5GHorizontal
+OL,12, Norma transmision W5FDVB-S
+OL,13,FVelocidad simbolosW5G28,125 Msps
+OL,14, Tipo modulacion   W5GQPSK
+OL,15,FFEC               W5F3/4
+OL,16,                   W5G
+OL,17, Segmento espacial W5G4,5 Mbps
+OL,18,FIdentificacion redW5F65535
+OL,19, Identificacion de W5G
+OL,20, flujo transporte  W5F1
+OL,21,                   W5F
+OL,22,FNombre proveedor  W5GOVERON
+OL,23,W,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,G 4/5
+OL,26,@iDEJrwTrr_rwjDCFrpUrwdrdlDBDrrmdCGrw[ou
+OL,26,ApDHPrwsdEKrwtDHPrwuDFLrtvDGNrwzdFMrw{dF
+OL,26,BMrw
+PN,45905
+SC,0005
+PS,C248
+CT,8,T
+OL,1,A]GRecepcion por Satelite emision RTVE
+OL,2, ]DParametros Recepcion  C]D  AFRICA
+OL,3,W,,,,,,,,,,,,,,,,,,,<,,,,,,,,,,,,,,,,,,,
+OL,4,FSatelite          W5FEUTELSAT 5 WEST A
+OL,5, Posicion orbital  W5G5o Oeste
+OL,6,FTranspondedor     W5FC7
+OL,7, Ancho banca ocupadW5G
+OL,8,FBanda de difusion W5FC
+OL,9, Frecuencia bajada W5G3.727 Mhz
+OL,10,F                  W5G
+OL,11,FPolarizacion      W5GCircular derecha
+OL,12, Norma transmision W5FDVB-S
+OL,13,FVelocidad simbolosW5G29,95 Msps
+OL,14, Tipo modulacion   W5GQPSK
+OL,15,FFEC               W5F7/8
+OL,16,                   W5G
+OL,17, Segmento espacial W5G4,5 Mbps
+OL,18,FIdentificacion redW5F167
+OL,19, Identificacion de W5G
+OL,20, flujo transporte  W5F2600
+OL,21,                   W5F
+OL,22,FNombre proveedor  W5GTSA
+OL,23,W,,,,,,,,,,,,,,,,,,,-,,,,,,,,,,,,,G 5/5
+OL,26,@iDEJrwTrr_rwjDCFrpUrw^r`lDBDrrmdCGrwWou
+OL,26,ApDHPrwsdEKrwtDHPrwuDFLrtvDGNrwzdFMrw{dF
+OL,26,BMrw

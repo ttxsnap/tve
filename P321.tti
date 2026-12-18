@@ -1,0 +1,36 @@
+DE,TVE Internacional HD
+PN,32101
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
+OL,2,F]T|t`|h|,,h|  h|h|  h|  h|,| PREDICCION
+OL,3,F]T?>j, j  jj  j  j,A18/dic/26
+OL,4,F]T/% /*/,,*/,,*/*/,,*/,,*/ / ,,,,,,,,,$
+OL,6, Cielos   muy   nubosos,  sin  descartar
+OL,7, precipitaciones   debiles  ocasionales.
+OL,8, Temperaturas con pocos cambios. Vientos
+OL,9, flojos de componente sur.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, Melilla  A20F 13 W5G
+OL,26,@jDSfrgoDJTrr
+FL,100,100,100,100,1FF,1FF
+PN,32102
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,F]T|t`|h|,,h|  h|h|  h|  h|,| PREDICCION
+OL,3,F]T?>j, j  jj  j  j,A19/dic/26
+OL,4,F]T/% /*/,,*/,,*/*/,,*/,,*/ / ,,,,,,,,,$
+OL,6, Cielos  con intervalos nubosos de nubes
+OL,7, medias,  sin  descartar precipitaciones
+OL,8, debiles  ocasionales.  Temperaturas con
+OL,9, pocos  cambios.  Vientos  moderados  de
+OL,10, componente  oeste, aumentando a fuertes
+OL,11, y con rachas ocasionalmente muy fuertes
+OL,12, al final de la tarde.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, Melilla  A22F 13 W5G
+OL,26,@jDSfrgpDABrr
+FL,100,100,100,100,1FF,1FF

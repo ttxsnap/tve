@@ -1,0 +1,68 @@
+DE,TVE Internacional HD
+PN,61201
+SC,0000
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
+OL,2,C]T u%e5j  A]CPRINCIPADO DE ASTURIAS
+OL,3,S########### BActualizado:   18/12 14:10
+OL,4,
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CA8     GIJON            @C389 389 INCI
+OL,8,FA64    SIERO            @F 23  23 INCI
+OL,9,CAP66   LENA             @C 81  83 INCI
+OL,10,FAP66   LENA             @F 82  83 INCI
+OL,11,CAP66   LENA             @C 83  86 INCI
+OL,12,FAP66   LENA             @F 83  87 INCI
+OL,13,CAS12   PESOZ            @C 54  54 INCI
+OL,14,FAS15   TINEU            BF 24  28 INCI
+OL,15,AN632   RIBADESELLA      EA  3   3 INCI
+OL,16,EN632   RIBADESELLA      EE  3   3 INCI
+OL,17,CN634   OVIEDO           @C417 417 INCI
+OL,18,FAS228  TEVERGA          @F 28  28 INCI
+OL,19,CAS388  GOZON            @C  1   1 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgodEKrgvdEKrb{dEKrg
+FL,1FF,1FF,1FF,1FF,1FF,1FF
+PN,61202
+SC,0001
+PS,C248
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
+OL,2,C]T u%e5j  A]CPRINCIPADO DE ASTURIAS
+OL,3,S########### BActualizado:   18/12 14:00
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CA8     GIJON            @C389 389 INCI
+OL,8,FA64    SIERO            @F 23  23 INCI
+OL,9,CA66    MIERES           @C 50  48 INCI
+OL,10,FA66    MIERES           @F 53  52 INCI
+OL,11,AMO5    MORCIN           EA  0   3 INCI
+OL,12,EMO5    RIBERA ARRIBA    EE  3   0 INCI
+OL,13,CAP66   LENA             @C 81  83 INCI
+OL,14,FAP66   LENA             @F 82  83 INCI
+OL,15,CAP66   LENA             @C 83  86 INCI
+OL,16,FAP66   LENA             @F 83  87 INCI
+OL,17,CAS12   BOAL             @C 24  32 INCI
+OL,18,FAS12   BOAL             @F 32  24 INCI
+OL,19,CAS12   PESOZ            @C 54  54 INCI
+OL,20,FAS15   TINEU            BF 24  28 INCI
+OL,21,AN632   RIBADESELLA      EA  3   3 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgodEKrgsDFLrd|dEKrb
+PN,61203
+SC,0002
+PS,C248
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
+OL,2,C]T u%e5j  A]CPRINCIPADO DE ASTURIAS
+OL,3,S########### BActualizado:   18/12 14:00
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,AN632   RIBADESELLA      EA  3   3 INCI
+OL,8,FN634   OVIEDO           @F417 417 INCI
+OL,9,CAS228  TEVERGA          @C 28  28 INCI
+OL,10,FAS388  GOZON            @F  1   1 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgrdEKrg

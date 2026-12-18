@@ -1,0 +1,40 @@
+DE,TVE Internacional HD
+PN,41601
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]     G]  A]G24 HORAS  ] Q `<l0xl4h4
+OL,2,T]Gtve  ]D   Viernes,18   Q "a>!uzuj7k4
+OL,3,D]G     ]  Q,,,,,,,,,,,,  Q */,$#+'*%*%
+OL,5,C06.00GTelediario Matinal.CSUB.ELSE.
+OL,6,C07.50GLa Hora De La 1.CNR-16CSUB.
+OL,7,C10.35GDiario 24.CSUB.
+OL,8,C14.00GNoticias 24H.CSUB.
+OL,9,C14.55GTelediario 1.CSUB.ELSE.
+OL,10,C15.32GTDP 1.CSUB.ELSE.
+OL,11,C15.41GNoticias 24H.CSUB.
+OL,12,C16.30GObjetivo Planeta.BTP.CSUB.
+OL,13,C17.00GLa Tarde En 24H.BTP.CSUB.
+OL,14,C20.00GNoticias 24H.CSUB.
+OL,15,C20.58GTelediario 2.CSUB.ELSE.
+OL,16,C21.50GTDP 2.CSUB.ELSE.
+OL,17,C22.00GNoticias 24H.CSUB.
+OL,18,C22.30GEuropa.BTP.CSUB.
+OL,19,C23.00GNoticias 24H.CSUB.
+OL,20,C23.30GLa Hora Cultural.BTP.
+OL,21,C00.00GNoticias 24H.CSUB.
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
+FL,100,101,300,230,1FF,1FF
+PN,41602
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]     G]  A]G24 HORAS  ] Q `<l0xl4h4
+OL,2,T]Gtve  ]D   Viernes,18   Q "a>!uzuj7k4
+OL,3,D]G     ]  Q,,,,,,,,,,,,  Q */,$#+'*%*%
+OL,5,C00.30GConversatorios En Casa De America
+OL,6,      BTP.
+OL,7,C01.00GNoticias 24H.CSUB.
+OL,8,C02.00GTD Internacional 24H.CSUB.
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
+OL,26,@mdQcrr
