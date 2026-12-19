@@ -3,7 +3,6 @@ PN,45200
 SC,0000
 PS,8240
 OL,1,A]MGRADIO NACIONAL     Pj GSabado
-OL,2,
 OL,3,
 OL,4,G01.05FDe pelicula - RNE.
 OL,5,G02.05FDe serie.
@@ -16,6 +15,7 @@ OL,11,
 OL,12,G06.05FLa sala - RNE.
 OL,13,G07.30FCronica de Espana.
 OL,14,G08.00FEspana a las 8 Fin de Semana.
+OL,15,
 OL,16,G08.30FNo es un dia cualquiera.
 OL,17,G12.30FEl ojo critico.
 OL,18,G13.30FInformativo Territorial.
@@ -24,7 +24,5 @@ OL,20,
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,
 OL,26,@iDN\rpldFMrtqdCGr`rDHPrwudDIrwVTwvdEKTw
 OL,26,AxdHQrtyDHPrt~DCFrt
-FL,3FF,3FF,3FF,3FF,3FF,3FF

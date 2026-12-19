@@ -3,7 +3,6 @@ PN,55600
 SC,0000
 PS,8240
 OL,1,F]MDAgenda del diaD]GSabado   G19-12-26
-OL,2,
 OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,E]GREFERENCIA GREENWICH       SEMANA:51
 OL,5,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -19,6 +18,7 @@ OL,14,
 OL,15,
 OL,16,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,17,D]GFERIAS Y FIESTAS:  \
+OL,18,
 OL,19, Belen viviente de Buitrago de Lozoya.
 OL,20, Madrid
 OL,21, Belen Viviente de Vega del Codorno

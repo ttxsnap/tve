@@ -22,7 +22,7 @@ OL,16, norte, con probables rachas muy fuertes
 OL,17, en zonas altas.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, Isaba    A 9F  0 W5GPamplona   A14F  4
-OL,23, Lekaroz  A15F  5 W5GTudela     A17F  8
+OL,23, Lekaroz  A15F  4 W5GTudela     A16F  8
 OL,26,@jDSfrgmdLYrroDKVTwpdDIrpQrpsdRerttdM[rp
 OL,26,AudCGrpZrrwdFMrp
 FL,100,100,100,100,1FF,1FF
@@ -34,20 +34,24 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G20/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,6, Cielos    nubosos   o   cubiertos   con
-OL,7, precipitaciones  y  chubascos que seran
-OL,8, mas   intensos   cuanto  mas  al  norte
-OL,9, pudiendo   ser   persistentes   en   la
-OL,10, vertiente  cantabrica.  Cota  de  nieve
-OL,11, descendiendo  al  final  a  900 metros.
-OL,12, Temperaturas   minimas   sin   cambios;
-OL,13, maximas  en  descenso generalizado, que
-OL,14, podra  ser  notable.  Viento de oeste y
-OL,15, noroeste  moderado con rachas fuertes o
-OL,16, muy fuertes en zonas altas.
+OL,5, Cielos  nubosos  y  cubiertos. Brumas y
+OL,6, nieblas  en  las zonas de montana de la
+OL,7, mitad  norte. Precipitaciones debiles y
+OL,8, moderadas, fuertes y persistentes en la
+OL,9, vertiente  cantabrica  y en el Pirineo,
+OL,10, acompanadas de tormenta por la manana y
+OL,11, menos   frecuentes  e  intensas  en  el
+OL,12, extremo sur por la tarde. Cota de nieve
+OL,13, en  descenso  hasta  alcanzar  los  900
+OL,14, metros.  Temperaturas  en descenso, mas
+OL,15, acusado en las maximas. Heladas debiles
+OL,16, en  zonas elevadas del Pirineo. Vientos
+OL,17, de  noroeste  moderados, con intervalos
+OL,18, fuertes  y  rachas muy fuertes en zonas
+OL,19, de montana y en la ribera del Ebro.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 6F -1 W5GPamplona   A 8F  4
+OL,22, Isaba    A 5F -1 W5GPamplona   A 8F  3
 OL,23, Lekaroz  A10F  4 W5GTudela     A12F  7
-OL,26,@jDSfrgoDSfrppDABrp[rprDHPrptdHQrtuDABrp
-OL,26,AvdBErp
+OL,26,@jDSfrgnDP`TwoDP`rrqDHPrprdCGTwbTwvDSfrp
+OL,26,AwdHQrpbrr{dDITw
 FL,100,100,100,100,1FF,1FF

@@ -2,23 +2,23 @@ DE,TVE Internacional HD
 PN,20300
 SC,0000
 PS,8240
-OL,1,C]DClasificacion EA SPORTS   15-12-2026
+OL,1,C]DClasificacion EA SPORTS   19-12-2026
 OL,2,D]C              J. G. E. P.  F.  C. PT.
 OL,3,G  1BBarcelona   17 16  0  1  68  18  48
 OL,4,G  2BR.Madrid    17 13  1  3  44  14  40
 OL,5,G  3BAt.Madrid   17 11  2  4  37  22  35
 OL,6,G  4BReal Betis  16  9  4  3  28  23  31
-OL,7,G  5CSevilla     16  7  5  4  28  23  26
+OL,7,G  5CSevilla     17  8  5  4  32  23  29
 OL,8,G  6CR.Sociedad  17  8  1  8  28  34  25
 OL,9,G  7GAthletic C. 16  6  6  4  26  17  24
 OL,10,G  8FVillarreal  16  7  3  6  26  20  24
-OL,11,G  9GAlaves      16  5  6  5  25  24  21
-OL,12,G 10FRacing S.   16  6  3  7  25  36  21
-OL,13,G 11GDeportivo   16  4  7  5  20  24  19
-OL,14,G 12FOsasuna     16  5  4  7  16  29  19
-OL,15,G 13GEspanyol    16  4  6  6  17  17  18
+OL,11,G  9GEspanyol    17  5  6  6  19  17  21
+OL,12,G 10FAlaves      16  5  6  5  25  24  21
+OL,13,G 11GRacing S.   17  6  3  8  25  40  21
+OL,14,G 12FDeportivo   16  4  7  5  20  24  19
+OL,15,G 13GOsasuna     16  5  4  7  16  29  19
 OL,16,G 14FR.Vallecano 16  5  3  8  18  30  18
-OL,17,G 15GValencia    16  4  5  7  15  23  17
+OL,17,G 15GValencia    17  4  5  8  15  25  17
 OL,18,G 16FCelta       16  2  8  6  14  19  14
 OL,19,G 17GLevante     16  2  7  7  22  30  13
 OL,20,G 18AGetafe      16  3  4  9   8  26  13
@@ -26,5 +26,5 @@ OL,21,G 19AElche       16  2  6  8  17  26  12
 OL,22,G 20AMalaga      16  0  5 11  13  40   5
 OL,23,B]DMas informacion en RTVE.es deportes
 OL,24,A Liga HypermotionBLiga FCCopa del Rey
-OL,26,@iDGNrwsdDIrr~DCFrpDBDrpPrw
+OL,26,@iDGNrwtdDIrr~DCFrpDBDrpPrw
 FL,204,210,209,6FF,7FF,6FF

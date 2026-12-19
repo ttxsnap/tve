@@ -16,7 +16,7 @@ OL,11, Temperaturas  en ligero ascenso. Viento
 OL,12, moderado de componente sur y suroeste.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, LaguardiaA14F  5 W5GS.SebastianA17F  9
-OL,23, Vitoria  A14F  5 W5GBilbao     A17F  8
+OL,23, Vitoria  A14F  5 W5GBilbao     A18F  9
 OL,26,@jDSfrgodKWTwpdRertqdEKrpWrp~DO^rp
 FL,100,100,100,100,1FF,1FF
 PN,32202
@@ -27,18 +27,20 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D20/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,6, Cielos    nubosos   o   cubiertos   con
-OL,7, precipitaciones    generalizadas,   que
-OL,8, podran  ser mas intensas y persistentes
-OL,9, en  el litoral. Temperaturas minimas en
-OL,10, descenso,  que puede ser notable en las
-OL,11, maximas.  Viento  de  componente oeste,
-OL,12, tendiendo  a  noroeste,  moderado en el
-OL,13, interior   y   fuerte  en  el  litoral.
-OL,14, Probables  rachas  muy  fuertes  en  el
-OL,15, litoral y zonas expuestas del interior.
+OL,6, Cielos  nubosos  y  cubiertos. Brumas y
+OL,7, nieblas   en   las  zonas  de  montana.
+OL,8, Precipitaciones   debiles  y  moderadas
+OL,9, fuertes  y persistentes, acompanadas de
+OL,10, tormenta   por   la   manana   y  menos
+OL,11, frecuentes e intensas en el extremo sur
+OL,12, por  la tarde. Cota de nieve en torno a
+OL,13, 1300  metros. Temperaturas en descenso,
+OL,14, mas  acusado en las maximas. Vientos de
+OL,15, oeste  y  noroeste  moderados y fuertes
+OL,16, con rachas muy fuertes.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA 8F  5 W5GS.SebastianA13F  9
-OL,23, Vitoria  A 8F  4 W5GBilbao     A12F  8
-OL,26,@jDSfrgpdBErpNrpqdO_rtsDABrp~DO^rp
+OL,22, LaguardiaA 9F  5 W5GS.SebastianA14F  9
+OL,23, Vitoria  A 9F  4 W5GBilbao     A12F  8
+OL,26,@jDSfrgodReTwpDJTrrqDP`TwrdLYTwvDABrpVrp
+OL,26,A~DO^rp
 FL,100,100,100,100,1FF,1FF

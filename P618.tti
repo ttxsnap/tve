@@ -5,71 +5,69 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CCASTILLA-LA MANCHA
-OL,3,S########### BActualizado:   19/12 11:50
+OL,3,S########### BActualizado:   19/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA2     CABANILLAS CAMPO @C 48  48 INCI
-OL,8,FA2     CABANILLAS CAMPO @F 48  48 INCI
-OL,9,CA2     TORIJA           @C 70 145 NIEB
-OL,10,FA2     SAUCA            @F128 128 INCI
-OL,11,CA3     MINGLANILLA      @C247 247 INCI
-OL,12,FA4     CAMUNAS          @F131 131 INCI
-OL,13,CA5     LAS VENTAS RETAMO@C 53  53 INCI
-OL,14,FA5     CAZALEGAS        @F107 107 INCI
-OL,15,CA31    CASAS HARO       @C 26  26 INCI
-OL,16,FA43    MANZANARES       @F 55  55 INCI
-OL,17,CA43    S.CLEMENTE       @C142 144 INCI
-OL,18,FA43    S.CLEMENTE       @F144 142 INCI
-OL,19,CCM41   ILLESCAS         @C 28  28 INCI
-OL,20,FCM42   ALMONACID TOLEDO @F 10  10 INCI
-OL,21,CM305   SESENA           @C  0   0 INCI
+OL,7,CA2     GUADALAJARA      @C 54  54 INCI
+OL,8,FA3     HUETE            @F108 108 INCI
+OL,9,CA3     HONRUBIA         @C163 163 INCI
+OL,10,FA5     VALMOJADO        @F 42  42 INCI
+OL,11,CA5     S.OLALLA         @C 79  79 INCI
+OL,12,FA5     CAZALEGAS        @F107 107 INCI
+OL,13,CN2     SAUCA            @C126 126 INCI
+OL,14,FA40    BARCIENCE        @F106 106 INCI
+OL,15,CA42    OLIAS REY        @C 62  62 INCI
+OL,16,FA43    S.CLEMENTE       @F142 144 INCI
+OL,17,CA43    S.CLEMENTE       @C144 142 INCI
+OL,18,FM305   SESENA           @F  0   0 INCI
+OL,19,AM305   SESENA           EA  0   0 INCI
+OL,20,FM305   SESENA           @F  1   1 INCI
+OL,21,CN211   EL POBO DUENAS   @C 82  82 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgrDEJrjtDFLTg}DFLTg
+OL,26,@idJUrg_rdmdISrguDEJrjwDEJrdzDFLTg{DFLTg
+OL,26,A|DFLTg}dISTg
 PN,61802
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CCASTILLA-LA MANCHA
-OL,3,S########### BActualizado:   19/12 11:50
+OL,3,S########### BActualizado:   19/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,AM305   SESENA           EA  0   0 INCI
-OL,8,FN301   LAS PEDRONERAS   @F160 160 INCI
-OL,9,CN301   S.CLEMENTE       @C182 183 INCI
-OL,10,FN301   S.CLEMENTE       @F183 182 INCI
-OL,11,CN301   HELLIN           @C308 308 INCI
-OL,12,FN310   MANZANARES       @F 71  71 INCI
-OL,13,CN320   GUADALAJARA      @C271 271 INCI
-OL,14,FN322   ALBOREA          @F417 417 INCI
-OL,15,CN400   ONTIGOLA         @C 37  37 INCI
-OL,16,FN400   OCANA            @F 51  51 INCI
-OL,17,CN420   FUENTES          @C449 449 INCI
-OL,18,FAB201  FUENTEALBILLA    @F  7   0 INCI
-OL,19,AAB206  JORQUERA         EA 13  14 INCI
-OL,20,ECR201  DAIMIEL          EE  0  13 INCI
-OL,21,ACR201  VILLARRUBIA OJOS EA 13   0 INCI
+OL,7,CN301   S.CLEMENTE       @C182 183 INCI
+OL,8,FN301   S.CLEMENTE       @F183 182 INCI
+OL,9,CN400   ONTIGOLA         @C 37  37 INCI
+OL,10,FN420   FUENTES          @F449 449 INCI
+OL,11,CN430   CIUDAD REAL      @C307 307 INCI
+OL,12,FAB201  FUENTEALBILLA    @F  7   0 INCI
+OL,13,AAB206  JORQUERA         EA 13  14 INCI
+OL,14,ECR201  DAIMIEL          EE  0  13 INCI
+OL,15,ACR201  VILLARRUBIA OJOS EA 13   0 INCI
+OL,16,FVSA4D  SESENA           @F 36  36 INCI
+OL,17,CCM2003 ESCARICHE        @C  8   8 INCI
+OL,18,FCM2004 PIOZ             @F 21  21 INCI
+OL,19,CCM2015 VILLANUEVA ALCORO@C 46  46 INCI
+OL,20,FCM2113 ALCOLEA PINAR    @F  0   0 INCI
+OL,21,CCM3202 VILLANUEVA FUENTE@C 33  33 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDFLTgpdHQTgsDFLrdwdEKrd
-OL,26,AxdEKTg
+OL,26,@idJUrg_rdmdISrgqdEKrdxDFLTg{DLXrg
 PN,61803
 SC,0003
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
 OL,2,C]T u%e5j  A]CCASTILLA-LA MANCHA
-OL,3,S########### BActualizado:   19/12 11:50
+OL,3,S########### BActualizado:   19/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CCM2013 BERNINCHES       @C  0   0 INCI
-OL,8,FCM2113 ALCOLEA PINAR    @F  0   0 INCI
-OL,9,CCM3123 VILLARROBLEDO    @C  0   0 INCI
-OL,10,FCM3129 CARRIZOSA        @F  6   6 INCI
-OL,11,CCM3218 JORQUERA         @C 27  31 INCI
-OL,12,ECR4124 CORRAL CALATRAVA EE 13  14 INCI
-OL,13,ACR4124 CORRAL CALATRAVA EA 14  13 INCI
-OL,14,FCM4004aNUMANCIA SAGRA   @F 26  26 INCI
-OL,15,ACUV5006FUENTELESPINO MOYEA  0   6 INCI
-OL,16,ECUV5006HENAREJOS        EE  6   0 INCI
+OL,7,CCM3218 JORQUERA         @C 27  31 INCI
+OL,8,FCM4174 MIGUELTURRA      @F  1   1 INCI
+OL,9,ACR4124 CORRAL CALATRAVA EA 13  14 INCI
+OL,10,ECR4124 CORRAL CALATRAVA EE 14  13 INCI
+OL,11,CCR5123 ALMAGRO          @C  2   2 INCI
+OL,12,FCM4006aBARGAS           @F  9   9 INCI
+OL,13,ACUV5006FUENTELESPINO MOYEA  0   6 INCI
+OL,14,ECUV5006HENAREJOS        EE  6   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg

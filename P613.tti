@@ -5,51 +5,42 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CILLES BALEARS
-OL,3,S########### BActualizado:   19/12 11:50
+OL,3,S########### BActualizado:   19/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CRM     MAO              @C  0   0 INCI
-OL,8,FRM     MAO              @F  1   1 INCI
-OL,9,CMe1    ALAIOR           @C  8   8 INCI
-OL,10,FMa11   PALMA            @F  4   4 INCI
-OL,11,CMa11   PALMA            @C  4   4 INCI
+OL,8,FMa11   PALMA            @F  4   4 INCI
+OL,9,CMa11   PALMA            @C  4   4 INCI
+OL,10,EMa11   BUNYOLA          EE 16  29 INCI
+OL,11,AMa11   BUNYOLA          EA 16  29 INCI
 OL,12,EMa11   BUNYOLA          EE 16  29 INCI
-OL,13,AMa11   BUNYOLA          EA 16  29 INCI
-OL,14,EMa11   BUNYOLA          EE 16  29 INCI
-OL,15,CMa13   PALMA            @C  0   5 INCI
-OL,16,FMa13   MARRATXI         @F  5  39 INCI
-OL,17,CMa13   MARRATXI         @C  5   0 INCI
-OL,18,FMa13   SA POBLA         @F 39  50 INCI
-OL,19,CMa13   SA POBLA         @C 39   5 INCI
-OL,20,FMa13   ALCUDIA          @F 50  39 INCI
-OL,21,CMa15   PALMA            @C  5   5 INCI
+OL,13,CMa12   MURO             @C 26  26 INCI
+OL,14,FMa15   PALMA            @F  9   9 INCI
+OL,15,CMa15   S.LLORENC DES CAR@C 56  57 INCI
+OL,16,FMa15   S.LLORENC DES CAR@F 57  56 INCI
+OL,17,CMa19   PALMA            @C  2   2 INCI
+OL,18,FMa30   PALMA            @F  3   3 INCI
+OL,19,CMa13A  CONSELL          @C 19  19 INCI
+OL,20,FMa15F  S.LLORENC DES CAR@F 55  55 INCI
+OL,21,CMa19A  PALMA            @C  9   9 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDEJrgpDEJrgxdGOrdydGOrd
-OL,26,A|dEKrj
+OL,26,@idJUrg_rdmdISrgoDEJrgwDHP{axDHP{a|DHP{a
+OL,26,A
 PN,61302
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CILLES BALEARS
-OL,3,S########### BActualizado:   19/12 11:50
+OL,3,S########### BActualizado:   19/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CMa15   S.LLORENC DES CAR@C 56  57 INCI
-OL,8,FMa15   S.LLORENC DES CAR@F 57  56 INCI
-OL,9,CMa20   PALMA            @C  3   3 INCI
-OL,10,FMa20   PALMA            @F  5   5 INCI
-OL,11,CMa30   PALMA            @C  0   7 INCI
-OL,12,FMa30   MARRATXI         @F  7   0 INCI
-OL,13,CEI100  S.EULARIA DES RIU@C  8   8 INCI
-OL,14,FMa13A  MARRATXI         @F  5  42 INCI
-OL,15,CMa13A  SA POBLA         @C 42   5 INCI
-OL,16,FMa1032 PUIGPUNYENT      @F  7   7 INCI
-OL,17,CMa1032 PUIGPUNYENT      @C 11  11 INCI
-OL,18,EMa1131 VALLDEMOSSA      EE  0   2 INCI
-OL,19,CMa5011 PALMA            @C  0   0 INCI
-OL,20,FMa5018 ALGAIDA          @F  0   0 INCI
-OL,21,CMa5018 ALGAIDA          @C  0   0 INCI
+OL,7,CMa1032 PUIGPUNYENT      @C  7   7 INCI
+OL,8,EMa1131 VALLDEMOSSA      EE  0   2 INCI
+OL,9,CMa3010 S.MARIA CAMI     @C  0   0 INCI
+OL,10,FMa5018 ALGAIDA          @F  0   0 INCI
+OL,11,CMa5018 ALGAIDA          @C  0   0 INCI
+OL,12,FMa6012 PALMA            @F  0   0 INCI
+OL,13,CMa6020bLLUCMAJOR        @C  9   9 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDHP{apDHP{atdGOrdudFMq`
-OL,26,AvdGOrd
+OL,26,@idJUrg_rdmdISrgqdFMrdSrd

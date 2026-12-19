@@ -7,7 +7,9 @@ OL,2,T]Gtve  ]D   Domingo, 20       T7 j55
 OL,3,D]G     ]  Q,,,,,,,,,,,,       T *y5
 OL,4,
 OL,5,C06.00GNoticias 24h.CSUB.
+OL,6,
 OL,7,C07.00GNoticias 24h.CSUB.
+OL,8,
 OL,9,C11.00GViaje el Centro de la Tele.BTPCSB
 OL,10,G FCCCF-De Todo Corazon, Corazon.
 OL,11,      F-Top Baladas.
@@ -16,9 +18,7 @@ OL,13,C13.05GD Corazon.BTP.CSUB.
 OL,14,
 OL,15,C14.55GTelediario 1.CSUB.ELSE.
 OL,16,C15.45GTeledeporte.CSUB.ELSE.
-OL,17,
 OL,18,C15.50GLa suerte en tu manos.BTP.CSUB.
-OL,19,
 OL,20,C15.55GJumanji Day.BNR-7.CSUB.AAD.
 OL,21,      FJumanji (p.435)
 OL,22,

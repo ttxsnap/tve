@@ -22,10 +22,10 @@ OL,16, moderado  tendiendo a fuerte con rachas
 OL,17, muy  fuertes. En el interior, viento de
 OL,18, sur  y  suroeste  moderado  con  rachas
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A16F  8 W5GTorrelavegaA17F 10
-OL,21, Potes    A14F  5 W5GReinosa    A10F  0
-OL,22, S.VicenteA17F  9 W5GSantander  A17F 10
-OL,23, Castro   A17F  9 W5G
+OL,20, Cabezon  A17F  8 W5GTorrelavegaA17F 10
+OL,21, Potes    A13F  5 W5GReinosa    A10F  1
+OL,22, S.VicenteA17F  9 W5GSantander  A17F 11
+OL,23, Castro   A17F 10 W5G
 OL,26,@jDSfrgoDKVTwpdEKrpWrpuDO^rrvdISrr|DCFrw
 OL,26,A
 FL,100,100,100,100,1FF,1FF
@@ -37,23 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]P|l4|l4|0|h||4|l4|l4|l4|h<|QPREDICCION
 OL,3,A]Pb1n5o j5 n5n1n1j=G20/dic/26
 OL,4, ]P/.%/*%/ / *% /*%/.%/*%/*%/Q,,,,,,,,,
-OL,6, Cielos   nubosos   o   cubiertos,   con
-OL,7, precipitaciones  y  chubascos que seran
-OL,8, mas  intensos  por  la  tarde e incluso
-OL,9, persistentes.  Cota de nieve en torno a
-OL,10, 1000-1200  metros. Temperaturas minimas
-OL,11, sin cambios significativos y maximas en
-OL,12, descenso  generalizado,  notable  en el
-OL,13, interior.   Heladas  debiles  en  zonas
-OL,14, altas  de  Liebana  y Campoo. Viento de
-OL,15, componente  oeste  y noroeste, moderado
-OL,16, en el interior y fuerte, con rachas muy
-OL,17, fuertes, en el litoral.
+OL,5, Cielos  nubosos  y  cubiertos. Brumas y
+OL,6, nieblas   en   las  zonas  de  montana.
+OL,7, Precipitaciones   debiles  y  moderadas
+OL,8, persistentes,  acompanadas  de tormenta
+OL,9, por  la  manana  y  menos  frecuentes e
+OL,10, intensas  en  los valles del sur por la
+OL,11, tarde.  Cota  de  nieve en torno a 1200
+OL,12, metros.  Temperaturas  en descenso, mas
+OL,13, acusado en las maximas. Heladas debiles
+OL,14, y   dispersas   en  zonas  elevadas  de
+OL,15, Liebana.  Vientos  de  oeste y noroeste
+OL,16, moderados  y  fuertes  con  rachas  muy
+OL,17, fuertes,  menos probables en los valles
+OL,18, del sur.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A11F  7 W5GTorrelavegaA12F  9
-OL,21, Potes    A 8F  4 W5GReinosa    A 6F  0
-OL,22, S.VicenteA12F  8 W5GSantander  A14F 11
-OL,23, Castro   A12F  9 W5G
-OL,26,@jDSfrgoDSfrppDABrprDQbrtsdO_rpudKWrrvDG
-OL,26,ANrr|DCFrw
+OL,20, Cabezon  A12F  7 W5GTorrelavegaA13F  9
+OL,21, Potes    A 9F  4 W5GReinosa    A 6F  0
+OL,22, S.VicenteA13F  8 W5GSantander  A14F 11
+OL,23, Castro   A13F  9 W5G
+OL,26,@jDSfrgndReTwoDJTrrpDKVTwqDFLTwtDSfrpudH
+OL,26,AQrpbrrwdACrr|DCFrw
 FL,100,100,100,100,1FF,1FF

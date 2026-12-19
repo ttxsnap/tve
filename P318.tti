@@ -23,9 +23,9 @@ OL,17, oeste   y   noroeste,  moderado  en  el
 OL,18, interior  y fuerte en el litoral, donde
 OL,19, se esperan rachas muy fuertes, asi como
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A16F 10 W5GOurense    A13F  6
-OL,22, Santiago A15F  8 W5GPontevedra A15F  9
-OL,23, Lugo     A11F  4 W5GVigo       A16F 10
+OL,21, A Coruna A16F 11 W5GOurense    A13F  6
+OL,22, Santiago A14F  8 W5GPontevedra A15F  8
+OL,23, Lugo     A11F  5 W5GVigo       A16F 10
 OL,26,@jDSfrgodCGTwbrppDABrpqDFLTwtdM[rtuDQbrt
 OL,26,AvdISrpwdEKrrxDCFTw{DQbrt}dCGTw
 FL,100,100,100,100,1FF,1FF
@@ -37,23 +37,26 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
 OL,3,F]T(4n5  j5 j5n5        A20/dic/26
 OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
-OL,5, Cielos  nubosos,  con precipitaciones y
-OL,6, chubascos que tenderan a remitir por la
-OL,7, tarde.   Cota   de  nieve  en  torno  a
-OL,8, 1200-1300  metros. Temperaturas minimas
-OL,9, sin  cambios significativos; maximas en
-OL,10, descenso  generalizado. Heladas debiles
-OL,11, en  las montanas orientales. Viento del
-OL,12, oeste   y   noroeste,  moderado  en  el
-OL,13, interior  y fuerte en el litoral, donde
-OL,14, se  daran  rachas muy fuertes, asi como
-OL,15, en   zonas   expuestas   del  interior,
-OL,16, tendiendo  al  final del dia a noroeste
-OL,17, flojo.
+OL,5, Cielos  nubosos  y cubiertos abriendose
+OL,6, claros   esporadicos   en   las   horas
+OL,7, centrales.  Brumas  y  nieblas  en  las
+OL,8, zonas   de   montana.  Precipitaciones,
+OL,9, debiles    debiles    y   moderadas   y
+OL,10, acompanadas de tormenta por la manana y
+OL,11, menos  frecuentes  e  intensas  por  la
+OL,12, tarde.  Cota  de  nieve en torno a 1200
+OL,13, metros  ascendiendo a 1500 al final del
+OL,14, dia.  Temperaturas  minimas con cambios
+OL,15, ligeros,  predominando los descensos en
+OL,16, las  Rias  Bajas  y  los aumentos en el
+OL,17, resto.    Temperaturas    maximas    en
+OL,18, descenso.  Heladas  debiles y dispersas
+OL,19, en  zonas  elevadas  de las montanas de
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, A Coruna A15F 12 W5GOurense    A11F  7
-OL,22, Santiago A12F  7 W5GPontevedra A13F  9
-OL,23, Lugo     A 7F  5 W5GVigo       A14F 11
-OL,26,@jDSfrgndJUrppDQbrtqdO_rprDQbrrsDGNTwvDD
-OL,26,AHrpbrtxdM[rt}dCGTw
+OL,22, Santiago A12F  8 W5GPontevedra A13F  9
+OL,23, Lugo     A 8F  5 W5GVigo       A14F 11
+OL,26,@jDSfrgmDQbrrndGOrppdISTwqDABrrMrrrdCGTw
+OL,26,AbTwvDABrtVrtxdCGrtyDN\rpzDKVrr{DQbTw}dC
+OL,26,BGTw
 FL,100,100,100,100,1FF,1FF

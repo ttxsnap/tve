@@ -33,17 +33,19 @@ OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
 OL,6, Intervalos   nubosos,   sin   descartar
 OL,7, alguna   precipitacion   debil   en  el
 OL,8, interior  del  tercio  norte.  Cota  de
-OL,9, nieve entre 1000 y 1300 m. Temperaturas
+OL,9, nieve entre 1200 y 1400 m. Temperaturas
 OL,10, minimas   en   ligero  descenso  o  sin
 OL,11, cambios  y  maximas en descenso. Viento
 OL,12, del oeste y noroeste moderado a fuerte,
 OL,13, con rachas muy fuertes en el interior y
-OL,14, en zonas expuestas del litoral.
+OL,14, en   zonas   expuestas   del   litoral,
+OL,15, puntualmente huracanadas en el interior
+OL,16, norte de Castellon.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Alicante A18F 11 W5GDenia      A17F  9
-OL,21, CastellonA18F 11 W5GValencia   A18F 10
-OL,22, Elche    A18F 10 W5GVinaros    A18F  9
-OL,23, Gandia   A17F 10 W5GAlcoy      A13F  6
-OL,26,@jDSfrgodJUrw[rrrDABrtsDGNrp|DKVrr}DDHrw
-OL,26,AdBErt
+OL,20, Alicante A19F 11 W5GDenia      A18F  9
+OL,21, CastellonA18F 10 W5GValencia   A18F 11
+OL,22, Elche    A18F 10 W5GVinaros    A18F 10
+OL,23, Gandia   A18F 10 W5GAlcoy      A13F  6
+OL,26,@jDSfrgodJUrw[rrrDABrtsDGNrpxdHQrw|DKVrr
+OL,26,A}DDHrwdBErt
 FL,100,100,100,100,1FF,1FF
