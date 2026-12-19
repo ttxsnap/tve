@@ -5,36 +5,43 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CCANARIAS
-OL,3,S########### BActualizado:   19/12 04:50
+OL,3,S########### BActualizado:   19/12 11:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CLP3    BRENA ALTA       @C 15  15 INCI
-OL,8,FTF5    GARACHICO        @F 61  62 INCI
-OL,9,CTF5    EL TANQUE        @C 62  61 INCI
-OL,10,FTF5    EL TANQUE        @F 62  61 INCI
-OL,11,CGC21   TEROR            @C 12  12 INCI
-OL,12,FGC42   TEROR            @F  1   1 INCI
-OL,13,CLZ10   HARIA            @C 16  21 INCI
-OL,14,FLZ10   HARIA            @F 16  21 INCI
-OL,15,CTF82   EL TANQUE        @C  9   9 INCI
-OL,16,FTF82   EL TANQUE        @F  9   9 INCI
-OL,17,AGC605  TEJEDA           EA  0   5 INCI
-OL,18,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
-OL,19,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
-OL,20,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
-OL,21,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
+OL,7,CGC1    MOGAN            @C 61  61 INCI
+OL,8,FGC4    LAS PALMAS GRAN C@F  2   2 INCI
+OL,9,CLP3    BRENA ALTA       @C 15  15 INCI
+OL,10,FTF1    ARONA            @F 68  68 INCI
+OL,11,CTF5    GARACHICO        @C 61  62 INCI
+OL,12,FTF5    EL TANQUE        @F 62  61 INCI
+OL,13,CTF5    EL TANQUE        @C 62  61 INCI
+OL,14,FFV20   TUINEJE          @F 32  32 INCI
+OL,15,CLP20   S.CRUZ PALMA     @C  0   0 INCI
+OL,16,FLZ10   HARIA            @F 16  21 INCI
+OL,17,CLZ10   HARIA            @C 16  21 INCI
+OL,18,FTF82   EL TANQUE        @F  9   9 INCI
+OL,19,CTF82   EL TANQUE        @C  9   9 INCI
+OL,20,FTF82   GUIA ISORA       @F 42  42 INCI
+OL,21,AGC605  TEJEDA           EA  0   5 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgodEKTgudEKrdvdEKrd
+OL,26,@idJUrg_rdmdISrgodEKr`qdEKTgxdEKrdydEKrd
+OL,26,A|DEJrd
 PN,61502
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CCANARIAS
-OL,3,S########### BActualizado:   19/12 04:50
+OL,3,S########### BActualizado:   19/12 11:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CTF436  BUENAVISTA NORTE @C 10  20 INCI
-OL,8,ETF445  BUENAVISTA NORTE EE  4   4 INCI
+OL,7,CGC801  LAS PALMAS GRAN C@C  5   5 INCI
+OL,8,FTF335  LOS REALEJOS     @F  0   0 INCI
+OL,9,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
+OL,10,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
+OL,11,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
+OL,12,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
+OL,13,CTF436  BUENAVISTA NORTE @C 10  20 INCI
+OL,14,ETF445  BUENAVISTA NORTE EE  4   4 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg

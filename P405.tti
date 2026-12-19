@@ -3,26 +3,27 @@ PN,40500
 SC,0000
 PS,8240
 OL,1,D]     G]  A]G  LA 1    ]      T?905
-OL,2,T]Gtve  ]D   Sabado, 19        T7 j55
+OL,2,T]Gtve  ]D   Domingo, 20       T7 j55
 OL,3,D]G     ]  Q,,,,,,,,,,,,       T *y5
-OL,6,C15.55GSesion de tarde.BTP.CSUB.AAD.
-OL,7,     FFLa madre del novio (p.434)
-OL,8,
-OL,9,C17.30GSesion de tarde.CNR-12.CSUB.
-OL,10,G     FEl principe y yo (p.435)
+OL,4,
+OL,5,C17.30GJumanji Day.BNR-7.CSUB.AAD.
+OL,6,      FJumanji. Bienvenidos a la jungla.
+OL,7,      F(p.436)
+OL,9,C19.15GCosas nuestras.BNR-7.CSUB.
+OL,10,C20.35GAqui la tierra.CSUB.ELSE.
 OL,11,
-OL,12,C19.15GCosas nuestras.BNR-7.CSUB.
-OL,13,
-OL,14,C20.55GTelediario 2.CSUB.ELSE.
-OL,15,
-OL,16,C21.25GTeledeporte 2.CSUB.ELSE.
-OL,17,
-OL,18,C21.30GInforme Semanal.BNR-7.CSUB.ELSE.
-OL,19,
-OL,20,C22.00GMalas lenguas noche.CNR-16.CSUB
-OL,21,
+OL,12,C20.55GTelediario 2.CSUB.ELSE.
+OL,13,C21.50GTeledeporte 2.CSUB.ELSE.
+OL,14,
+OL,15,C22.00GLa pelicula de la semana: Jumanji
+OL,16,       day.BNR-7.CSUB.AAD,
+OL,17,      FJumanji. Siguiente nivel (p.437)
+OL,18,
+OL,19,C23.50GCine.BNR-7.CSUB.AAD.
+OL,20,     FFCazafantasmas. Imperio helado.
+OL,21,      F(p.438)
 OL,22,
 OL,23,A]    GMas informacion en RTVE.es
 OL,24,
-OL,26,@jDGNrpndEKrwqdEKrwrDFLrtDDHrpTrw
+OL,26,@rDEJrtwdFMrtDDHrpTrw
 FL,3FF,3FF,3FF,3FF,3FF,3FF

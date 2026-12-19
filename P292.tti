@@ -5,7 +5,6 @@ PS,8240
 OL,1,D]G * * * *  SISTEMA IBERICO  * * * *
 OL,2,F]DVALDEZCARAY  \       FTel.902 350 236
 OL,3,   RC  PGG   Km C  >    GUso turistico
-OL,4,
 OL,5,D]G * * * * SISTEMA PENIBETICO * * * *
 OL,6,F]DSIERRA NEVADA  \     FTel.902 708 090
 OL,7, 10RC  9PG6,5KmC 20>40  GPolvo.
@@ -22,6 +21,7 @@ OL,17,F]DJAVALAMBRE F\         Tel.902 334 333
 OL,18,   RC   PG   KmC   >    GUso turistico
 OL,19,F]DVALDELINARES  \      FTel.974 375 387
 OL,20,   RC   PG   KmC   >    GUso turistico
+OL,21,
 OL,22,B]AKm:Dkilometros de circuitos marcados
 OL,23,B]DR=RemontesAP=Pistas abiertas
 OL,24,

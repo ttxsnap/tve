@@ -4,36 +4,46 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D Viernes,18   INTERNACIONAL
+OL,2,T]Gtve C]  D Sabado,19    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C06.30GTelediario Matinal.CSUB.
-OL,6,C07.50GLa Hora De La 1.CNR-16CSUB.
-OL,7,C10.35GMananeros 360.CNR-16CSUB.
-OL,8,C14.55GTelediario 1.CSUB.
-OL,9,C15.35GSaber Y Ganar.BTP.CSUB.
-OL,10,C16.20GCifras Y Letras.BTP.CSUB.
-OL,11,C16.55GDirecto Al Grano.CNR-16
-OL,12,C19.05GLa Promesa.CNR-12
-OL,13,      Fc959.La Promesa.
-OL,14,C20.05GValle Salvaje.CNR-12
-OL,15,      Fc522.Episodio 522.
-OL,16,C20.35GAqui La Tierra.BTP.CSUB.
-OL,17,C20.55GTelediario 2.CSUB.
-OL,18,C21.45GTDP 2.
-OL,19,C22.00GCuanta Guerra.BNR-7CSUB.
-OL,20,C23.00GCuanta Guerra (Ultimo Capitulo).
-OL,21,      BNR-7CSUB.
+OL,5,C06.00GNoticias 24H.CSUB.
+OL,6,C07.00GNoticias 24H.CSUB.
+OL,7,C10.00GAudiencia Abierta.BTP.
+OL,8,C10.30GViaje Al Centro De La Tele.
+OL,9,      BTP.CSUB.
+OL,10,      Fc29.Otra Cara De La Moneda.
+OL,11,C11.03GViaje Al Centro De La Tele.
+OL,12,C11.03Fc68.Especial Raphael..
+OL,13,C12.31GViaje Al Centro De La Tele.
+OL,14,C12.31Fc44.Especial Abba..
+OL,15,C13.05GD Corazon.BNR-7CSUB.
+OL,16,C14.55GTelediario 1.CSUB.
+OL,17,C15.45GLa Suerte En Tus Manos.BTP.
+OL,18,C15.55GSaber Y Ganar Fin De Semana.
+OL,19,      BTP.CSUB.
+OL,20,C16.40GEl Escondite.BTP.CSUB.
+OL,21,C18.00GSukha.BTP.
 OL,23,A]GComo ver TVE Internacional ]A  D 1/2
-OL,26,@idISr`odDITwxDEJrt|DKVrj`rtDBDrw
+OL,26,@idISr`jDGNrpwDGNrwDBDrw
 PN,42202
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D Viernes,18   INTERNACIONAL
+OL,2,T]Gtve C]  D Sabado,19    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C00.05GEn Portada (Ultimo Capitulo).BTP.
-OL,6,C00.45GSukha.BTP.CSUB.
-OL,7,C01.20GNoticias 24H.
+OL,5,C18.40GTurismo Rural En El Mundo.BTP.CSU
+OL,6,      Fc10.Polonia.
+OL,7,C19.15GCosas Nuestras.CNR-12CSUB.
+OL,8,C20.55GTelediario 2.CSUB.
+OL,9,C21.30GInforme Semanal.CNR-16CSUB.
+OL,10,C22.05GPremios Forque 2026.CSUB.
+OL,11,C23.50GDias De Cine.CNR-12CSUB.
+OL,12,      Fc487.Dias De Cine.
+OL,13,C00.50GAtencion Obras.BTP.
+OL,14,      Fc376.Carlos Hipolito.
+OL,15,C01.20GTendido Cero.CNR-12CSUB.
+OL,16,C02.10GNoticias 24H.CSUB.
 OL,23,A]GComo ver TVE Internacional ]A  D 2/2
-OL,26,@idISr`mdISrj]rtDBDrw
+OL,26,@idISr`jDGNrprDJTrrsDDHrttdFMrtudFMrwvDK
+OL,26,AVrwDBDrw

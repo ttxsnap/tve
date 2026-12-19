@@ -4,46 +4,62 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GAMERICA  C]Dtve
-OL,2,T]Gtve C]  D Viernes,18   INTERNACIONAL
+OL,2,T]Gtve C]  D Sabado,19    INTERNACIONAL
 OL,3,D]G    C]Q  ,,,,,,,,,,,,
-OL,5,C07.30GViaje Al Centro De La Tele: Grand
-OL,6,      BTP.CSUB.
-OL,7,      Fc14.Momentazos De La Tele.
-OL,8,C07.50GLa Hora De La 1.CNR-16CSUB.
-OL,9,C10.35GMananeros 360.CNR-16CSUB.
-OL,10,C14.55GTelediario 1.CSUB.
-OL,11,C15.42GAqui La Tierra Conserva Alca Y Es
-OL,12,      CSUB.
-OL,13,C15.50GDirecto Al Grano.CNR-16CSUB.
-OL,14,C18.00GEl Cazador.BTP.CSUB.
-OL,15,C19.00GSaber Y Ganar.BTP.CSUB.
-OL,16,C19.50GMalas Lenguas.CNR-16CSUB.
-OL,17,C20.35GAqui La Tierra.BTP.CSUB.
-OL,18,C20.55GTelediario 2.CSUB.
-OL,19,C21.45GTDP 2.CSUB.
-OL,20,C21.55GCifras Y Letras.BTP.CSUB.
-OL,21,C22.25GCifras Y Letras.BTP.CSUB.
-OL,23,A]GComo ver TVE Internacional ]A  D 1/2
-OL,26,@iDHPrbqdDITwsDEJrtyDEJrtDBDrw
+OL,5,C07.10GSukha.BTP.CSUB.
+OL,6,C07.48GEsto Es Espana Playa Del Papagayo
+OL,7,      BTP.CSUB.
+OL,8,C08.00GNoticias 24H.CSUB.
+OL,9,C12.30GFlash Moda.BTP.CSUB.
+OL,10,C13.00GSenderos Del Mundo.BTP.CSUB.
+OL,11,      Fc16.Isla De Fionia (Dinamarca)...
+OL,12,C13.55GTenderete 2 Especiales Navidad 20
+OL,13,      BTP.
+OL,14,C14.55GTelediario 1.CSUB.
+OL,15,C15.50GPagina Dos.BTP.CSUB.
+OL,16,C16.20GEl Escarabajo Verde.BTP.CSUB.
+OL,17,C16.50GDe Tapas Por Espana.BTP.CSUB.
+OL,18,C17.40GAudiencia Abierta.BTP.
+OL,19,C18.10GD Corazon.CNR-12CSUB.
+OL,20,C20.00GSaber Y Ganar Fin De Semana.
+OL,21,      BTP.CSUB.
+OL,23,A]GComo ver TVE Internacional ]A  D 1/3
+OL,26,@iDHPrbjDGNrpwDDHrpyDLXTw{DGNrwDBDrw
+OL,26,A
 PN,42402
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GAMERICA  C]Dtve
-OL,2,T]Gtve C]  D Viernes,18   INTERNACIONAL
+OL,2,T]Gtve C]  D Sabado,19    INTERNACIONAL
 OL,3,D]G    C]Q  ,,,,,,,,,,,,
-OL,5,C22.55GValle Salvaje.CNR-12CSUB.
-OL,6,      Fc545.
-OL,7,C23.50GLa Promesa.CNR-12CSUB.
-OL,8,      Fc967.
-OL,9,C00.50GSukha.BTP.CSUB.
-OL,10,C01.30GAqui La Tierra.BTP.CSUB.
-OL,11,C02.00GTD Internacional 24H.CSUB.
-OL,12,C02.35GLo Hacemos Publico.BNR-7CSUB.
-OL,13,C03.35GLo Hacemos Publico.BTP.CSUB.
-OL,14,      Fc01.Los Archivos Secretos Del ...
-OL,15,C04.35GEn Portada  (Ultimo Capitulo).BTP
-OL,16,C05.15GEl Perro Andaluz By Manu Sanchez.
-OL,17,      CNR-12
-OL,23,A]GComo ver TVE Internacional ]A  D 2/2
-OL,26,@iDHPrbrDEJrtwDJTrj^rtDBDrw
+OL,5,C20.55GTelediario 2.CSUB.
+OL,6,C21.30GHitster: El Juego De Los Grandes
+OL,7,      BTP.CSUB.
+OL,8,C23.00GViaje Al Centro De La Tele.
+OL,9,      BTP.CSUB.
+OL,10,      Fc42.Tocata, Ilustres Visitantes.
+OL,11,C23.44GViaje Al Centro De La Tele (Expre
+OL,12,      BTP.
+OL,13,      Fc102.Locos Por Eurovision, Gra...
+OL,14,C00.15GCosas Nuestras.CNR-12CSUB.
+OL,15,C02.00GTD Internacional 24Horas.CSUB.
+OL,16,C02.35GPremios Forque 2026.CSUB.
+OL,17,C04.20GDias De Cine.CNR-12CSUB.
+OL,18,      Fc487.Dias De Cine.
+OL,19,C05.20GAtencion Obras (Ultimo Cpitulo).
+OL,20,      BTP.
+OL,21,      Fc376.Carlos Hipolito.
+OL,23,A]GComo ver TVE Internacional ]A  D 2/3
+OL,26,@iDHPrbjDGNrpuDO^rwxDJTrryDDHrtzdFMrt{dF
+OL,26,AMrwWrj`rt}DKVrwDBDrw
+PN,42403
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]     C]  A]GAMERICA  C]Dtve
+OL,2,T]Gtve C]  D Sabado,19    INTERNACIONAL
+OL,3,D]G    C]Q  ,,,,,,,,,,,,
+OL,5,C05.50GInforme Semanal.CNR-16
+OL,23,A]GComo ver TVE Internacional ]A  D 3/3
+OL,26,@iDHPrbjDGNrpDBDrw

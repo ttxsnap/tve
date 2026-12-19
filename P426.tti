@@ -4,50 +4,64 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]G  ASIA   C]Dtve
-OL,2,T]Gtve C]  D Viernes,18   INTERNACIONAL
+OL,2,T]Gtve C]  D Sabado,19    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,$
-OL,5,C06.30GTelediario Matinal.CSUB.
-OL,6,C07.00GLa Promesa.CNR-12CSUB.
-OL,7,      Fc969.
-OL,8,C08.00GLa Hora De La 1.CNR-16CSUB.
-OL,9,C10.45GCifras Y Letras.BTP.CSUB.
-OL,10,C11.15GEl Cazador.BTP.CSUB.
-OL,11,C12.10GValle Salvaje.CNR-12CSUB.
-OL,12,      Fc545.
-OL,13,C13.00GLo Hacemos Publico. Cuanta Guerra
-OL,14,      BNR-7CSUB.
-OL,15,C14.02GLo Hacemos Publico. Cuanta Guerra
-OL,16,      BNR-7CSUB.
-OL,17,C15.00GTelediario 1.CSUB.
-OL,18,C15.40GLa Revuelta.CNR-12
-OL,19,      Fc373.La Revuelta.
-OL,20,C17.05GDirecto Al Grano.CNR-16CSUB.
-OL,21,C19.15GTurismo Rural En El Mundo.BTP.CSU
-OL,22,      Fc45.Suecia. Gotland: La Isla D...
-OL,23,A]GComo ver TVE Internacional ]A  D 1/2
-OL,26,@DBDrw
+OL,5,C06.30GNoticias 24H.CSUB.
+OL,6,C07.00GComerse El Mundo.BTP.
+OL,7,C07.58GComerse El Mundo.BTP.
+OL,8,C08.55GCachitos De Hierro Y Cromo.
+OL,9,      BTP.CSUB.
+OL,10,C10.02GCachitos De Hierro Y Cromo.
+OL,11,      BTP.CSUB.
+OL,12,C11.05GMusica Ligerisima.BTP.CSUB.
+OL,13,C12.00GMusica Ligerisima.BTP.CSUB.
+OL,14,C13.00GEl Perro Andaluz By Manu Sanchez.
+OL,15,      CNR-12
+OL,16,C14.55GTelediario 1.CSUB.
+OL,17,C15.55GLo Hacemos Publico. Cuanta Guerra
+OL,18,      BNR-7CSUB.
+OL,19,C16.57GLo Hacemos Publico. Cuanta Guerra
+OL,20,      BNR-7CSUB.
+OL,21,C17.55GViaje Al Centro De La Tele.BTP.
+OL,22,      Fc49.Maestro Inigo.
+OL,23,A]GComo ver TVE Internacional ]A  D 1/3
+OL,26,@jDGNrp~dISrdTTwDBDrw
 PN,42602
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]G  ASIA   C]Dtve
-OL,2,T]Gtve C]  D Viernes,18   INTERNACIONAL
+OL,2,T]Gtve C]  D Sabado,19    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,$
-OL,5,C19.50GMalas Lenguas.CNR-16CSUB.
-OL,6,C20.30GAqui La Tierra.BTP.CSUB.
-OL,7,C20.55GTelediario 2.CSUB.
-OL,8,C21.50GTDP 2.CSUB.
-OL,9,C22.00GNoticias 24H.CSUB.
-OL,10,C01.00GUniverso Uned.BTP.CSUB.
-OL,11,C02.00GValle Salvaje.CNR-12CSUB.
-OL,12,      Fc545.
-OL,13,C02.50GLa Promesa.CNR-12CSUB.
-OL,14,      Fc968.
-OL,15,C03.50GSukha.BTP.CSUB.
-OL,16,C04.25GAqui La Tierra.BTP.CSUB.
-OL,17,C04.50GSaber Y Ganar Fin De Semana.
-OL,18,      BTP.CSUB.
-OL,19,C05.35GSaber Y Ganar Fin De Semana.
-OL,20,      BTP.CSUB.
-OL,23,A]GComo ver TVE Internacional ]A  D 2/2
-OL,26,@nDEJrtxDEJrtDBDrw
+OL,5,C18.55GViaje Al Centro De La Tele (Expre
+OL,6,      BTP.
+OL,7,      Fc102.Locos Por Eurovision, Gra...
+OL,8,C19.15GCosas Nuestras.CNR-12CSUB.
+OL,9,C20.55GTelediario 2.CSUB.
+OL,10,C21.30GShalom.BTP.CSUB.
+OL,11,C21.50GMedina En Tve.BTP.CSUB.
+OL,12,C22.05GBuenas Noticias Tv.BTP.CSUB.
+OL,13,C22.20GUltimas Preguntas.BTP.CSUB.
+OL,14,C22.50GPueblo De Dios.BTP.CSUB.
+OL,15,C23.20GGuardianes Del Patrimonio.BTP.CSU
+OL,16,C23.45GPagina Dos.BTP.CSUB.
+OL,17,C00.15GAudiencia Abierta.BTP.
+OL,18,C00.45GCosas Nuestras.CNR-12CSUB.
+OL,19,C02.30GFlash Moda.BTP.CSUB.
+OL,20,C03.00GD Corazon.CNR-12CSUB.
+OL,23,A]GComo ver TVE Internacional ]A  D 2/3
+OL,26,@jDGNrpoDO^rwudCGrjxDDHrp|DGNrwDBDrw
+OL,26,A
+PN,42603
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]     C]  A]G  ASIA   C]Dtve
+OL,2,T]Gtve C]  D Sabado,19    INTERNACIONAL
+OL,3,D]G    C]  Q,,,,,,,,,,,,$
+OL,5,C04.50GSaber Y Ganar Fin De Semana.
+OL,6,      BTP.CSUB.
+OL,7,C05.35GSaber Y Ganar Fin De Semana.
+OL,8,      BTP.CSUB.
+OL,23,A]GComo ver TVE Internacional ]A  D 3/3
+OL,26,@jDGNrpDBDrw

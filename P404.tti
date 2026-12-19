@@ -3,27 +3,26 @@ PN,40400
 SC,0000
 PS,8240
 OL,1,D]     G]  A]G  LA 1    ]      T?905
-OL,2,T]Gtve  ]D   Sabado, 19        T7 j55
+OL,2,T]Gtve  ]D   Domingo, 20       T7 j55
 OL,3,D]G     ]  Q,,,,,,,,,,,,       T *y5
+OL,4,
 OL,5,C06.00GNoticias 24h.CSUB.
-OL,6,C07.00GNoticias 24h.CSUB.
-OL,7,
-OL,8,C10.00GAudiencia abierta.BTP.CSUB.
-OL,9,
-OL,10,C10.30GNoticias 24h.CSUB.
-OL,11,
-OL,12,C11.00GViaje al centro de la TeleBTPCSUB
-OL,13,      F-Programacion infantil,
-OL,14,      F-Esto es America.
-OL,15,
-OL,16,C13.05GD Corazon.BTP.CSUB.
+OL,7,C07.00GNoticias 24h.CSUB.
+OL,9,C11.00GViaje el Centro de la Tele.BTPCSB
+OL,10,G FCCCF-De Todo Corazon, Corazon.
+OL,11,      F-Top Baladas.
+OL,12,
+OL,13,C13.05GD Corazon.BTP.CSUB.
+OL,14,
+OL,15,C14.55GTelediario 1.CSUB.ELSE.
+OL,16,C15.45GTeledeporte.CSUB.ELSE.
 OL,17,
-OL,18,C14.55GTelediario 1.CSUB.ELSE.
-OL,19,C15.45GTeledeporte 1.CSUB.ELSE.
-OL,20,
-OL,21,C15.50GLa suerte en tus manos.CSUB.
+OL,18,C15.50GLa suerte en tu manos.BTP.CSUB.
+OL,19,
+OL,20,C15.55GJumanji Day.BNR-7.CSUB.AAD.
+OL,21,      FJumanji (p.435)
 OL,22,
 OL,23,A]    GMas informacion en RTVE.es
 OL,24,
-OL,26,@jDGNrpuDIRrwvDIRrrxDGNrwDDHrpTrw
+OL,26,@rdJUrw^rwuDGNrwDDHrpTrw
 FL,3FF,3FF,3FF,3FF,3FF,3FF
