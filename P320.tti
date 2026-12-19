@@ -5,35 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
-OL,3,B]Q5 jn5 jn155h<j5=  A18/dic/26
-OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
-OL,5, Nuboso,  sin  descartar brumas y bancos
-OL,6, de        niebla.       Precipitaciones
-OL,7, generalizadas  en  la primera mitad del
-OL,8, dia,  debiles  o moderadas, tendiendo a
-OL,9, remitir,  sin  descartar  alguna  debil
-OL,10, ocasional  en  la Iberica en la segunda
-OL,11, mitad.  Cota  de  nieve  por  encima de
-OL,12, 1300-1400 metros, ascendiendo al final.
-OL,13, Temperaturas  sin  cambios  o en ligero
-OL,14, ascenso,  moderado  en la Ribera en las
-OL,15, maximas.  Alguna  helada debil en cotas
-OL,16, altas.   Viento   del  suroeste  en  la
-OL,17, sierra,   moderado   con  alguna  racha
-OL,18, fuerte  o  muy fuerte, y variable en el
-OL,19, valle,  flojo  con  algun  intervalo de
-OL,20, moderado.
-OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, CalahorraA11F  2 W5GLogrono    A13F  2
-OL,26,@jDSfrgpDABrtHrrqDRdrrrdJUrrwDABrp[rr{DL
-OL,26,AXrzDMZTw
-FL,100,100,100,100,1FF,1FF
-PN,32002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
 OL,3,B]Q5 jn5 jn155h<j5=  A19/dic/26
 OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
 OL,6, Nuboso  en general, con precipitaciones
@@ -48,4 +19,26 @@ OL,14, Iberica y La Rioja Alta.
 OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,23, CalahorraA16F  5 W5GLogrono    A15F  6
 OL,26,@jDSfrgoDABrrpDKVrp[rzvdACrrDMZTw
+FL,100,100,100,100,1FF,1FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
+OL,3,B]Q5 jn5 jn155h<j5=  A20/dic/26
+OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
+OL,6, Cielo   nuboso,   con   precipitaciones
+OL,7, debiles en general. La cota de nieve se
+OL,8, situara  entre  los 1200 y 1400 metros.
+OL,9, Temperaturas   minimas  sin  cambios  y
+OL,10, maximas  en  descenso.  Algunas heladas
+OL,11, debiles  en cotas altas. Predominara el
+OL,12, viento   de   componente   oeste,   con
+OL,13, probabilidad  de  alguna racha fuerte o
+OL,14, incluso muy fuerte.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, CalahorraA12F  5 W5GLogrono    A11F  6
+OL,26,@jDSfrgoDABrrpdCGrpqdHQrtrDABrpsDABrrdrp
+OL,26,ADMZTw
 FL,100,100,100,100,1FF,1FF

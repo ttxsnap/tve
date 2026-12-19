@@ -5,32 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
-OL,3, ]P.j=5*m4 jj=5/|j5 j    D18/dic/26
-OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,6, Cielos  nubosos  o cubiertos. Lluvias y
-OL,7, chubascos ocasionalmente acompanados de
-OL,8, tormenta,  mas  intensos  en  la  mitad
-OL,9, norte,   tendiendo  a  remitir  por  la
-OL,10, tarde. Temperaturas minimas con cambios
-OL,11, ligeros;  maximas en ascenso. Viento de
-OL,12, componente   sur   con  intervalos  mas
-OL,13, intensos  en el litoral, donde girara a
-OL,14, oeste  durante  las horas centrales del
-OL,15, dia.  Probables  rachas  muy fuertes en
-OL,16, zonas   expuestas   del   interior   al
-OL,17, principio y final del dia.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA12F  2 W5GS.SebastianA15F  9
-OL,23, Vitoria  A13F  4 W5GBilbao     A16F  7
-OL,26,@jDSfrgoDP`TwpdFMrprDKVrtsDFLrptDSfrpudR
-OL,26,AerpwDABrtyDLXrt~DO^rp
-FL,100,100,100,100,1FF,1FF
-PN,32202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D19/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
 OL,6, Cielos  nubosos.  Lluvias  y  chubascos
@@ -41,7 +15,30 @@ OL,10, persistentes     en     el     litoral.
 OL,11, Temperaturas  en ligero ascenso. Viento
 OL,12, moderado de componente sur y suroeste.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA14F  5 W5GS.SebastianA16F  9
-OL,23, Vitoria  A13F  6 W5GBilbao     A16F  9
+OL,22, LaguardiaA14F  5 W5GS.SebastianA17F  9
+OL,23, Vitoria  A14F  5 W5GBilbao     A17F  8
 OL,26,@jDSfrgodKWTwpdRertqdEKrpWrp~DO^rp
+FL,100,100,100,100,1FF,1FF
+PN,32202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
+OL,3, ]P.j=5*m4 jj=5/|j5 j    D20/dic/26
+OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
+OL,6, Cielos    nubosos   o   cubiertos   con
+OL,7, precipitaciones    generalizadas,   que
+OL,8, podran  ser mas intensas y persistentes
+OL,9, en  el litoral. Temperaturas minimas en
+OL,10, descenso,  que puede ser notable en las
+OL,11, maximas.  Viento  de  componente oeste,
+OL,12, tendiendo  a  noroeste,  moderado en el
+OL,13, interior   y   fuerte  en  el  litoral.
+OL,14, Probables  rachas  muy  fuertes  en  el
+OL,15, litoral y zonas expuestas del interior.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, LaguardiaA 8F  5 W5GS.SebastianA13F  9
+OL,23, Vitoria  A 8F  4 W5GBilbao     A12F  8
+OL,26,@jDSfrgpdBErpNrpqdO_rtsDABrp~DO^rp
 FL,100,100,100,100,1FF,1FF

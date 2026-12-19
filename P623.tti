@@ -1,39 +1,25 @@
 DE,TVE Internacional HD
-PN,62301
-SC,0001
+PN,62300
+SC,0000
 PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
 OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   18/12 23:40
+OL,3,S########### BActualizado:   19/12 05:40
+OL,4,
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA33    BLANCA           @C  6   7 INCI
 OL,8,FMU33   MURCIA           @F  7   9 INCI
-OL,9,CMU33   MURCIA           @C 10  10 INCI
-OL,10,FRM11   LORCA            @F 11  11 INCI
-OL,11,CN340a  LORCA            @C590 590 INCI
-OL,12,FRM425  YECLA            @F  3   3 INCI
-OL,13,CRM517  CARAVACA CRUZ    @C  4   5 INCI
-OL,14,FRM517  CARAVACA CRUZ    @F  5   4 INCI
+OL,9,CT424   YECLA            @C  1   1 INCI
+OL,10,FRM517  CARAVACA CRUZ    @F  4   5 INCI
+OL,11,CRM517  CARAVACA CRUZ    @C  5   4 INCI
+OL,12,FRM560  ALCANTARILLA     @F  9   9 INCI
+OL,13,CRM560  ALCANTARILLA     @C  9   9 INCI
+OL,14,FRM560  ALCANTARILLA     @F  9   9 INCI
 OL,15,CRM560  ALCANTARILLA     @C  9   9 INCI
-OL,16,FRM560  ALCANTARILLA     @F  9   9 INCI
-OL,17,CRM560  ALCANTARILLA     @C  9   9 INCI
-OL,18,FRM560  ALCANTARILLA     @F  9   9 INCI
-OL,19,CRM703  MORATALLA        @C  0   0 INCI
-OL,20,FRMF19  MURCIA           @F  1   1 INCI
-OL,21,CRMF35  CARTAGENA        @C 22  22 INCI
+OL,16,FRMB19  CIEZA            @F  8   8 INCI
+OL,17,CRMF35  CARTAGENA        @C 22  22 INCI
+OL,18,FRMF35  CARTAGENA        @F 22  22 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg
-PN,62302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
-OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   18/12 23:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CRMF35  CARTAGENA        @C 22  22 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
+FL,1FF,1FF,1FF,1FF,1FF,1FF

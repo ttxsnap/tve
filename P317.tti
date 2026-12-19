@@ -5,27 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
-OL,3,G]Q= zu  =1= ?>5=55555=1=5A  18/dic/26
-OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
-OL,6, Nuboso o cubierto, sin descartar brumas
-OL,7, y     bancos     de     niebla,     con
-OL,8, precipitaciones,  debiles  o moderadas,
-OL,9, avanzando  de  noroeste  a sureste a lo
-OL,10, largo del dia. Temperaturas sin cambios
-OL,11, o   en   ligero   ascenso.  Viento  del
-OL,12, suroeste,  flojo a moderado, con alguna
-OL,13, racha fuerte.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Badajoz  A16F  7 W5GCaceres    A12F  7
-OL,23, Merida   A14F  7 W5GPlasencia  A13F  7
-OL,26,@jDSfrgpDJTrrrDFLrt~DKVrpDABrr
-FL,100,100,100,100,1FF,1FF
-PN,31702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
 OL,3,G]Q= zu  =1= ?>5=55555=1=5A  19/dic/26
 OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
 OL,6, Nuboso  tendiendo a intervalos nubosos,
@@ -41,4 +20,31 @@ OL,22, Badajoz  A18F  7 W5GCaceres    A14F  7
 OL,23, Merida   A17F  7 W5GPlasencia  A15F  6
 OL,26,@jDSfrgoDKVrrertqDHPrtrDKVrp~DKVrpDABrr
 OL,26,A
+FL,100,100,100,100,1FF,1FF
+PN,31702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
+OL,3,G]Q= zu  =1= ?>5=55555=1=5A  20/dic/26
+OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
+OL,5, Intervalos  nubosos,  predominando  las
+OL,6, nubes  bajas  por la manana y las nubes
+OL,7, altas  por  la  tarde.  No  se descarta
+OL,8, alguna  precipitacion  debil y dispersa
+OL,9, en el norte montanoso a primeras horas,
+OL,10, con  la  cota  de  nieve en torno a los
+OL,11, 1400  metros.  Temperaturas  en  ligero
+OL,12, descenso,  que  sera  moderado  en  las
+OL,13, maximas  de la mitad sur. Alguna helada
+OL,14, debil en zonas altas de montana. Viento
+OL,15, del  oeste y noroeste, con alguna racha
+OL,16, fuerte  durante  la  primera  mitad del
+OL,17, dia.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Badajoz  A16F  7 W5GCaceres    A12F  5
+OL,23, Merida   A14F  6 W5GPlasencia  A13F  4
+OL,26,@jDSfrgnDLXTwpDJTrwYrrqDIRTwtDJTrpuDABrp
+OL,26,AvDABrr^TwyDABrt~DKVrpDABrr
 FL,100,100,100,100,1FF,1FF

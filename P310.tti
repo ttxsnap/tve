@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
-OL,3,E]Pb j5 n moj=5o5bj=5n G18/dic/26
-OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
-OL,5, Cielos  nubosos  o cubiertos. Probables
-OL,6, brumas    y    nieblas    matinales   y
-OL,7, vespertinas   en   zonas   de  montana.
-OL,8, Precipitaciones,  debiles  a  moderadas
-OL,9, generalizadas por la manana y debiles y
-OL,10, dispersas por la tarde. En los Sistemas
-OL,11, Central  e  Iberico,  cota  de nieve en
-OL,12, torno a 1300 - 1400 metros de madrugada
-OL,13, ascendiendo  a  1600  a  lo largo de la
-OL,14, manana.  En  las  Sierras  de  Segura y
-OL,15, Alcaraz,  cota de nieve en torno a 1500
-OL,16, -  1600 metros al principio ascendiendo
-OL,17, despues.  Temperaturas sin cambios o en
-OL,18, ascenso  ligero,  mas acusado en puntos
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Albacete A13F  6 W5GTarancon   A11F  6
-OL,21, C.Real   A12F  5 W5GGuadalajaraA11F  5
-OL,22, Cuenca   A10F  1 W5GToledo     A13F  6
-OL,23, PuertollaA12F  1 W5GTalavera R.A13F  6
-OL,26,@jDSfrgodReTwpDJTrrqDLXTw`rrsdGOrrvdACTw
-OL,26,AyDCFrrzDJTrp|dM[rw
-FL,100,100,100,100,1FF,1FF
-PN,31002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
 OL,3,E]Pb j5 n moj=5o5bj=5n G19/dic/26
 OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
 OL,5, Cielos   cubiertos   abriendose  claros
@@ -58,4 +28,34 @@ OL,22, Cuenca   A14F  4 W5GToledo     A15F  7
 OL,23, PuertollaA16F  6 W5GTalavera R.A15F  7
 OL,26,@jDSfrgmDMZrrnDCFrppdReTwqdO_rpfrptdJUTw
 OL,26,AwDKVrtxdFMrrbrtzdFMrt_rp|dM[rw
+FL,100,100,100,100,1FF,1FF
+PN,31002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
+OL,3,E]Pb j5 n moj=5o5bj=5n G20/dic/26
+OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
+OL,5, En  las  zonas  de  montana de la mitad
+OL,6, oriental,  cielos  nubosos  y cubiertos
+OL,7, comprobables brumas y nieblas matinales
+OL,8, dispersas    y    con   precipitaciones
+OL,9, debiles. En el resto, cielos nubosos al
+OL,10, principio que podrian ir acompanados de
+OL,11, alguna  precipitacion debil y dispersa,
+OL,12, abriendose  claros  a  lo largo del dia
+OL,13, para  quedar  con  intervalos  de nubes
+OL,14, bajas  y  poco nuboso al final. Cota de
+OL,15, nieve  en torno a 1300 - 1400 metros en
+OL,16, los  sistemas  Central  e  Iberico y en
+OL,17, torno  a  1400 - 1500 en las sierras de
+OL,18, Segura   y   Alcaraz.  Temperaturas  en
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Albacete A11F  6 W5GTarancon   A10F  4
+OL,21, C.Real   A10F  5 W5GGuadalajaraA11F  4
+OL,22, Cuenca   A 9F  0 W5GToledo     A13F  5
+OL,23, PuertollaA10F  4 W5GTalavera R.A12F  4
+OL,26,@jDSfrgmDMZTwqDABrrrdISrt`TwsDJTrwXrrtdB
+OL,26,AErrfrtxDO^rr|dM[rw
 FL,100,100,100,100,1FF,1FF

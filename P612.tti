@@ -4,7 +4,7 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
 OL,2,C]T u%e5j  A]CPRINCIPADO DE ASTURIAS
-OL,3,S########### BActualizado:   18/12 23:20
+OL,3,S########### BActualizado:   19/12 05:40
 OL,4,
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
@@ -13,17 +13,10 @@ OL,8,FAP66   LENA             @F 82  83 INCI
 OL,9,CAP66   LENA             @C 83  86 INCI
 OL,10,FAS12   PESOZ            @F 54  54 INCI
 OL,11,CAS15   TINEU            BC 24  28 INCI
-OL,12,FASII   GIJON            @F 14  14 INCI
-OL,13,CASII   GIJON            @C 14  14 INCI
+OL,12,FN625   CANGAS ONIS      @F154 154 INCI
+OL,13,AN632   RIBADESELLA      EA  3   3 INCI
 OL,14,EN632   RIBADESELLA      EE  3   3 INCI
-OL,15,AN632   RIBADESELLA      EA  3   3 INCI
-OL,16,FN634   OVIEDO           @F417 417 INCI
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,15,CN634   OVIEDO           @C417 417 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgodEKrgsdEKrbtdEKrgudEKrg
-OL,26,A
+OL,26,@idJUrg_rdmdISrgodEKrgsdEKrbtdHQrd
+FL,1FF,1FF,1FF,1FF,1FF,1FF

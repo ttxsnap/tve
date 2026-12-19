@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
-OL,3,F]T(4n5  j5 j5n5        A18/dic/26
-OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
-OL,5, Cielos  nubosos  o cubiertos. Probables
-OL,6, brumas  y  bancos  de niebla dispersos.
-OL,7, Lluvias   y   chubascos  ocasionalmente
-OL,8, acompanados  de  tormenta de madrugada,
-OL,9, que  seran  mas  intensos  en  la mitad
-OL,10, occidental  y  con caracter persistente
-OL,11, en el interior de Pontevedra, tendiendo
-OL,12, a  remitir  a partir del mediodia y que
-OL,13, volveran  al  final del dia en la mitad
-OL,14, occidental  y  sin  descartarse  en  el
-OL,15, resto.  Cota  de  nieve  por  encima de
-OL,16, 1400-1600 metros al principio, subiendo
-OL,17, por   encima  de  2000  por  la  tarde.
-OL,18, Temperaturas en ascenso, mas acusado en
-OL,19, las minimas. Viento de componente oeste
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A16F 13 W5GOurense    A13F  9
-OL,22, Santiago A14F  9 W5GPontevedra A15F 11
-OL,23, Lugo     A11F  6 W5GVigo       A16F 12
-OL,26,@jDSfrgpdCGTwqdDIrpNrprdKWrptDP`rtudCGrp
-OL,26,AZrtzdM[rp{DCFrt}dCGTw
-FL,100,100,100,100,1FF,1FF
-PN,31802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
 OL,3,F]T(4n5  j5 j5n5        A19/dic/26
 OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
 OL,5, Cielos  nubosos  o cubiertos. Lluvias y
@@ -53,9 +23,37 @@ OL,17, oeste   y   noroeste,  moderado  en  el
 OL,18, interior  y fuerte en el litoral, donde
 OL,19, se esperan rachas muy fuertes, asi como
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A16F 11 W5GOurense    A13F  5
-OL,22, Santiago A13F  8 W5GPontevedra A14F  9
-OL,23, Lugo     A10F  4 W5GVigo       A16F  9
+OL,21, A Coruna A16F 10 W5GOurense    A13F  6
+OL,22, Santiago A15F  8 W5GPontevedra A15F  9
+OL,23, Lugo     A11F  4 W5GVigo       A16F 10
 OL,26,@jDSfrgodCGTwbrppDABrpqDFLTwtdM[rtuDQbrt
 OL,26,AvdISrpwdEKrrxDCFTw{DQbrt}dCGTw
+FL,100,100,100,100,1FF,1FF
+PN,31802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
+OL,3,F]T(4n5  j5 j5n5        A20/dic/26
+OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
+OL,5, Cielos  nubosos,  con precipitaciones y
+OL,6, chubascos que tenderan a remitir por la
+OL,7, tarde.   Cota   de  nieve  en  torno  a
+OL,8, 1200-1300  metros. Temperaturas minimas
+OL,9, sin  cambios significativos; maximas en
+OL,10, descenso  generalizado. Heladas debiles
+OL,11, en  las montanas orientales. Viento del
+OL,12, oeste   y   noroeste,  moderado  en  el
+OL,13, interior  y fuerte en el litoral, donde
+OL,14, se  daran  rachas muy fuertes, asi como
+OL,15, en   zonas   expuestas   del  interior,
+OL,16, tendiendo  al  final del dia a noroeste
+OL,17, flojo.
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, A Coruna A15F 12 W5GOurense    A11F  7
+OL,22, Santiago A12F  7 W5GPontevedra A13F  9
+OL,23, Lugo     A 7F  5 W5GVigo       A14F 11
+OL,26,@jDSfrgndJUrppDQbrtqdO_rprDQbrrsDGNTwvDD
+OL,26,AHrpbrtxdM[rt}dCGTw
 FL,100,100,100,100,1FF,1FF

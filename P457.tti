@@ -3,35 +3,41 @@ PN,45701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 4        Pj GViernes
-OL,4, 00.00FIrrepetibles a Radio 4.
-OL,6,G01.00FCafe d'idees a Radio 4.
-OL,8, 02.00FEl Mati De Radio 4.
-OL,10, 03.00FEl pla B.
-OL,12,G04.00FLa tactica.
-OL,14, 05.00FLa tarda de Radio 4.
-OL,16, 06.00FBon dia i bona sort.
-OL,18, 08.00FCafe d'idees a Radio 4.
-OL,20, 10.05FEl mati de Radio 4.
-OL,22,D]C* Butlletins de noticies de 5' cada
-OL,23,D]C  hora.                        G 1/2
-OL,26,@idDIq`ldKWqpnDEJqrWqptdEKqpvDJTqpzDEJqr
-OL,26,AWqp|dFMrtSqp~DKVrt
+OL,1,A]MGRNE/RADIO 4        Pj GSabado
+OL,4,G00.00FMetropoli.
+OL,6,G02.00FVa de cine.
+OL,7,G02.00FL'Altra Radio.
+OL,9,G03.00FImprescindibles R4.
+OL,10,G04.00FLletra lligada.
+OL,12,G05.00FVida verda.
+OL,13,G06.00FTerritori clandesti.
+OL,15,G07.00FDiga-li ciencia.
+OL,16,G08.00FSentit de Viure.
+OL,18,G09.05FSon 4 dies.
+OL,19,G12.05FSota sospita.
+OL,21,D]C* Butlletins de noticies de 5' cada
+OL,22,D]C  hora.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
+OL,26,@idDIq`\rpldEKqwoDHPqpudLYrtwdHQqrzDDHrw
+OL,26,A}DKVrt
 PN,45702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 4        Pj GViernes
-OL,4, 13.05FLa tactica.
-OL,6,G14.00FEdicio Migdia.
-OL,8,G14.30FEl quart temps.
-OL,10,G15.05FIrrepetibles a Radio 4.
-OL,12,G16.05FLa tarda de Radio 4.
-OL,14,G19.00FEdicio Vespre.
-OL,16,G19.30FEl pla B.
-OL,18,G22.05FSota sospita.
-OL,20,G23.00FMetropili.
-OL,22,D]C* Butlletins de noticies de 5' cada
-OL,23,D]C  hora.                        G 2/2
-OL,26,@idDIq`ldEKqprdKWqptDJTqp|dEKqw~DKVrt
-OL,26,A
+OL,1,A]MGRNE/RADIO 4        Pj GSabado
+OL,4,G13.30FServeis informatius Radio 4.
+OL,6,G14.05FFaristols.
+OL,7,G14 30FMes que esport.
+OL,9,G15.05FD'on ets tu?
+OL,10,G16.05FIrrepetibles a Radio 4.
+OL,12,G17.05FCatalunya Expres Magazine.
+OL,13,G19.05FTerritori clandesti
+OL,15,G20.05FVida verda.
+OL,16,G21.05FL'Altra Radiot.
+OL,18,G22.00FLlibres, pixels i valors.
+OL,19,G23.00FLa barrera del so.
+OL,21,D]C* Butlletins de noticies de 5' cada
+OL,22,D]C  hora.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
+OL,26,@idDIq`\rplDN\qpoDDHrrrdKWqptdJUrrudLYrt
+OL,26,AxDHPqpzdHQrt}DKVrt

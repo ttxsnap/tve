@@ -5,28 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
-OL,3,A]Tjj5,5  , o~5  j=n  G18/dic/26
-OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
-OL,6, Intervalos  nubosos con precipitaciones
-OL,7, debiles y dispersas, remitiendo durante
-OL,8, la  tarde,  menos  probables  hacia  el
-OL,9, extremo  sur. Temperaturas en ascenso o
-OL,10, con  pocos cambios. Viento moderado del
-OL,11, oeste,  con rachas muy fuertes en zonas
-OL,12, altas o expuestas del interior.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Alicante A16F  9 W5GDenia      A17F  7
-OL,21, CastellonA16F  9 W5GValencia   A16F  9
-OL,22, Elche    A16F  8 W5GVinaros    A15F  6
-OL,23, Gandia   A18F 10 W5GAlcoy      A13F  6
-OL,26,@jDSfrgoDABrr|DKVrr}DDHrwdBErt
-FL,100,100,100,100,1FF,1FF
-PN,31602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
 OL,3,A]Tjj5,5  , o~5  j=n  G19/dic/26
 OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
 OL,6, Cielo   nuboso,   con   precipitaciones
@@ -43,4 +21,29 @@ OL,21, CastellonA20F 12 W5GValencia   A21F 12
 OL,22, Elche    A22F 11 W5GVinaros    A19F 10
 OL,23, Gandia   A22F 12 W5GAlcoy      A18F  9
 OL,26,@jDSfrgoDABrr|DKVrr}DDHrwdBErt
+FL,100,100,100,100,1FF,1FF
+PN,31602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
+OL,3,A]Tjj5,5  , o~5  j=n  G20/dic/26
+OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
+OL,6, Intervalos   nubosos,   sin   descartar
+OL,7, alguna   precipitacion   debil   en  el
+OL,8, interior  del  tercio  norte.  Cota  de
+OL,9, nieve entre 1000 y 1300 m. Temperaturas
+OL,10, minimas   en   ligero  descenso  o  sin
+OL,11, cambios  y  maximas en descenso. Viento
+OL,12, del oeste y noroeste moderado a fuerte,
+OL,13, con rachas muy fuertes en el interior y
+OL,14, en zonas expuestas del litoral.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Alicante A18F 11 W5GDenia      A17F  9
+OL,21, CastellonA18F 11 W5GValencia   A18F 10
+OL,22, Elche    A18F 10 W5GVinaros    A18F  9
+OL,23, Gandia   A17F 10 W5GAlcoy      A13F  6
+OL,26,@jDSfrgodJUrw[rrrDABrtsDGNrp|DKVrr}DDHrw
+OL,26,AdBErt
 FL,100,100,100,100,1FF,1FF

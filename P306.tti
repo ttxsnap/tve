@@ -5,35 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,B]Wh<|hth4|,0|l4|  |h4|l4xh<|APREDICCION
-OL,3,B]Wj=j?~5 5n5  j5  |j=A18/dic/26
-OL,4,B]W*%/*%+%/,!/*%/,$/.%/.%/*%/ ,,,,,,,,,
-OL,5, Cielos  cubiertos  con  precipitaciones
-OL,6, moderadas  generalizadas,  pudiendo ser
-OL,7, fuertes  y con probabilidad de que sean
-OL,8, persistentes  en  las sierras Beticas y
-OL,9, en  el  area del Estrecho. Temperaturas
-OL,10, minimas  con  pocos cambios; maximas en
-OL,11, ligero  descenso  o  sin  cambios en el
-OL,12, litoral  mediterraneo, en ascenso en el
-OL,13, resto.  Vientos moderados de componente
-OL,14, oeste,  mas intensos en los litorales y
-OL,15, en   las   sierras   orientales,  donde
-OL,16, soplaran fuertes y con probables rachas
-OL,17, muy fuertes.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Almeria  A18F  8 W5GHuelva     A19F  8
-OL,21, Cadiz    A19F 15 W5GJaen       A14F  7
-OL,22, Cordoba  A15F  4 W5GMalaga     A20F  8
-OL,23, Granada  A15F  6 W5GSevilla    A20F  6
-OL,26,@jDSfrgpDP`rrqdDIrprDABrt_rptDIRrpvDEJrp
-OL,26,AxdCGrp|DCFrt}DABrpWrr~DABrwVrp
-FL,100,100,100,100,1FF,1FF
-PN,30602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,B]Wh<|hth4|,0|l4|  |h4|l4xh<|APREDICCION
 OL,3,B]Wj=j?~5 5n5  j5  |j=A19/dic/26
 OL,4,B]W*%/*%+%/,!/*%/,$/.%/.%/*%/ ,,,,,,,,,
 OL,5, Cielos  muy  nubosos  de nubes medias y
@@ -58,4 +29,34 @@ OL,23, Granada  A16F  5 W5GSevilla    A22F 10
 OL,26,@jDSfrgoDABrrZrppdParrrDJTrtsdDIrpTrtfrp
 OL,26,AtDIRrt_rrydISrpzDABrr|DCFrt}DABrpWrr~DA
 OL,26,BBrwVrp
+FL,100,100,100,100,1FF,1FF
+PN,30602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,B]Wh<|hth4|,0|l4|  |h4|l4xh<|APREDICCION
+OL,3,B]Wj=j?~5 5n5  j5  |j=A20/dic/26
+OL,4,B]W*%/*%+%/,!/*%/,$/.%/.%/*%/ ,,,,,,,,,
+OL,5, Cielos  muy  nubosos en el interior del
+OL,6, tercio   oriental   y  en  las  sierras
+OL,7, Beticas,  con  precipitaciones  debiles
+OL,8, que pueden ser persistentes. Intervalos
+OL,9, de  cielos nubosos en el resto. Cota de
+OL,10, nieve  alrededor  de los 1400 metros en
+OL,11, las  sierras  orientales,  con  nevadas
+OL,12, debiles  a  moderadas.  Temperaturas en
+OL,13, descenso, mas acusado para las maximas.
+OL,14, Heladas    debiles   en   las   sierras
+OL,15, orientales.  Vientos flojos a moderados
+OL,16, de  componente  oeste;  fuertes  y  con
+OL,17, probables  rachas  muy  fuertes  en  la
+OL,18, vertiente    mediterranea   y   sierras
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Almeria  A18F 10 W5GHuelva     A17F  9
+OL,21, Cadiz    A17F 13 W5GJaen       A12F  6
+OL,22, Cordoba  A17F  4 W5GMalaga     A18F 10
+OL,23, Granada  A11F  3 W5GSevilla    A19F  8
+OL,26,@jDSfrgoDABrrbrrtDABrruDFLrparpvdFMrrzDK
+OL,26,AVrp|DCFrt}DABrpWrr~DABrwVrp
 FL,100,100,100,100,1FF,1FF

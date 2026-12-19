@@ -5,28 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
-OL,3,E]Pjmo55jj,15 jj,5S"22 G18/dic/26
-OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
-OL,6, Cielos  muy nubosos con precipitaciones
-OL,7, moderadas   generalizadas,   abriendose
-OL,8, algunos    claros    por    la   tarde.
-OL,9, Temperaturas  en descenso, sin cambios.
-OL,10, Vientos    flojos    a   moderados   de
-OL,11, componente     oeste,    ocasionalmente
-OL,12, fuertes  y  sin  descartar  rachas  muy
-OL,13, fuertes en cotas altas.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA18F  8 W5GYecla      A14F  3
-OL,23, Murcia   A17F  5 W5GLorca      A16F  4
-OL,24,ATEMPERATURAS EN LAS CC.AA.
-OL,26,@jDSfrgoDQbrr
-FL,325,100,100,100,1FF,1FF
-PN,32402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
 OL,3,E]Pjmo55jj,15 jj,5S"22 G19/dic/26
 OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
 OL,6, Cielos nubosos de nubes medias y bajas,
@@ -45,4 +23,25 @@ OL,22, CartagenaA20F 13 W5GYecla      A17F  5
 OL,23, Murcia   A22F  9 W5GLorca      A21F 11
 OL,24,ATEMPERATURAS EN LAS CC.AA.
 OL,26,@jDSfrgpDABrrrdFMrtsdCGrpxDABrt
+FL,325,100,100,100,1FF,1FF
+PN,32402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
+OL,3,E]Pjmo55jj,15 jj,5S"22 G20/dic/26
+OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
+OL,6, Cielos  poco nubosos, con intervalos de
+OL,7, nubes  bajas. Temperaturas en descenso,
+OL,8, notable   para   las  maximas.  Heladas
+OL,9, debiles   en   el   Noroeste.   Vientos
+OL,10, moderados   de  componente  oeste,  con
+OL,11, intervalos   fuertes   y   rachas   muy
+OL,12, fuertes.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, CartagenaA19F 10 W5GYecla      A12F  4
+OL,23, Murcia   A18F 10 W5GLorca      A15F  7
+OL,24,ATEMPERATURAS EN LAS CC.AA.
+OL,26,@jDSfrgpDLXrpqDABrr
 FL,325,100,100,100,1FF,1FF
