@@ -3,6 +3,7 @@ PN,45200
 SC,0000
 PS,8240
 OL,1,A]MGRADIO NACIONAL     Pj GSabado
+OL,2,
 OL,3,
 OL,4,G01.05FDe pelicula - RNE.
 OL,5,G02.05FDe serie.
@@ -24,5 +25,7 @@ OL,20,
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,
 OL,26,@iDN\rpldFMrtqdCGr`rDHPrwudDIrwVTwvdEKTw
 OL,26,AxdHQrtyDHPrt~DCFrt
+FL,3FF,3FF,3FF,3FF,3FF,3FF

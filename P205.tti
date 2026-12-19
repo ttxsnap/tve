@@ -4,15 +4,15 @@ SC,0000
 PS,8240
 OL,1,D]C HYPERMOTION  J. G. E. P.  F.  C. PT.
 OL,2,  1BCastellon    18 13  4  1  34   6  43
-OL,3,  2BAlmeria      18 12  3  3  33  18  39
-OL,4,  3CEibar        19  9  5  5  28  19  32
-OL,5,  4CGranada      18  9  5  4  25  18  32
-OL,6,  5CGirona       18  9  4  5  30  17  31
-OL,7,  6CMallorca     18  8  7  3  20  11  31
-OL,8,  7GBurgos       18  9  3  6  25  24  30
-OL,9,  8FCordoba      18  9  2  7  36  31  29
-OL,10,  9GLas Palmas   19  8  3  8  28  30  27
-OL,11, 10FValladolid   18  7  4  7  28  26  25
+OL,3,  2BAlmeria      19 12  3  4  34  21  39
+OL,4,  3CBurgos       19 10  3  6  28  25  33
+OL,5,  4CEibar        19  9  5  5  28  19  32
+OL,6,  5CGranada      18  9  5  4  25  18  32
+OL,7,  6CGirona       19  9  4  6  31  20  31
+OL,8,  7GMallorca     18  8  7  3  20  11  31
+OL,9,  8FCordoba      19  9  3  7  38  33  30
+OL,10,  9GValladolid   19  8  4  7  31  27  28
+OL,11, 10FLas Palmas   19  8  3  8  28  30  27
 OL,12, 11GSabadell     19  5 10  4  17  17  25
 OL,13, 12FReal Oviedo  18  7  4  7  24  25  25
 OL,14, 13GSporting G.  18  7  4  7  16  20  25
@@ -21,8 +21,8 @@ OL,16, 15GEldense      18  6  3  9  20  26  21
 OL,17, 16FFC Andorra   18  6  2 10  24  32  20
 OL,18, 17GLeganes      18  5  5  8  20  30  20
 OL,19, 18FAlbacete     18  5  3 10  21  28  18
-OL,20, 19ACelta F.     18  3  7  8  23  31  16
-OL,21, 20AR.Socied.B   18  4  4 10  21  32  16
+OL,20, 19AR.Socied.B   19  4  5 10  23  34  17
+OL,21, 20ACelta F.     18  3  7  8  23  31  16
 OL,22, 21ACadiz        18  3  6  9  26  28  15
 OL,23, 22AAD Ceuta     19  1  4 14  16  43   7
 OL,24,AGoleadores BLiga F CQuiniela FQuinigol

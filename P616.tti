@@ -5,24 +5,24 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CCANTABRIA
-OL,3,S########### BActualizado:   19/12 17:40
+OL,3,S########### BActualizado:   19/12 23:10
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA8     TORRELAVEGA      @C231 231 INCI
-OL,8,FA67    TORRELAVEGA      @F178 178 INCI
-OL,9,CA67    TORRELAVEGA      @C184 184 INCI
-OL,10,FA67    TORRELAVEGA      @F184 184 INCI
-OL,11,CA67    POLANCO          @C186 186 INCI
-OL,12,FA67    MIENGO           @F188 189 INCI
-OL,13,CA67    MIENGO           @C188 189 INCI
-OL,14,FA67    MIENGO           @F188 189 INCI
-OL,15,CA67    MIENGO           @C188 187 INCI
-OL,16,FA67    MIENGO           @F188 187 INCI
-OL,17,CA67    POLANCO          @C188 188 INCI
-OL,18,FA67    MIENGO           @F188 187 INCI
-OL,19,CA67    MIENGO           @C190 190 INCI
-OL,20,FA67    MIENGO           @F190 191 INCI
-OL,21,CA67    MIENGO           @C191 191 INCI
+OL,7,CA67    POLANCO          @C186 186 INCI
+OL,8,FA67    MIENGO           @F188 189 INCI
+OL,9,CA67    MIENGO           @C188 189 INCI
+OL,10,FA67    MIENGO           @F188 189 INCI
+OL,11,CA67    MIENGO           @C188 187 INCI
+OL,12,FA67    MIENGO           @F188 187 INCI
+OL,13,CA67    POLANCO          @C188 188 INCI
+OL,14,FA67    MIENGO           @F188 187 INCI
+OL,15,CA67    MIENGO           @C190 190 INCI
+OL,16,FA67    MIENGO           @F190 191 INCI
+OL,17,CA67    MIENGO           @C191 191 INCI
+OL,18,FA67    MIENGO           @F191 191 INCI
+OL,19,CA67    MIENGO           @C191 191 INCI
+OL,20,FA67    MIENGO           @F191 192 INCI
+OL,21,CA67    MIENGO           @C192 191 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg
 PN,61602
@@ -31,17 +31,13 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CCANTABRIA
-OL,3,S########### BActualizado:   19/12 17:40
+OL,3,S########### BActualizado:   19/12 23:10
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA67    MIENGO           @C191 191 INCI
-OL,8,FA67    MIENGO           @F191 191 INCI
-OL,9,CA67    MIENGO           @C191 192 INCI
-OL,10,FA67    MIENGO           @F192 191 INCI
-OL,11,CA67    MIENGO           @C192 191 INCI
-OL,12,FA67    PIELAGOS         @F194 194 INCI
-OL,13,CA67    PIELAGOS         @C194 194 INCI
-OL,14,FN634   LAREDO           @F171 171 INCI
-OL,15,CCA643  SOBA             @C 13   8 INCI
+OL,7,CA67    MIENGO           @C192 191 INCI
+OL,8,FA67    PIELAGOS         @F194 194 INCI
+OL,9,CA67    PIELAGOS         @C194 194 INCI
+OL,10,FCA135  CABEZON SAL      @F  0   0 INCI
+OL,11,CCA643  SOBA             @C 13   8 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgtDEJrbuDEJrb
+OL,26,@idJUrg_rdmdISrgpDEJrbqDEJrbrdFMrg

@@ -5,50 +5,38 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
 OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
-OL,3,S########### BActualizado:   19/12 17:40
+OL,3,S########### BActualizado:   19/12 23:40
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CV  SAGUNT/SAGUNTO       @C302 302 INCI
-OL,8,FV  EL PUIG S.MARIA      @F310 310 INCI
-OL,9,CV  PICASSENT            @C353 353 INCI
-OL,10,FV  BENIFAIO             @F360 360 INCI
-OL,11,CV  ALGINET              @C364 364 INCI
-OL,12,FV  GUADASSUAR           @F375 377 INCI
-OL,13,CV  GUADASSUAR           @C375 375 INCI
-OL,14,FV  L'ALCUDIA            @F376 376 INCI
-OL,15,CV  BENEIXIDA            @C390 390 INCI
-OL,16,FV  XATIVA               @F393 393 INCI
-OL,17,CV  L'OLLERIA            @C409 408 INCI
-OL,18,FA  ELX/ELCHE            @F517 517 INCI
-OL,19,CA  CREVILLENT           @C527 528 INCI
-OL,20,FA  CREVILLENT           @F528 527 INCI
-OL,21,CA  CREVILLENT           @C528 529 INCI
+OL,7,C   LA VALL D'UIXO       @C283 283 INCI
+OL,8,FV  SAGUNT/SAGUNTO       @F301 301 INCI
+OL,9,CV  GODELLA              @C321 321 INCI
+OL,10,FV  TORRENT              @F343 343 INCI
+OL,11,CV  GUADASSUAR           @C375 377 INCI
+OL,12,FV  XATIVA               @F402 402 INCI
+OL,13,CV  L'OLLERIA            @C409 408 INCI
+OL,14,FA  ALCOI/ALCOY          @F456 456 INCI
+OL,15,CA  ELX/ELCHE            @C520 520 INCI
+OL,16,FA  CREVILLENT           @F527 528 INCI
+OL,17,CA  CREVILLENT           @C528 527 INCI
+OL,18,FA  CREVILLENT           @F528 529 INCI
+OL,19,CA  CREVILLENT           @C529 529 INCI
+OL,20,FA  CREVILLENT           @F529 532 INCI
+OL,21,CA  CREVILLENT           @C529 529 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdjdO_rpmdHQrgrdEKrgvdDIrjxdBEq`
-OL,26,A
+OL,26,@idJUrg]rdjdO_rpmdHQrgodHQrgtdBEq`
 PN,60802
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
 OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
-OL,3,S########### BActualizado:   19/12 17:40
+OL,3,S########### BActualizado:   19/12 23:40
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA  CREVILLENT           @C529 529 INCI
-OL,8,FA  CREVILLENT           @F529 532 INCI
-OL,9,CA  S.ISIDRO             @C532 529 INCI
-OL,10,EA  COX                  EE541 541 INCI
-OL,11,CA  ORIHUELA             @C550 550 INCI
-OL,12,FA  ORIHUELA             @F552 552 INCI
-OL,13,CMU SANTOMERA            @C555 555 INCI
-OL,14,FMU MURCIA               @F560 560 INCI
-OL,15,CMU MURCIA               @C563 563 INCI
-OL,16,FMU MURCIA               @F569 569 INCI
-OL,17,CMU MURCIA               @C571 571 INCI
-OL,18,FMU PUERTO LUMBRERAS     @F655 655 INCI
-OL,19,CMA MALAGA               @C987 987 INCI
-OL,20,FCA S.ROQUE              @F1102 1120 IN
-OL,21,CCA ALGECIRAS            @C1118 1118 IN
+OL,7,CA  S.ISIDRO             @C532 529 INCI
+OL,8,EA  COX                  EE541 541 INCI
+OL,9,CMA MIJAS                @C1011 1011 IN
+OL,10,FCA S.ROQUE              @F1102 1120 IN
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdjdO_rpmdHQrg{dBEr`
+OL,26,@idJUrg]rdjdO_rpmdHQrg

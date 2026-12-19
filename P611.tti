@@ -5,100 +5,92 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/4
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   19/12 17:40
+OL,3,S########### BActualizado:   19/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA2     ALFAJARIN        @C339 339 INCI
-OL,8,FA2     FRAGA            @F438 436 INCI
-OL,9,CA23    LECHON           @C207 206 INCI
-OL,10,FA23    ALMUDEVAR        @F343 354 NIEB
-OL,11,CA23    SABINANIGO       @C413 416 INCI
-OL,12,FA68    EL BURGO EBRO    @F224 225 INCI
-OL,13,CA68    EL BURGO EBRO    @C225 224 INCI
-OL,14,FA68    ZARAGOZA         @F233 233 INCI
-OL,15,CAP2    PINA EBRO        @C 47  47 INCI
+OL,7,CA2     MONREAL ARIZA    @C182 182 INCI
+OL,8,FA2     ALFAJARIN        @F339 339 INCI
+OL,9,CA2     FRAGA            @C438 436 INCI
+OL,10,FA23    LECHON           @F207 206 INCI
+OL,11,CA23    ALMUDEVAR        @C343 354 NIEB
+OL,12,FA23    SABINANIGO       @F413 416 INCI
+OL,13,CA68    EL BURGO EBRO    @C224 225 INCI
+OL,14,FA68    EL BURGO EBRO    @F225 224 INCI
+OL,15,CA68    ZARAGOZA         @C243 243 INCI
 OL,16,FAP2    LA ALMOLDA       @F 62  62 INCI
-OL,17,CZ40    ZARAGOZA         @C 17  17 INCI
-OL,18,FZ40    ZARAGOZA         @F 17  17 INCI
-OL,19,CZ40    ZARAGOZA         BC 24  23 INCI
-OL,20,FA127   TAUSTE           @F 24  24 INCI
-OL,21,CA131   FRAGA            @C  0  55 NIEB
+OL,17,CAP2    FRAGA            @C103 103 INCI
+OL,18,FA127   TAUSTE           @F 24  24 INCI
+OL,19,CA131   FRAGA            @C  0  55 NIEB
+OL,20,FA136   SALLENT GALLEGO  @F 21  26 HIEL
+OL,21,CA138   BIELSA           @C 81  81 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgodGOrdqDFLrgrdFMrb
-OL,26,AsDFLTgMr`
+OL,26,@idJUrg_rdjDIRrgmdISrgpdGOrdrDFLrgsdFMrb
+OL,26,AtDFLTgMr`|dHQr`
 PN,61102
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/4
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   19/12 17:40
+OL,3,S########### BActualizado:   19/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA138   BIELSA           @C 81  81 INCI
+OL,7,CA138   BIELSA           @C 91  92 INCI
 OL,8,FA138   BIELSA           @F 91  91 HIEL
 OL,9,CA211   VAL S.MARTIN     @C 11  12 INCI
 OL,10,FA221   QUINTO           @F  0  82 INCI
 OL,11,CA223   ALBALATE ARZOBISP@C 26  12 INCI
 OL,12,FAP68   BISIMBRE         @F248 248 INCI
-OL,13,CAP68   GALLUR           @C253 253 INCI
-OL,14,FAP68   PEDROLA          @F264 264 INCI
-OL,15,CAP68   ZARAGOZA         @C283 283 INCI
-OL,16,FN232   FUENTES EBRO     @F213 220 INCI
-OL,17,CN234   DAROCA           @C222 222 INCI
-OL,18,EN330   ZUERA            EE532 534 INCI
-OL,19,AN330   ZUERA            EA534 532 INCI
-OL,20,FN330   ARGUIS           @F590 590 INCI
-OL,21,CN330   SABINANIGO       @C631 631 INCI
+OL,13,CN232   FUENTES EBRO     @C213 220 INCI
+OL,14,FN330   ZARAGOZA         @F503 503 INCI
+OL,15,AN330   ZUERA            EA532 534 INCI
+OL,16,EN330   ZUERA            EE534 532 INCI
+OL,17,CN330   SABINANIGO       @C631 631 INCI
+OL,18,FN330   SABINANIGO       @F632 630 INCI
+OL,19,CA1207  LA SOTONERA      @C  2   3 INCI
+OL,20,FA1207  LUPINEN-ORTILLA  @F  3   2 INCI
+OL,21,CA1401  OLIETE           @C 17  34 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgqDIRrd}DFLTgMr`
-OL,26,A
+OL,26,@idJUrg_rdjDIRrgmdISrgqDIRrdyDFLTgMr`zDF
+OL,26,ALTgMr`|DFLTgMrb
 PN,61103
 SC,0003
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/4
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   19/12 17:40
+OL,3,S########### BActualizado:   19/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN330   SABINANIGO       @C632 630 INCI
-OL,8,FA1207  LA SOTONERA      @F  2   3 INCI
-OL,9,CA1207  LUPINEN-ORTILLA  @C  3   2 INCI
-OL,10,FA1401  OLIETE           @F 17  34 INCI
-OL,11,CA1402  ALLOZA           @C  8   0 INCI
-OL,12,EA1402  ALLOZA           EE  8  19 INCI
-OL,13,CA1503  EL FRASNO        @C  2   2 INCI
-OL,14,EA1604  SABINANIGO       EE 13  13 INCI
-OL,15,CA1605  BERANUY          @C 40  50 HIEL
-OL,16,EHU631  FANLO            EE  5   5 INCI
-OL,17,AHU883  VILLANUEVA SIGENAEA  1   1 INCI
-OL,18,FN260a  SABINANIGO       @F515 516 INCI
-OL,19,CN330a  NUENO            @C585 598 INCI
-OL,20,FN330a  ARGUIS           @F591 592 INCI
-OL,21,AZP4502 TORREHERMOSA     EA  0   3 INCI
+OL,7,CA1402  ALLOZA           @C  8   0 INCI
+OL,8,EA1402  ALLOZA           EE  8  19 INCI
+OL,9,AA1604  SABINANIGO       EA 13  13 INCI
+OL,10,FA1605  BERANUY          @F 40  50 HIEL
+OL,11,AHU631  FANLO            EA  5   5 INCI
+OL,12,EHU883  VILLANUEVA SIGENAEE  1   1 INCI
+OL,13,CN260a  SABINANIGO       @C515 516 INCI
+OL,14,EZP4502 TORREHERMOSA     EE  0   3 INCI
+OL,15,CZP4505 TORREHERMOSA     @C  9   0 INCI
+OL,16,EHUV6412CHIA             EE  3   3 INCI
+OL,17,CTEV1001CELADAS          @C  3  14 INCI
+OL,18,ETEV1001CELADAS          EE  3  14 INCI
+OL,19,CTEV1121CALAMOCHA        @C  4   5 INCI
+OL,20,FTEV1121CALAMOCHA        @F  5   4 INCI
+OL,21,ATEV9024PERACENSE        EA 13  16 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgoDFLTgMr`qDFLTgMrb
-OL,26,AvDFLTgMr`zDFLTgMr`
+OL,26,@idJUrg_rdjDIRrgmdISrgqDFLTgMr`uDFLTgMr`
+OL,26,AxDEJrd
 PN,61104
 SC,0004
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  4/4
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   19/12 17:40
+OL,3,S########### BActualizado:   19/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CZP4505 TORREHERMOSA     @C  9   0 INCI
-OL,8,FCHE1505EJEA CABALLEROS  @F  4   4 INCI
-OL,9,AHUV6412CHIA             EA  3   3 INCI
-OL,10,FTEV1001CELADAS          @F  3  14 INCI
-OL,11,ATEV1001CELADAS          EA  3  14 INCI
-OL,12,FTEV1121CALAMOCHA        @F  4   5 INCI
-OL,13,CTEV1121CALAMOCHA        @C  5   4 INCI
-OL,14,ETEV9024PERACENSE        EE 13  16 INCI
-OL,15,ATEV9024PERACENSE        EA 16  13 INCI
-OL,16,ETEV9033ALBARRACIN       EE  8  15 INCI
-OL,17,ATEV9033TRAMACASTILLA    EA 15   8 INCI
+OL,7,ATEV9024PERACENSE        EA 16  13 INCI
+OL,8,ETEV9033ALBARRACIN       EE  8  15 INCI
+OL,9,ATEV9033TRAMACASTILLA    EA 15   8 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgqDEJrdxDHPrd
+OL,26,@idJUrg_rdjDIRrgmdISrgpDHPrd

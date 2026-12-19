@@ -3,7 +3,7 @@ PN,22200
 SC,0000
 PS,8240
 OL,1,D]GCLASIFICACION LIGA ENDESA MASCULINA
-OL,2, GFechaC13-12-2026
+OL,2, GFechaC20-12-2026
 OL,3,D]C EQUIPOS          J. G. P. FAV. CON.
 OL,4,G  1BReal Madrid     12 12  0 1279 1034\
 OL,5,G  2BValencia BC     12  9  3 1225 1079\
@@ -11,20 +11,20 @@ OL,6,G  3BBarcelona       12  8  4 1172 1086\
 OL,7,G  4BBaskonia        12  8  4 1113 1037\
 OL,8,G  5BL. Tenerife     12  8  4 1051  989\
 OL,9,G  6BBilbao B.       12  8  4 1107 1093\
-OL,10,G  7BCasademont      12  7  5 1108 1078\
-OL,11,G  8BB.Girona        12  7  5 1073 1114\
+OL,10,G  7BUCAM Murcia CB  13  7  6 1184 1149\
+OL,11,G  8BCasademont      12  7  5 1108 1078\
 OL,12,
-OL,13,G  9GUCAM Murcia CB  12  6  6 1080 1069\
-OL,14,G 10FRio Breogan     12  6  6 1248 1250\
-OL,15,G 11GUnicaja         12  5  7 1045 1020\
+OL,13,G  9GB.Girona        12  7  5 1073 1114\
+OL,14,G 10FUnicaja         13  6  7 1160 1118\
+OL,15,G 11GRio Breogan     13  6  7 1339 1345\
 OL,16,G 12FMonbus Obrad.   12  5  7 1062 1141\
 OL,17,G 13GB.Manresa       12  5  7 1071 1174\
-OL,18,G 14FJoventut        12  4  8 1056 1061\
+OL,18,G 14FJoventut        13  4  9 1154 1176\
 OL,19,G 15GL.Coruna        12  4  8 1110 1217\
-OL,20,G 16FS.Pablo B.      12  3  9 1069 1129\
-OL,21,G 17AH.Lleida        12  2 10 1085 1231\
+OL,20,G 16FS.Pablo B.      13  3 10 1149 1233\
+OL,21,G 17AH.Lleida        13  3 10 1180 1322\
 OL,22,G 18AMoraBanc AD     12  1 11 1051 1203\
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,A  Euroliga  BEurocup  CLiga Femenina
-OL,26,@iDGNrgvDCFrtNrp{dEKTw
+OL,26,@iDGNrgwDCFrtNrp{dEKTw
 FL,223,224,298,6FF,7FF,100

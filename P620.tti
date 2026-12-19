@@ -5,44 +5,40 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CEXTREMADURA
-OL,3,S########### BActualizado:   19/12 17:40
+OL,3,S########### BActualizado:   19/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA5     PERALEDA MATA    @C170 170 INCI
-OL,8,FA5     TRUJILLO         @F247 247 INCI
-OL,9,CA5     DON BENITO       @C306 306 INCI
-OL,10,FA66    CACERES          @F553 557 INCI
-OL,11,CA66    CACERES          @C557 553 INCI
-OL,12,FA66    EL CARRASCALEJO  @F607 607 INCI
-OL,13,CBA20   BADAJOZ          @C  7   7 INCI
-OL,14,FCHG1   ALIA             @F  5   5 INCI
-OL,15,CN110   CABEZUELA VALLE  @C368 403 INCI
-OL,16,FN432   USAGRE           @F 86  86 INCI
-OL,17,CN502   CASTILBLANCO     @C215 215 INCI
-OL,18,FN630   VILLAFRANCA BARRO@F664 664 INCI
-OL,19,CCC210  GUIJO GRANADILLA @C  0  11 INCI
-OL,20,FCC210  GUIJO GRANADILLA @F  0  11 INCI
-OL,21,CCC210  ZARZA GRANADILLA @C 11   0 INCI
+OL,7,CA66    CACERES          @C553 557 INCI
+OL,8,FA66    CACERES          @F557 553 INCI
+OL,9,CCG9    ROSALEJO         @C 10  10 INCI
+OL,10,FCHG1   ALIA             @F  5   5 INCI
+OL,11,CN110   CABEZUELA VALLE  @C368 403 INCI
+OL,12,FN432   USAGRE           @F 86  86 INCI
+OL,13,CCC210  GUIJO GRANADILLA @C  0  11 INCI
+OL,14,FCC210  GUIJO GRANADILLA @F  0  11 INCI
+OL,15,CCC210  ZARZA GRANADILLA @C 11   0 INCI
+OL,16,FCC210  ZARZA GRANADILLA @F 11   0 INCI
+OL,17,ACC224  HERVAS           EA  0  31 INCI
+OL,18,ECC411  VALDECANAS TAJO  EE 19  19 INCI
+OL,19,CEX100  CACERES          @C  0   1 INCI
+OL,20,FEX100  CACERES          @F  1   0 INCI
+OL,21,CEX105  ACEUCHAL         @C 77  77 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgrdDIr`sdDIr`vDEJrd
+OL,26,@idJUrg_rdmdISrgodDIr`pdDIr`rDEJrdyDFLr`
+OL,26,AzdGOTg{dDIr`|dDIr`
 PN,62002
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CEXTREMADURA
-OL,3,S########### BActualizado:   19/12 17:40
+OL,3,S########### BActualizado:   19/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CCC210  ZARZA GRANADILLA @C 11   0 INCI
-OL,8,ECC224  HERVAS           EE  0  31 INCI
-OL,9,ACC411  VALDECANAS TAJO  EA 19  19 INCI
-OL,10,FEX100  CACERES          @F  0   1 INCI
-OL,11,CEX100  CACERES          @C  1   0 INCI
-OL,12,FEX206  TORREORGAZ       @F 13  15 INCI
-OL,13,CEX206  TORREORGAZ       @C 15  13 INCI
-OL,14,FEX108R MORALEJA         @F  0   0 INCI
-OL,15,ACV privALMARAZ          EA  0   0 INCI
+OL,7,CEX107  OLIVENZA         @C 23  23 INCI
+OL,8,FEX206  TORREORGAZ       @F 13  15 INCI
+OL,9,CEX206  TORREORGAZ       @C 15  13 INCI
+OL,10,FEX328  MONTIJO          @F  4   4 INCI
+OL,11,ACV privALMARAZ          EA  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpDFLr`qdGOTgrdDIr`sdDIr`
-OL,26,A
+OL,26,@idJUrg_rdmdISrg

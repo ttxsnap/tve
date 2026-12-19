@@ -4,26 +4,27 @@ SC,0000
 PS,8240
 OL,1,D]GMCLASIFICACION HOCKEY PATINES OK LIGA
 OL,2,
-OL,3,GFechaC16-12-2026
+OL,3,GFechaC20-12-2026
 OL,4,
 OL,5,D]C EQUIPOS     JU GA EM PE FAV CON PUN
 OL,6,
-OL,7,GReus Deportiu   8  6  1  1  31  11  19\
-OL,8,FBarcelona       8  6  1  1  33  16  19\
-OL,9,GDep.Liceo       8  6  0  2  22  12  18\
-OL,10,FPons Lleida     8  5  0  3  34  23  15\
-OL,11,GCP Voltrega     8  5  0  3  30  32  15\
-OL,12,FP.Calafell      8  4  2  2  33  23  14\
-OL,13,GIgualada HC     8  3  2  3  15  13  11\
+OL,7,GReus Deportiu   9  7  1  1  37  13  22\
+OL,8,FDep.Liceo       9  7  0  2  25  13  21\
+OL,9,GBarcelona       8  6  1  1  33  16  19\
+OL,10,FCP Voltrega     9  6  0  3  34  32  18\
+OL,11,GPons Lleida     8  5  0  3  34  23  15\
+OL,12,FP.Calafell      9  4  2  3  37  28  14\
+OL,13,GIgualada HC     9  4  2  3  20  17  14\
 OL,14,
-OL,15,FPas Alcoi       8  3  0  5  30  23   9\
-OL,16,GCE Noia         8  3  0  5  27  31   9\
-OL,17,FLloret Vila     8  2  3  3  21  29   9\
-OL,18,GAdiss Rivas     8  2  3  3  21  32   9\
-OL,19,FShum Macanet    8  2  2  4  18  26   8\
-OL,20,GCH Caldes       8  1  0  7  14  31   3\
-OL,21,FAmetller O.     8  1  0  7  15  42   3\
+OL,15,FPas Alcoi       9  4  0  5  33  25  12\
+OL,16,GAdiss Rivas     9  3  3  3  23  33  12\
+OL,17,FCE Noia         9  3  0  6  28  33   9\
+OL,18,GLloret Vila     9  2  3  4  22  32   9\
+OL,19,FShum Macanet    9  2  2  5  18  30   8\
+OL,20,GCH Caldes       9  1  0  8  16  37   3\
+OL,21,FAmetller O.     9  1  0  8  17  45   3\
+OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,ACopa Rey
-OL,26,@idGOrgsdEKqp{DDH{q
+OL,26,@idGOrgrdEKqp{DDH{q
 FL,247,6FF,6FF,6FF,7FF,100

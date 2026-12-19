@@ -5,50 +5,50 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CCOM. FORAL DE NAVARRA
-OL,3,S########### BActualizado:   19/12 17:40
+OL,3,S########### BActualizado:   19/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA21    URRAUL BAJO      @C 30  31 INCI
 OL,8,FA21    TAFALLA          AF 30  31 OBRA
 OL,9,CAP15   TUDELA           CC  6   6 OBRA
-OL,10,FAP15   GARINOAIN        @F 61  61 INCI
-OL,11,CN121   PAMPLONA         CC 16  17 OBRA
-OL,12,FN121   CAPARROSO        @F 55  55 INCI
-OL,13,CN135   AOIZ             CC 12  13 OBRA
-OL,14,FPA31   PAMPLONA         CF  2   2 OBRA
-OL,15,CN121A  PAMPLONA         CC  5   6 OBRA
-OL,16,FN121A  ANUE             @F 15  15 INCI
-OL,17,CN121A  PAMPLONA         AC 15  15 OBRA
-OL,18,FN121A  ULTZAMA          @F 26  34 INCI
-OL,19,CN121A  MUGAIRI          AC 26  27 OBRA
-OL,20,FN121A  BAZTAN           @F 37  36 INCI
-OL,21,CN121B  MUGAIRI          AC 41  73 OBRA
+OL,10,FN121   PAMPLONA         CF 16  17 OBRA
+OL,11,CN135   AOIZ             CC 12  13 OBRA
+OL,12,FPA31   PAMPLONA         CF  2   2 OBRA
+OL,13,CN121A  PAMPLONA         CC  5   6 OBRA
+OL,14,FN121A  ANUE             @F 15  15 INCI
+OL,15,CN121A  PAMPLONA         AC 15  15 OBRA
+OL,16,FN121A  ULTZAMA          @F 26  34 INCI
+OL,17,CN121A  MUGAIRI          AC 26  27 OBRA
+OL,18,FN121A  BAZTAN           @F 37  36 INCI
+OL,19,CN121B  MUGAIRI          AC 41  73 OBRA
+OL,20,FN121B  MUGAIRI          AF 42  42 OBRA
+OL,21,CNA132  TAFALLA          @C 31  31 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgrdEKrd
+OL,26,@idJUrg_rdmdISrg
 PN,62402
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CCOM. FORAL DE NAVARRA
-OL,3,S########### BActualizado:   19/12 17:40
+OL,3,S########### BActualizado:   19/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN121B  MUGAIRI          AC 42  42 OBRA
-OL,8,FNA132  TAFALLA          @F 31  31 INCI
-OL,9,CNA132  TAFALLA          CC 31  32 OBRA
-OL,10,FNA601  TIEBAS-MURUARTE R@F  0   0 INCI
-OL,11,CNA601  PAMPLONA         CC  0   1 OBRA
-OL,12,FNA1210 MUGAIRI          AF  0  35 OBRA
-OL,13,CNA2011 AOIZ             AC  6   7 METE
-OL,14,FNA2012 AOIZ             AF  7   8 METE
-OL,15,CNA4120 IRURTZUN CARRETERCC  2   3 OBRA
-OL,16,FNA4150 GOIZUETA         @F 17  17 INCI
-OL,17,CNA4200 VILLAVA/ATARRABIA@C  4   4 INCI
-OL,18,FNA4242 PAMPLONA         AF  0   0 OBRA
-OL,19,CNA5200 TUDELA           CC  5   6 OBRA
-OL,20,FNA6000 PAMPLONA         CF 13  13 OBRA
-OL,21,CNA6015 TIEBAS-MURUARTE R@C  0   0 INCI
+OL,7,CNA132  TAFALLA          CC 31  32 OBRA
+OL,8,FNA137  AOIZ             CF 47  47 METE
+OL,9,CNA601  TIEBAS-MURUARTE R@C  0   0 INCI
+OL,10,FNA601  PAMPLONA         CF  0   1 OBRA
+OL,11,CNA1210 MUGAIRI          AC  0  35 OBRA
+OL,12,FNA2011 AOIZ             AF  6   7 METE
+OL,13,CNA2012 AOIZ             AC  7   8 METE
+OL,14,FNA4120 IRURTZUN CARRETERCF  2   3 OBRA
+OL,15,CNA4242 PAMPLONA         AC  0   0 OBRA
+OL,16,FNA5200 TUDELA           CF  5   6 OBRA
+OL,17,CNA6000 PAMPLONA         CC 13  13 OBRA
+OL,18,FNA6015 TIEBAS-MURUARTE R@F  0   0 INCI
+OL,19,CNA6015 PAMPLONA         CC  0   1 OBRA
+OL,20,FNA6030 TAFALLA          @F 17  17 INCI
+OL,21,CNA6030 TAFALLA          CC 17  17 OBRA
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg
 PN,62403
@@ -57,15 +57,12 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
 OL,2,C]T u%e5j  A]CCOM. FORAL DE NAVARRA
-OL,3,S########### BActualizado:   19/12 17:40
+OL,3,S########### BActualizado:   19/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CNA6015 PAMPLONA         CC  0   1 OBRA
-OL,8,FNA6030 TAFALLA          @F 17  17 INCI
-OL,9,CNA6030 TAFALLA          CC 17  17 OBRA
-OL,10,FNA6073 BIURRUN-OLCOZ    @F  0   0 INCI
-OL,11,CNA6073 TAFALLA          CC  0   1 OBRA
-OL,12,FNA6140 TAFALLA          CF  2   2 OBRA
-OL,13,CNA7010 PAMPLONA         CC  7   8 OBRA
+OL,7,CNA6073 BIURRUN-OLCOZ    @C  0   0 INCI
+OL,8,FNA6073 TAFALLA          CF  0   1 OBRA
+OL,9,CNA6140 TAFALLA          CC  2   2 OBRA
+OL,10,FNA7010 PAMPLONA         CF  7   8 OBRA
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg

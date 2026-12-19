@@ -3,26 +3,28 @@ PN,23700
 SC,0000
 PS,8240
 OL,1,D]MGCLASIFICACION LIGA ASOBAL BALONMANO
+OL,2,
 OL,3,GFechaC19-12-2026
 OL,4,D]C EQUIPOS     JU GA EM PE FAV CON PUN
-OL,6,BFC Barcelona   13 13  0  0 521 356  26\
-OL,7,CIrudek Bidasoa 13 10  1  2 437 405  21\
-OL,8,EBM Logrono LR  13  9  2  2 442 425  20\
-OL,9,EAt.Valladolid  13  8  2  3 417 389  18\
-OL,10,FBathco BM Torr 14  8  1  5 445 395  17\
-OL,11,GCaserio Ciudad 13  7  3  3 398 407  17\
+OL,5,
+OL,6,BFC Barcelona   14 14  0  0 564 385  28\
+OL,7,CBM Logrono LR  14 10  2  2 477 459  22\
+OL,8,EIrudek Bidasoa 14 10  1  3 470 439  21\
+OL,9,ECaserio Ciudad 14  8  3  3 426 433  19\
+OL,10,FAt.Valladolid  14  8  2  4 440 420  18\
+OL,11,GBathco BM Torr 14  8  1  5 445 395  17\
 OL,12,FFraikin Gran.  14  7  2  5 454 461  16\
-OL,13,GEon Alicante   13  7  0  6 379 402  14\
-OL,14,FREBI B. Cuenca 13  5  2  6 398 415  12\
-OL,15,GAngel Ximenez  13  4  2  7 380 405  10\
-OL,16,FCajasol Sevill 13  4  1  8 409 431   9\
-OL,17,GVilla Aranda   13  3  3  7 386 410   9\
-OL,18,FABANCA Ademar  13  3  2  8 433 451   8\
-OL,19,GFrig. Morrazo  13  2  1 10 395 428   5\
-OL,20,AFertiberia PS  13  2  1 10 356 391   5\
-OL,21,AViveros Herol  13  1  1 11 390 469   3\
+OL,13,GREBI B. Cuenca 14  6  2  6 432 448  14\
+OL,14,FEon Alicante   14  7  0  7 409 435  14\
+OL,15,GCajasol Sevill 14  5  1  8 440 454  11\
+OL,16,FAngel Ximenez  14  4  2  8 406 433  10\
+OL,17,GVilla Aranda   14  3  3  8 420 445   9\
+OL,18,FABANCA Ademar  14  3  2  9 462 494   8\
+OL,19,GFertiberia PS  14  3  1 10 385 415   7\
+OL,20,AFrig. Morrazo  14  2  1 11 419 457   5\
+OL,21,AViveros Herol  14  2  1 11 423 499   5\
 OL,22,
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,ABalonmano Europeo
-OL,26,@idGOrgpdDITwsDCFrtuDABrwwd@Ar`Jrr
+OL,26,@idGOrgodDITwqDCFrtvDABrwxd@Ar`Jrr
 FL,238,100,100,100,1FF,1FF

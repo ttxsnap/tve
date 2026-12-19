@@ -7,11 +7,11 @@ OL,1,D]     P5GPREMIER LEAGUEG]Qpppp|pppp D]
 OL,2,D]Gtve P5GINGLESA       G]Q####/#### D]
 OL,3,T///////*///////////////////////////////
 OL,4,A] GJornada 16 P 5G   Dia 19-12-2026
-OL,5,FBournemouth    - Coventry City C 1-0 AV
+OL,5,FBournemouth    - Coventry City C 1-1 AF
 OL,6,GBrentford      - Newcastle U.  C 1-4 AF
-OL,7,FLeeds United   - Fulham        C 1-0 AV
-OL,8,GLiverpool      - Tottenham H.  BS-19A
-OL,9,FM. City        - Hull City     C 2-0 AV
+OL,7,FLeeds United   - Fulham        C 3-0 AF
+OL,8,GLiverpool      - Tottenham H.  C 2-1 AF
+OL,9,FM. City        - Hull City     C 2-1 AF
 OL,10,GArsenal        - M. United     BD-20A
 OL,11,FBrighton       - Ipswich Town  BD-20A
 OL,12,GNottingham F.  - Everton       BD-20A
@@ -19,10 +19,10 @@ OL,13,FSunderland     - Crystal P.    BD-20A
 OL,14,GChelsea        - Aston Vila    BL-21A
 OL,16,D]CCLASIFICACIONFJ.GG.FE.GP. FF.GC.BPTS
 OL,17,B1FArsenal       15 10  4  1  25 12  34
-OL,18,B2GM. City       16  9  4  3  32 20  31
-OL,19,B3FBrighton      15  8  3  4  28 11  27
-OL,20,B4GLeeds United  16  7  6  3  20 12  27
-OL,21,B5FLiverpool     15  7  5  3  21 15  26
+OL,18,B2GM. City       16  9  4  3  32 21  31
+OL,19,B3FLiverpool     16  8  5  3  23 16  29
+OL,20,B4GBrighton      15  8  3  4  28 11  27
+OL,21,B5FLeeds United  16  7  6  3  22 12  27
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/4
 OL,24,A ChampionsB Europa LeagueC Futbol Sala
@@ -38,8 +38,8 @@ OL,3,T///////*///////////////////////////////
 OL,4,A] GJornada 16 P 5G   Dia 18-12-2026
 OL,5,FFrosinone      - Lazio         C 2-6 AF
 OL,6,GLecce          - Inter M.      C 1-5 AF
-OL,7,FMilan          - Como          BS-19A
-OL,8,GRoma           - Juventus      BS-19A
+OL,7,FMilan          - Como          C 1-1 AF
+OL,8,GRoma           - Juventus      C 0-3 AF
 OL,9,FSassuolo       - Parma         C 4-1 AF
 OL,10,GAtalanta       - Napoles       BD-20A
 OL,11,FFiorentina     - Bolonia       BD-20A
@@ -49,9 +49,9 @@ OL,14,GVenezia        - Monza         BD-20A
 OL,16,D]CCLASIFICACIONFJ.GG.FE.GP. FF.GC.BPTS
 OL,17,B1FLazio         16 13  3  0  40 15  42
 OL,18,B2GInter M.      16 11  4  1  48 25  37
-OL,19,B3FMilan         15 10  4  1  31 15  34
-OL,20,B4GRoma          15 10  3  2  41 14  33
-OL,21,B5FComo          15 10  2  3  25 13  32
+OL,19,B3FMilan         16 10  5  1  32 16  35
+OL,20,B4GRoma          16 10  3  3  41 17  33
+OL,21,B5FComo          16 10  3  3  26 14  33
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/4
 OL,24,A ChampionsB Europa LeagueC Futbol Sala
@@ -71,16 +71,16 @@ OL,7,FAugsburgo      - SC Paderborn  C 3-2 AF
 OL,8,GLeverkusen     - Eintrach F.   C 4-1 AF
 OL,9,FSV 07 Elversb  - Hamburger SV  C 1-1 AF
 OL,10,GFSV Mainz      - Colonia       C 2-2 AF
-OL,11,FLeipzig        - Borussia D.   BS-19A
+OL,11,FLeipzig        - Borussia D.   C 2-0 AF
 OL,12,GFriburgo       - Stuttgart     BD-20A
 OL,13,FSchalke 04     - B.M'gladbach  BD-20A
 OL,14,GUnion Berlin   - Hoffenheim    BD-20A
 OL,16,D]CCLASIFICACIONFJ.GG.FE.GP. FF.GC.BPTS
 OL,17,B1FLeverkusen    14 10  1  3  36 20  31
-OL,18,B2GBorussia D.   13  9  3  1  23 11  30
+OL,18,B2GBorussia D.   14  9  3  2  23 13  30
 OL,19,B3FB. Munich     14  8  5  1  34 13  29
 OL,20,B4GFriburgo      13  8  3  2  28 14  27
-OL,21,B5FLeipzig       13  7  1  5  36 23  22
+OL,21,B5FLeipzig       14  8  1  5  38 23  25
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/4
 OL,24,A ChampionsB Europa LeagueC Futbol Sala

@@ -8,13 +8,13 @@ OL,2,T]Gtve P5DG^TjPE]GTEMPORADA 2025/2026 D]
 OL,3,D]     P5D]P   "######################!
 OL,5,CM       JORNADA 13E 19-12-2026
 OL,7,D]C      Encuentros          Resultados
-OL,9,GAzulmarino     Lointek G.      -  - A
-OL,10,EC.Zaragoza     Baxi Ferrol     -  - A
-OL,12,GCelta F.       P.Avenida       -  - A
-OL,13,EDuran M.E.     Estudiantes     -  - A
-OL,15,GHozono G.J.    Kutxabank A     -  - A
-OL,16,EImpulso 360    Euskotren       -  - A
-OL,18,GSpar Girona    Innova-TSN      -  - A
+OL,9,GAzulmarino     Lointek G.     76 55 AF
+OL,10,EC.Zaragoza     Baxi Ferrol    89 65 AF
+OL,12,GCelta F.       P.Avenida      71 89 AF
+OL,13,EDuran M.E.     Estudiantes    62 59 AF
+OL,15,GHozono G.J.    Kutxabank A    92 71 AF
+OL,16,EImpulso 360    Euskotren      64 54 AF
+OL,18,GSpar Girona    Innova-TSN     83 53 AF
 OL,19,EValencia BC    Cadi La Seu     -  - A
 OL,21,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
@@ -27,25 +27,25 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,E]GMCLASIFICACION LIGA ENDESA FEMENINA
-OL,3, GFechaC13-12-2026
+OL,3, GFechaC20-12-2026
 OL,5,D]C EQUIPOS          J. G. P. FAV. CON.
-OL,6,E  1EValencia BC     12 11  1 1012  759\
-OL,7,G  2GAzulmarino Mal  12 11  1  996  800\
-OL,8,E  3EC.Zaragoza      12 11  1  968  787\
-OL,9,G  4GHozono G.J.     12 10  2  899  762\
-OL,10,E  5EEuskotren       12  7  5  833  802\
-OL,11,G  6GBaxi Ferrol     12  7  5  869  909\
-OL,12,E  7ECadi La Seu     12  6  6  763  786\
-OL,13,G  8GImpulso 360 Es  12  6  6  798  836\
-OL,14,E  9ELointek G.      12  6  6  900  945\
-OL,15,G 10GSpar Girona     12  5  7  945  855\
-OL,16,E 11EP.Avenida       12  5  7  856  906\
-OL,17,G 12GInnova-TSN Leg  12  5  7  783  842\
-OL,18,E 13EEstudiantes     12  3  9  841  934\
-OL,19,G 14GCelta F.        12  1 11  802  957\
-OL,20,E 15EKutxabank A.    12  1 11  734  907\
-OL,21,G 16GDuran M.E.      12  1 11  739  951\
+OL,6,E  1EAzulmarino Mal  13 12  1 1072  855\
+OL,7,G  2GC.Zaragoza      13 12  1 1057  852\
+OL,8,E  3EValencia BC     12 11  1 1012  759\
+OL,9,G  4GHozono G.J.     13 11  2  991  833\
+OL,10,E  5EEuskotren       13  7  6  887  866\
+OL,11,G  6GImpulso 360 Es  13  7  6  862  890\
+OL,12,E  7EBaxi Ferrol     13  7  6  934  998\
+OL,13,G  8GCadi La Seu     12  6  6  763  786\
+OL,14,E  9ESpar Girona     13  6  7 1028  908\
+OL,15,G 10GP.Avenida       13  6  7  945  977\
+OL,16,E 11ELointek G.      13  6  7  955 1021\
+OL,17,G 12GInnova-TSN Leg  13  5  8  836  925\
+OL,18,E 13EEstudiantes     13  3 10  900  996\
+OL,19,G 14GDuran M.E.      13  2 11  801 1010\
+OL,20,E 15ECelta F.        13  1 12  873 1046\
+OL,21,G 16GKutxabank A.    13  1 12  805  999\
 OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
 OL,24,ALIGA FEM BALONMANOBCLASIF.DEPORTIVAS
-OL,26,@idGOrgtDDHrt}DDHrp
+OL,26,@idGOrguDDHrt{DDHrp
 FL,299,200,100,100,1FF,1FF

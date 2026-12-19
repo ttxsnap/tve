@@ -10,10 +10,10 @@ OL,5,CM       JORNADA 17 B 19-12-2026
 OL,6,
 OL,7,D]C  Encuentros          Resultados
 OL,8,
-OL,9,GBarcelona   R.Sociedad   -  -     S-19
-OL,10,FOsasuna     Villarreal   -  -     S-19
+OL,9,GBarcelona   R.Sociedad   3  0      FIN
+OL,10,FOsasuna     Villarreal   1  3      FIN
 OL,11,GSevilla     Racing S.    4  0      FIN
-OL,12,FValencia    Espanyol     0  2      2oT
+OL,12,FValencia    Espanyol     0  2      FIN
 OL,13,GAlaves      Elche        -  -     D-20
 OL,14,FCelta       At.Madrid    -  -     D-20
 OL,15,GDeportivo   R.Madrid     -  -     D-20
@@ -26,6 +26,5 @@ OL,21,D]CLa Quiniela.....................212
 OL,22,F]DEl Tiempo en las CC.AA.      G]D305
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,AClasificacionBLiga HypermotionCQuiniela
-OL,26,@iDIRrjtdReouudBErryDGNrp|DBDrpPrwhDFLrw
-OL,26,A
+OL,26,@iDIRrjudBErryDGNrp|DBDrpPrwhDFLrw
 FL,203,204,212,6FF,7FF,100
