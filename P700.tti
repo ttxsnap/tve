@@ -3,7 +3,6 @@ PN,70000
 SC,0000
 PS,8240
 OL,1,GRTVEW,,,,GELECCIONES GENERALESW,,,,,,,,
-OL,2,
 OL,3,W                    p0    pp0 `p  p  G
 OL,4,W                  x/}0`~?o4j  5 G
 OL,5,W     `<,Q|t0    W /% "5j  j5 5
@@ -22,6 +21,7 @@ OL,17,D                ]GSenado..........C705G
 OL,18,D                ]GCongreso........C706
 OL,19,D                ]GPor CC.AA...C707-768
 OL,20,                T+//////////////////////
+OL,21,
 OL,22,
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,AINDICE BSENADO CCONGRESO FCC.AA.

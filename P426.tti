@@ -4,64 +4,68 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]G  ASIA   C]Dtve
-OL,2,T]Gtve C]  D Sabado,19    INTERNACIONAL
+OL,2,T]Gtve C]  D Domingo,20   INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,$
 OL,5,C06.30GNoticias 24H.CSUB.
-OL,6,C07.00GComerse El Mundo.BTP.
-OL,7,C07.58GComerse El Mundo.BTP.
-OL,8,C08.55GCachitos De Hierro Y Cromo.
-OL,9,      BTP.CSUB.
-OL,10,C10.02GCachitos De Hierro Y Cromo.
+OL,6,C07.00GDe Tapas Por Espana.BTP.CSUB.
+OL,7,C07.45GDe Tapas Por Espana.BTP.CSUB.
+OL,8,C08.40GCine De Barrio.CNR-12CSUB.
+OL,9,C08.52GJenaro El De Los 14.CNR-12CSUB.
+OL,10,C10.15GViaje Al Centro De La Tele.
 OL,11,      BTP.CSUB.
-OL,12,C11.05GMusica Ligerisima.BTP.CSUB.
-OL,13,C12.00GMusica Ligerisima.BTP.CSUB.
-OL,14,C13.00GEl Perro Andaluz By Manu Sanchez.
-OL,15,      CNR-12
-OL,16,C14.55GTelediario 1.CSUB.
-OL,17,C15.55GLo Hacemos Publico. Cuanta Guerra
-OL,18,      BNR-7CSUB.
-OL,19,C16.57GLo Hacemos Publico. Cuanta Guerra
-OL,20,      BNR-7CSUB.
-OL,21,C17.55GViaje Al Centro De La Tele.BTP.
-OL,22,      Fc49.Maestro Inigo.
+OL,12,      Fc51.A 70 Por Hora.
+OL,13,C11.22GViaje Al Centro De La Tele: Grand
+OL,14,      BTP.
+OL,15,      Fc14.Momentazos De La Tele.
+OL,16,C11.40GAtencion Obras.BTP.
+OL,17,      Fc376.Carlos Hipolito.
+OL,18,C12.05GDias De Cine.CNR-12
+OL,19,      Fc487.Dias De Cine.
+OL,20,C13.05GPremios Forque 2026.
+OL,21,C14.55GTelediario 1.CSUB.
 OL,23,A]GComo ver TVE Internacional ]A  D 1/3
-OL,26,@jDGNrp~dISrdTTwDBDrw
+OL,26,@nDLXTwoDLXTwxdFMrwyDKVrwzDDHrt{dFMrt|DJ
+OL,26,ATrrDBDrw
 PN,42602
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]G  ASIA   C]Dtve
-OL,2,T]Gtve C]  D Sabado,19    INTERNACIONAL
+OL,2,T]Gtve C]  D Domingo,20   INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,$
-OL,5,C18.55GViaje Al Centro De La Tele (Expre
-OL,6,      BTP.
-OL,7,      Fc102.Locos Por Eurovision, Gra...
-OL,8,C19.15GCosas Nuestras.CNR-12CSUB.
-OL,9,C20.55GTelediario 2.CSUB.
-OL,10,C21.30GShalom.BTP.CSUB.
-OL,11,C21.50GMedina En Tve.BTP.CSUB.
-OL,12,C22.05GBuenas Noticias Tv.BTP.CSUB.
-OL,13,C22.20GUltimas Preguntas.BTP.CSUB.
-OL,14,C22.50GPueblo De Dios.BTP.CSUB.
-OL,15,C23.20GGuardianes Del Patrimonio.BTP.CSU
-OL,16,C23.45GPagina Dos.BTP.CSUB.
-OL,17,C00.15GAudiencia Abierta.BTP.
-OL,18,C00.45GCosas Nuestras.CNR-12CSUB.
-OL,19,C02.30GFlash Moda.BTP.CSUB.
-OL,20,C03.00GD Corazon.CNR-12CSUB.
+OL,5,C15.55GImprescindibles - Robe Iniesta.
+OL,6,      BTP.CSUB.
+OL,7,C16.55GEn Portada.BTP.CSUB.
+OL,8,C17.40GInforme Semanal.CNR-16
+OL,9,C18.10GPlano General.BNR-7
+OL,10,C18.40GGuardianes Del Patrimonio.BTP.
+OL,11,C19.05GEsto Es Espana Medina/Cova Tellad
+OL,12,      BTP.
+OL,13,C19.20GCosas Nuestras.CNR-12
+OL,14,C20.35GAqui La Tierra.BTP.
+OL,15,C20.55GTelediario 2.CSUB.
+OL,16,C22.00GNoticias 24H.CSUB.
+OL,17,C22.30GObjetivo Igualdad 30.CNR-12CSUB.
+OL,18,C22.45GMetropolis.CNR-12CSUB.
+OL,19,      Fc367.Carta Blanca A Miguel Alv...
+OL,20,C23.25GAtencion Obras.BTP.
+OL,21,      Fc376.Carlos Hipolito.
 OL,23,A]GComo ver TVE Internacional ]A  D 2/3
-OL,26,@jDGNrpoDO^rwudCGrjxDDHrp|DGNrwDBDrw
-OL,26,A
+OL,26,@vDEJrt{DQbr`|dFMrw}DKVrwDBDrw
 PN,42603
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]G  ASIA   C]Dtve
-OL,2,T]Gtve C]  D Sabado,19    INTERNACIONAL
+OL,2,T]Gtve C]  D Domingo,20   INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,$
-OL,5,C04.50GSaber Y Ganar Fin De Semana.
-OL,6,      BTP.CSUB.
-OL,7,C05.35GSaber Y Ganar Fin De Semana.
-OL,8,      BTP.CSUB.
+OL,5,C23.55GEscarabajo Verde.BTP.
+OL,6,C00.20GBaserri Gourmet.BTP.CSUB.
+OL,7,      Fc02.Eneperi - Txitxardin.
+OL,8,C01.25GCosas Nuestras.CNR-12
+OL,9,C02.40GAqui La Tierra.BTP.
+OL,10,C03.00GD Corazon.CNR-12
+OL,11,C04.50GSaber Y Ganar.BTP.
+OL,12,C05.40GSaber Y Ganar.BTP.CSUB.
 OL,23,A]GComo ver TVE Internacional ]A  D 3/3
-OL,26,@jDGNrpDBDrw
+OL,26,@qDEJrtrDGNrwDBDrw

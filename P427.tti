@@ -4,68 +4,46 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]G  ASIA   C]Dtve
-OL,2,T]Gtve C]  D Domingo,20   INTERNACIONAL
+OL,2,T]Gtve C]  D  Lunes,21    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,$
-OL,5,C06.30GNoticias 24H.CSUB.
-OL,6,C07.00GDe Tapas Por Espana.BTP.CSUB.
-OL,7,C07.45GDe Tapas Por Espana.BTP.CSUB.
-OL,8,C08.40GCine De Barrio.CNR-12CSUB.
-OL,9,C08.52GJenaro El De Los 14.CNR-12CSUB.
-OL,10,C10.15GViaje Al Centro De La Tele.
-OL,11,      BTP.CSUB.
-OL,12,      Fc51.A 70 Por Hora.
-OL,13,C11.22GViaje Al Centro De La Tele: Grand
-OL,14,      BTP.
-OL,15,      Fc14.Momentazos De La Tele.
-OL,16,C11.40GAtencion Obras.BTP.
-OL,17,      Fc376.Carlos Hipolito.
-OL,18,C12.05GDias De Cine.CNR-12
-OL,19,      Fc487.Dias De Cine.
-OL,20,C13.05GPremios Forque 2026.
-OL,21,C14.55GTelediario 1.CSUB.
-OL,23,A]GComo ver TVE Internacional ]A  D 1/3
-OL,26,@nDLXTwoDLXTwxdFMrwyDKVrwzDDHrt{dFMrt|DJ
-OL,26,ATrrDBDrw
+OL,5,C06.30GTelediario Matinal.CSUB.
+OL,6,C07.00GLa Promesa.CNR-12CSUB.
+OL,7,      Fc970.
+OL,8,C08.00GLa Hora De La 1.CNR-16
+OL,9,C10.45GCifras Y Letras.BTP.CSUB.
+OL,10,C11.15GEl Cazador.BTP.CSUB.
+OL,11,C12.15GValle Salvaje.CNR-12CSUB.
+OL,12,      Fc546.
+OL,13,C13.05GImprescindibles Miguel Gallardo.
+OL,14,      BTP.CSUB.
+OL,15,C14.05GEn Portada.CNR-16CSUB.
+OL,16,C14.55GTelediario 1.CSUB.
+OL,17,C15.35GEl Perro Andaluz By Manu Sanchez.
+OL,18,      CNR-12
+OL,19,C17.30GDirecto Al Grano.CNR-16
+OL,20,C19.35GEsto Es Espana Janovas.BTP.CSUB.
+OL,21,C19.45GMalas Lenguas.CNR-16CSUB.
+OL,23,A]GComo ver TVE Internacional ]A  D 1/2
+OL,26,@DBDrw
 PN,42702
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]G  ASIA   C]Dtve
-OL,2,T]Gtve C]  D Domingo,20   INTERNACIONAL
+OL,2,T]Gtve C]  D  Lunes,21    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,$
-OL,5,C15.55GImprescindibles - Robe Iniesta.
-OL,6,      BTP.CSUB.
-OL,7,C16.55GEn Portada.BTP.CSUB.
-OL,8,C17.40GInforme Semanal.CNR-16
-OL,9,C18.10GPlano General.BNR-7
-OL,10,C18.40GGuardianes Del Patrimonio.BTP.
-OL,11,C19.05GEsto Es Espana Medina/Cova Tellad
-OL,12,      BTP.
-OL,13,C19.20GCosas Nuestras.CNR-12
-OL,14,C20.35GAqui La Tierra.BTP.
-OL,15,C20.55GTelediario 2.CSUB.
-OL,16,C22.00GNoticias 24H.CSUB.
-OL,17,C22.30GObjetivo Igualdad 30.CNR-12CSUB.
-OL,18,C22.45GMetropolis.CNR-12CSUB.
-OL,19,      Fc367.Carta Blanca A Miguel Alv...
-OL,20,C23.25GAtencion Obras.BTP.
-OL,21,      Fc376.Carlos Hipolito.
-OL,23,A]GComo ver TVE Internacional ]A  D 2/3
-OL,26,@vDEJrt{DQbr`|dFMrw}DKVrwDBDrw
-PN,42703
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]     C]  A]G  ASIA   C]Dtve
-OL,2,T]Gtve C]  D Domingo,20   INTERNACIONAL
-OL,3,D]G    C]  Q,,,,,,,,,,,,$
-OL,5,C23.55GEscarabajo Verde.BTP.
-OL,6,C00.20GBaserri Gourmet.BTP.CSUB.
-OL,7,      Fc02.Eneperi - Txitxardin.
-OL,8,C01.25GCosas Nuestras.CNR-12
-OL,9,C02.40GAqui La Tierra.BTP.
-OL,10,C03.00GD Corazon.CNR-12
-OL,11,C04.50GSaber Y Ganar.BTP.
-OL,12,C05.40GSaber Y Ganar.BTP.CSUB.
-OL,23,A]GComo ver TVE Internacional ]A  D 3/3
-OL,26,@qDEJrtrDGNrwDBDrw
+OL,5,C20.25GAqui La Tierra.BTP.CSUB.
+OL,6,C20.55GTelediario 2.CSUB.
+OL,7,C21.55GLa Noche En 24H.CSUB.
+OL,8,C00.30GNoticias 24H.CSUB.
+OL,9,C01.00GHundidos.BTP.CSUB.
+OL,10,C01.55GValle Salvaje.CNR-12CSUB.
+OL,11,      Fc546.
+OL,12,C02.45GLa Promesa.CNR-12CSUB.
+OL,13,      Fc969.
+OL,14,C03.50GSukha.BTP.CSUB.
+OL,15,C04.25GAqui La Tierra.BTP.CSUB.
+OL,16,C04.55GSaber Y Ganar.BTP.CSUB.
+OL,17,C05.40GSaber Y Ganar.BTP.CSUB.
+OL,23,A]GComo ver TVE Internacional ]A  D 2/2
+OL,26,@mDEJrtwDEJrtDBDrw
