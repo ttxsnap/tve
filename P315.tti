@@ -5,33 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
-OL,3,A]Sjo~5=njj5=nj,1=fj,5G19/dic/26
-OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,5, Cielos    nubosos   abriendose   claros
-OL,6, durante  la  tarde. Lluvias y chubascos
-OL,7, ocasionalmente acompanados de tormenta,
-OL,8, que podran ser mas intensos en la mitad
-OL,9, norte. Cota de nieve por encima de 2000
-OL,10, metros  bajando hasta situarse en torno
-OL,11, a  1000-1100  metros  al final del dia.
-OL,12, Temperaturas en ascenso, mas marcado en
-OL,13, las  maximas.  Heladas  debiles  en  el
-OL,14, Pirineo.   Viento   de   sur   flojo  a
-OL,15, moderado,  mas  intenso  en  el  tercio
-OL,16, norte, con probables rachas muy fuertes
-OL,17, en zonas altas.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 9F  0 W5GPamplona   A14F  4
-OL,23, Lekaroz  A15F  4 W5GTudela     A16F  8
-OL,26,@jDSfrgmdLYrroDKVTwpdDIrpQrpsdRerttdM[rp
-OL,26,AudCGrpZrrwdFMrp
-FL,100,100,100,100,1FF,1FF
-PN,31502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G20/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
 OL,5, Cielos  nubosos  y  cubiertos. Brumas y
@@ -50,8 +23,36 @@ OL,17, de  noroeste  moderados, con intervalos
 OL,18, fuertes  y  rachas muy fuertes en zonas
 OL,19, de montana y en la ribera del Ebro.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 5F -1 W5GPamplona   A 8F  3
+OL,22, Isaba    A 5F -1 W5GPamplona   A 8F  4
 OL,23, Lekaroz  A10F  4 W5GTudela     A12F  7
 OL,26,@jDSfrgnDP`TwoDP`rrqDHPrprdCGTwbTwvDSfrp
 OL,26,AwdHQrpbrr{dDITw
+FL,100,100,100,100,1FF,1FF
+PN,31502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
+OL,3,A]Sjo~5=njj5=nj,1=fj,5G21/dic/26
+OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
+OL,5, Cielos   nubosos  y  cubiertos.  No  se
+OL,6, descartan   algunas  brumas  y  nieblas
+OL,7, dispersas en zonas elevadas de la mitad
+OL,8, norte.    Precipitaciones   debiles   y
+OL,9, moderadas  que seran persistentes en la
+OL,10, vertiente   cantabrica  y  seran  menos
+OL,11, frecuentes  e intensas en el Ebro. Cota
+OL,12, de  nieve en torno a 1200 - 1300 metros
+OL,13, en   las  sierras  del  noroeste  y  en
+OL,14, ascenso  de 900 - 1000 a mas de 1400 en
+OL,15, el  Pirineo.  Temperaturas  en aumento,
+OL,16, mas  acusado  en  las  maximas. Heladas
+OL,17, debiles    en   el   Pirineo.   Vientos
+OL,18, moderados de noroeste.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Isaba    A 6F -1 W5GPamplona   A 8F  4
+OL,23, Lekaroz  A10F  4 W5GTudela     A11F  7
+OL,26,@jDSfrgpDO^rrqdISrprdHQrp_rpvdM[rpxDABrp
+OL,26,AYrpyDABrr
 FL,100,100,100,100,1FF,1FF

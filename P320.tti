@@ -5,27 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
-OL,3,B]Q5 jn5 jn155h<j5=  A19/dic/26
-OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
-OL,6, Nuboso  en general, con precipitaciones
-OL,7, debiles  o  moderadas  en la sierra. La
-OL,8, cota  de  nieve bajara al ultimas horas
-OL,9, hasta  unos  1400  metros. Temperaturas
-OL,10, sin  cambios en la sierra y en ligero o
-OL,11, moderado  ascenso  en  el valle. Viento
-OL,12, del  suroeste y oeste, con probabilidad
-OL,13, de  rachas  fuertes o muy fuertes en la
-OL,14, Iberica y La Rioja Alta.
-OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, CalahorraA16F  5 W5GLogrono    A15F  6
-OL,26,@jDSfrgoDABrrpDKVrp[rzvdACrrDMZTw
-FL,100,100,100,100,1FF,1FF
-PN,32002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
 OL,3,B]Q5 jn5 jn155h<j5=  A20/dic/26
 OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
 OL,6, Nuboso  o  cubierto con precipitaciones
@@ -41,4 +20,24 @@ OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,23, CalahorraA11F  6 W5GLogrono    A10F  6
 OL,26,@jDSfrgoDABrrLrppDHPrrrDO^rtsdFMrptDABrr
 OL,26,ADMZTw
+FL,100,100,100,100,1FF,1FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
+OL,3,B]Q5 jn5 jn155h<j5=  A21/dic/26
+OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
+OL,6, Nuboso  o cubierto, con precipitaciones
+OL,7, debiles  en  la Rioja Alta y la Sierra,
+OL,8, probabilidad   de   ellas,   pero   mas
+OL,9, ocasionales,  en  el  resto. Cota de la
+OL,10, nieve  1200 a 1700 metros. Temperaturas
+OL,11, sin  cambios.  Heladas debiles en cotas
+OL,12, altas.  Viento  del oeste y noroeste al
+OL,13, suroeste, flojo a moderado.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, CalahorraA12F  6 W5GLogrono    A11F  6
+OL,26,@jDSfrgoDABrrpDSfrpsdLYrrDMZTw
 FL,100,100,100,100,1FF,1FF

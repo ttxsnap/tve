@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
-OL,3, ]Pb1  /|/    , j5j?~5   D19/dic/26
-OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
-OL,5, Cielo  nuboso, ocasionalmente cubierto.
-OL,6, Se        esperan       precipitaciones
-OL,7, generalizadas, debiles o moderadas, mas
-OL,8, frecuentes en zonas de montana. La cota
-OL,9, de  nieve  bajara progresivamente hasta
-OL,10, los  1100  o  1200 metros. Temperaturas
-OL,11, sin  cambios,  menos  las minimas en el
-OL,12, cuadrante       suroccidental,      que
-OL,13, descenderan  ligeramente  y las maximas
-OL,14, en  cuadrante  suroriental, que subiran
-OL,15, ligeramente.  Heladas  debiles en cotas
-OL,16, altas de montana. Viento del suroeste y
-OL,17, oeste, con rachas fuertes o muy fuertes
-OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,19, Avila    A13F  2 W5GSegovia    A12F  2
-OL,20, Burgos   A10F  3 W5GSoria      A11F  2
-OL,21, Leon     A 9F  3 W5GValladolid A11F  6
-OL,22, Palencia A10F  5 W5GZamora     A11F  6
-OL,23, SalamancaA10F  3 W5G
-OL,26,@jDSfrgodHQrrfrppdN]TwqdHQrpsDN\rtuDEJrp
-OL,26,AbrpvDSfrpwdLYrrxdGOTw{d@Ar`}dACrw
-FL,100,100,100,100,1FF,1FF
-PN,31102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
 OL,3, ]Pb1  /|/    , j5j?~5   D20/dic/26
 OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
 OL,5, En   el   extremo  norte  cubierto  con
@@ -56,6 +26,36 @@ OL,20, Burgos   A 9F  3 W5GSoria      A 8F  2
 OL,21, Leon     A 8F  3 W5GValladolid A 9F  6
 OL,22, Palencia A 9F  5 W5GZamora     A 9F  5
 OL,23, SalamancaA 9F  2 W5G
-OL,26,@jDSfrgndISrrqDCFTwrDIRrr[rpuDABrrwDLXrr
-OL,26,AxDCFTw{d@Ar`}dACrw
+OL,26,@jDSfrgndISrrqDCFTwUrprDIRrr[rpuDABrrwDL
+OL,26,AXrrxDCFTw{d@Ar`}dACrw
+FL,100,100,100,100,1FF,1FF
+PN,31102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
+OL,3, ]Pb1  /|/    , j5j?~5   D21/dic/26
+OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
+OL,5, Nuboso o cubierto, en el norte y tercio
+OL,6, este   precipitaciones   debiles,   que
+OL,7, pueden  ser  persistentes en el extremo
+OL,8, norte,  sin  descartar  lluvias debiles
+OL,9, ocasionales  en  el  resto.  Cota de la
+OL,10, nieve  1200  a  1400 metros, subiendo a
+OL,11, 1700  y 1900. Brumas y bancos de niebla
+OL,12, en   zonas   de  montana.  Temperaturas
+OL,13, minimas   sin   cambios   o  en  ligero
+OL,14, descenso y maximas en ligero ascenso en
+OL,15, el  norte  montanoso y sin cambios o en
+OL,16, ligero  descenso  en  el resto. Heladas
+OL,17, debiles en zonas de montana. Viento del
+OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,19, Avila    A 7F -1 W5GSegovia    A 6F  0
+OL,20, Burgos   A 7F  3 W5GSoria      A 6F  2
+OL,21, Leon     A 8F  4 W5GValladolid A 9F  5
+OL,22, Palencia A 8F  4 W5GZamora     A10F  5
+OL,23, SalamancaA 7F  2 W5G
+OL,26,@jDSfrgndM[rrpDQbrrtdKWTwuDABrtvdFMrpwdH
+OL,26,AQTwyDABrrZTw{d@Ar`}dACrw
 FL,100,100,100,100,1FF,1FF

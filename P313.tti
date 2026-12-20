@@ -5,24 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|l4|,$|h4h||4|l4          PPREDICCION
-OL,3,@]Qb1, j5 j5 n5          C19/dic/26
-OL,4, ]Q/.%/,$/.% *% /*%          P,,,,,,,,,
-OL,6, Cielos nubosos de nubes medias y bajas,
-OL,7, con probables precipitaciones debiles a
-OL,8, moderadas.   Temperaturas   con   pocos
-OL,9, cambios. Vientos moderados a fuertes de
-OL,10, componente     oeste,     con    rachas
-OL,11, ocasionalmente muy fuertes.
-OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, Ceuta    A19F 14 W5G
-OL,26,@jDSfrgoDP`rr
-FL,100,100,100,100,1FF,1FF
-PN,31302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|l4|,$|h4h||4|l4          PPREDICCION
 OL,3,@]Qb1, j5 j5 n5          C20/dic/26
 OL,4, ]Q/.%/,$/.% *% /*%          P,,,,,,,,,
 OL,6, Cielos con intervalos de nubes medias y
@@ -33,4 +15,19 @@ OL,10, noroeste.
 OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,23, Ceuta    A17F 13 W5G
 OL,26,@jDSfrgoDQbrr
+FL,100,100,100,100,1FF,1FF
+PN,31302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|l4|,$|h4h||4|l4          PPREDICCION
+OL,3,@]Qb1, j5 j5 n5          C21/dic/26
+OL,4, ]Q/.%/,$/.% *% /*%          P,,,,,,,,,
+OL,6, Cielos  con  intervalos de nubes altas.
+OL,7, Temperaturas con pocos cambios. Vientos
+OL,8, moderados del noroeste.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, Ceuta    A17F 12 W5G
+OL,26,@jDSfrg
 FL,100,100,100,100,1FF,1FF

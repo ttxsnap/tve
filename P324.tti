@@ -5,31 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
-OL,3,E]Pjmo55jj,15 jj,5S"22 G19/dic/26
-OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
-OL,6, Cielos nubosos de nubes medias y bajas,
-OL,7, con   probabilidad  de  precipitaciones
-OL,8, debiles   en  el  interior  durante  la
-OL,9, tarde. Temperaturas en ascenso, notable
-OL,10, para  las  minimas en el litoral y para
-OL,11, las  maximas  en  el  interior. Vientos
-OL,12, flojos  de componente oeste, arreciando
-OL,13, y  con  probables rachas muy fuertes en
-OL,14, zonas   altas  del  interior  y  en  el
-OL,15, litoral  durante  la  segunda mitad del
-OL,16, dia.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA20F 13 W5GYecla      A17F  5
-OL,23, Murcia   A22F  9 W5GLorca      A21F 11
-OL,24,ATEMPERATURAS EN LAS CC.AA.
-OL,26,@jDSfrgpDABrrrdFMrtsdCGrpxDABrt
-FL,325,100,100,100,1FF,1FF
-PN,32402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
 OL,3,E]Pjmo55jj,15 jj,5S"22 G20/dic/26
 OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
 OL,6, Cielos  poco nubosos, con intervalos de
@@ -45,4 +20,27 @@ OL,22, CartagenaA19F 11 W5GYecla      A13F  4
 OL,23, Murcia   A18F  8 W5GLorca      A15F  7
 OL,24,ATEMPERATURAS EN LAS CC.AA.
 OL,26,@jDSfrgqDJTrprdEKrr
+FL,325,100,100,100,1FF,1FF
+PN,32402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
+OL,3,E]Pjmo55jj,15 jj,5S"22 G21/dic/26
+OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
+OL,6, Cielos  nubosos  de  nubes  medias, con
+OL,7, probables    precipitaciones    debiles
+OL,8, ocasionales en la mitad oriental por la
+OL,9, tarde. Temperaturas minimas en descenso
+OL,10, en  el litoral, con pocos cambios en el
+OL,11, resto;   maximas   en  descenso  o  sin
+OL,12, cambios.    Heladas   debiles   en   el
+OL,13, Noroeste.    Vientos    moderados    de
+OL,14, componente oeste.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, CartagenaA17F  8 W5GYecla      A10F  3
+OL,23, Murcia   A16F  9 W5GLorca      A14F  6
+OL,24,ATEMPERATURAS EN LAS CC.AA.
+OL,26,@jDSfrgoDQbrrqDKVrtsdEKrptDLXrr
 FL,325,100,100,100,1FF,1FF

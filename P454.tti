@@ -3,87 +3,94 @@ PN,45401
 SC,0001
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 5        Pj GSabado
+OL,1,A]MGRNE/RADIO 5        Pj GDomingo
 OL,3,A]GTodo Noticias       Pj
-OL,5, 00.05FDe pelicula.
-OL,6, 02.05FDe serie.
-OL,7, 03.05FTras la tormenta.
-OL,9,G03.57FAlborada.
-OL,10, 04.05FAgora, un tiempo para pensar.
-OL,11, 05.05FLa estacion azul.
-OL,13, 06.05FLa sala - RNE.
-OL,14, 07.30FCronica de Espana.
-OL,15, 08.00FEspana a las 8, Fin de Semana.
-OL,17, 08.30FParlamento - Radio 5.
-OL,18,G09.05FInformativo Territorial.
-OL,19,G09.15FActualidad Cultural.
+OL,5,G00.05FAl margen de la ley.
+OL,6, 02.05FEspacio en blanco.
+OL,7,G03.05FCruce de cables.
+OL,8, 04.05FHistoria de fe.
+OL,9, 04.23FLa voz de Tora.
+OL,10,G04.41FMiradas.
+OL,11, 05.05FFrontera.
+OL,13, 06.05FJuntos paso a paso.
+OL,14, 07.05FEconomia de bolsillo.
+OL,15,G07.30FCronica de Espana.
+OL,16,G08.00FEspana a las 8 fin de semana.
+OL,17,G08.10FCuaderno mayor.
+OL,18,G08.15FBuena nueva.
+OL,19, 08.20FMisa en Espana.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/4
-OL,26,@iDN\rpmdFMrtrdCGr`sDHPrwvdDIrwVTwwdEKTw
-OL,26,A~DCFrt
+OL,26,@qDJTrpvdFMrtwdDIrwVTwxdEKTw{dISTw~DCFrt
+OL,26,A
 PN,45402
 SC,0002
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 5        Pj GSabado
+OL,1,A]MGRNE/RADIO 5        Pj GDomingo
 OL,3,A]GTodo Noticias       Pj
-OL,5,G09.20FInstinto animal en Radio 5.
-OL,6, 09.25FContando cuentos en Radio 5.
-OL,7, 09.35FLa estacion azul de los ninos.
-OL,9,G10.05FMenudo planazo en Radio 5.
-OL,10,G10.35FEn un mundo feliz.
-OL,11,G11.05FRegreso al presente.
-OL,13,G11.34FVa de cine en Radio 5.
-OL,14,G12.05FEspana rural.
-OL,15,G12.36FEsfera en Radio 5.
-OL,17,G13.00F14 horas fin de semana.
-OL,18,G13.05FSorteo de Loteria Nacional.
-OL,19,G13.20FHistorias peregrinas.
+OL,5, 09.05FInformativo territorial.
+OL,6,G09.15FActualidad cultural.
+OL,7, 09.20FLa pequeteca.
+OL,8, 09.25FContando cuentos en Radio 5.
+OL,9, 09.35FMotor 5.
+OL,10,G10.05FLibros de arena en Radio 5.
+OL,11,G10.35FLuz de Sefarad.
+OL,13,G10.40FEscapadas.
+OL,14,G10.45FHistoria peregrinas.
+OL,15,G10.50FPlaneta vivo.
+OL,16,G10.52FCuaderno de notas.
+OL,17,G11.05FCreando que es gerundio.
+OL,18,G11.10FHora America en Radio 5.
+OL,19,G11.15FGeek5D.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/4
-OL,26,@iDN\rpoDHPrwaTwvdEKTwzDKVrt~DCFrt
+OL,26,@zDGNrr~DCFrt
 PN,45403
 SC,0003
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 5        Pj GSabado
+OL,1,A]MGRNE/RADIO 5        Pj GDomingo
 OL,3,A]GTodo Noticias       Pj
-OL,5,G13.25FTodo musicales en Radio 5
-OL,6, 13:30FInformativo Territorial.
-OL,7,G14.00F14 horas Fin de Semana.
-OL,9,G14.30FEducar para la paz.
-OL,10,G15.05FTras La Tormenta.
-OL,11,G16.05FDramedias en Radio 5.
-OL,13,G16.35FLa antesala.
-OL,14,G17.05FRadioActivas en Radio 5.
-OL,15,G17.35FTolerancia cero.
-OL,17,G18.05FEl cine que viene.
-OL,18,G18.35FSostenible y renovable en Radio 5
-OL,19,G19.04FA compas.
+OL,5,G11.20FA golpe de Bit en Radio 5.
+OL,6,G11.25FRadar folk.
+OL,7,G11.35FUn idioma sin fronteras.
+OL,8,G12.05FEspana rural.
+OL,9,G12.35F33 revoluciones por domingo.
+OL,10, 13.00F14 horas fin de semana.
+OL,11,G13.30FInformativo territorial.
+OL,13,G14.00F14 horas Fin de Semana.
+OL,14,G14.30FRaiz de 5.
+OL,15,G15.05FReserva natural.
+OL,16, 15.35F10.000 lugares para viajar.
+OL,17, 15.45FDe cine.
+OL,18,G15.50FLa musica y el cine.
+OL,19,G16.05FDocumentos RNE.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/4
-OL,26,@iDN\rp{dFMrp~DCFrt
+OL,26,@pdEKTwvdDIrtzdEKrz~DCFrt
 PN,45404
 SC,0004
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 5        Pj GSabado
+OL,1,A]MGRNE/RADIO 5        Pj GDomingo
 OL,3,A]GTodo Noticias       Pj
-OL,5,G19.35FVoces que incluyen.
-OL,6,G20.00F24 Horas Fin de Semana.
-OL,8,G20.30FCodigo Crystal.
-OL,9,G21.05FPatio de voces.
-OL,10,G21.35FIrrepetibles en Radio 5.
-OL,12, 22.04FDiario de ausencias.
-OL,13,G22.20FCuaderno mayor.
-OL,14, 22.25FHora America en Radio 5.
-OL,16,G22.34FClarin.
-OL,17,G23.00F24 Horas Fin de Semana.
-OL,18,G23.30FWisteria Lane.G
+OL,5,G17.05FFuturo abierto.
+OL,6,G18.05FA hombros de gigantes.
+OL,7,G19.05FLa esencia del deporte en Radio 5
+OL,8,G19.35FVoces que incluyen.
+OL,9,G20.00F24 horas fin de semana.
+OL,10,G20.30FEn primera persona fin de semana.
+OL,12,G21.05FLa hora optimista.
+OL,13,G21.35FIrrepetibles en Radio 5.
+OL,14, 22.00FGitanos en Radio 5.F
+OL,15,G22.34FClarin.
+OL,16,G20.00F24 horas fin de semana.
+OL,17,G23.00FWisteria Lane.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/4
-OL,26,@iDN\rppDDHrwvDGNrrxdEKrt~DCFrt
+OL,26,@wdEKrt~DCFrt

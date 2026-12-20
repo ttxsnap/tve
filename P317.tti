@@ -5,28 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
-OL,3,G]Q= zu  =1= ?>5=55555=1=5A  19/dic/26
-OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
-OL,6, Nuboso  tendiendo a intervalos nubosos,
-OL,7, con precipitaciones debiles que podrian
-OL,8, ser    moderadas    en   las   sierras.
-OL,9, Temperaturas  minimas  sin cambios o en
-OL,10, ligero  descenso  y maximas sin cambios
-OL,11, en  ligero  ascenso. Viento del oeste y
-OL,12, suroeste,  con algunas rachas fuertes o
-OL,13, muy fuertes.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Badajoz  A18F  7 W5GCaceres    A14F  7
-OL,23, Merida   A17F  7 W5GPlasencia  A15F  6
-OL,26,@jDSfrgoDKVrrertqDHPrtrDKVrp~DKVrpDABrr
-OL,26,A
-FL,100,100,100,100,1FF,1FF
-PN,31702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
 OL,3,G]Q= zu  =1= ?>5=55555=1=5A  20/dic/26
 OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
 OL,6, Intervalos nubosos, con probabilidad de
@@ -43,5 +21,29 @@ OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, Badajoz  A16F  7 W5GCaceres    A12F  6
 OL,23, Merida   A14F  6 W5GPlasencia  A13F  5
 OL,26,@jDSfrgoDIRrrpDFLTwZrptDABrreTw~DKVrpDA
+OL,26,ABrr
+FL,100,100,100,100,1FF,1FF
+PN,31702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
+OL,3,G]Q= zu  =1= ?>5=55555=1=5A  21/dic/26
+OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
+OL,6, Intervalos nubosos, con probabilidad de
+OL,7, precipitaciones  debiles ocasionales en
+OL,8, el  norte,  que podran ser de nieve por
+OL,9, encima  de  1400  a  1800 metros. No se
+OL,10, descartan  brumas  y  algunos bancos de
+OL,11, niebla,   mas  probables  en  zonas  de
+OL,12, sierra.    Temperaturas    en    ligero
+OL,13, descenso.   Heladas  debiles  en  cotas
+OL,14, altas del norte. Viento del noroeste al
+OL,15, oeste, flojo a moderado.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Badajoz  A15F  6 W5GCaceres    A11F  5
+OL,23, Merida   A12F  4 W5GPlasencia  A10F  4
+OL,26,@jDSfrgodISrrpdJUrpsDFLrpudKWrr~DKVrpDA
 OL,26,ABrr
 FL,100,100,100,100,1FF,1FF

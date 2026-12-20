@@ -4,13 +4,13 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA3: Madrid - Valencia
-OL,3,S########### BActualizado:   19/12 23:40
+OL,3,S########### BActualizado:   20/12 05:10
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CV  VILLARGORDO CABRIEL  @C248 247 INCI
 OL,8,FV  VILLARGORDO CABRIEL  @F249 249 INCI
-OL,9,CV  VILLARGORDO CABRIEL  @C257 257 INCI
+OL,9,CV  REQUENA              @C289 289 INCI
 OL,10,FV  REQUENA              @F296 296 INCI
 OL,11,CV  SIETE AGUAS          @C308 310 INCI
 OL,12,FV  BUNOL                @F314 317 INCI
@@ -23,7 +23,6 @@ OL,18,
 OL,19,
 OL,20,
 OL,21,
-OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
 OL,26,@idJUrg]rdmdHQrgtDCFTguDCFTg

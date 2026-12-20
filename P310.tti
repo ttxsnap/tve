@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
-OL,3,E]Pb j5 n moj=5o5bj=5n G19/dic/26
-OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
-OL,5, Cielos   cubiertos   abriendose  claros
-OL,6, esporadicos  durante la tarde. Brumas y
-OL,7, nieblas    matinales    y   vespertinas
-OL,8, dispersas  en  las  zonas  de  montana.
-OL,9, Precipitaciones     que    seran    mas
-OL,10, frecuentes  e  intensas  en  las  horas
-OL,11, centrales  y  que,  en  la mitad norte,
-OL,12, pueden   ir   acompanadas   de   alguna
-OL,13, tormenta  dispersa y ocasional. Cota de
-OL,14, nieve  en  descenso  para alcanzar 1300
-OL,15, metros al final del dia en los sistemas
-OL,16, Central e Iberico. Temperaturas minimas
-OL,17, con  cambios ligeros, que se esperan al
-OL,18, final  del dia. Temperaturas maximas en
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Albacete A16F  7 W5GTarancon   A14F  5
-OL,21, C.Real   A15F  8 W5GGuadalajaraA14F  5
-OL,22, Cuenca   A14F  4 W5GToledo     A15F  7
-OL,23, PuertollaA16F  6 W5GTalavera R.A15F  7
-OL,26,@jDSfrgmDMZrrnDCFrppdReTwqdO_rpfrptdJUTw
-OL,26,AwDKVrtxdFMrrbrtzdFMrt_rp|dM[rw
-FL,100,100,100,100,1FF,1FF
-PN,31002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
 OL,3,E]Pb j5 n moj=5o5bj=5n G20/dic/26
 OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
 OL,5, En  las  zonas  de  montana de la mitad
@@ -58,4 +28,34 @@ OL,22, Cuenca   A 9F  1 W5GToledo     A13F  5
 OL,23, PuertollaA11F  3 W5GTalavera R.A13F  5
 OL,26,@jDSfrgmDMZTwqdISrrsDKVrrvdISrt`TwwDIRrr
 OL,26,AxDQbrryDMZrt|dM[rw
+FL,100,100,100,100,1FF,1FF
+PN,31002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
+OL,3,E]Pb j5 n moj=5o5bj=5n G21/dic/26
+OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
+OL,5, Cielos  nubosos o cubiertos, aunque con
+OL,6, grandes  claros de madrugada. Probables
+OL,7, brumas  y nieblas matinales y nocturnas
+OL,8, en cumbres del este que no se descartan
+OL,9, en  Ciudad  Real  y,  al final del dia,
+OL,10, tambien  en otras zonas menos elevadas.
+OL,11, En el nordeste, precipitaciones debiles
+OL,12, que  seran  de  nieve  por la manana en
+OL,13, torno   a   los  1200  -  1400  metros,
+OL,14, ascendiendo  la  cota  a  partir  de la
+OL,15, tarde.  En  el  resto,  probabilidad de
+OL,16, algunas   precipitaciones   debiles   y
+OL,17, dispersas  que  no  se  esperan en gran
+OL,18, parte  de la mitad occidental y que, en
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Albacete A 9F  3 W5GTarancon   A 8F  3
+OL,21, C.Real   A 7F  2 W5GGuadalajaraA 9F  3
+OL,22, Cuenca   A 7F  0 W5GToledo     A10F  3
+OL,23, PuertollaA 8F  1 W5GTalavera R.A 9F  2
+OL,26,@jDSfrgqdRertrDCFrrsDQbrrtdDIrpaTwxDO^rr
+OL,26,A|dM[rw
 FL,100,100,100,100,1FF,1FF
