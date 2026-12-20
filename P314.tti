@@ -24,7 +24,7 @@ OL,18, ligero  o  sin  cambios en el suroeste.
 OL,19, Heladas  debiles  y  dispersas en zonas
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A12F  4 W5GMadrid     A12F  6
-OL,22, Buitrago A 6F  1 W5GNavacerradaA 5F  2
+OL,22, Buitrago A 6F  2 W5GNavacerradaA 5F  1
 OL,23, Getafe   A12F  5 W5G
 OL,26,@jDSfrgpdParrsdRerttDEJTwbrrudKWTwbrrvdP
 OL,26,AartxDLXrtydFMrpgrp{dEKrr
@@ -37,25 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G21/dic/26
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
-OL,5, Cielos  nubosos  o cubiertos. Probables
-OL,6, brumas  y  nieblas en la Sierra que, al
-OL,7, final  del  dia,  podrian  extenderse a
-OL,8, zonas  dispersas del centro y sur de la
-OL,9, Comunidad.      En      la      Sierra,
-OL,10, precipitaciones  debiles  que  seran de
-OL,11, nieve por la manana en torno a los 1200
-OL,12, - 1400 metros, ascendiendo la cota a lo
-OL,13, largo  de  la tarde. En el resto, no se
-OL,14, descartan  lluvias  debiles  dispersas,
-OL,15, algo  mas  probables en los paramos del
-OL,16, sureste.  Temperaturas sin cambios o en
-OL,17, ligero descenso que sera mas acusado de
-OL,18, las maximas en el centro y sur. Heladas
-OL,19, debiles en zonas elevadas de la Sierra.
+OL,5, Intervalos  de nubes altas de madrugada
+OL,6, excepto   en   la   sierra   que  seran
+OL,7, intervalos de nubes altas y bajas dando
+OL,8, paso durante la manana a cielos nubosos
+OL,9, o  cubiertos  con nubes medias y altas;
+OL,10, por   la   tarde  tendremos  intervalos
+OL,11, nubosos  de  nubes  altas y medias para
+OL,12, terminar   el   dia   con   cielos  mas
+OL,13, cubiertos.  Probables  brumas y nieblas
+OL,14, en  la Sierra donde podran ser densas y
+OL,15, que al final del dia podrian extenderse
+OL,16, a  zonas  dispersas  del  resto  de  la
+OL,17, comunidad.      En      la      Sierra,
+OL,18, precipitaciones debiles a moderadas que
+OL,19, seran  de  nieve por la manana con cota
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A 9F  2 W5GMadrid     A 9F  7
-OL,22, Buitrago A 6F  1 W5GNavacerradaA 6F  1
+OL,22, Buitrago A 6F  1 W5GNavacerradaA 6F  0
 OL,23, Getafe   A10F  4 W5G
-OL,26,@jDSfrgoDGNrtWrtrdISrrcrpsDHPTwvDKVrrwDD
-OL,26,AHrp^rpyDLXrp[rpzDCFrp{DABrr
+OL,26,@jDSfrgnDSfrppdISTwtDIRrtfrpvdLYrpwdISrt
+OL,26,AZrtzDIRrr{DBDrp[Tw
 FL,100,100,100,100,1FF,1FF

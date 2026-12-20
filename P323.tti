@@ -24,8 +24,8 @@ OL,18, Cordillera. Vientos moderados y fuertes
 OL,19, de  oeste  y  noroeste  con  rachas muy
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aviles   A13F 10 W5GLangreo    A10F  7
-OL,22, Cangas   A 8F  5 W5GLlanes     A13F  8
-OL,23, Gijon    A13F  9 W5GOviedo     A11F  6
+OL,22, Cangas   A 8F  5 W5GLlanes     A11F  8
+OL,23, Gijon    A13F  9 W5GOviedo     A10F  7
 OL,26,@jDSfrgndReTwoDJTrrpDKVTwqDFLTwuDABrtxdH
 OL,26,AQrpyDEJrr}dBErrDBDrw
 FL,100,100,100,100,1FF,1FF
@@ -37,24 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,D]S|l4|l4||4|h4|l4|h<|h<|  4 SPREDICCION
 OL,3,D]Sn5/l4j j5n1j=*-| (= G21/dic/26
 OL,4,D]S/*%/.%*/ /.%/*%/*%/*-/  % S,,,,,,,,,
-OL,5, Cielos  nubosos  y cubiertos. Probables
-OL,6, brumas  y nieblas en zonas elevadas del
-OL,7, interior.   Precipitaciones  debiles  y
-OL,8, moderadas  que pueden ser persistentes.
-OL,9, Cota  de  nieve  en  ascenso, de 1300 a
-OL,10, 1900   -   2000   metros.  Temperaturas
-OL,11, minimas     con     cambios     ligeros
-OL,12, predominando los aumentos. Temperaturas
-OL,13, maximas en aumento, menos acusado en el
-OL,14, litoral. Heladas debiles y dispersas en
-OL,15, la  Cordillera.  Vientos  moderados  de
-OL,16, componente    oeste,   con   intervalos
-OL,17, fuertes  y  rachas muy fuertes en zonas
-OL,18, expuestas del litoral durante la tarde.
+OL,5, Cielos cubiertos. Posibilidad de brumas
+OL,6, y  bancos de nieblas en la mitad sur de
+OL,7, Narcea durante la madrugada. Lluvias de
+OL,8, debiles  a moderadas. Cota de nieve por
+OL,9, encima  de  1400  metros,  que subira a
+OL,10, 1800  a  ultimas horas. Nevadas debiles
+OL,11, en zonas altas de la Cordillera durante
+OL,12, la  primera  mitad  del dia, que pueden
+OL,13, superar  los  10  cm  en  24  horas por
+OL,14, encima  de  los 2000 metros. Minimas en
+OL,15, ascenso ligero en el extremo occidental
+OL,16, del  Principado.  Maximas en ascenso en
+OL,17, la   mitad   oriental  del  Principado,
+OL,18, siendo  el  ascenso  mas  ligero  en la
+OL,19, mitad  occidental.  Viento  de  flojo a
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aviles   A15F 10 W5GLangreo    A13F  7
-OL,22, Cangas   A11F  6 W5GLlanes     A15F  9
-OL,23, Gijon    A15F  9 W5GOviedo     A14F  9
-OL,26,@jDSfrgodO_rrsDABrtuDABrpvdISrr}dBErrDB
-OL,26,ADrw
+OL,21, Aviles   A15F 10 W5GLangreo    A14F  7
+OL,22, Cangas   A11F  5 W5GLlanes     A15F  9
+OL,23, Gijon    A16F  9 W5GOviedo     A13F  9
+OL,26,@jDSfrgpDABrrqdRerprDEJrzbrrtDMZrtvdO_rt
+OL,26,AxDJTrpzdKWrp}dBErrDBDrw
 FL,100,100,100,100,1FF,1FF

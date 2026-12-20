@@ -3,6 +3,7 @@ PN,36800
 SC,0000
 PS,8240
 OL,1, ]MQ,,,,,,A    LA PROMESA     Q,,,,,,
+OL,2,
 OL,3, ]D Semana del 14 al 18 de diciembre
 OL,4,
 OL,5,FCapitulo 968 (Lunes) 1/2
@@ -28,3 +29,4 @@ OL,24,
 OL,26,@mDBDrtoDABrtNr`qDN\rtsDDHoPtdDIr`SrpudA
 OL,26,ACrrdrwvDCFrwxdParzzDCFrw{dLYrw~dGOo_Urr
 OL,26,B
+FL,4FF,4FF,4FF,4FF,4FF,4FF

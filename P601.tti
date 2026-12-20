@@ -19,11 +19,12 @@ OL,14,F]DAC  DEs la Causa de la incidencia
 OL,15,F]DAN  DEs la Intensidad de Trafico
 OL,16,V///////////////////////////////////////
 OL,17,C]AMGuia para interpretar los Signos
-OL,18,
 OL,19,W|||||||||||||||||||||||||||||||||||||||
 OL,20, ]R/    DCirculacion Condicionada
 OL,21, ]S/    DCirculacion Irregular
 OL,22, ]Q/    DCirculacion Dificil
 OL,23, ]U/    DCirculacion Interrumpida
+OL,24,
 OL,26,@oDCFrtrDIRrwtDIRrwwdO_rpyDCFrt|DIRrw}DI
 OL,26,ARrw~DIRrwXrtDIRrw
+FL,1FF,1FF,1FF,1FF,1FF,1FF

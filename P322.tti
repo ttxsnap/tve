@@ -19,8 +19,8 @@ OL,14, mas  acusado en las maximas. Vientos de
 OL,15, oeste  y  noroeste  moderados y fuertes
 OL,16, con rachas muy fuertes.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA 9F  5 W5GS.SebastianA14F  9
-OL,23, Vitoria  A 9F  4 W5GBilbao     A12F  8
+OL,22, LaguardiaA 9F  5 W5GS.SebastianA14F  8
+OL,23, Vitoria  A 9F  4 W5GBilbao     A13F  8
 OL,26,@jDSfrgodReTwpDJTrrqDP`TwrdLYTwvDABrpVrp
 OL,26,A~DO^rp
 FL,100,100,100,100,1FF,1FF
@@ -32,23 +32,17 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D21/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,5, Cielos   nubosos  y  cubiertos.  No  se
-OL,6, descartan   algunas  brumas  y  nieblas
-OL,7, dispersas   en   zonas   elevadas   del
-OL,8, interior.   Precipitaciones  debiles  y
-OL,9, moderadas  que  pueden ser persistentes
-OL,10, en   la   mitad  norte  y  seran  menos
-OL,11, frecuentes e intensas en el extremo sur
-OL,12, de  Alava. Cota de nieve en ascenso, de
-OL,13, 1100  -  1200  metros  a  mas  de 1400.
-OL,14, Temperaturas en aumento, mas acusado en
-OL,15, las   maximas.   Vientos  moderados  de
-OL,16, componente    oeste,   con   intervalos
-OL,17, fuertes  y  rachas muy fuertes en zonas
-OL,18, expuestas del litoral durante la tarde.
+OL,6, Cielos  cubiertos. Lluvias de debiles a
+OL,7, moderadas  persistentes.  Cota de nieve
+OL,8, por encima de 1200 metros en Araba y de
+OL,9, 1400  en  Bizkaia  y  en  Gipuzkoa, que
+OL,10, subira  a 1600 a ultimas horas. Minimas
+OL,11, sin   cambios.   Maximas  sin  cambios.
+OL,12, Viento   de   flojo   a   moderado  con
+OL,13, predominio de la componente oeste.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA 9F  5 W5GS.SebastianA13F  9
-OL,23, Vitoria  A 9F  5 W5GBilbao     A13F  9
-OL,26,@jDSfrgpdO_rrrdO_rptdBEr`uDN\rpvdM[rpwDD
-OL,26,AHrp~DO^rp
+OL,22, LaguardiaA 9F  6 W5GS.SebastianA13F  9
+OL,23, Vitoria  A 8F  5 W5GBilbao     A13F  8
+OL,26,@jDSfrgnDP`rrrDCFrpRrzbrtsdISrp~DO^rp
+OL,26,A
 FL,100,100,100,100,1FF,1FF

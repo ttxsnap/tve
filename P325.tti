@@ -8,18 +8,18 @@ OL,2,T]Gtve  \^G]Q,,,,,H,,_IPs\C    POR
 OL,3,T  W"//'            CCOMUNIDADES
 OL,5,F            G     DIA  20    DIA  21
 OL,6,C]DANDALUCIA D DDDMAX. MIN.A MAX. MIN.A
-OL,8,G  Almeria         18   11   17     9
+OL,8,G  Almeria         18   11   16     9
 OL,9,F  Cadiz           17   13   16    12
-OL,10,G  Cordoba         17    5   15     3
-OL,11,F  Granada         11    3   11     0
-OL,12,G  Huelva          18    9   17     7
-OL,13,F  Jaen            13    7   11     3
-OL,14,G  Malaga          18   10   16     8
-OL,15,F  Sevilla         19    8   18     5
+OL,10,G  Cordoba         17    5   14     3
+OL,11,F  Granada         11    3   11     1
+OL,12,G  Huelva          17    9   17     7
+OL,13,F  Jaen            12    7   11     4
+OL,14,G  Malaga          18   10   16     9
+OL,15,F  Sevilla         19    8   18     6
 OL,17,C]DARAGON
 OL,19,G  Huesca           7    4    8     5
 OL,20,F  Teruel          10    1    8     2
-OL,21,G  Zaragoza        12    8   12     8
+OL,21,G  Zaragoza        12    8   11     7
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/7
 OL,24,ATemperaturas Europa y Mundo
 OL,26,@nDEJrdpDDHrtqDBDrprDBDrwudBErrvDBDrpydC
@@ -34,14 +34,14 @@ OL,2,T]Gtve  \^G]Q,,,,,H,,_IPs\C    POR
 OL,3,T  W"//'            CCOMUNIDADES
 OL,5,F            G     DIA  20    DIA  21
 OL,6,C]DASTURIAS    DDMAX. MIN. DAMAX. MIN.
-OL,8,G  Oviedo          11    6   14     9
+OL,8,G  Oviedo          10    7   13     9
 OL,10,C]DBALEARES
-OL,12,F  P.Mallorca      18   16   16    14
+OL,12,F  P.Mallorca      18   13   16    11
 OL,14,C]DCANTABRIA
-OL,16,G  Santander       15   10   15    11
+OL,16,G  Santander       14   10   15    11
 OL,18,C]DCANARIAS
-OL,20,F  Las Palmas      23   19   21    19
-OL,21,G  Tenerife        22   16   22    15
+OL,20,F  Las Palmas      23   19   22    19
+OL,21,G  Tenerife        23   19   22    18
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/7
 OL,24,ATemperaturas Europa y Mundo
 FL,326,100,100,100,1FF,1FF
@@ -54,12 +54,12 @@ OL,2,T]Gtve  \^G]Q,,,,,H,,_IPs\C    POR
 OL,3,T  W"//'            CCOMUNIDADES
 OL,6,F            G     DIA  20    DIA  21
 OL,7,C]DC.Y LEON    DD MAX. MIN. AMAX. MIN. A
-OL,9,G  Avila            8    1    7    -1
-OL,10,F  Burgos           9    3    7     3
+OL,9,G  Avila            8    1    7     0
+OL,10,F  Burgos           9    3    8     3
 OL,11,G  Leon             8    3    8     4
 OL,13,F  Palencia         9    5    8     4
-OL,14,G  Salamanca        9    2    7     2
-OL,15,F  Segovia          8    2    6     0
+OL,14,G  Salamanca        9    2    8     2
+OL,15,F  Segovia          8    2    7     1
 OL,17,G  Soria            8    2    6     2
 OL,18,F  Valladolid       9    6    9     5
 OL,19,G  Zamora           9    5   10     5
@@ -83,9 +83,9 @@ OL,12,F  Guadalajara     11    4    9     3
 OL,13,G  Toledo          13    5   10     3
 OL,15,C]DCATALUNA    AA                      A
 OL,17,F  Barcelona       16   12   15    11
-OL,18,G  Girona          17    6   15     4
-OL,19,F  Lleida          11    7   12     7
-OL,20,G  Tarragona       17   10   16    10
+OL,18,G  Girona          17    6   15     3
+OL,19,F  Lleida          11    7   11     7
+OL,20,G  Tarragona       17   10   16     9
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/7
 OL,24,ATemperaturas Europa y Mundo
 OL,26,@wdDITg
@@ -103,10 +103,10 @@ OL,7,G  Badajoz         16    7   15     6
 OL,8,F  Caceres         12    6   11     5
 OL,9,G  Plasencia       13    5   10     4
 OL,11, C]DGALICIA
-OL,12,F  A Coruna        15   12   16    11
-OL,13,G  Lugo             7    6   10     6
-OL,14,F  Ourense         11    8   12     7
-OL,15,G  Pontevedra      13    8   14    10
+OL,12,F  A Coruna        14   11   16    11
+OL,13,G  Lugo             8    6   10     6
+OL,14,F  Ourense         11    7   12     7
+OL,15,G  Pontevedra      14    8   14     9
 OL,17,C]DMADRID        A                     A
 OL,18,G  Madrid          12    6    9     7
 OL,20,C]DMURCIA        A                     A
@@ -126,13 +126,13 @@ OL,5,F            G     DIA  20    DIA  21
 OL,6,C]DNAVARRA     DDDMAX. MIN. AMAX. MIN.
 OL,7,G  Pamplona         8    4    8     4
 OL,9,C]DPAIS VASCO  A                       A
-OL,10,F  Bilbao          12    8   13     9
-OL,11,G  S.Sebastian     14    9   13     9
-OL,12,F  Vitoria          9    4    9     5
+OL,10,F  Bilbao          13    8   13     8
+OL,11,G  S.Sebastian     14    8   13     9
+OL,12,F  Vitoria          9    4    8     5
 OL,14,C]DLA RIOJA    A                       A
 OL,15,G  Logrono         10    6   11     6
 OL,17,C]DC.VALENCIANA
-OL,18,F  Alicante        19   11   17     9
+OL,18,F  Alicante        19   11   17    10
 OL,19,G  Castellon       18   10   16    11
 OL,20,F  Valencia        18   11   16    10
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 6/7

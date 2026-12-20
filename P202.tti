@@ -15,10 +15,10 @@ OL,10,FOsasuna     Villarreal   1  3      FIN
 OL,11,GSevilla     Racing S.    4  0      FIN
 OL,12,FValencia    Espanyol     0  2      FIN
 OL,13,GAlaves      Elche        -  -     D-20
-OL,14,FCelta       At.Madrid    -  -     D-20
+OL,14,FCelta       At.Madrid    0  1      2oT
 OL,15,GDeportivo   R.Madrid     -  -     D-20
 OL,16,FGetafe      Levante      -  -     D-20
-OL,17,GR.Vallecano Malaga       -  -     D-20
+OL,17,GR.Vallecano Malaga       3  2      FIN
 OL,18,FAthletic C. Real Betis   -  -     L-21
 OL,19,
 OL,20,A]GMas informacion en RTVE.es deportes
@@ -26,5 +26,6 @@ OL,21,D]CLa Quiniela.....................212
 OL,22,F]DEl Tiempo en las CC.AA.      G]D305
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,AClasificacionBLiga HypermotionCQuiniela
-OL,26,@iDIRrjudBErryDGNrp|DBDrpPrwhDFLrw
+OL,26,@iDIRrjudBErrvdReouyDGNrp|DBDrpPrwhDFLrw
+OL,26,A
 FL,203,204,212,6FF,7FF,100

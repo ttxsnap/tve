@@ -3,6 +3,7 @@ PN,37200
 SC,0000
 PS,8240
 OL,1, ]MQ,,,,,,A    LA PROMESA     Q,,,,,,
+OL,2,
 OL,3, ]D Semana del 14 al 18 de diciembre
 OL,4,
 OL,5,FCapitulo 970 (Miercoles) 1/2
@@ -27,3 +28,4 @@ OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
 OL,26,@mDBDrtQrroDABrpqDFLrtsDFLrwtdEKrpvdHQrr
 OL,26,AYrt_rr{DGNrr}DRdrp~dCGrp
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -29,10 +29,13 @@ OL,2,F]T|t`|h|,,h|  h|h|  h|  h|,| PREDICCION
 OL,3,F]T?>j, j  jj  j  j,A21/dic/26
 OL,4,F]T/% /*/,,*/,,*/*/,,*/,,*/ / ,,,,,,,,,$
 OL,6, Cielos  con intervalos de nubes bajas y
-OL,7, altas.  Temperaturas  minimas en ligero
-OL,8, ascenso;  maximas  sin cambios. Vientos
-OL,9, fuertes de componente oeste.
+OL,7, altas,  sin  descartar  precipitaciones
+OL,8, debiles    ocasionales.    Temperaturas
+OL,9, minimas  en ligero ascenso; maximas sin
+OL,10, cambios.  Vientos fuertes de componente
+OL,11, oeste,  con  rachas  ocasionalmente muy
+OL,12, fuertes.
 OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,23, Melilla  A17F 15 W5G
-OL,26,@jDSfrgoDLXrtpDFLrp
+OL,26,@jDSfrgpDABrrqDABrt^rp
 FL,100,100,100,100,1FF,1FF

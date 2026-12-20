@@ -23,8 +23,8 @@ OL,17, de  noroeste  moderados, con intervalos
 OL,18, fuertes  y  rachas muy fuertes en zonas
 OL,19, de montana y en la ribera del Ebro.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 5F -1 W5GPamplona   A 8F  4
-OL,23, Lekaroz  A10F  4 W5GTudela     A12F  7
+OL,22, Isaba    A 5F  0 W5GPamplona   A 8F  4
+OL,23, Lekaroz  A11F  3 W5GTudela     A12F  7
 OL,26,@jDSfrgnDP`TwoDP`rrqDHPrprdCGTwbTwvDSfrp
 OL,26,AwdHQrpbrr{dDITw
 FL,100,100,100,100,1FF,1FF
@@ -36,23 +36,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G21/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,5, Cielos   nubosos  y  cubiertos.  No  se
-OL,6, descartan   algunas  brumas  y  nieblas
-OL,7, dispersas en zonas elevadas de la mitad
-OL,8, norte.    Precipitaciones   debiles   y
-OL,9, moderadas  que seran persistentes en la
-OL,10, vertiente   cantabrica  y  seran  menos
-OL,11, frecuentes  e intensas en el Ebro. Cota
-OL,12, de  nieve en torno a 1200 - 1300 metros
-OL,13, en   las  sierras  del  noroeste  y  en
-OL,14, ascenso  de 900 - 1000 a mas de 1400 en
-OL,15, el  Pirineo.  Temperaturas  en aumento,
-OL,16, mas  acusado  en  las  maximas. Heladas
-OL,17, debiles    en   el   Pirineo.   Vientos
-OL,18, moderados de noroeste.
+OL,5, Cielos   muy  nubosos  que  tenderan  a
+OL,6, cubiertos   a   partir  de  la  manana.
+OL,7, Posibilidad   de  brumas  y  bancos  de
+OL,8, nieblas  en  Bidasoa y Leitzaldea, y en
+OL,9, zonas   medias   y  altas  del  Pirineo
+OL,10, durante   la   madrugada.   Lluvias  de
+OL,11, debiles  a moderadas persistentes en la
+OL,12, mitad  norte  de  la  Comunidad, siendo
+OL,13, menos probables y dispersas en la mitad
+OL,14, sur.   Cota  de  nieve  por  encima  de
+OL,15, 900-1000  metros,  que  subira a 1600 a
+OL,16, ultimas horas. Nevadas debiles en zonas
+OL,17, medias  y  altas del Pirineo durante la
+OL,18, madrugada.   Minimas  sin  cambios.  Se
+OL,19, esperan  heladas  debiles en el Pirineo
+OL,20, navarro.  Maximas en descenso ligero en
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, Isaba    A 6F -1 W5GPamplona   A 8F  4
-OL,23, Lekaroz  A10F  4 W5GTudela     A11F  7
-OL,26,@jDSfrgpDO^rrqdISrprdHQrp_rpvdM[rpxDABrp
-OL,26,AYrpyDABrr
+OL,23, Lekaroz  A10F  4 W5GTudela     A10F  7
+OL,26,@jDSfrgmdQcrpndQcTwsDABrrwDO^rpxd@ArzYrr
+OL,26,AzdGOrt{DJTrr|DFLrp
 FL,100,100,100,100,1FF,1FF
