@@ -11,15 +11,15 @@ OL,5,G 2BValencia    -Espanyol      F2 FFIN
 OL,6,G 3COsasuna     -Villarreal    F2 FFIN
 OL,7,G 4BBarcelona   -Real Socied   F1 FFIN
 OL,8,G 5CRayo Vallec -Malaga        F1 FFIN
-OL,9,G 6BCelta       -At. Madrid    F- G-
-OL,10,G 7CAlaves      -Elche         F- G-
-OL,11,G 8BDeportivo   -R. Madrid     F- G-
+OL,9,G 6BCelta       -At. Madrid    F2 FFIN
+OL,10,G 7CAlaves      -Elche         F1 FFIN
+OL,11,G 8BDeportivo   -R. Madrid     F2 FFIN
 OL,12,G 9CBurgos      -Girona        F1 FFIN
-OL,13,G10BCastellon   -Granada       F- G-
+OL,13,G10BCastellon   -Granada       F1 FFIN
 OL,14,G11CCeuta       -Eibar         F2 FFIN
 OL,15,G12BSabadell    -Las Palmas    F1 FFIN
-OL,16,G13CSporting    -Leganes       F- G-
-OL,17,G14BTenerife    -R. Oviedo     F- G-
+OL,16,G13CSporting    -Leganes       F1 FFIN
+OL,17,G14BTenerife    -R. Oviedo     FX FFIN
 OL,18,G15CAth. Club   -Betis        F - G-
 OL,19,D]G15A0     F        BOTEG12F      0,00
 OL,20,D]G14A0     F        BOTEG11F      0,00

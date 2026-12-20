@@ -8,24 +8,24 @@ OL,3,T///////*///////////////////////////////
 OL,4,C]D        EL SUELDAZO FDS
 OL,5,A]G     FECHA  PjG NUMEROPjGSERIE
 OL,6,S,,,,,,,,,,,,,,,$,,,,,,,,,$,,,,,,,,,,,,,
-OL,7,   B  13/12BDOM  G 59.305    032J
-OL,8,   B  12/12BSAB  F 87.238    055J
-OL,9,   B  06/12BDOM  G 16.659    020J
-OL,10,   B  05/12BSAB  F 09.889    014J
-OL,11,   B  29/11BDOM  G 94.343    050J
-OL,12,   B  28/11BSAB  F 68.741    028J
-OL,13,   B  22/11BDOM  G 95.519    054J
-OL,14,   B  21/11BSAB  F 69.775    047J
-OL,15,   B  15/11BDOM  G 65.209    034J
-OL,16,   B  14/11BSAB  F 08.335    022J
-OL,17,   B  08/11BDOM  G 27.764    019J
-OL,18,   B  07/11BSAB  F 65.933    034J
-OL,19,   B  01/11BDOM  G 19.185    006J
-OL,20,   B  31/10BSAB  F 40.606    044J
-OL,21,   B  25/10BDOM  G 10.104    011J
-OL,22,   B  24/10BSAB  F 63.071    021J
+OL,7,   B  19/12BSAB  G 78.222    026J
+OL,8,   B  13/12BDOM  F 59.305    032J
+OL,9,   B  12/12BSAB  G 87.238    055J
+OL,10,   B  06/12BDOM  F 16.659    020J
+OL,11,   B  05/12BSAB  G 09.889    014J
+OL,12,   B  29/11BDOM  F 94.343    050J
+OL,13,   B  28/11BSAB  G 68.741    028J
+OL,14,   B  22/11BDOM  F 95.519    054J
+OL,15,   B  21/11BSAB  G 69.775    047J
+OL,16,   B  15/11BDOM  F 65.209    034J
+OL,17,   B  14/11BSAB  G 08.335    022J
+OL,18,   B  08/11BDOM  F 27.764    019J
+OL,19,   B  07/11BSAB  G 65.933    034J
+OL,20,   B  01/11BDOM  F 19.185    006J
+OL,21,   B  31/10BSAB  G 40.606    044J
+OL,22,   B  25/10BDOM  F 10.104    011J
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,AEUROJACKPOT MARTESBNUEVOS SORTEOS
-OL,26,@mDJTrjpdFMr`rdFMr`tdFMr`vdFMr`xdFMr`zdF
-OL,26,AMr`|dFMr`~dFMr`
+OL,26,@mDJTrjodFMr`qdFMr`sdFMr`udFMr`wdFMr`ydF
+OL,26,AMr`{dFMr`}dFMr`
 FL,487,460,6FF,6FF,7FF,100

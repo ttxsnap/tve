@@ -5,48 +5,46 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   20/12 17:40
+OL,3,S########### BActualizado:   20/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA7     SANTOMERA        @C553 553 INCI
-OL,8,FA7     MURCIA           @F581 581 INCI
-OL,9,CA7     ALHAMA MURCIA    @C596 596 INCI
-OL,10,FA7     ALHAMA MURCIA    @F607 607 INCI
-OL,11,CA30    TORRE-PACHECO    @C173 173 INCI
-OL,12,FA33    BLANCA           @F  0   0 INCI
-OL,13,CA33    ABARAN           @C 10  10 INCI
-OL,14,FAP7    S.JAVIER         @F786 786 INCI
-OL,15,CRM1    S.JAVIER         @C  3   3 INCI
-OL,16,FRM1    MURCIA           @F 21  21 INCI
-OL,17,CMU33   MURCIA           @C  7   9 INCI
-OL,18,FN344   JUMILLA          @F 75  75 INCI
-OL,19,CRMB4   MURCIA           @C  2   2 INCI
-OL,20,FRMF4   MURCIA           @F  2   2 INCI
-OL,21,CRMF6   MURCIA           @C  2   2 INCI
+OL,7,CA7     LORCA            @C631 631 INCI
+OL,8,FA30    CEUTI            @F126 126 INCI
+OL,9,CA30    ALGUAZAS         @C131 131 INCI
+OL,10,FA30    MURCIA           @F166 166 INCI
+OL,11,CA30    FUENTE ALAMO MURC@C169 169 INCI
+OL,12,FA33    YECLA            @F 49  49 INCI
+OL,13,CRM2    ALHAMA MURCIA    @C  3   3 INCI
+OL,14,FMU33   MURCIA           @F  3   3 INCI
+OL,15,CMU33   MURCIA           @C  7   9 INCI
+OL,16,FRM15   MULA             @F 20  20 INCI
+OL,17,CRM15   MULA             @C 21  21 INCI
+OL,18,FN340a  LORCA            @F585 585 INCI
+OL,19,CN340a  LORCA            @C585 585 INCI
+OL,20,FN340a  ALHAMA MURCIA    @F627 627 INCI
+OL,21,CN340a  ALHAMA MURCIA    @C628 628 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrguDFLr`
+OL,26,@idJUrg_rdmdISrgpDFLrdsdGOr`
 PN,62302
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   20/12 17:40
+OL,3,S########### BActualizado:   20/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN340a  LORCA            @C589 589 INCI
-OL,8,FN340a  LORCA            @F589 589 INCI
-OL,9,CRM411  MOLINA SEGURA    @C  2   2 INCI
-OL,10,FRM424  YECLA            @F 18  18 INCI
-OL,11,CRM502  TOTANA           @C  0   0 INCI
-OL,12,FRM517  CARAVACA CRUZ    @F  4   5 INCI
-OL,13,CRM517  CARAVACA CRUZ    @C  5   4 INCI
+OL,7,CRM411  MOLINA SEGURA    @C  2   2 INCI
+OL,8,FRM424  YECLA            @F 18  18 INCI
+OL,9,CRM517  CARAVACA CRUZ    @C  4   5 INCI
+OL,10,FRM517  CARAVACA CRUZ    @F  5   4 INCI
+OL,11,CRM560  ALCANTARILLA     @C  9   9 INCI
+OL,12,FRM560  ALCANTARILLA     @F  9   9 INCI
+OL,13,CRM560  ALCANTARILLA     @C  9   9 INCI
 OL,14,FRM560  ALCANTARILLA     @F  9   9 INCI
-OL,15,CRM560  ALCANTARILLA     @C  9   9 INCI
-OL,16,FRM560  ALCANTARILLA     @F  9   9 INCI
-OL,17,CRM560  ALCANTARILLA     @C  9   9 INCI
+OL,15,CRM601  MURCIA           @C  0   0 INCI
+OL,16,FRM711  LORCA            @F 48  48 INCI
+OL,17,CRMF35  CARTAGENA        @C 22  22 INCI
 OL,18,FRMF35  CARTAGENA        @F 22  22 INCI
-OL,19,CRMF35  CARTAGENA        @C 22  22 INCI
-OL,20,FT3123  CARTAGENA        @F  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg

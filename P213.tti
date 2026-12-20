@@ -14,8 +14,8 @@ OL,9, ]A1DSevilla    A4-0DR.SantanderC]AM-0
 OL,10, ]A2DValencia   A0-2DEspanyol   C]A0-2
 OL,11, ]A3DOsasuna    A1-3DVillarreal C]A1-M
 OL,12, ]A4DBarcelona  A3-0DR.Sociedad C]AM-0
-OL,13, ]A5DCelta      A - DAt. Madrid C]A -
-OL,14, ]A6DDeportivo  A - DReal MadridC]A -
+OL,13, ]A5DCelta      A0-2DAt. Madrid C]A0-2
+OL,14, ]A6DDeportivo  A0-3DReal MadridC]A0-M
 OL,15,W###########################^###S#######
 OL,16,D]G        REPARTO DE PREMIOS
 OL,17,B6 Aciertos ( ).........C  .   ,   Euros

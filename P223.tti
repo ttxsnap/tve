@@ -15,7 +15,7 @@ OL,13,EDuran M.E.     Estudiantes    62 59 AF
 OL,15,GHozono G.J.    Kutxabank A    92 71 AF
 OL,16,EImpulso 360    Euskotren      64 54 AF
 OL,18,GSpar Girona    Innova-TSN     83 53 AF
-OL,19,EValencia BC    Cadi La Seu     -  - A
+OL,19,EValencia BC    Cadi La Seu    91 63 AF
 OL,21,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
@@ -29,16 +29,16 @@ CT,8,T
 OL,1,E]GMCLASIFICACION LIGA ENDESA FEMENINA
 OL,3, GFechaC20-12-2026
 OL,5,D]C EQUIPOS          J. G. P. FAV. CON.
-OL,6,E  1EAzulmarino Mal  13 12  1 1072  855\
-OL,7,G  2GC.Zaragoza      13 12  1 1057  852\
-OL,8,E  3EValencia BC     12 11  1 1012  759\
+OL,6,E  1EValencia BC     13 12  1 1103  822\
+OL,7,G  2GAzulmarino Mal  13 12  1 1072  855\
+OL,8,E  3EC.Zaragoza      13 12  1 1057  852\
 OL,9,G  4GHozono G.J.     13 11  2  991  833\
 OL,10,E  5EEuskotren       13  7  6  887  866\
 OL,11,G  6GImpulso 360 Es  13  7  6  862  890\
 OL,12,E  7EBaxi Ferrol     13  7  6  934  998\
-OL,13,G  8GCadi La Seu     12  6  6  763  786\
-OL,14,E  9ESpar Girona     13  6  7 1028  908\
-OL,15,G 10GP.Avenida       13  6  7  945  977\
+OL,13,G  8GSpar Girona     13  6  7 1028  908\
+OL,14,E  9EP.Avenida       13  6  7  945  977\
+OL,15,G 10GCadi La Seu     13  6  7  826  877\
 OL,16,E 11ELointek G.      13  6  7  955 1021\
 OL,17,G 12GInnova-TSN Leg  13  5  8  836  925\
 OL,18,E 13EEstudiantes     13  3 10  900  996\
@@ -47,5 +47,5 @@ OL,20,E 15ECelta F.        13  1 12  873 1046\
 OL,21,G 16GKutxabank A.    13  1 12  805  999\
 OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
 OL,24,ALIGA FEM BALONMANOBCLASIF.DEPORTIVAS
-OL,26,@idGOrguDDHrt{DDHrp
+OL,26,@idGOrgwDDHrt{DDHrp
 FL,299,200,100,100,1FF,1FF

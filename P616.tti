@@ -5,24 +5,24 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CCANTABRIA
-OL,3,S########### BActualizado:   20/12 17:40
+OL,3,S########### BActualizado:   20/12 23:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA67    POLANCO          @C186 186 INCI
-OL,8,FA67    MIENGO           @F188 189 INCI
+OL,7,CA67    TORRELAVEGA      @C182 182 INCI
+OL,8,FA67    POLANCO          @F186 186 INCI
 OL,9,CA67    MIENGO           @C188 189 INCI
 OL,10,FA67    MIENGO           @F188 189 INCI
-OL,11,CA67    MIENGO           @C188 187 INCI
+OL,11,CA67    MIENGO           @C188 189 INCI
 OL,12,FA67    MIENGO           @F188 187 INCI
-OL,13,CA67    POLANCO          @C188 188 INCI
-OL,14,FA67    MIENGO           @F188 187 INCI
-OL,15,CA67    MIENGO           @C190 190 INCI
-OL,16,FA67    MIENGO           @F190 191 INCI
-OL,17,CA67    MIENGO           @C191 191 INCI
+OL,13,CA67    MIENGO           @C188 187 INCI
+OL,14,FA67    POLANCO          @F188 188 INCI
+OL,15,CA67    MIENGO           @C188 187 INCI
+OL,16,FA67    MIENGO           @F190 190 INCI
+OL,17,CA67    MIENGO           @C190 191 INCI
 OL,18,FA67    MIENGO           @F191 191 INCI
 OL,19,CA67    MIENGO           @C191 191 INCI
-OL,20,FA67    MIENGO           @F191 192 INCI
-OL,21,CA67    MIENGO           BC191 192 INCI
+OL,20,FA67    MIENGO           @F191 191 INCI
+OL,21,CA67    MIENGO           @C191 192 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg
 PN,61602
@@ -31,23 +31,23 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CCANTABRIA
-OL,3,S########### BActualizado:   20/12 17:40
+OL,3,S########### BActualizado:   20/12 23:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA67    MIENGO           @C192 191 INCI
 OL,8,FA67    MIENGO           @F192 191 INCI
-OL,9,CA67    MIENGO           @C192 192 INCI
+OL,9,CA67    MIENGO           @C192 193 INCI
 OL,10,FA67    PIELAGOS         @F194 194 INCI
 OL,11,CA67    PIELAGOS         @C194 194 INCI
-OL,12,FN611   CAMARGO          @F203 203 INCI
-OL,13,CCA183  HERMANDAD CAMPOO AC 17  24 NEVA
+OL,12,FA67    CAMARGO          @F203 203 INCI
+OL,13,CS20    SANTANDER        @C  3   3 INCI
 OL,14,FCA183  HERMANDAD CAMPOO AF 17  24 NEVA
 OL,15,CCA183  HERMANDAD CAMPOO AC 17  24 NEVA
 OL,16,FCA183  HERMANDAD CAMPOO AF 17  24 NEVA
 OL,17,CCA183  HERMANDAD CAMPOO AC 17  24 NEVA
-OL,18,FCA280  HERMANDAD CAMPOO @F 25  42 HIEL
-OL,19,CCA643  SOBA             @C 13   8 INCI
-OL,20,FCA665  SOBA             AF  5   8 NEVA
+OL,18,FCA183  HERMANDAD CAMPOO AF 17  24 NEVA
+OL,19,CCA280  HERMANDAD CAMPOO @C 25  42 HIEL
+OL,20,FCA643  SOBA             @F 13   8 INCI
 OL,21,CCA665  SOBA             AC  5   8 NEVA
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrgrDEJrbsDEJrb
@@ -57,13 +57,14 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
 OL,2,C]T u%e5j  A]CCANTABRIA
-OL,3,S########### BActualizado:   20/12 17:40
+OL,3,S########### BActualizado:   20/12 23:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CCA665  SOBA             AC  5   8 NEVA
 OL,8,FCA665  SOBA             AF  5   8 NEVA
 OL,9,CCA665  SOBA             AC  5   8 NEVA
-OL,10,FCA700  TORRELAVEGA      @F  0   0 INUN
-OL,11,ACA916  HERMANDAD CAMPOO EA  0   4 NEVA
+OL,10,FCA665  SOBA             AF  5   8 NEVA
+OL,11,CCA700  TORRELAVEGA      @C  0   0 INUN
+OL,12,ECA916  HERMANDAD CAMPOO EE  0   4 NEVA
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg
