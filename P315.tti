@@ -22,12 +22,12 @@ OL,16, ultimas horas. Nevadas debiles en zonas
 OL,17, medias  y  altas del Pirineo durante la
 OL,18, madrugada.   Minimas  sin  cambios.  Se
 OL,19, esperan  heladas  debiles en el Pirineo
-OL,20, navarro.  Maximas en descenso ligero en
+OL,20, navarro.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, Isaba    A 6F -1 W5GPamplona   A 7F  4
 OL,23, Lekaroz  A10F  5 W5GTudela     A11F  8
 OL,26,@jDSfrgmdQcrpndQcTwsDABrrwDO^rpxd@ArzYrr
-OL,26,AzdGOrt{DJTrr|DFLrp
+OL,26,AzdGOrt{DJTrr
 FL,100,100,100,100,1FF,1FF
 PN,31502
 SC,0002
@@ -51,8 +51,7 @@ OL,15, Comunidad  durante la primera mitad del
 OL,16, dia.  Cota  de nieve por encima de 1000
 OL,17, metros,  excepto  en el Pirineo navarro
 OL,18, donde se situara en 900 metros. Nevadas
-OL,19, moderadas  en  el  Pirineo navarro, que
-OL,20, pueden  superar  los  15 cm en 24 horas
+OL,19, moderadas  en  el  Pirineo navarro.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, Isaba    A 5F -2 W5GPamplona   A 7F  2
 OL,23, Lekaroz  A10F  3 W5GTudela     A10F  5

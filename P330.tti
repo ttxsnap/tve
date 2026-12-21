@@ -3,18 +3,18 @@ PN,33001
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]GMRADIACION ULTRAVIOLETAL C18/12/2026
+OL,1,D]GMRADIACION ULTRAVIOLETAL C22/12/2026
 OL,3,  GAlicante AB1      GCeuta        AB2
 OL,4,  GAlbacete AB1      GCiudad Real  AB1
-OL,5,  GAlmeria  AB1      GCordoba      AB1
+OL,5,  GAlmeria  AB2      GCordoba      AB2
 OL,6,  GArrecife AC3      GA Coruna     AB1
 OL,7,  GAvila    AB1      GCuenca       AB1
 OL,8,  GBadajoz  AB1      GSan SebastianAB1
 OL,9,  GBarcelonaAB1      GIbiza        AB1
 OL,10,  GBilbao   FB1      GGirona       AB1
-OL,11,  GBurgos   AB1      GGranada      AB1
+OL,11,  GBurgos   AB1      GGranada      AB2
 OL,12,  GCaceres  AB1      GGuadalajara  AB1
-OL,13,  GCadiz    AB1      GHuelva       AB1
+OL,13,  GCadiz    AB2      GHuelva       AB2
 OL,14,  GCastellonAB1      GHuesca       AB1
 OL,16,C]DINTERPRETACION INDICE ULTRAVIOLETA
 OL,17,A]GCATEGORIA EXPOSICION  ]A  VALORES
@@ -33,14 +33,14 @@ PN,33002
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]GMRADIACION ULTRAVIOLETAL C18/12/2026
-OL,3, Jaen   AB1GPalencia    AB1GSegovia  AB1
-OL,4, Leon   AB1GPalma       AB1GSevilla  AB1
+OL,1,D]GMRADIACION ULTRAVIOLETAL C22/12/2026
+OL,3, Jaen   AB2GPalencia    AB1GSegovia  AB1
+OL,4, Leon   AB1GPalma       AB1GSevilla  AB2
 OL,5,GLerida AB1GLas Palmas  AC3GSoria    AB1
 OL,6, LogronoAB1GPamplona    AB1GTarragonaAB1
 OL,7, Lugo   AB1GPontevedra  AB1GTeruel   AB1
 OL,8, Madrid AB1GP.Rosario   AC3GToledo   AB1
-OL,9,GMalaga AB1GSalamanca   AB1GValencia AB1
+OL,9,GMalaga AB2GSalamanca   AB1GValencia AB1
 OL,10, Mahon  AB1GSS La GomeraAC3GValladol.AB1
 OL,11, MelillaAB2GSC La Palma AC3GValverdeEAC3
 OL,12, Murcia AB1GSC Tenerife AC3GVitoria  AB1

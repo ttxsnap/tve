@@ -4,69 +4,37 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D Domingo,20   INTERNACIONAL
+OL,2,T]Gtve C]  D  Lunes,21    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C06.00GNoticias 24H.CSUB.
-OL,6,C07.00GShalom.BTP.CSUB.
-OL,7,C07.15GMedina En Tve.BTP.CSUB.
-OL,8,C07.30GBuenas Noticias Tv.BTP.CSUB.
-OL,9,C07.45GUltimas Preguntas.BTP.CSUB.
-OL,10,C08.15GPueblo De Dios.BTP.CSUB.
-OL,11,C08.45GObjetivo Igualdad 30 (Ultimo Capi
-OL,12,      CNR-12CSUB.
-OL,13,C09.00GGuardianes Del Patrimonio.BTP.CSU
-OL,14,C09.25GEl Escarabajo Verde.BTP.CSUB.
-OL,15,C10.00GPagina Dos.BTP.CSUB.
-OL,16,C10.30GDe Seda Y Hierro.BTP.CSUB.
-OL,17,C11.00GBaserri Gourmet.BTP.CSUB.
-OL,18,      Fc02.Eneperi - Txitxardin.
-OL,19,C12.00GTurismo Rural En El Mundo.BTP.CSU
-OL,20,      Fc13.Barcelona.
-OL,21,C12.35GFlash Moda.BTP.CSUB.
-OL,23,A]GComo ver TVE Internacional ]A  D 1/3
-OL,26,@idISr`qdCGrjsdN]rjwDDHrpDBDrw
+OL,5,C06.00GTelediario Matinal.CSUB.
+OL,6,C07.50GLa Hora De La 1.CNR-16CSUB.
+OL,7,C10.35GMananeros 360.CNR-16CSUB.
+OL,8,C14.55GTelediario 1.CSUB.
+OL,9,C15.35GSaber Y Ganar.BTP.CSUB.
+OL,10,C16.20GCifras Y Letras.BTP.CSUB.
+OL,11,C16.50GDirecto Al Grano.CNR-16CSUB.
+OL,12,C18.50GLa Promesa.CNR-12CSUB.
+OL,13,      Fc960.La Promesa.
+OL,14,C19.45GValle Salvaje.CNR-12CSUB.
+OL,15,      Fc523.Episodio 523.
+OL,16,C20.30GAqui La Tierra.BTP.CSUB.
+OL,17,C20.55GTelediario 2.CSUB.
+OL,18,C21.45GTDP 2.CSUB.
+OL,19,C22.00GLa Revuelta.CNR-12CSUB.
+OL,20,      Fc370.Manuel Alonso Domingo.
+OL,23,A]GComo ver TVE Internacional ]A  D 1/2
+OL,26,@idISr`odDITwxDEJrtDBDrw
 PN,42202
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D Domingo,20   INTERNACIONAL
+OL,2,T]Gtve C]  D  Lunes,21    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C13.05GD Corazon.BNR-7CSUB.
-OL,6,C14.55GTelediario 1.CSUB.
-OL,7,C15.50GSaber Y Ganar Fin De Semana.
-OL,8,      BTP.CSUB.
-OL,9,C16.40GCine De Barrio.BTP.CSUB.
-OL,10,C16.52GCine De Barrio.CNR-12CSUB.
-OL,12,C18.20GSukha.BTP.CSUB.
-OL,13,C19.00GMaking Of Desposados.CNR-16CSUB.
-OL,14,      Fc01.Making Of Desposados.
-OL,15,C19.20GCosas Nuestras.CNR-12CSUB.
-OL,16,C20.35GAqui La Tierra.BTP.CSUB.
-OL,17,C20.55GTelediario 2.CSUB.
-OL,18,C21.55GImprescindibles Miguel Gallardo.
-OL,19,      BTP.CSUB.
-OL,20,C22.55GCachitos De Hierro Y Cromo.
-OL,21,      BTP.CSUB.
-OL,23,A]GComo ver TVE Internacional ]A  D 2/3
-OL,26,@idISr`mDGNrwxDEJrtDBDrw
-PN,42203
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D Domingo,20   INTERNACIONAL
-OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C23.55GCachitos De Hierro Y Cromo.
+OL,5,C23.15GEl Escondite (Ultimo Capitulo).
 OL,6,      BTP.CSUB.
-OL,7,C01.10GPlano General.BTP.CSUB.
-OL,8,C01.40GMetropolis.CNR-12CSUB.
-OL,9,      Fc342.Abigail Lazkoz.
-OL,10,C02.10GViaje Al Centro De La Tele.
-OL,11,      BTP.CSUB.
-OL,12,      Fc60.Pioneras De La Tele.
-OL,13,C03.10GDias De Cine.BNR-7CSUB.
-OL,14,      Fc487.Dias De Cine.
-OL,15,C04.10GNoticias 24H.CSUB.
-OL,23,A]GComo ver TVE Internacional ]A  D 3/3
-OL,26,@idISr`uDDHrtvdFMrtDBDrw
+OL,7,C00.40GSukha.BTP.CSUB.
+OL,8,C01.15GLa Noche En 24H.CSUB.
+OL,9,C03.50GNoticias 24H.CSUB.
+OL,23,A]GComo ver TVE Internacional ]A  D 2/2
+OL,26,@idISr`mdJUrj_rtDBDrw

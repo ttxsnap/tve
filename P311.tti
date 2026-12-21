@@ -10,24 +10,23 @@ OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
 OL,5, Nuboso o cubierto, en el norte y tercio
 OL,6, este precipitaciones frecuentes, pueden
 OL,7, ser  persistentes  en el extremo norte,
-OL,8, debiles   o  ocasionalmente  moderadas,
+OL,8, debiles   y  ocasionalmente  moderadas,
 OL,9, probabilidad    de    lluvias   debiles
 OL,10, ocasionales  en  el  resto.  Cota de la
-OL,11, nieve  1100  a  1400 metros, subiendo a
-OL,12, 1600  y 1900. Brumas y bancos de niebla
-OL,13, en   zonas   de  montana.  Temperaturas
-OL,14, minimas   sin   cambios   o  en  ligero
-OL,15, descenso y maximas en ligero ascenso en
-OL,16, el  norte  montanoso y sin cambios o en
-OL,17, ligero  descenso  en  el resto. Heladas
+OL,11, nieve de 1100 a 1400 metros, subiendo a
+OL,12, 1600  y 1900 metros. Brumas y bancos de
+OL,13, niebla    en    zonas    de    montana.
+OL,14, Temperaturas  minimas  sin cambios o en
+OL,15, ligero  descenso  y  maximas  en ligero
+OL,16, ascenso  en  el  norte  montanoso.
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,19, Avila    A 7F  0 W5GSegovia    A 7F  1
 OL,20, Burgos   A 8F  3 W5GSoria      A 6F  2
 OL,21, Leon     A 8F  4 W5GValladolid A 9F  5
 OL,22, Palencia A 8F  4 W5GZamora     A10F  5
 OL,23, SalamancaA 8F  2 W5G
-OL,26,@jDSfrgpDABrrqDQbrrudKWTwvDABrtwdFMrpxdH
-OL,26,AQTw{d@Ar`}dACrw
+OL,26,@jDSfrgpDABrrqDQbrrudReTwvDHPrtwdKWrpxDO
+OL,26,A^Tw{d@Ar`}dACrw
 FL,100,100,100,100,1FF,1FF
 PN,31102
 SC,0002
@@ -48,8 +47,7 @@ OL,12, Temperaturas minimas en ligero descenso
 OL,13, en  el  nordeste y en ligero ascenso en
 OL,14, el  suroeste  y  maximas  sin  cambios.
 OL,15, Heladas  debiles en zonas altas. Viento
-OL,16, del  oeste  al  noroeste, moderado, con
-OL,17, intervalos   de   fuerte  en  zonas  de
+OL,16, del  oeste  al  noroeste, moderado.
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,19, Avila    A 8F  2 W5GSegovia    A 7F  2
 OL,20, Burgos   A 7F  3 W5GSoria      A 7F  2

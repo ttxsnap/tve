@@ -4,47 +4,67 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     G]A]GTELEDEPORTE  ]D]W`|0 h4|p j
-OL,2,T]Gtve G]D  Domingo, 20    ]W  ~k5j5j
+OL,2,T]Gtve G]D   Lunes, 21     ]W  ~k5j5j
 OL,3,D]G     ]Q,,,,,,,,,,,,,,,D ]W +$+.%/# j
-OL,5,C06:10GCiclocross Copa del Mundo prueba
-OL,6,G     Gelite femenina u masculina.CSUB
-OL,7,C08.00GFutbol Copa de la Reina 1/8 final
-OL,8,F    GFCD Argual - Real Madrid.CSUB.
-OL,10,C09.40GBalonmano Liga ASOBAL jornada 14a
-OL,11,   F   Cajasol Angel Ximenez P. Genil -
-OL,12,F    F Caserio Ciudad Real.CSUB
-OL,13,C10:50GPrograma. "Estudio Estadio".CSUB.
-OL,14,C12.25GDirecto. Atletismo Cross Interna-
-OL,15,G      cional de Venta de Banos.CSUB.
-OL,17,C13.55GDirecto.Ciclocross Copa del Mundo
-OL,18,G     GPrueba elite femenina.CSUB.
-OL,19,C14.50GFutbol. Laliga EA Sports J17 re-
-OL,20,G      sumenes.CSUB.
-OL,21,C15.10GDirecto. Balonmano Cto. Europeo
-OL,22,G      femenino por el 3o puesto.CSUB.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@oDDHrzpdHQOhrdSgoqsdGOr`XrrfOhtDFLrtwDN
-OL,26,A\Tw{DDHrz|DDHrz~DLXou
+OL,5,C06:00GNatacion Copa de Espana de Clubes
+OL,6,G      Division de Honor.CSUB.
+OL,7,C07.40GBalonmano. Campeonato Europeo
+OL,8,F    G femenino final.CSUB.
+OL,10,C09.00GAtletismo. Cross Internacional de
+OL,11,G      Venta de Banos.CSUB.
+OL,12,C09:30GRugby. Documental 'Un proyecto
+OL,13,G      para cambiar el mundo'.CSUB.
+OL,15,C11.00GDocumental 'La historia del Moun-
+OL,16,G      tain Bike en Espana'.CSUB.
+OL,17,C11.15GFutbol Copa de la Reina 1/8 final
+OL,18,      FLogrono United - FC BarcelonaCSUB
+OL,20,C13.00GPrograma. "Estudio Estadio".CSUB.
+OL,21,C14.20GDirecto programa 'Estadio 2'.CSUB
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/3
+OL,26,@mdFMrw\TwndFMrwsDIRTwtdLYoTuDN\o\wDIRoT
+OL,26,AxDLXTwZo\yDDHrzzDFLTwVOh}DLXoTbo\
 PN,41802
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     G]A]GTELEDEPORTE  ]D]W`|0 h4|p j
-OL,2,T]Gtve G]D  Domingo, 20    ]W  ~k5j5j
+OL,2,T]Gtve G]D   Lunes, 21     ]W  ~k5j5j
 OL,3,D]G     ]Q,,,,,,,,,,,,,,,D ]W +$+.%/# j
-OL,5,C16:50GDirecto.Ciclocross Copa del Mundo
-OL,6,G     GPrueba elite masculina.CSUB.
-OL,7,C17.55GDirecto. Balonmano Cto. Europeo
-OL,8,F    G femenino final.CSUB.
-OL,10,C19.55GDirecto. Futbol Copa de la Reina
-OL,11,G      1/8 final:FLogrono United - FC
-OL,12,GFFFFFFBarcelona.CSUB.
-OL,13,C22.00GDirecto "Estudio Estadio".CSUB.
-OL,15,C01.25GHockey hierba PRO League.CSUB.
-OL,16,G      -Femenina:FEspana - Paises Bajos.
-OL,17,C02.50G-Masculina:FEspana - Paises Bajos
-OL,19,C01.15GCiclocross Copa del Mundo prueba
-OL,20,      Gelite femenina u masculina.CSUB
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@rdHQrzsdKWTwaOhxDKVTwYOh]rtydKWTw^rt
-OL,26,A
+OL,5,C15:00GFutbol. Laliga EA Sports J17
+OL,6,      Gresumenes.CSUB.
+OL,7,C16.05GFutbol. Laliga Hypermotion J19
+OL,8,G      resumenes.CSUB.
+OL,10,C17.05GFutbol. Final Copa del Rey 80-81
+OL,11,      FFC Barcelona - Sporting GijonCSUB
+OL,12,C18.50GFutbol. Laliga EA Sports J17
+OL,13,      Gresumenes.CSUB.
+OL,14,C19.55GFutbol. Laliga Hypermotion J19
+OL,15,       resumenes.CSUB.
+OL,17,C21.00GDirecto. 'Futbol de calle'.CSUB.
+OL,18,C22.00GFutbol. Laliga Hypermotion J19
+OL,19,       resumenes.CSUB.
+OL,20,C23.00GDirecto programa 'Estudio Estadio
+OL,21,      Gel debate'.CSUB.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/3
+OL,26,@mDDHrznDEJrzoDDHrzpDEJrzrDDHrzsDJTOhbrw
+OL,26,AtDDHrzuDEJrzvDDHrzwDEJrzyDHPoTRrz`o\zDD
+OL,26,BHrz{DEJrz|DLXoT}DHPo\
+PN,41803
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]     G]A]GTELEDEPORTE  ]D]W`|0 h4|p j
+OL,2,T]Gtve G]D   Lunes, 21     ]W  ~k5j5j
+OL,3,D]G     ]Q,,,,,,,,,,,,,,,D ]W +$+.%/# j
+OL,5,C00:30GFutbol Copa de la Reina 1/8 final
+OL,6,      FLogrono United - FC BarcelonaCSUB
+OL,8,C00.40GFutbol Copa de la Reina 1/8 final
+OL,9,G     FCD Argual - Real Madrid.CSUB.
+OL,10,C02.20GHockey hierba. PRO League mascu-
+OL,11,G      lina:FEspana - Paises Bajos.CSUB.
+OL,13,C03.45GPrograma 'Futbol de calle'.CSUB.
+OL,14,C04.45GDocumental 'La historia del Moun-
+OL,15,       tain Bike en Espana'.CSUB.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/3
+OL,26,@mDDHrznDFLTwVOhpDDHrzqdHQOhsdHQTwTOhXrt
+OL,26,AuDHPoTRrz`o\vDIRoTwDLXTwZo\

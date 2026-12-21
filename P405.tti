@@ -3,26 +3,28 @@ PN,40500
 SC,0000
 PS,8240
 OL,1,D]     G]  A]G  LA 1    ]      T?905
-OL,2,T]Gtve  ]D    Lunes, 21        T7 j55
+OL,2,T]Gtve  ]D   Martes, 22        T7 j55
 OL,3,D]G     ]  Q,,,,,,,,,,,,       T *y5
 OL,4,
-OL,5,C17.45GValle Salvaje.CNR-16.CSUB.AAD.
-OL,6,C     Fc.549
+OL,5,C17.50GValle Salvaje.CNR-16.CSUB.AAD.
+OL,6,C     Fc.550
 OL,7,
-OL,8,C18.35GLa Promesa.CNR-12.CSUB.AAD.
-OL,9,      Fc.973
+OL,8,C18.40GLa Promesa.CNR-12.CSUB.AAD.
+OL,9,      Fc.974
 OL,10,
-OL,11,C19.35GMalas lenguas.CNR-16.CSUB.
-OL,12,C20.35GAqui la tierra.BTP.CSUB.ELSE.
+OL,11,C19.45GMalas lenguas.CNR-16.CSUB.
+OL,12,C20.25GAqui la tierra.BTP.CSUB.ELSE.
 OL,13,
 OL,14,C20.55GTelediario 2.CSUB.ELSE.
-OL,15,C21.40GTeledeporte 2.CSUB.ELSE.
+OL,15,C21.50GTeledeporte.CSUB.ELSE.
 OL,16,
-OL,17,C21.55GLa Revuelta.CNR-12.CSUB.ELSE.
+OL,17,C21.55GLa Revuelta.CSUB.CNR-12.ELSE.
 OL,18,
-OL,19,C23.15GEl escondite.BTP.CSUB.AAD.
-OL,20,      FPrograma 4 (final temporada)
-OL,21,      FPrograma 3 (Tercera semifinal)
+OL,19,C22.55GLa cena de los idiotasBNR-7CSBAAD
+OL,20,     FF-
+OL,21,      F-
+OL,22,
 OL,23,A]    GMas informacion en RTVE.es
+OL,24,
 OL,26,@tDEJrtDDHrpTrw
 FL,3FF,3FF,3FF,3FF,3FF,3FF

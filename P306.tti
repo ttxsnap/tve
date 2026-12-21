@@ -20,7 +20,7 @@ OL,14, componente    oeste   en   el   extremo
 OL,15, oriental,    flojos    con   intervalos
 OL,16, moderados    en    el   resto.   Rachas
 OL,17, ocasionalmente  muy fuertes en la mitad
-OL,18, sur   de   Granada,   en   el  interior
+OL,18, sur   de   Granada.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Almeria  A16F  9 W5GHuelva     A16F  7
 OL,21, Cadiz    A16F 12 W5GJaen       A11F  4
@@ -50,7 +50,7 @@ OL,14, moderados    de    componente    oeste,
 OL,15, ocasionalmente   fuertes  en  la  mitad
 OL,16, oriental,  con  rachas  que  pueden ser
 OL,17, ocasionalmente muy fuertes en el tercio
-OL,18, oriental.   Poniente   fuerte   en   el
+OL,18, oriental.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Almeria  A19F 10 W5GHuelva     A19F  9
 OL,21, Cadiz    A18F 13 W5GJaen       A14F  7

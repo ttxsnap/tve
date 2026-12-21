@@ -21,13 +21,13 @@ OL,15, primera   mitad  del  dia,  que  pueden
 OL,16, superar  los  10  cm  en  24  horas por
 OL,17, encima  de  los 2000 metros. Minimas en
 OL,18, ascenso ligero en el extremo occidental
-OL,19, del  Principado.  Maximas en ascenso en
+OL,19, del  Principado.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aviles   A15F 10 W5GLangreo    A13F  7
 OL,22, Cangas   A11F  6 W5GLlanes     A15F  9
 OL,23, Gijon    A15F  9 W5GOviedo     A13F  9
 OL,26,@jDSfrgpDABrrfrptdM[rpud@ArzYrrwDLXrtydO
-OL,26,A_rt{DJTrp}dBErrDBDrw
+OL,26,A_rt}dBErrDBDrw
 FL,100,100,100,100,1FF,1FF
 PN,32302
 SC,0002
@@ -51,7 +51,7 @@ OL,15, Nevadas de debiles a moderadas en zonas
 OL,16, altas  de  la  Cordillera,  que  pueden
 OL,17, superar  los  10  cm  en  24  horas por
 OL,18, encima  de  los 1500 metros. Minimas en
-OL,19, descenso  ligero  en zonas del centro y
+OL,19, descenso  ligero  en zonas del centro.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aviles   A12F 10 W5GLangreo    A10F  7
 OL,22, Cangas   A10F  5 W5GLlanes     A12F  9

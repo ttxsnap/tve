@@ -14,39 +14,7 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDFrancia emplaza a Eisenkot......121@
-OL,13,
-OL,14,S||||||||||||||||||^V|||||||||||||||||||
-OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
-OL,16,C]DIndices.......300F]D
-OL,17,C]DEl Tiempo.....301F]DGaceta Sordo.800
-OL,18,C]DProgramas TVE.400F]DSubtitulos...888
-OL,19,C]DSorteos.......460F]D
-OL,20,C]DTrafico.......600F]AIndice A-Z...860
-OL,21,S//////////////////^V///////////////////
-OL,22,E]MGEl Tiempo: prediccion en CC.AA..305
-OL,23,
-OL,24,APag.+BInternacionalCDeportesFP.Pagina
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@idFMrwnDCFrpWrdoDLXrzxdACrdzdM[rt|dBErp
-OL,26,AWrd~dKWrwhDABrparp
-FL,103,120,135,101,7FF,100
-PN,10002
-SC,0000
-PS,8240
-CT,8,T
-OL,1,D]]W|||GEdicion 14.100 (C)TVEWh|| |h||
-OL,2,D]]W  jw! jw!k7jw!oz%k7j7   "}h7~}
-OL,3,D]]W / *-$/,*-$*%*-$/*%*%*-/  W/,*/"/,,
-OL,4,Q||||||||||||||||||^R|||||||||||||||||||
-OL,5,A]C    NOTICIAS     B]A    DEPORTES
-OL,6,A]GP.Pagina......101B]DIndice.......200
-OL,7,A]GNacional......102B]DFutbol.......201
-OL,8,A]GInternacional.120B]DQuiniela.....210
-OL,9,A]GDeportes......135B]DBaloncesto...220
-OL,10,A]CComicios 29-N.700B]DMotor........230
-OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDUcrania ataca puente de Crimea..127@
+OL,12,G]MDTrenes circulan en puente Crimea128@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -63,7 +31,7 @@ OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@idFMrwnDCFrpWrdoDLXrzxdACrdzdM[rt{dBErp
 OL,26,A|dKWrd~DLXrwDN\rthDABrparp
 FL,103,120,135,101,7FF,100
-PN,10003
+PN,10002
 SC,0000
 PS,8240
 CT,8,T
@@ -95,7 +63,7 @@ OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@idFMrwnDCFrpWrdoDLXrzxdACrdzdM[rt|dBErp
 OL,26,AWrd~DGNrwhDABrparp
 FL,103,120,135,101,7FF,100
-PN,10004
+PN,10003
 SC,0000
 PS,8240
 CT,8,T
@@ -127,6 +95,38 @@ OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@idFMrwnDCFrpWrdoDLXrztDGNrrxdACrdzdM[rt
 OL,26,A|dBErpWrdhDABrparp
 FL,103,120,135,101,7FF,100
+PN,10004
+SC,0000
+PS,8240
+CT,8,T
+OL,1,D]]W|||GEdicion 14.100 (C)TVEWh|| |h||
+OL,2,D]]W  jw! jw!k7jw!oz%k7j7   "}h7~}
+OL,3,D]]W / *-$/,*-$*%*-$/*%*%*-/  W/,*/"/,,
+OL,4,Q||||||||||||||||||^R|||||||||||||||||||
+OL,5,A]C    NOTICIAS     B]A    DEPORTES
+OL,6,A]GP.Pagina......101B]DIndice.......200
+OL,7,A]GNacional......102B]DFutbol.......201
+OL,8,A]GInternacional.120B]DQuiniela.....210
+OL,9,A]GDeportes......135B]DBaloncesto...220
+OL,10,A]CComicios 29-N.700B]DMotor........230
+OL,11,Q/^/////////////////R///////////////////
+OL,12,G]MDC.Mtros. aprobara indulto exFGE.103@
+OL,13,
+OL,14,S||||||||||||||||||^V|||||||||||||||||||
+OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
+OL,16,C]DIndices.......300F]D
+OL,17,C]DEl Tiempo.....301F]DGaceta Sordo.800
+OL,18,C]DProgramas TVE.400F]DSubtitulos...888
+OL,19,C]DSorteos.......460F]D
+OL,20,C]DTrafico.......600F]DIndice A-Z...860
+OL,21,S//////////////////^V///////////////////
+OL,22,C]MDEl Cine en TVE..................430
+OL,23,
+OL,24,ANOTICIASBDEPORTESCSERVICIOSFSUBTITULADO
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@idFMrwnDCFrpWrdoDLXrztDJTrpxdACrdzdM[rt
+OL,26,A|dBErpWrd
+FL,101,200,300,888,7FF,100
 PN,10005
 SC,0000
 PS,8240
@@ -142,7 +142,7 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDGobierno indultara al exfiscal..103@
+OL,12,G]MDGrupos negocian Mesa Congreso...106@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -150,15 +150,15 @@ OL,16,C]DIndices.......300F]D
 OL,17,C]DEl Tiempo.....301F]DGaceta Sordo.800
 OL,18,C]DProgramas TVE.400F]DSubtitulos...888
 OL,19,C]DSorteos.......460F]D
-OL,20,C]DTrafico.......600F]DIndice A-Z...860
+OL,20,C]DTrafico.......600F]AIndice A-Z...860
 OL,21,S//////////////////^V///////////////////
-OL,22,C]MDEl Cine en TVE..................430
+OL,22,D]MGTXT, nuevas Loterias y Sorteos..460
 OL,23,
-OL,24,ANOTICIASBDEPORTESCSERVICIOSFSUBTITULADO
+OL,24,APag.+BInternacionalCDeportesFP.Pagina
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@idFMrwnDCFrpWrdoDLXrztdJUrpxdACrdzdM[rt
-OL,26,A|dBErpWrd
-FL,101,200,300,888,7FF,100
+OL,26,@idFMrwnDCFrpWrdoDLXrzxdACrdzdM[rt|dBErp
+OL,26,AWrd~dJUrthDABrparp
+FL,103,120,135,101,7FF,100
 PN,10006
 SC,0000
 PS,8240
@@ -174,7 +174,7 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDA Vox le disgusta documentacion.105@
+OL,12,G]MDSorteo Navidad: 2.870 millones..112@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -184,12 +184,12 @@ OL,18,C]DProgramas TVE.400F]DSubtitulos...888
 OL,19,C]DSorteos.......460F]D
 OL,20,C]DTrafico.......600F]AIndice A-Z...860
 OL,21,S//////////////////^V///////////////////
-OL,22,D]MGTXT, nuevas Loterias y Sorteos..460
+OL,22,A]MGDGT: situacion de la red viaria.600
 OL,23,
 OL,24,APag.+BInternacionalCDeportesFP.Pagina
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@idFMrwnDCFrpWrdoDLXrztdParwxdACrdzdM[rt
-OL,26,A|dBErpWrd~dJUrthDABrparp
+OL,26,@idFMrwnDCFrpWrdoDLXrzxdACrdzdM[rt|dBErp
+OL,26,AWrd~DHPrwhDABrparp
 FL,103,120,135,101,7FF,100
 PN,10007
 SC,0000
@@ -206,7 +206,7 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDUn muerto en huida de planeadora112@
+OL,12,G]MDMas ataques de colonos judios...121@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -216,10 +216,10 @@ OL,18,C]DProgramas TVE.400F]DSubtitulos...888
 OL,19,C]DSorteos.......460F]D
 OL,20,C]DTrafico.......600F]AIndice A-Z...860
 OL,21,S//////////////////^V///////////////////
-OL,22,A]MGDGT: situacion de la red viaria.600
+OL,22,E]MGEl Tiempo: prediccion en CC.AA..305
 OL,23,
 OL,24,APag.+BInternacionalCDeportesFP.Pagina
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@idFMrwnDCFrpWrdoDLXrzxdACrdzdM[rt|dBErp
-OL,26,AWrd~DHPrwhDABrparp
+OL,26,@idFMrwnDCFrpWrdoDLXrztdBErp^rtxdACrdzdM
+OL,26,A[rt|dBErpWrd~dKWrwhDABrparp
 FL,103,120,135,101,7FF,100

@@ -1,26 +1,47 @@
 DE,TVE Internacional HD
-PN,60300
-SC,0000
+PN,60301
+SC,0001
 PS,8240
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
 OL,2,C]T u%e5j  A]CA2: Madrid - Barcelona
-OL,3,S########### BActualizado:   21/12 05:00
-OL,4,
+OL,3,S########### BActualizado:   21/12 11:40
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CZ  ALFAJARIN            @C339 339 INCI
-OL,8,FHU FRAGA                @F438 436 INCI
+OL,7,CM  MADRID               BC  6   4 INCI
+OL,8,FM  TORREJON ARDOZ       BF 24  21 INCI
+OL,9,CM  ALCALA HENARES       @C 34  34 INCI
+OL,10,FGU AZUQUECA HENARES     @F 44  38 INCI
+OL,11,CGU CABANILLAS CAMPO     @C 51  51 INCI
+OL,12,FSO ARCOS JALON          @F170 170 INCI
+OL,13,CSO ARCOS JALON          @C174 174 INCI
+OL,14,FZ  MONREAL ARIZA        @F181 182 INCI
+OL,15,CZ  MONREAL ARIZA        @C187 186 INCI
+OL,16,FZ  MONREAL ARIZA        @F187 188 INCI
+OL,17,CZ  CALATAYUD            @C239 237 INCI
+OL,18,FZ  EPILA                @F287 288 INCI
+OL,19,CZ  ALFAJARIN            @C339 339 INCI
+OL,20,FHU FRAGA                @F438 436 INCI
+OL,21,CL  ANGLESOLA            @C501 502 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg]rdmdHQrgpDEJrgqdDIr`tdFMrgudFMrg
+OL,26,AzDBDrb{dEKrd
+PN,60302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
+OL,2,C]T u%e5j  A]CA2: Madrid - Barcelona
+OL,3,S########### BActualizado:   21/12 11:40
+OL,5, PR       POBLACION       N KMI KMF  C
+OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CL  VILAGRASSA           @C503 502 INCI
+OL,8,FB  MONTMANEU            @F533 532 INCI
 OL,9,CB  ARGENCOLA            @C536 535 INCI
 OL,10,EB  JORBA                EE542 545 INCI
-OL,11,
 OL,12,FB  JORBA                @F546 545 INCI
-OL,13,CB  ABRERA               @C583 583 INCI
-OL,14,FB  S.FELIU LLOBREGAT    @F604 604 INCI
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,13,CB  CASTELLBISBAL        @C588 603 INCI
+OL,14,FB  PALLEJA              @F598 600 INCI
+OL,15,CB  S.FELIU LLOBREGAT    @C604 604 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,
-OL,26,@idJUrg]rdmdHQrgodEKrdqdDI{a
-FL,1FF,1FF,1FF,1FF,1FF,1FF
+OL,26,@idJUrg]rdmdHQrgqdDI{avDEJq`
