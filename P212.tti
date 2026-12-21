@@ -20,10 +20,10 @@ OL,14,G11CCeuta       -Eibar         F2 FFIN
 OL,15,G12BSabadell    -Las Palmas    F1 FFIN
 OL,16,G13CSporting    -Leganes       F1 FFIN
 OL,17,G14BTenerife    -R. Oviedo     FX FFIN
-OL,18,G15CAth. Club   -Betis        F - G-
-OL,19,D]G15A0     F        BOTEG12F      0,00
-OL,20,D]G14A0     F        BOTEG11F      0,00
-OL,21,D]G13A0     F        BOTEG10F      0,00
+OL,18,G15CAth. Club   -Betis        F2-1FFIN
+OL,19,D]G15A175   F    4.702,92G12F      4,34
+OL,20,D]G14A929   F      545,82G11F      0,00
+OL,21,D]G13A16673 F       14,26G10F      0,00
 OL,22,A]GEscrutinio solo a efecto informativo
 OL,23,R]@Resultados Liga de Futbol...202D 1/2
 OL,24,A QuinigolB Liga EA SportsC Hypermotion

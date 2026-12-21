@@ -4,22 +4,20 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA6: Madrid - A Coruna
-OL,3,S########### BActualizado:   21/12 17:40
+OL,3,S########### BActualizado:   21/12 23:30
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  MADRID               BC  9  11 INCI
-OL,8,FM  MADRID               BF 12  17 INCI
-OL,9,CM  LAS ROZAS MADRID     BC 18  13 INCI
-OL,10,FM  GALAPAGAR            @F 33  33 INCI
-OL,11,CLE TORRE BIERZO         @C355 351 INCI
-OL,12,FLE CONGOSTO             @F377 377 INCI
-OL,13,CLE TRABADELO            @C411 411 INCI
-OL,14,FLE VEGA VALCARCE        @F429 430 INCI
-OL,15,CLU BARALLA              @C461 461 INCI
-OL,16,FLU GUITIRIZ             @F538 480 INCI
-OL,17,CC  BETANZOS             @C569 569 INCI
-OL,18,FC  ARTEIXO              @F593 590 INCI
+OL,7,CM  MADRID               @C  5   5 INCI
+OL,8,FLU GUITIRIZ             @F538 480 INCI
+OL,11,
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
 OL,19,
 OL,20,
 OL,21,

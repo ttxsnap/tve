@@ -4,27 +4,27 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA1: Madrid - Irun
-OL,3,S########### BActualizado:   21/12 17:40
+OL,3,S########### BActualizado:   21/12 23:00
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CM  MADRID               @C 12  17 INCI
 OL,8,FM  MADRID               @F 12  17 INCI
-OL,9,CM  ALCOBENDAS           BC 15  18 INCI
-OL,10,FM  ALCOBENDAS           @F 16  16 INCI
-OL,11,CM  ALCOBENDAS           @C 17  14 INCI
-OL,12,FM  ALCOBENDAS           @F 17  14 INCI
-OL,13,CM  CABANILLAS SIERRA    @C 56  51 INCI
-OL,14,FM  SOMOSIERRA           BF 95  96 NEVA
-OL,15,CSG HONRUBIA CUESTA      @C140 140 INCI
-OL,16,FBU GUMIEL IZAN          @F171 171 INCI
-OL,17,CBU BAHABON ESGUEVA      @C180 179 INCI
-OL,18,FBU LERMA                @F202 203 INCI
-OL,19,CBU VILLAGONZALO PEDERNAL@C234 235 INCI
+OL,9,CM  ALCOBENDAS           @C 17  14 INCI
+OL,10,FM  ALCOBENDAS           @F 17  14 INCI
+OL,11,CM  CABANILLAS SIERRA    @C 56  51 INCI
+OL,12,FM  BUITRAGO LOZOYA      @F 74 101 INCI
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
 OL,20,
 OL,21,
 OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
-OL,26,@idJUrg]rdjdN]rzmdHQrgxdFMr`ydDIrg
+OL,26,@idJUrg]rdjdN]rzmdHQrg
 FL,1FF,1FF,1FF,1FF,1FF,1FF
