@@ -3,34 +3,31 @@ PN,45301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 3        Pj GDomingo
-OL,4,G00.00FCuerpos electricos.
-OL,6,G01.00FBlack vibes.
-OL,7,G03.00FMusica para aeropuertos
-OL,9,G05.00FUNED - Radio 3.
-OL,10,G06.00FPeriplos irradiantes.
-OL,12,G07.00FJazz es finde.
-OL,13,G08.00FCafe del sur.
-OL,15,G09.00FMediterraneo.
-OL,16,G10.00FEl bosque habitado.
-OL,18,G12.00FDilo Camilo.
-OL,19,G13.00FFallo de sistema.
-OL,21, 14.00FJoakinovsky y Perrukov.
+OL,1,A]MGRNE/RADIO 3        Pj GLunes
+OL,4,G00.00FIslas de Robinson.
+OL,6,G01.00FEn un mundo feliz.
+OL,8,G02.00FEscribano Palustre.
+OL,10,G04.00FSateli 3.
+OL,12,G05.00FEl Radar En Radio 3.
+OL,14,G06.00FNanana.
+OL,16,G09.00FHoy empieza todo.
+OL,18,G11.00F180 grados.
+OL,20,G12.00FBandeja de entrada Radio 3.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@ldHQrroDDHrzuDEJrrwdGOrp
 PN,45302
 SC,0002
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 3        Pj GDomingo
-OL,4,G15.00FTres en la carretera.
-OL,5,G16.00FLa libelula.
-OL,7,G17.00FAlguien deberia prohibir los do-
-OL,8,F      mingos por la tarde.
-OL,10,G18.00FDuendeando.
-OL,11,G19 00FLos Ultrasonicos.
-OL,13,G20.00FEspeciales Radio 3.
-OL,14,G22.00FLugares ocultos.
-OL,16,G23.00FComo lo oyes.
+OL,1,A]MGRNE/RADIO 3        Pj GLunes
+OL,4,G13.00FAltagama.
+OL,6,G14.00FCuando los elefantes suenan con
+OL,7,G     Fla musica.
+OL,9,G15.00FTerritorio 9.
+OL,11,G16.00FGeneracion Ya.
+OL,13,G18.00FTurbo 3.
+OL,15,G20.00FEfecto Doppler.
+OL,17,G21.00FEl resto es ruido.
+OL,19,G22.00FEl sotano.
+OL,21,G23.00FEl vuelo del Fenix.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@mdFMrroDJTrtsdHQrw
+OL,26,@ndO_TwodEKrzsdGOrw{dEKrw}dJUrr

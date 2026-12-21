@@ -8,7 +8,10 @@ OL,3,T  C     DE LA PRIMITIVA
 OL,4,                              Domingo
 OL,5,A]BSorteo:G51/26   BG Fecha: 20/12/2026
 OL,6,C       M  COMBINACION:E         CLAVE
+OL,7,
 OL,8,MD]G19D\]G30D\]G35D\]G46D\]G51 \E]G5  \
+OL,9,
+OL,10,
 OL,11,A]F]DAciertosD   Premios     EurosA   ]
 OL,12,A]
 OL,13,A]F  1a  5+1 GBote......26.700.000,00

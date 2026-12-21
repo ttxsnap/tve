@@ -8,8 +8,12 @@ OL,3,T///////*///////////////////////////////
 OL,4,C]A         SORTEO TRIPLEX (DOMINGO)
 OL,5,A ]GSORTEO 1 \A]GSORTEO 2 \A]GSORTEO 3 \
 OL,6,B ]MD7 6 6   \B]MD8 9 0   \B]MD4 2 3   \
+OL,7,
+OL,8,
 OL,9,       A]GSORTEO 4 \A]GSORTEO 5 \
 OL,10,      \B]MD9 9 8   \B] D8 9 1   \
+OL,11,
+OL,12,
 OL,13,D]G     CATEGORIA DE LOS PREMIOS
 OL,14, 1 Tres cifras y mismo orden....150,00 E
 OL,15,F2 Tres cifras y orden distinto..10,00 E
@@ -19,7 +23,6 @@ OL,18,F4 Las dos ultimas cifras y
 OL,19,F  en el mismo orden..............2,00 E
 OL,20, 5 La primera cifra...............0,50 E
 OL,21,F6 La ultima cifra................0,50 E
-OL,22,
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,AEXTRAS DE LA ONCEBNUEVOS SORTEOS
 OL,26,@udGOrdzdEKrz}DCFrz

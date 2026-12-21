@@ -5,46 +5,36 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   20/12 23:40
+OL,3,S########### BActualizado:   21/12 05:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA7     LORCA            @C631 631 INCI
-OL,8,FA30    CEUTI            @F126 126 INCI
+OL,7,CA7     MURCIA           @C570 571 INCI
+OL,8,FA7     LORCA            @F637 637 INCI
 OL,9,CA30    ALGUAZAS         @C131 131 INCI
-OL,10,FA30    MURCIA           @F166 166 INCI
-OL,11,CA30    FUENTE ALAMO MURC@C169 169 INCI
-OL,12,FA33    YECLA            @F 49  49 INCI
-OL,13,CRM2    ALHAMA MURCIA    @C  3   3 INCI
-OL,14,FMU33   MURCIA           @F  3   3 INCI
-OL,15,CMU33   MURCIA           @C  7   9 INCI
-OL,16,FRM15   MULA             @F 20  20 INCI
-OL,17,CRM15   MULA             @C 21  21 INCI
-OL,18,FN340a  LORCA            @F585 585 INCI
-OL,19,CN340a  LORCA            @C585 585 INCI
-OL,20,FN340a  ALHAMA MURCIA    @F627 627 INCI
-OL,21,CN340a  ALHAMA MURCIA    @C628 628 INCI
+OL,10,FMU30   MURCIA           @F  1   1 INCI
+OL,11,CMU33   MURCIA           @C  0   0 INCI
+OL,12,FMU33   MURCIA           @F  7   9 INCI
+OL,13,CN332   S.JAVIER         @C 32  32 INCI
+OL,14,FRM15   MULA             @F 21  21 INCI
+OL,15,CRM424  YECLA            @C 18  18 INCI
+OL,16,FRM517  CARAVACA CRUZ    @F  4   5 INCI
+OL,17,CRM517  CARAVACA CRUZ    @C  5   4 INCI
+OL,18,FRM560  ALCANTARILLA     @F  9   9 INCI
+OL,19,CRM560  ALCANTARILLA     @C  9   9 INCI
+OL,20,FRM560  ALCANTARILLA     @F  9   9 INCI
+OL,21,CRM560  ALCANTARILLA     @C  9   9 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpDFLrdsdGOr`
+OL,26,@idJUrg_rdmdISrg
 PN,62302
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   20/12 23:40
+OL,3,S########### BActualizado:   21/12 05:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CRM411  MOLINA SEGURA    @C  2   2 INCI
-OL,8,FRM424  YECLA            @F 18  18 INCI
-OL,9,CRM517  CARAVACA CRUZ    @C  4   5 INCI
-OL,10,FRM517  CARAVACA CRUZ    @F  5   4 INCI
-OL,11,CRM560  ALCANTARILLA     @C  9   9 INCI
-OL,12,FRM560  ALCANTARILLA     @F  9   9 INCI
-OL,13,CRM560  ALCANTARILLA     @C  9   9 INCI
-OL,14,FRM560  ALCANTARILLA     @F  9   9 INCI
-OL,15,CRM601  MURCIA           @C  0   0 INCI
-OL,16,FRM711  LORCA            @F 48  48 INCI
-OL,17,CRMF35  CARTAGENA        @C 22  22 INCI
-OL,18,FRMF35  CARTAGENA        @F 22  22 INCI
+OL,7,CRMF35  CARTAGENA        @C 22  22 INCI
+OL,8,FRMF35  CARTAGENA        @F 22  22 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg

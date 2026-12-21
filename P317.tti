@@ -5,30 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
-OL,3,G]Q= zu  =1= ?>5=55555=1=5A  20/dic/26
-OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
-OL,6, Intervalos nubosos, con probabilidad de
-OL,7, precipitaciones debiles dispersas en el
-OL,8, norte montanoso, que podran se de nieve
-OL,9, por   encima   de   1400   metros,  sin
-OL,10, descartar  alguna  aislada en el resto.
-OL,11, Temperaturas   en   descenso.   Heladas
-OL,12, debiles  en  zonas  altas  de  montana.
-OL,13, Viento  del oeste y noroeste moderados,
-OL,14, con  probables rachas muy fuertes en el
-OL,15, norte.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Badajoz  A16F  7 W5GCaceres    A12F  6
-OL,23, Merida   A14F  6 W5GPlasencia  A13F  5
-OL,26,@jDSfrgoDIRrrpDFLTwZrptDABrreTw~DKVrpDA
-OL,26,ABrr
-FL,100,100,100,100,1FF,1FF
-PN,31702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
 OL,3,G]Q= zu  =1= ?>5=55555=1=5A  21/dic/26
 OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
 OL,6, Intervalos nubosos, con probabilidad de
@@ -46,4 +22,23 @@ OL,22, Badajoz  A15F  6 W5GCaceres    A11F  5
 OL,23, Merida   A12F  4 W5GPlasencia  A10F  4
 OL,26,@jDSfrgodISrrpdJUrpsDFLrpudKWrr~DKVrpDA
 OL,26,ABrr
+FL,100,100,100,100,1FF,1FF
+PN,31702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
+OL,3,G]Q= zu  =1= ?>5=55555=1=5A  22/dic/26
+OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
+OL,6, Nuboso,  sin  descartar precipitaciones
+OL,7, debiles  dispersas,  tendiendo  a  poco
+OL,8, nuboso  en  la  segunda  mitad del dia.
+OL,9, Cota  de  la  nieve 2000 a 1400 metros.
+OL,10, Temperaturas  en  ascenso.  Viento  del
+OL,11, oeste al noroeste, moderado.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Badajoz  A17F  8 W5GCaceres    A13F  8
+OL,23, Merida   A16F  8 W5GPlasencia  A14F  7
+OL,26,@jDSfrgoDABrrpdRert~DKVrpDABrr
 FL,100,100,100,100,1FF,1FF

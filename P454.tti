@@ -3,94 +3,109 @@ PN,45401
 SC,0001
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 5        Pj GDomingo
+OL,1,A]MGRNE/RADIO 5        Pj GLunes
 OL,3,A]GTodo Noticias       Pj
-OL,5,G00.05FAl margen de la ley.
-OL,6, 02.05FEspacio en blanco.
-OL,7,G03.05FCruce de cables.
-OL,8, 04.05FHistoria de fe.
-OL,9, 04.23FLa voz de Tora.
-OL,10,G04.41FMiradas.
-OL,11, 05.05FFrontera.
-OL,13, 06.05FJuntos paso a paso.
-OL,14, 07.05FEconomia de bolsillo.
-OL,15,G07.30FCronica de Espana.
-OL,16,G08.00FEspana a las 8 fin de semana.
-OL,17,G08.10FCuaderno mayor.
-OL,18,G08.15FBuena nueva.
-OL,19, 08.20FMisa en Espana.
+OL,5,G00.05FDocumento RNE.
+OL,6,G01.05FMemoria delfin.
+OL,7,G03.04FSapiens.
+OL,8,G03.57FAlborada.
+OL,10, 04.05FEl despertador de RNE.
+OL,11,G06.00FLas mananas de RNE.
+OL,12,G07.45FInformativo Territorial.
+OL,14,G08.30FMas cerca:
+OL,15,G08.45F-Reportajes Emisoras.
+OL,16,G09.34F-Trafico.
+OL,17,G09.47F-Cronica internacional.
+OL,18,G10.04F-Informativo Territorial.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/4
-OL,26,@qDJTrpvdFMrtwdDIrwVTwxdEKTw{dISTw~DCFrt
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/5
+OL,26,@ndISrtsdFMTwvDDHrpxDEJrpyDEJrw~DCFrt
 OL,26,A
 PN,45402
 SC,0002
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 5        Pj GDomingo
+OL,1,A]MGRNE/RADIO 5        Pj GLunes
 OL,3,A]GTodo Noticias       Pj
-OL,5, 09.05FInformativo territorial.
-OL,6,G09.15FActualidad cultural.
-OL,7, 09.20FLa pequeteca.
-OL,8, 09.25FContando cuentos en Radio 5.
-OL,9, 09.35FMotor 5.
-OL,10,G10.05FLibros de arena en Radio 5.
-OL,11,G10.35FLuz de Sefarad.
-OL,13,G10.40FEscapadas.
-OL,14,G10.45FHistoria peregrinas.
-OL,15,G10.50FPlaneta vivo.
-OL,16,G10.52FCuaderno de notas.
-OL,17,G11.05FCreando que es gerundio.
-OL,18,G11.10FHora America en Radio 5.
-OL,19,G11.15FGeek5D.
+OL,5,G10.06F-Trafico. / El tiempo.
+OL,6,G10.08FMas cerca.
+OL,7,G10.17FHistoria y ciencia por un tubo.
+OL,8,G10.20FRAE informa.
+OL,10,G10.25FRebobinando.
+OL,11,G10.34FTrafico. / La Bolsa.
+OL,12,G10.47FReportajes Emisoras.
+OL,13,G10.52FPuerta al presente.
+OL,15,G10.57FSin rodeos.
+OL,16,G11.04FInformativo Territorial.
+OL,17,G11.06FTrafico. / El Tiempo.
+OL,18,G11.17FDiez minutos bien empleados.
+OL,19,G11.27FRadar folk.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/4
-OL,26,@zDGNrr~DCFrt
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/5
+OL,26,@mDEJrpnDDHrpsdDIrpydDIrp~DCFrt
 PN,45403
 SC,0003
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 5        Pj GDomingo
+OL,1,A]MGRNE/RADIO 5        Pj GLunes
 OL,3,A]GTodo Noticias       Pj
-OL,5,G11.20FA golpe de Bit en Radio 5.
-OL,6,G11.25FRadar folk.
-OL,7,G11.35FUn idioma sin fronteras.
-OL,8,G12.05FEspana rural.
-OL,9,G12.35F33 revoluciones por domingo.
-OL,10, 13.00F14 horas fin de semana.
-OL,11,G13.30FInformativo territorial.
-OL,13,G14.00F14 horas Fin de Semana.
-OL,14,G14.30FRaiz de 5.
-OL,15,G15.05FReserva natural.
-OL,16, 15.35F10.000 lugares para viajar.
-OL,17, 15.45FDe cine.
-OL,18,G15.50FLa musica y el cine.
-OL,19,G16.05FDocumentos RNE.
+OL,5, 11.34FTrafico.
+OL,6,G11 45FEsta noche... un clasico.
+OL,7,G11.52FReportajes emisoras.
+OL,9,G11.57FExtravaganza.
+OL,10, 12.04FInformativo Territorial.
+OL,11,G12.06FTrafico. / El Tiempo.
+OL,13, 12.08FMas cerca.
+OL,14,G12.20FMobility city.
+OL,15,G12.25FExtravaganza.
+OL,17, 12.35FTrafico.
+OL,18, 12.36FEl vestuario en Radio 5.
+OL,19,G13.17FHistoria del vino.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/4
-OL,26,@pdEKTwvdDIrtzdEKrz~DCFrt
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/5
+OL,26,@mdDIrpnDMZrpsdDIrpuDDHrpydDIrp~DCFrt
+OL,26,A
 PN,45404
 SC,0004
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 5        Pj GDomingo
+OL,1,A]MGRNE/RADIO 5        Pj GLunes
 OL,3,A]GTodo Noticias       Pj
-OL,5,G17.05FFuturo abierto.
-OL,6,G18.05FA hombros de gigantes.
-OL,7,G19.05FLa esencia del deporte en Radio 5
-OL,8,G19.35FVoces que incluyen.
-OL,9,G20.00F24 horas fin de semana.
-OL,10,G20.30FEn primera persona fin de semana.
-OL,12,G21.05FLa hora optimista.
-OL,13,G21.35FIrrepetibles en Radio 5.
-OL,14, 22.00FGitanos en Radio 5.F
-OL,15,G22.34FClarin.
-OL,16,G20.00F24 horas fin de semana.
-OL,17,G23.00FWisteria Lane.
+OL,5,G13.22FVinetas y bocadillos
+OL,6,G13.27FCinco pistas.
+OL,7,G13.40FInformativo Territorial.
+OL,9,G14.00FMediodia en RNE.
+OL,10,G15.04FTrafico. /El tiempo.
+OL,12,G15.08FCuidate con Radio 5.
+OL,13,G15.34FTrafico.
+OL,15,G15.35FCinco pistas.
+OL,16,G16.04FInformativo Territorial.
+OL,18,G16.06FTrafico. /El tiempo.
+OL,19, 16.08FEl ojo critico.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/4
-OL,26,@wdEKrt~DCFrt
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/5
+OL,26,@mdDITwqdFMrtrdDIrptdDIrtudDIrpzdDIrp{DH
+OL,26,APrt~DCFrt
+PN,45405
+SC,0005
+PS,8240
+CT,8,T
+OL,1,A]MGRNE/RADIO 5        Pj GLunes
+OL,3,A]GTodo Noticias       Pj
+OL,5, 17.08FFin de mes.
+OL,6, 18.08FCinco continentes.
+OL,7,G19.08FMobility city.
+OL,9,G19.13FMil mundos en Radio 5.
+OL,10,G19.17FVinetas y bocadillos.
+OL,12,G19.22FPara que veas.
+OL,13,G19.27FRebobinando.
+OL,15,G19.30F24 horas.
+OL,16,G23.30FEl ultimo tren,
+OL,21,D]C* Boletines RNE de 5' a lo largo del
+OL,22,D]C  dia.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 5/5
+OL,26,@rdDITwxDEJrz~DCFrt

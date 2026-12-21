@@ -5,24 +5,24 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CPAIS VASCO
-OL,3,S########### BActualizado:   20/12 22:40
+OL,3,S########### BActualizado:   21/12 05:20
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA8     BASAURI          @C111 113 INCI
-OL,8,FN1     LASARTE-ORIA     AF452 453 INCI
-OL,9,CA15    HERNANI          @C166 166 INCI
-OL,10,FAP1    BERGARA          AF135 137 INCI
-OL,11,CAP1    EIBAR            AC146 146 INCI
-OL,12,FAP8    IRUN             AF  0   0 INCI
-OL,13,CAP8    OIARTZUN         AC 12  12 INCI
-OL,14,FAP8    ERRENTERIA       @F 13  11 INCI
-OL,15,CAP8    ASTIGARRAGA      @C 18  15 INCI
-OL,16,FAP8    ASTIGARRAGA      AF 19  19 INCI
-OL,17,CAP8    ZUMAIA           AC 45  45 INCI
-OL,18,FAP8    EIBAR            AF 74  74 INCI
-OL,19,CAP68   OROZKO           @C 19  22 INCI
-OL,20,FGI11   USURBIL          AF  2   2 INCI
-OL,21,CGI41   ASTIGARRAGA      AC  0   0 INCI
+OL,8,FN1     IDIAZABAL        @F407 407 INCI
+OL,9,CN1     ANDOAIN          @C448 448 INCI
+OL,10,FN1     LASARTE-ORIA     AF452 453 INCI
+OL,11,CAP1    ESKORIATZA       @C117 117 INCI
+OL,12,FAP1    ESKORIATZA       @F117 118 INCI
+OL,13,CAP1    ESKORIATZA       @C119 119 INCI
+OL,14,FAP1    BERGARA          AF135 137 INCI
+OL,15,CAP1    BERGARA          AC140 140 INCI
+OL,16,FAP1    EIBAR            AF146 146 INCI
+OL,17,CAP8    OIARTZUN         AC 12  12 INCI
+OL,18,FAP8    ERRENTERIA       @F 13  11 INCI
+OL,19,CAP8    ASTIGARRAGA      @C 18  15 INCI
+OL,20,FAP8    ASTIGARRAGA      AF 19  19 INCI
+OL,21,CAP8    ZUMAIA           AC 45  45 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdjDHPrdmdISrg
 PN,62502
@@ -31,21 +31,17 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CPAIS VASCO
-OL,3,S########### BActualizado:   20/12 22:40
+OL,3,S########### BActualizado:   21/12 05:20
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN634   DEBA             AC 48  48 INCI
-OL,8,FN634   MALLABIA         AF 69  69 INCI
+OL,7,CAP68   OROZKO           @C 19  22 INCI
+OL,8,FGI11   USURBIL          AF  2   2 INCI
 OL,9,CN634   ETXEBARRI        @C106 106 INCI
-OL,10,FBI623  IURRETA          @F 28  28 INCI
+OL,10,EBI626  BILBAO           EE  2   2 INCI
 OL,11,ABI626  BILBAO           EA  2   2 INCI
-OL,12,EBI626  BILBAO           EE  2   2 INCI
-OL,13,CBI631  MUNGIA           AC 18  18 INCI
-OL,14,FBI637  LEIOA            @F 13  13 INCI
-OL,15,CBI2405 LEKEITIO         @C 66  66 INCI
-OL,16,FBI3702 ZARATAMO         @F  9   9 INCI
-OL,17,CGI3410 HERNANI          @C  9   9 INCI
-OL,18,FGI3420 OIARTZUN         AF  3   3 INCI
-OL,19,CGI3554 ARRASATE/MONDRAGOAC  1   1 INCI
+OL,12,FBI631  MUNGIA           AF 18  18 INCI
+OL,13,CBI637  LEIOA            @C 13  13 INCI
+OL,14,FBI3702 ZARATAMO         @F  9   9 INCI
+OL,15,CGI2631 ASTEASU          AC 11  11 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDHPrdmdISrg{DLXrg
+OL,26,@idJUrg_rdjDHPrdmdISrg

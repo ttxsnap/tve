@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]P|l4|l4|||h<|h4 h4|hvi4|l4 QPREDICCION
-OL,3,A]Pb1n5  j=j5 j5j?5n5 G20/dic/26
-OL,4,C]P/.%/*% / *%/*-,*-/*%*%/*% Q,,,,,,,,,
-OL,5, En   el   extremo   norte  del  Pirineo
-OL,6, occidental,         cubierto        con
-OL,7, precipitaciones en general debiles, que
-OL,8, seran  moderadas  y  persistentes en el
-OL,9, Valle  de Aran; en el resto, nuboso con
-OL,10, baja     probabilidad     de     alguna
-OL,11, precipitacion debil y dispersa. Cota de
-OL,12, nieve   entre   900   y   1100  m,  con
-OL,13, acumulaciones  significativas  de nieve
-OL,14, en  el Valle de Aran y el extremo norte
-OL,15, del  Pirineo  occidental  por encima de
-OL,16, 1100-1300  m con ventisca. Temperaturas
-OL,17, minimas   en  ligero  descenso  en  los
-OL,18, Pirineos,  y  con cambios ligeros en el
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, BarcelonaA16F 12 W5GLleida     A11F  7
-OL,21, Sabadell A14F  6 W5GS.D'Urgel  A10F  1
-OL,22, Figueres A16F  6 W5GReus       A16F  8
-OL,23, Girona   A17F  6 W5GTarragona  A17F 10
-OL,26,@jDSfrgodN]rrpDBDrpqdFMrpsDFLrwPrrvdISrp
-OL,26,AyDABrt
-FL,100,100,100,100,1FF,1FF
-PN,31202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]P|l4|l4|||h<|h4 h4|hvi4|l4 QPREDICCION
 OL,3,A]Pb1n5  j=j5 j5j?5n5 G21/dic/26
 OL,4,C]P/.%/*% / *%/*-,*-/*%*%/*% Q,,,,,,,,,
 OL,5, En   el   extremo   norte  del  Pirineo
@@ -55,7 +25,37 @@ OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, BarcelonaA15F 11 W5GLleida     A11F  7
 OL,21, Sabadell A14F  6 W5GS.D'Urgel  A 8F  1
 OL,22, Figueres A16F  6 W5GReus       A15F  7
-OL,23, Girona   A15F  3 W5GTarragona  A17F 10
+OL,23, Girona   A15F  3 W5GTarragona  A16F  9
 OL,26,@jDSfrgodParrpdDIrpqdJUrpwDKVrrxDIRrr
+OL,26,A
+FL,100,100,100,100,1FF,1FF
+PN,31202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]P|l4|l4|||h<|h4 h4|hvi4|l4 QPREDICCION
+OL,3,A]Pb1n5  j=j5 j5j?5n5 G22/dic/26
+OL,4,C]P/.%/*% / *%/*-,*-/*%*%/*% Q,,,,,,,,,
+OL,5, En la divisoria del Pirineo occidental,
+OL,6, muy    nuboso    con    precipitaciones
+OL,7, moderadas y persistentes en el Valle de
+OL,8, Aran  y  divisoria  de  Lleida;  en  el
+OL,9, resto, intervalos nubosos sin descartar
+OL,10, precipitaciones  debiles  y aisladas en
+OL,11, Girona.  Cota  de nieve entre 1400-1600
+OL,12, m, bajando durante el dia a 800-1000 m,
+OL,13, con  acumulaciones  significativas  por
+OL,14, encima  de  900-1100  m y con ventisca.
+OL,15, Temperaturas   con   cambios   ligeros.
+OL,16, Heladas  en  el  Pirineo, debiles en el
+OL,17, resto  del  interior de la mitad norte.
+OL,18, En el Ampurdan y los Pirineos, a partir
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, BarcelonaA16F 10 W5GLleida     A12F  6
+OL,21, Sabadell A14F  4 W5GS.D'Urgel  A 8F  1
+OL,22, Figueres A13F  6 W5GReus       A14F  6
+OL,23, Girona   A14F  4 W5GTarragona  A16F  9
+OL,26,@jDSfrgpdACrprdISrrtDLXrtxDN\rrzdFMrp
 OL,26,A
 FL,100,100,100,100,1FF,1FF

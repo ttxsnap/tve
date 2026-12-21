@@ -5,27 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,F]T|t`|h|,,h|  h|h|  h|  h|,| PREDICCION
-OL,3,F]T?>j, j  jj  j  j,A20/dic/26
-OL,4,F]T/% /*/,,*/,,*/*/,,*/,,*/ / ,,,,,,,,,$
-OL,6, Cielos  con intervalos de nubes bajas y
-OL,7, medias,  con  precipitaciones debiles a
-OL,8, moderadas,  mas  probables  e  intensas
-OL,9, durante   la  primera  mitad  del  dia.
-OL,10, Temperaturas   minimas   sin   cambios;
-OL,11, maximas en descenso. Vientos fuertes de
-OL,12, componente   oeste,   con   rachas  muy
-OL,13, fuertes.
-OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, Melilla  A18F 13 W5G
-OL,26,@jDSfrgoDP`rrpDGNrpqdRertrdHQrtsDABrp
-OL,26,A
-FL,100,100,100,100,1FF,1FF
-PN,32102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,F]T|t`|h|,,h|  h|h|  h|  h|,| PREDICCION
 OL,3,F]T?>j, j  jj  j  j,A21/dic/26
 OL,4,F]T/% /*/,,*/,,*/*/,,*/,,*/ / ,,,,,,,,,$
 OL,6, Cielos  con intervalos de nubes bajas y
@@ -36,6 +15,24 @@ OL,10, cambios.  Vientos fuertes de componente
 OL,11, oeste,  con  rachas  ocasionalmente muy
 OL,12, fuertes.
 OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, Melilla  A17F 15 W5G
+OL,23, Melilla  A18F 15 W5G
 OL,26,@jDSfrgpDABrrqDABrt^rp
+FL,100,100,100,100,1FF,1FF
+PN,32102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,F]T|t`|h|,,h|  h|h|  h|  h|,| PREDICCION
+OL,3,F]T?>j, j  jj  j  j,A22/dic/26
+OL,4,F]T/% /*/,,*/,,*/*/,,*/,,*/ / ,,,,,,,,,$
+OL,6, Cielos  nubosos  o muy nubosos de nubes
+OL,7, bajas   y  medias  con  precipitaciones
+OL,8, debiles  a  moderadas. Temperaturas con
+OL,9, pocos   cambios.   Vientos  fuertes  de
+OL,10, componente     oeste,     con    rachas
+OL,11, ocasionalmente muy fuertes.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, Melilla  A19F 15 W5G
+OL,26,@jDSfrgpDABrr
 FL,100,100,100,100,1FF,1FF
