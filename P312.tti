@@ -19,7 +19,8 @@ OL,13, de   1000-1200   m,   y  con  ventisca.
 OL,14, Temperaturas  sin  cambios  o en ligero
 OL,15, descenso.  Heladas  debiles a moderadas
 OL,16, en  el Pirineo, debiles en el resto del
-OL,17, interior de la mitad norte.
+OL,17, interior de la mitad norte. En la mitad
+OL,18, sur  y  zonas  altas  de  los Pirineos,
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, BarcelonaA15F 11 W5GLleida     A11F  7
 OL,21, Sabadell A14F  6 W5GS.D'Urgel  A 8F  1
@@ -36,23 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]P|l4|l4|||h<|h4 h4|hvi4|l4 QPREDICCION
 OL,3,A]Pb1n5  j=j5 j5j?5n5 G22/dic/26
 OL,4,C]P/.%/*% / *%/*-,*-/*%*%/*% Q,,,,,,,,,
-OL,5, En la divisoria del Pirineo occidental,
-OL,6, muy    nuboso    con    precipitaciones
-OL,7, moderadas y persistentes en el Valle de
-OL,8, Aran  y  divisoria  de  Lleida;  en  el
-OL,9, resto, intervalos nubosos sin descartar
-OL,10, precipitaciones  debiles  y aisladas en
-OL,11, Girona.  Cota  de nieve entre 1400-1600
-OL,12, m, bajando durante el dia a 800-1000 m,
-OL,13, con  acumulaciones  significativas  por
-OL,14, encima  de  900-1100  m y con ventisca.
-OL,15, Temperaturas   con   cambios   ligeros.
-OL,16, Heladas  en  el  Pirineo, debiles en el
-OL,17, resto  del  interior de la mitad norte.
+OL,5, Cielo nuboso en el Pirineo occidental e
+OL,6, intervalos   nubosos   en   el   resto,
+OL,7, disminuyendo  a  cielo  poco  nuboso al
+OL,8, final     del     dia.    Se    esperan
+OL,9, precipitaciones   persistentes   en  el
+OL,10, Pirineo occidental, que no se descartan
+OL,11, en  el  resto  del Pirineo, zona de Els
+OL,12, Ports  y litoral central, donde podrian
+OL,13, ir  acompanadas  de  tormenta.  Cota de
+OL,14, nieve  en  torno a 1600 m al principio,
+OL,15, bajando  durante el dia a 600-800 m. La
+OL,16, acumulacion   de   nieve   nueva   sera
+OL,17, significativa  en  el norte del Pirineo
+OL,18, de  Lleida  y el Valle de Aran y vendra
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, BarcelonaA16F 10 W5GLleida     A12F  6
-OL,21, Sabadell A14F  4 W5GS.D'Urgel  A 8F  1
+OL,20, BarcelonaA15F 10 W5GLleida     A12F  6
+OL,21, Sabadell A14F  4 W5GS.D'Urgel  A 7F -1
 OL,22, Figueres A13F  6 W5GReus       A14F  6
-OL,23, Girona   A14F  4 W5GTarragona  A16F  9
-OL,26,@jDSfrgpdACrprdISrrtDLXrtxDN\rr
+OL,23, Girona   A14F  5 W5GTarragona  A16F  9
+OL,26,@jDSfrgpDJTrttdRertudEKTwwDKVrtxDEJrwgrp
+OL,26,AzdN]rpgrp
 FL,100,100,100,100,1FF,1FF

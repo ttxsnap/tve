@@ -20,7 +20,7 @@ OL,14, componente    oeste   en   el   extremo
 OL,15, oriental,    flojos    con   intervalos
 OL,16, moderados    en    el   resto.   Rachas
 OL,17, ocasionalmente  muy fuertes en la mitad
-OL,18, sur   de   Granada.
+OL,18, sur   de   Granada,   en   el  interior
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Almeria  A16F  9 W5GHuelva     A16F  7
 OL,21, Cadiz    A16F 12 W5GJaen       A11F  4
@@ -41,21 +41,21 @@ OL,5, Cielos  nubosos  o muy nubosos de nubes
 OL,6, bajas y medias. Precipitaciones debiles
 OL,7, a  moderadas,  mas probables e intensas
 OL,8, en  el  interior  oriental y en el area
-OL,9, del  Estrecho. Temperaturas en ascenso,
-OL,10, salvo  maximas  en  descenso  en Sierra
-OL,11, Nevada.  Las minimas se podran alcanzar
-OL,12, al  final  del  dia. Heladas debiles en
-OL,13, las    sierras    orientales.   Vientos
-OL,14, moderados    de    componente    oeste,
-OL,15, ocasionalmente   fuertes  en  la  mitad
-OL,16, oriental,  con  rachas  que  pueden ser
-OL,17, ocasionalmente muy fuertes en el tercio
-OL,18, oriental.
+OL,9, del  Estrecho.  Cota  de  nieve en 1600
+OL,10, metros, bajando a 1400 al final del dia
+OL,11, en  el tercio oriental. Temperaturas en
+OL,12, ascenso.Las  minimas  se  pueden dar al
+OL,13, final  del  dia. Heladas debiles en las
+OL,14, sierras  orientales.  Vientos moderados
+OL,15, de   componente  oeste,  ocasionalmente
+OL,16, fuertes   en  la  mitad  oriental,  con
+OL,17, rachas  que  pueden  ser ocasionalmente
+OL,18, muy  fuertes  en  el  tercio  oriental.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Almeria  A19F 10 W5GHuelva     A19F  9
-OL,21, Cadiz    A18F 13 W5GJaen       A14F  7
+OL,21, Cadiz    A18F 13 W5GJaen       A14F  8
 OL,22, Cordoba  A18F  7 W5GMalaga     A19F 11
-OL,23, Granada  A13F  5 W5GSevilla    A21F  9
-OL,26,@jDSfrgnDQbrrodHQrppDRdrprdDIrpsdGOrt]rp
-OL,26,AtDIRrt_rr|DCFrt}DABrpWrr~DABrwVrp
+OL,23, Granada  A12F  6 W5GSevilla    A21F  9
+OL,26,@jDSfrgnDQbrrodHQrppDRdrprDSfrttdGOrtuDG
+OL,26,ANrt[rr|DCFrt}DABrpWrr~DABrwVrp
 FL,100,100,100,100,1FF,1FF

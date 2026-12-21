@@ -4,24 +4,27 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
 OL,2,C]T u%e5j  A]CLA RIOJA
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,4,
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN120   HORMILLA         @C 28  30 INCI
-OL,8,FLR115  ARNEDILLO        @F 14  14 INCI
-OL,9,CLR134  CALAHORRA        @C 10  11 INCI
-OL,10,FLR137  NAVARRETE        @F  8   8 INCI
+OL,7,CA13    LOGRONO          @C  0   0 INCI
+OL,8,FN120   HORMILLA         @F 28  30 INCI
+OL,9,CLR115  ARNEDILLO        @C 14  14 INCI
+OL,10,FLR134  CALAHORRA        @F 10  11 INCI
 OL,11,CLR204  VILLAR TORRE     @C  9   9 INCI
 OL,12,FLR255  ALBELDA IREGUA   @F  9  11 INCI
-OL,13,
-OL,14,
-OL,15,
+OL,13,CLR330  TORRECILLA EN CAM@C  3   3 INCI
+OL,14,FLR540  LOGRONO          @F  0   0 INCI
+OL,15,CLR584  ARNEDO           @C  1   1 INCI
 OL,16,
 OL,17,
 OL,18,
 OL,19,
 OL,20,
+OL,21,
+OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
+OL,24,
+OL,26,@idJUrg_rdmdISrgodFMTgvdFMTg
 FL,1FF,1FF,1FF,1FF,1FF,1FF

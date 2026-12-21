@@ -18,7 +18,8 @@ OL,12, 1600  y 1900 metros. Brumas y bancos de
 OL,13, niebla    en    zonas    de    montana.
 OL,14, Temperaturas  minimas  sin cambios o en
 OL,15, ligero  descenso  y  maximas  en ligero
-OL,16, ascenso  en  el  norte  montanoso.
+OL,16, ascenso  en  el  norte  montanoso y sin
+OL,17, cambios  o  en  ligero  descenso  en el
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,19, Avila    A 7F  0 W5GSegovia    A 7F  1
 OL,20, Burgos   A 8F  3 W5GSoria      A 6F  2
@@ -36,24 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
 OL,3, ]Pb1  /|/    , j5j?~5   D22/dic/26
 OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
-OL,5, Nuboso  o cubierto, en el tercio este y
-OL,6, extremo norte precipitaciones debiles a
-OL,7, moderadas  que pueden ser persistentes,
-OL,8, sobre  todo  en  el  extremo  nordeste,
-OL,9, probabilidad de lluvias dispersas en el
-OL,10, resto.  Cota  de  la nieve, 1500 a 1900
-OL,11, metros   bajando   a   1100   y   1400.
-OL,12, Temperaturas minimas en ligero descenso
-OL,13, en  el  nordeste y en ligero ascenso en
-OL,14, el  suroeste  y  maximas  sin  cambios.
-OL,15, Heladas  debiles en zonas altas. Viento
-OL,16, del  oeste  al  noroeste, moderado.
+OL,5, Nuboso.  En  el  tercio  este y extremo
+OL,6, norte    precipitaciones    debiles   a
+OL,7, moderadas,  que pueden ser persistentes
+OL,8, en  el  extremo  nordeste. En el resto,
+OL,9, probabilidad de algunas precipitaciones
+OL,10, debiles  dispersas. Cota de nieve entre
+OL,11, 1000-1600   metros.   Temperaturas  sin
+OL,12, cambios o en ligero a moderado ascenso,
+OL,13, salvo  en  el  extremo norte, en ligero
+OL,14, descenso.   Heladas  debiles  en  cotas
+OL,15, altas.  Viento  del  noroeste  y norte,
+OL,16, flojo  a  moderado, con probabilidad de
+OL,17, rachas  fuertes  o muy fuertes en zonas
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,19, Avila    A 8F  2 W5GSegovia    A 7F  2
-OL,20, Burgos   A 7F  3 W5GSoria      A 7F  2
-OL,21, Leon     A 8F  4 W5GValladolid A10F  7
-OL,22, Palencia A 9F  5 W5GZamora     A10F  6
+OL,20, Burgos   A 7F  2 W5GSoria      A 6F  2
+OL,21, Leon     A 7F  4 W5GValladolid A10F  6
+OL,22, Palencia A 8F  4 W5GZamora     A10F  6
 OL,23, SalamancaA 9F  4 W5G
-OL,26,@jDSfrgnDP`rrtdGOrtvdISrpwdEKrr{d@Ar`}dA
-OL,26,ACrw
+OL,26,@jDSfrgnDO^rrrDABrrvdKWrr{d@Ar`}dACrw
+OL,26,A
 FL,100,100,100,100,1FF,1FF

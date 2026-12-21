@@ -3,101 +3,71 @@ PN,61201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/4
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CPRINCIPADO DE ASTURIAS
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA8     RIBADESELLA      @C323 323 INCI
-OL,8,FA8     VILLAVICIOSA     @F362 365 INCI
-OL,9,CA8     VILLAVICIOSA     @C365 362 INCI
-OL,10,FA8     VILLAVICIOSA     @F365 366 INCI
-OL,11,CA8     VILLAVICIOSA     @C366 365 INCI
-OL,12,FA8     GIJON            @F374 375 INCI
-OL,13,CA8     GIJON            @C375 374 INCI
+OL,7,CA8     VILLAVICIOSA     @C362 365 INCI
+OL,8,FA8     VILLAVICIOSA     @F365 362 INCI
+OL,9,CA8     VILLAVICIOSA     @C365 366 INCI
+OL,10,FA8     VILLAVICIOSA     @F366 365 INCI
+OL,11,CA8     GIJON            @C374 375 INCI
+OL,12,FA8     GIJON            @F375 374 INCI
+OL,13,CA8     GIJON            @C378 378 INCI
 OL,14,FA8     GIJON            @F389 389 INCI
-OL,15,CA8     GIJON            @C393 393 INCI
-OL,16,FA63    OVIEDO           @F 11  11 INCI
-OL,17,CA64    SARIEGO          @C  8   6 INCI
-OL,18,FA66    LLANERA          @F 15  15 INCI
-OL,19,CA66    LLANERA          @C 17  17 INCI
-OL,20,FA66    OVIEDO           @F 40  40 INCI
-OL,21,CA66    OVIEDO           @C 40  40 INCI
+OL,15,CA8     CORVERA ASTURIAS @C401 401 INCI
+OL,16,FA63    OVIEDO           @F  1   1 INCI
+OL,17,CA63    OVIEDO           @C  6   6 INCI
+OL,18,FA64    SARIEGO          @F  8   6 INCI
+OL,19,CA66    MIERES           @C 50  48 INCI
+OL,20,FA66    MIERES           @F 53  52 INCI
+OL,21,CASI    LANGREO          @C  4   4 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgtdEKrgudEKrgvdEKrgwdEKrg
+OL,26,@idJUrg_rdmdISrgsdEKrgtdEKrgudEKrgvdEKrg
 OL,26,A
 PN,61202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/4
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CPRINCIPADO DE ASTURIAS
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA66    MIERES           @C 50  48 INCI
-OL,8,FA66    MIERES           @F 53  52 INCI
-OL,9,CA66    LENA             @C 64  63 INCI
-OL,10,FASI    NORENA           @F 22  22 INCI
-OL,11,CSM8    S.MARTIN REY AURE@C  1   1 INCI
-OL,12,FAP66   LENA             @F 81  83 INCI
-OL,13,CAP66   LENA             @C 82  83 INCI
-OL,14,FAP66   LENA             @F 83  86 INCI
-OL,15,CAP66   LENA             @C 83  87 INCI
-OL,16,FAS12   BOAL             @F 24  32 INCI
-OL,17,CAS12   BOAL             @C 32  24 INCI
-OL,18,FAS12   PESOZ            @F 54  54 INCI
-OL,19,CAS15   TINEU            BC 24  28 INCI
-OL,20,FAS15   DEGANA           @F 94 105 NEVA
-OL,21,CAS17   CORVERA ASTURIAS @C  4   4 INCI
+OL,7,CAP66   LENA             @C 67  66 INCI
+OL,8,FAP66   LENA             @F 81  83 INCI
+OL,9,CAP66   LENA             @C 82  83 INCI
+OL,10,FAP66   LENA             @F 83  86 INCI
+OL,11,CAP66   LENA             @C 83  87 INCI
+OL,12,FAS12   BOAL             @F 24  32 INCI
+OL,13,CAS12   BOAL             @C 32  24 INCI
+OL,14,FAS12   PESOZ            @F 54  54 INCI
+OL,15,CAS15   TINEU            BC 24  28 INCI
+OL,16,FAS16   PRAVIA           @F  9   9 INCI
+OL,17,AN632   RIBADESELLA      EA  3   3 INCI
+OL,18,EN632   RIBADESELLA      EE  3   3 INCI
+OL,19,CN634   RIBADESELLA      @C327 328 INCI
+OL,20,FN634   RIBADESELLA      @F328 327 INCI
+OL,21,CN634   TAPIA            @C542 542 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgrDFLTgsDGNrd{dEKrb|DFLTg
-OL,26,A
+OL,26,@idJUrg_rdmdISrgwdEKrb
 PN,61203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/4
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
 OL,2,C]T u%e5j  A]CPRINCIPADO DE ASTURIAS
-OL,3,S########### BActualizado:   21/12 11:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CAS19   CARRENO          @C 13  13 INCI
-OL,8,FASII   SIERO            @F  5   5 INCI
-OL,9,CASII   GIJON            @C 22  22 INCI
-OL,10,EN632   RIBADESELLA      EE  3   3 INCI
-OL,11,AN632   RIBADESELLA      EA  3   3 INCI
-OL,12,FN634   LLANES           @F290 290 INCI
-OL,13,CN634   LLANES           @C290 290 INCI
-OL,14,FN634   RIBADESELLA      @F327 328 INCI
-OL,15,CN634   RIBADESELLA      @C328 327 INCI
-OL,16,FN634   CANGAS ONIS      @F334 337 INCI
-OL,17,CN634   CANGAS ONIS      @C340 336 INCI
-OL,18,FN634   PILONA           @F355 356 INCI
-OL,19,CN634   OVIEDO           @C402 402 INCI
-OL,20,FN634   OVIEDO           @F417 417 INCI
-OL,21,CAS213  CANGAS NARCEA    @C 25  34 NEVA
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgodFMTgqdEKrgxdHQrdydHQrd
-OL,26,AzDFLTg
-PN,61204
-SC,0004
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  4/4
-OL,2,C]T u%e5j  A]CPRINCIPADO DE ASTURIAS
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CAS227  SOMIEDO          @C 39  51 NEVA
-OL,8,FAS228  TEVERGA          AF 39  48 NEVA
+OL,8,FAS228  TEVERGA          @F 29  29 INCI
 OL,9,CAS228  TEVERGA          AC 39  48 NEVA
 OL,10,FAS228  TEVERGA          AF 39  48 NEVA
 OL,11,CAS228  TEVERGA          AC 39  48 NEVA
 OL,12,FAS228  TEVERGA          AF 39  48 NEVA
-OL,13,CAS337  S.MARTIN REY AURE@C  4   4 INCI
-OL,14,FAS379  LLANES           @F 28  28 INCI
-OL,15,CAS381  SIERO            @C  1   1 INCI
-OL,16,FAS382  BIMENES          @F  1   1 INCI
+OL,13,CAS228  TEVERGA          AC 39  48 NEVA
+OL,14,FAS374  LLANERA          @F  5   5 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrguDGNrd
+OL,26,@idJUrg_rdmdISrg

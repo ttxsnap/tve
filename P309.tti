@@ -20,12 +20,12 @@ OL,14, Cordillera.  Minimas  en ascenso ligero
 OL,15, en el extremo oriental de la Comunidad.
 OL,16, Se   esperan   heladas  debiles  en  el
 OL,17, entorno  de  Campoo de Suso. Maximas en
-OL,18, ascenso  ligero generalizado.
+OL,18, ascenso  ligero generalizado, siendo el
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A13F  8 W5GTorrelavegaA13F 10
-OL,21, Potes    A11F  3 W5GReinosa    A 7F  1
+OL,20, Cabezon  A14F  8 W5GTorrelavegaA13F 10
+OL,21, Potes    A11F  4 W5GReinosa    A 7F  2
 OL,22, S.VicenteA15F  9 W5GSantander  A14F 11
-OL,23, Castro   A13F  9 W5G
+OL,23, Castro   A14F  9 W5G
 OL,26,@jDSfrgmDP`rrndISrptDEJrpZrzudEKrrvdGOrt
 OL,26,AxDMZrrydO_rp|DCFrw
 FL,100,100,100,100,1FF,1FF
@@ -38,24 +38,24 @@ OL,2, ]P|l4|l4|0|h||4|l4|l4|l4|h<|QPREDICCION
 OL,3,A]Pb1n5o j5 n5n1n1j=G22/dic/26
 OL,4, ]P/.%/*%/ / *% /*%/.%/*%/*%/Q,,,,,,,,,
 OL,5, Cielos cubiertos. Posibilidad de brumas
-OL,6, y   nieblas   en   zonas  altas  de  la
+OL,6, y bancos de niebla en zonas altas de la
 OL,7, Cordillera durante todo el dia. Lluvias
-OL,8, moderadas   generalizadas   durante  la
-OL,9, primera   mitad   del  dia,  que  seran
-OL,10, persistentes  en  el  centro y valle de
-OL,11, Villaverde,  y en el entorno del Parque
-OL,12, Nacional   de   Picos  de  Europa,  que
-OL,13, tenderan a debiles en la segunda mitad.
-OL,14, Cota   de  nieve  por  encima  de  1000
-OL,15, metros,   que   subira  a  1200-1400  a
-OL,16, ultimas   horas  del  dia.  Nevadas  de
-OL,17, debiles  a  moderadas en zonas altas de
-OL,18, la  Cordillera.
+OL,8, de  debiles  a moderadas generalizadas,
+OL,9, que  seran  persistentes en el centro y
+OL,10, valle  de  Villaverde,  y en el entorno
+OL,11, del Parque Nacional de Picos de Europa.
+OL,12, Cota   de  nieve  por  encima  de  1000
+OL,13, metros,  que  subira  a  1200 a ultimas
+OL,14, horas  del  dia.  Nevadas  de debiles a
+OL,15, moderadas   en   zonas   altas   de  la
+OL,16, Cordillera,  que  pueden superar los 15
+OL,17, cm  en  24 horas por encima de los 1300
+OL,18, metros.   Minimas  en  descenso  ligero
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A11F  7 W5GTorrelavegaA12F  9
-OL,21, Potes    A 9F  4 W5GReinosa    A 5F -1
-OL,22, S.VicenteA12F  8 W5GSantander  A14F 10
+OL,20, Cabezon  A12F  7 W5GTorrelavegaA12F  9
+OL,21, Potes    A 9F  3 W5GReinosa    A 5F -1
+OL,22, S.VicenteA12F  8 W5GSantander  A13F 10
 OL,23, Castro   A13F  9 W5G
-OL,26,@jDSfrgodN]rtqdLYrtfrpudCGrpMrrwDKVrpxd@
-OL,26,AArzXrtyDABrr|DCFrw
+OL,26,@jDSfrgodN]rtpDCFrrqdDIrpuDJTrparzvDGNrt
+OL,26,A`rrzDFLrt|DCFrw
 FL,100,100,100,100,1FF,1FF

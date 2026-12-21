@@ -13,16 +13,16 @@ OL,8, islas   montanosas,   nuboso  con  baja
 OL,9, probabilidad de llovizna, y poco nuboso
 OL,10, en el resto. Temperaturas sin cambios o
 OL,11, en  ligero  descenso  de  las  maximas.
-OL,12, Viento   del   nordeste  moderado,  con
+OL,12, Viento   del   nordeste   moderado  con
 OL,13, intervalos   de   fuerte   en  extremos
 OL,14, sudeste   y   noroeste   de  las  islas
-OL,15, montanosas,     con     alguna    racha
-OL,16, puntualmente muy fuerte.
+OL,15, montanosas,   donde   no  se  descartan
+OL,16, rachas muy fuertes.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A22F 16 W5GLas Palmas A22F 19
-OL,21, P.RosarioA22F 18 W5GS.S.Gomera A22F 18
-OL,22, S.C.PalmaA20F 16 W5GTenerife   A22F 18
-OL,23, Valverde A17F 14 W5G
+OL,20, Arrecife A22F 17 W5GLas Palmas A22F 19
+OL,21, P.RosarioA22F 18 W5GS.S.Gomera A23F 19
+OL,22, S.C.PalmaA20F 19 W5GTenerife   A22F 19
+OL,23, Valverde A17F 13 W5G
 OL,26,@jDSfrgpDGNTwsdParpwDCFTw
 FL,100,100,100,100,1FF,1FF
 PN,30802
@@ -33,22 +33,23 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
 OL,3,D]Qb1n5oj=jn1j=*-|   G22/dic/26
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,6, En     Lanzarote    y    Fuerteventura,
-OL,7, intervalos  nubosos. En el norte de las
-OL,8, islas   montanosas,   nuboso  con  baja
-OL,9, probabilidad  de  llovizna,  abriendose
-OL,10, claros  durante  las  horas centrales y
-OL,11, poco  nuboso  en el resto. Temperaturas
+OL,5, En     Lanzarote    y    Fuerteventura,
+OL,6, intervalos  nubosos. En el norte de las
+OL,7, islas   montanosas,   nuboso  con  baja
+OL,8, probabilidad        de        llovizna,
+OL,9, principalmente en medianias, abriendose
+OL,10, claros  durante  las  horas  centrales.
+OL,11, Poco  nuboso  en el resto. Temperaturas
 OL,12, con  pocos cambios. Viento del nordeste
 OL,13, moderado,  con  intervalos de fuerte en
-OL,14, extremos  sudeste  y  noroeste  de  las
-OL,15, islas  montanosas,  y en el interior de
-OL,16, Lanzarote    y    Fuerteventura,    sin
-OL,17, descartar rachas muy fuertes.
+OL,14, zonas   de   interior  de  Lanzarote  y
+OL,15, Fuerteventura  y  vertientes  sudeste y
+OL,16, noroeste de las islas montanosas, donde
+OL,17, no se descartan rachas muy fuertes.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A22F 16 W5GLas Palmas A22F 19
-OL,21, P.RosarioA22F 18 W5GS.S.Gomera A22F 18
+OL,20, Arrecife A22F 17 W5GLas Palmas A21F 18
+OL,21, P.RosarioA21F 18 W5GS.S.Gomera A22F 18
 OL,22, S.C.PalmaA20F 17 W5GTenerife   A21F 18
 OL,23, Valverde A17F 14 W5G
-OL,26,@jDSfrgpDGNTwqDQbrrwdFMTw
+OL,26,@jDSfrgoDGNTwqdLYrtbrrxDN\Tw
 FL,100,100,100,100,1FF,1FF

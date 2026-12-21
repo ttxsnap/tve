@@ -4,20 +4,20 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA5: Madrid - Badajoz
-OL,3,S########### BActualizado:   21/12 11:30
+OL,3,S########### BActualizado:   21/12 17:40
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  ALCORCON             BC 14  12 INCI
-OL,8,FTO CAZALEGAS            @F107 107 INCI
-OL,9,CTO TALAVERA REINA       @C120 118 INCI
-OL,10,FBA MERIDA               @F345 355 INCI
-OL,11,CBA MERIDA               @C345 355 INCI
-OL,12,FBA BADAJOZ              @F386 385 INCI
-OL,13,
-OL,14,
-OL,15,
-OL,16,
+OL,7,CM  ALCORCON             BC 13  12 INCI
+OL,8,FM  MOSTOLES             @F 17  17 INCI
+OL,9,CM  MOSTOLES             BC 23  26 INCI
+OL,10,FTO LOS CERRALBOS        @F 93  93 INCI
+OL,11,CTO CAZALEGAS            @C107 107 INCI
+OL,12,FTO TALAVERA REINA       @F123 123 INCI
+OL,13,CTO TORRALBA OROPESA     @C146 146 INCI
+OL,14,FCC ROMANGORDO           @F203 203 INCI
+OL,15,CBA MERIDA               @C345 355 INCI
+OL,16,FBA MERIDA               @F345 355 INCI
 OL,17,
 OL,18,
 OL,19,
@@ -26,5 +26,6 @@ OL,21,
 OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
-OL,26,@idJUrg]rdmdHQrgoDEJrgrdBErbsdBErb
+OL,26,@idJUrg]rdmdHQrgoDEJrgpdBErgqdBErgwdBErb
+OL,26,AxdBErb
 FL,1FF,1FF,1FF,1FF,1FF,1FF

@@ -3,282 +3,211 @@ PN,61101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 1/10
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/8
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA2     MONREAL ARIZA    @C181 182 INCI
-OL,8,FA2     MONREAL ARIZA    @F187 186 INCI
-OL,9,CA2     MONREAL ARIZA    @C187 188 INCI
-OL,10,FA2     CALATAYUD        @F239 237 INCI
-OL,11,CA2     EPILA            @C287 288 INCI
-OL,12,FA2     ALFAJARIN        @F339 339 INCI
-OL,13,CA2     FRAGA            @C438 436 INCI
-OL,14,FN2     CASTEJON LAS ARMA@F216 218 INCI
-OL,15,CA23    SARRION          @C 75  92 INCI
-OL,16,FA23    TERUEL           @F107 108 INCI
-OL,17,CA23    LECHON           @C207 206 INCI
-OL,18,FA23    LA MUELA         @F260 259 INCI
-OL,19,CA23    VILLANUEVA GALLEG@C301 301 INCI
-OL,20,FA23    SABINANIGO       @F403 404 INCI
-OL,21,CA23    SABINANIGO       @C413 416 INCI
+OL,7,CA2     EL FRASNO        @C255 255 INCI
+OL,8,FA2     EPILA            @F287 288 INCI
+OL,9,CA2     ZARAGOZA         @C320 320 INCI
+OL,10,FA2     ZARAGOZA         @F322 322 INCI
+OL,11,CA2     FRAGA            @C438 436 INCI
+OL,12,FN2     BUJARALOZ        @F390 390 INCI
+OL,13,CA23    SABINANIGO       @C403 404 INCI
+OL,14,FA23    SABINANIGO       @F413 416 INCI
+OL,15,CA68    EL BURGO EBRO    @C224 225 INCI
+OL,16,FA68    EL BURGO EBRO    @F225 224 INCI
+OL,17,CA68    ZARAGOZA         BC232 233 INCI
+OL,18,FA68    FIGUERUELAS      @F269 269 INCI
+OL,19,CZ40    ZARAGOZA         BC 24  23 INCI
+OL,20,FZ40    ZARAGOZA         BF 25  24 INCI
+OL,21,CZ40    ZARAGOZA         BC 25  24 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgsDDHrbtdGOrdvDGNrg
-OL,26,AwdFMrgyDFLrg{DJTr`|DFLTgMr`}DFLTgMr`
-OL,26,B
+OL,26,@idJUrg_rdjDIRrgmdISrgpDDHrbuDFLTgMr`vDF
+OL,26,ALTgMr`
 PN,61102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 2/10
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/8
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA68    EL BURGO EBRO    @C224 225 INCI
-OL,8,FA68    EL BURGO EBRO    @F225 224 INCI
-OL,9,CA68    ZARAGOZA         @C259 258 INCI
-OL,10,FAP2    ALFAJARIN        @F 18  18 INCI
-OL,11,CAP2    VILLAFRANCA EBRO @C 29  28 INCI
-OL,12,FAP2    LA ALMOLDA       @F 62  62 INCI
-OL,13,CAP2    PENALBA          @C 74  74 INCI
-OL,14,FAP2    PENALBA          @F 80  81 INCI
-OL,15,CAP2    TORRENTE CINCA   @C113 113 INCI
-OL,16,FZ40    ZARAGOZA         @F 20  34 INCI
-OL,17,CA126   TAUSTE           @C 36  56 INCI
-OL,18,FA126   ALAGON           @F 56  36 INCI
-OL,19,CA127   TAUSTE           @C 24  24 INCI
-OL,20,FA131   FRAGA            @F  0  55 NIEB
-OL,21,CA135   TORLA-ORDESA     AC  0   9 NEVA
+OL,7,CA126   TAUSTE           @C 36  56 INCI
+OL,8,FA126   ALAGON           @F 56  36 INCI
+OL,9,CA127   TAUSTE           @C 24  24 INCI
+OL,10,FA129   PERDIGUERA       @F 18  19 INCI
+OL,11,CA135   TORLA-ORDESA     AC  0   9 NEVA
+OL,12,FA135   TORLA-ORDESA     AF  0   9 NEVA
+OL,13,CA135   TORLA-ORDESA     AC  0   9 NEVA
+OL,14,FA135   TORLA-ORDESA     AF  0   9 NEVA
+OL,15,CA135   TORLA-ORDESA     AC  0   9 NEVA
+OL,16,FA136   SALLENT GALLEGO  AF 21  26 NEVA
+OL,17,CA136   SALLENT GALLEGO  AC 21  26 NEVA
+OL,18,FA136   SALLENT GALLEGO  AF 21  26 NEVA
+OL,19,CA136   SALLENT GALLEGO  AC 21  26 NEVA
+OL,20,FA136   SALLENT GALLEGO  AF 21  26 NEVA
+OL,21,CA138   BIELSA           @C 81  81 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgrdGOrduDEJTgvDEJTg
-OL,26,AzDFLrg
+OL,26,@idJUrg_rdjDIRrgmdISrgpDFLrgxdHQr`ydHQr`
+OL,26,AzdHQr`{dHQr`|dHQr`
 PN,61103
 SC,0003
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 3/10
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/8
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA135   TORLA-ORDESA     AC  0   9 NEVA
-OL,8,FA135   TORLA-ORDESA     AF  0   9 NEVA
-OL,9,CA135   TORLA-ORDESA     AC  0   9 NEVA
-OL,10,FA135   TORLA-ORDESA     AF  0   9 NEVA
-OL,11,CA136   SALLENT GALLEGO  AC 21  26 NEVA
-OL,12,FA136   SALLENT GALLEGO  AF 21  26 NEVA
-OL,13,CA136   SALLENT GALLEGO  AC 21  26 NEVA
-OL,14,FA136   SALLENT GALLEGO  AF 21  26 NEVA
-OL,15,CA136   SALLENT GALLEGO  AC 21  26 NEVA
-OL,16,FA138   BIELSA           @F 81  81 INCI
-OL,17,CA138   BIELSA           @C 91  91 HIEL
-OL,18,FA139   BENASQUE         AF 64  71 NEVA
-OL,19,CA139   BENASQUE         AC 64  71 NEVA
-OL,20,FA139   BENASQUE         AF 64  71 NEVA
-OL,21,CA139   BENASQUE         AC 64  71 NEVA
+OL,7,CA138   BIELSA           @C 91  91 HIEL
+OL,8,FA139   BENASQUE         AF 64  71 NEVA
+OL,9,CA139   BENASQUE         AC 64  71 NEVA
+OL,10,FA139   BENASQUE         AF 64  71 NEVA
+OL,11,CA139   BENASQUE         AC 64  71 NEVA
+OL,12,FA139   BENASQUE         AF 64  71 NEVA
+OL,13,CA211   VAL S.MARTIN     @C 11  12 INCI
+OL,14,FA221   QUINTO           @F  0  82 INCI
+OL,15,CA223   ALBALATE ARZOBISP@C 26  12 INCI
+OL,16,FAP68   BISIMBRE         @F248 248 INCI
+OL,17,CN122   TARAZONA         @C 84  84 INCI
+OL,18,FN232   FUENTES EBRO     @F213 220 INCI
+OL,19,CN240   BARBASTRO        @C154 154 INCI
+OL,20,FN240   JACA             @F292 292 INCI
+OL,21,CN260   BISAURRI         @C378 380 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgsdHQr`tdHQr`udHQr`
-OL,26,AvdHQr`wdHQr`
+OL,26,@idJUrg_rdjDIRrgmdISrguDIRrd
 PN,61104
 SC,0004
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 4/10
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  4/8
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA139   BENASQUE         AC 64  71 NEVA
-OL,8,FA202   CALATAYUD        @F  0  42 INCI
-OL,9,CA211   VAL S.MARTIN     @C 11  12 INCI
-OL,10,FA220   LA ALMUNIA DONA G@F  0  36 INCI
-OL,11,CA221   QUINTO           @C  0  82 INCI
-OL,12,FA223   ALBALATE ARZOBISP@F 26  12 INCI
-OL,13,CAP68   BISIMBRE         @C248 248 INCI
-OL,14,FN211   ALCANIZ          @F239 240 INCI
-OL,15,CN230   BAELLS           @C 44  45 INCI
-OL,16,FN230   BAELLS           @F 45  44 INCI
-OL,17,CN232   FUENTES EBRO     @C213 220 INCI
-OL,18,FN234   LA PUEBLA VALVERD@F 94  94 INCI
-OL,19,CN234   TERUEL           @C120 120 INCI
-OL,20,FN260   BISAURRI         @F378 380 INCI
-OL,21,CN260   BISAURRI         @C380 378 INCI
+OL,7,CN260   BISAURRI         @C380 378 INCI
+OL,8,EN330   ZUERA            EE532 534 INCI
+OL,9,AN330   ZUERA            EA534 532 INCI
+OL,10,FN330   SABINANIGO       @F615 616 INCI
+OL,11,CN330   SABINANIGO       @C616 615 INCI
+OL,12,FN330   SABINANIGO       @F617 621 INCI
+OL,13,CN330   SABINANIGO       @C621 617 INCI
+OL,14,FN330   SABINANIGO       @F622 623 INCI
+OL,15,CN330   SABINANIGO       @C623 622 INCI
+OL,16,FN330   SABINANIGO       @F631 631 INCI
+OL,17,CN330   SABINANIGO       @C632 630 INCI
+OL,18,FA1101  MUEL             @F 13  13 INCI
+OL,19,CA1205  JACA             CC  0   6 NEVA
+OL,20,FA1205  JACA             CF  0   6 NEVA
+OL,21,CA1205  JACA             CC  0   6 NEVA
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgqDIRrdrdJUTgvDFLTg
-OL,26,AwDEJrbxDEJrb
+OL,26,@idJUrg_rdjDIRrgmdISrgrDFLTgMr`sDFLTgMr`
+OL,26,AtDFLTgMr`uDFLTgMr`vDFLTgMr`wDFLTgMr`xDF
+OL,26,BLTgMr`yDFLTgMr`
 PN,61105
 SC,0005
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 5/10
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  5/8
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN260   FORADADA TOSCAR  @C413 414 INCI
-OL,8,FN260   FORADADA TOSCAR  @F414 413 INCI
-OL,9,CN330   VILLEL           @C283 284 INCI
-OL,10,FN330   VILLEL           @F283 280 INCI
-OL,11,AN330   ZUERA            EA532 534 INCI
-OL,12,EN330   ZUERA            EE534 532 INCI
-OL,13,CN330   HUESCA           @C567 567 INCI
-OL,14,FN330   SABINANIGO       @F615 616 INCI
-OL,15,CN330   SABINANIGO       @C616 615 INCI
-OL,16,FN330   SABINANIGO       @F617 621 INCI
-OL,17,CN330   SABINANIGO       @C621 617 INCI
-OL,18,FN330   SABINANIGO       @F622 623 INCI
-OL,19,CN330   SABINANIGO       @C623 622 INCI
-OL,20,FN330   SABINANIGO       @F631 631 INCI
-OL,21,CN330   SABINANIGO       @C632 630 INCI
+OL,7,CA1205  JACA             AC  6  14 NEVA
+OL,8,FA1205  JACA             AF  6  14 NEVA
+OL,9,CA1205  JACA             AC  6  14 NEVA
+OL,10,FA1205  JACA             AF  6  14 NEVA
+OL,11,CA1205  JACA             AC  6  14 NEVA
+OL,12,FA1205  JACA             CF 14  22 NEVA
+OL,13,CA1205  JACA             CC 14  22 NEVA
+OL,14,FA1205  JACA             CF 14  22 NEVA
+OL,15,CA1207  LA SOTONERA      @C  2   3 INCI
+OL,16,FA1207  LUPINEN-ORTILLA  @F  3   2 INCI
+OL,17,CA136a  SALLENT GALLEGO  AC  1   6 NEVA
+OL,18,FA136a  SALLENT GALLEGO  AF  1   6 NEVA
+OL,19,CA136a  SALLENT GALLEGO  AC  1   6 NEVA
+OL,20,FA136a  SALLENT GALLEGO  AF  1   6 NEVA
+OL,21,CA136a  SALLENT GALLEGO  AC  1   6 NEVA
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgvDFLTgMr`wDFLTgMr`
-OL,26,AxDFLTgMr`yDFLTgMr`zDFLTgMr`{DFLTgMr`|DF
-OL,26,BLTgMr`}DFLTgMr`
+OL,26,@idJUrg_rdjDIRrgmdISrgxDFLTgMrbydHQr`zdH
+OL,26,AQr`{dHQr`|dHQr`}dHQr`
 PN,61106
 SC,0006
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 6/10
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  6/8
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA1102  CASTEJON VALDEJAS@C 31  51 INCI
-OL,8,FA1102  EJEA CABALLEROS  @F 48  48 INCI
-OL,9,CA1205  JACA             CC  0   6 NEVA
-OL,10,FA1205  JACA             CF  0   6 NEVA
-OL,11,CA1205  JACA             CC  0   6 NEVA
-OL,12,FA1205  JACA             AF  6  14 NEVA
-OL,13,CA1205  JACA             AC  6  14 NEVA
-OL,14,FA1205  JACA             AF  6  14 NEVA
-OL,15,CA1205  JACA             AC  6  14 NEVA
-OL,16,FA1205  JACA             AF  6  14 NEVA
-OL,17,CA1205  JACA             CC 14  22 NEVA
-OL,18,FA1205  JACA             CF 14  22 NEVA
-OL,19,CA1205  JACA             CC 14  22 NEVA
-OL,20,FA1207  LA SOTONERA      @F  2   3 INCI
-OL,21,CA1207  LUPINEN-ORTILLA  @C  3   2 INCI
+OL,7,CA1401  OLIETE           @C 17  34 INCI
+OL,8,FA1402  ALLOZA           @F  8   0 INCI
+OL,9,AA1402  ALLOZA           EA  8  19 INCI
+OL,10,FA1602  CANAL BERDUN     AF  0  21 NEVA
+OL,11,CA1602  CANAL BERDUN     AC  0  21 NEVA
+OL,12,FA1602  CANAL BERDUN     AF  0  21 NEVA
+OL,13,CA1602  CANAL BERDUN     AC  0  21 NEVA
+OL,14,FA1602  CANAL BERDUN     AF  0  21 NEVA
+OL,15,AA1604  SABINANIGO       EA 13  13 INCI
+OL,16,FA1605  BERANUY          @F 40  50 HIEL
+OL,17,CA2205  AINSA-SOBRARBE   AC  0  34 NEVA
+OL,18,FA2205  AINSA-SOBRARBE   AF  0  34 NEVA
+OL,19,CA2205  AINSA-SOBRARBE   AC  0  34 NEVA
+OL,20,FA2205  AINSA-SOBRARBE   AF  0  34 NEVA
+OL,21,CA2205  AINSA-SOBRARBE   AC  0  34 NEVA
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgoDGNrg}DFLTgMrb
-OL,26,A
+OL,26,@idJUrg_rdjDIRrgmdISrgrDIRrjsDIRrjtDIRrj
+OL,26,AuDIRrjvDIRrjwDFLTgMr`ydDIrdzdDIrd{dDIrd
+OL,26,B|dDIrd}dDIrd
 PN,61107
 SC,0007
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 7/10
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  7/8
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA136a  SALLENT GALLEGO  AC  1   6 NEVA
-OL,8,FA136a  SALLENT GALLEGO  AF  1   6 NEVA
-OL,9,CA136a  SALLENT GALLEGO  AC  1   6 NEVA
-OL,10,FA136a  SALLENT GALLEGO  AF  1   6 NEVA
-OL,11,CA136a  SALLENT GALLEGO  AC  1   6 NEVA
-OL,12,FA1401  OLIETE           @F 17  34 INCI
-OL,13,CA1402  ALLOZA           @C  8   0 INCI
-OL,14,EA1402  ALLOZA           EE  8  19 INCI
-OL,15,CA1602  CANAL BERDUN     AC  0  21 NEVA
-OL,16,FA1602  CANAL BERDUN     AF  0  21 NEVA
-OL,17,CA1602  CANAL BERDUN     AC  0  21 NEVA
-OL,18,FA1602  CANAL BERDUN     AF  0  21 NEVA
-OL,19,CA1602  CANAL BERDUN     AC  0  21 NEVA
-OL,20,EA1604  SABINANIGO       EE 13  13 INCI
-OL,21,CA1605  BERANUY          @C 40  50 HIEL
+OL,7,CA2605  JACA             AC  0  40 NEVA
+OL,8,FA2605  JACA             AF  0  40 NEVA
+OL,9,CA2605  JACA             AC  0  40 NEVA
+OL,10,FA2605  JACA             AF  0  40 NEVA
+OL,11,CA2605  JACA             AC  0  40 NEVA
+OL,12,FA2611  BIELSA           AF  0  13 NEVA
+OL,13,CA2611  BIELSA           AC  0  13 NEVA
+OL,14,FA2611  BIELSA           AF  0  13 NEVA
+OL,15,CA2611  BIELSA           AC  0  13 NEVA
+OL,16,FA2611  BIELSA           AF  0  13 NEVA
+OL,17,CA2617  BENASQUE         @C  0  12 HIEL
+OL,18,EHU631  FANLO            EE  5   5 INCI
+OL,19,AHU883  VILLANUEVA SIGENAEA  1   1 INCI
+OL,20,FN260a  SABINANIGO       @F515 516 INCI
+OL,21,AZP4502 TORREHERMOSA     EA  0   3 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgodHQr`pdHQr`qdHQr`
-OL,26,ArdHQr`sdHQr`wDIRrjxDIRrjyDIRrjzDIRrj{DI
-OL,26,BRrj|DFLTgMr`
+OL,26,@idJUrg_rdjDIRrgmdISrg|DFLTgMr`
 PN,61108
 SC,0008
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 8/10
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  8/8
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA2205  AINSA-SOBRARBE   AC  0  34 NEVA
-OL,8,FA2205  AINSA-SOBRARBE   AF  0  34 NEVA
-OL,9,CA2205  AINSA-SOBRARBE   AC  0  34 NEVA
-OL,10,FA2205  AINSA-SOBRARBE   AF  0  34 NEVA
-OL,11,CA2205  AINSA-SOBRARBE   AC  0  34 NEVA
-OL,12,FA2605  JACA             AF  0  40 NEVA
-OL,13,CA2605  JACA             AC  0  40 NEVA
-OL,14,FA2605  JACA             AF  0  40 NEVA
-OL,15,CA2605  JACA             AC  0  40 NEVA
-OL,16,FA2605  JACA             AF  0  40 NEVA
-OL,17,CA2611  BIELSA           AC  0  13 NEVA
-OL,18,FA2611  BIELSA           AF  0  13 NEVA
-OL,19,CA2611  BIELSA           AC  0  13 NEVA
-OL,20,FA2611  BIELSA           AF  0  13 NEVA
-OL,21,CA2611  BIELSA           AC  0  13 NEVA
+OL,7,CZP4505 TORREHERMOSA     @C  9   0 INCI
+OL,8,FZP5311 MALON            @F  8   8 INCI
+OL,9,AHUV6412CHIA             EA  3   3 INCI
+OL,10,FTEV1001CELADAS          @F  3  14 INCI
+OL,11,ATEV1001CELADAS          EA  3  14 INCI
+OL,12,FTEV1121CALAMOCHA        @F  4   5 INCI
+OL,13,CTEV1121CALAMOCHA        @C  5   4 INCI
+OL,14,ETEV9024PERACENSE        EE 13  16 INCI
+OL,15,ATEV9024PERACENSE        EA 16  13 INCI
+OL,16,ETEV9033ALBARRACIN       EE  8  15 INCI
+OL,17,ATEV9033TRAMACASTILLA    EA 15   8 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgodDIrdpdDIrdqdDIrd
-OL,26,ArdDIrdsdDIrd
-PN,61109
-SC,0009
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 9/10
-OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   21/12 11:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA2617  BENASQUE         @C  0  12 HIEL
-OL,8,EHU631  FANLO            EE  5   5 INCI
-OL,9,AHU883  VILLANUEVA SIGENAEA  1   1 INCI
-OL,10,FN260a  SABINANIGO       @F515 516 INCI
-OL,11,CN330a  CANFRANC         AC666 675 NEVA
-OL,12,FN330a  CANFRANC         AF666 675 NEVA
-OL,13,CN330a  CANFRANC         AC666 675 NEVA
-OL,14,FN330a  CANFRANC         AF666 675 NEVA
-OL,15,CN330a  CANFRANC         AC666 675 NEVA
-OL,16,FN330b  AISA             AF673 675 NEVA
-OL,17,CN330b  AISA             AC673 675 NEVA
-OL,18,FN330b  AISA             AF673 675 NEVA
-OL,19,CN330b  AISA             AC673 675 NEVA
-OL,20,FN330b  AISA             AF673 675 NEVA
-OL,21,CN330b  AISA             AC673 675 NEVA
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgrDFLTgMr`
-PN,61110
-SC,0010
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD10/10
-OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   21/12 11:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN330b  AISA             AC673 675 NEVA
-OL,8,FN330b  AISA             AF673 675 NEVA
-OL,9,CN330b  AISA             AC673 675 NEVA
-OL,10,FN330b  AISA             AF673 675 NEVA
-OL,11,AZP4502 TORREHERMOSA     EA  0   3 INCI
-OL,12,FZP4505 TORREHERMOSA     @F  9   0 INCI
-OL,13,AHUV6412CHIA             EA  3   3 INCI
-OL,14,FTEV1001CELADAS          @F  3  14 INCI
-OL,15,ATEV1001CELADAS          EA  3  14 INCI
-OL,16,FTEV1121CALAMOCHA        @F  4   5 INCI
-OL,17,CTEV1121CALAMOCHA        @C  5   4 INCI
-OL,18,ETEV9024PERACENSE        EE 13  16 INCI
-OL,19,ATEV9024PERACENSE        EA 16  13 INCI
-OL,20,ETEV9033ALBARRACIN       EE  8  15 INCI
-OL,21,ATEV9033TRAMACASTILLA    EA 15   8 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrguDEJrd|DHPrd
-PN,61111
-SC,0011
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD11/11
-OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   21/12 11:30
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,ATEV9033TRAMACASTILLA    EA 15   8 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrg
+OL,26,@idJUrg_rdjDIRrgmdISrgpdEKrgqDEJrdxDHPrd
+OL,26,A

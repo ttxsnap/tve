@@ -20,7 +20,7 @@ OL,14, occidental  de la Sierra de Guadalajara
 OL,15, durante  la  manana que se extenderan a
 OL,16, la  mitad  oriental de Guadalajara y al
 OL,17, cuadrante  noreste  de  Cuenca desde el
-OL,18, mediodia.
+OL,18, mediodia   y  al  extremo  suroeste  de
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Albacete A10F  4 W5GTarancon   A 8F  2
 OL,21, C.Real   A 8F  3 W5GGuadalajaraA10F  3
@@ -47,14 +47,15 @@ OL,11, extensas  en la serrania de Cuenca y en
 OL,12, el  extremo  suroeste  de  Albacete asi
 OL,13, como  en  Ciudad  Real. Lluvias debiles
 OL,14, dispersas en la mitad oriental que iran
-OL,15, remitiendo por la tarde y que podran ir
-OL,16, acompanadas  de  nieves  en  el extremo
-OL,17, noreste  y en la sierra de Guadalajara.
+OL,15, remitiendo  por  la  tarde y que podran
+OL,16, ser  en  forma  de  nieve para cotas en
+OL,17, torno  a  1400  metros que iran bajando
+OL,18, hasta  1000-1100  metros  al  final del
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Albacete A12F  4 W5GTarancon   A11F  5
 OL,21, C.Real   A13F  6 W5GGuadalajaraA11F  6
-OL,22, Cuenca   A10F  2 W5GToledo     A14F  8
-OL,23, PuertollaA13F  4 W5GTalavera R.A14F  6
+OL,22, Cuenca   A10F  2 W5GToledo     A13F  7
+OL,23, PuertollaA13F  5 W5GTalavera R.A14F  5
 OL,26,@jDSfrgpdACTwMrpqDABrtrdJUrp]rptdSgrtuDQ
-OL,26,AbrrvDSfrpwdQcrpxdCGTw|dM[rw
+OL,26,AbrrvDSfrpwDSfrpyDO^rp|dM[rw
 FL,100,100,100,100,1FF,1FF

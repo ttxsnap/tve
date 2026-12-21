@@ -3,366 +3,289 @@ PN,61401
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 1/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 1/11
 OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA3     VILLARGORDO CABRI@C248 247 INCI
-OL,8,FA3     VILLARGORDO CABRI@F249 249 INCI
-OL,9,CA3     SIETE AGUAS      @C308 310 INCI
+OL,8,FA3     VILLARGORDO CABRI@F248 248 INCI
+OL,9,CA3     VILLARGORDO CABRI@C249 249 INCI
 OL,10,FA3     SIETE AGUAS      @F308 310 INCI
-OL,11,CA3     SIETE AGUAS      @C308 308 INCI
-OL,12,FA3     BUNOL            @F314 317 INCI
-OL,13,CA3     BUNOL            @C318 315 INCI
-OL,14,FA3     BUNOL            @F318 318 INCI
-OL,15,CA3     QUART POBLET     @C343 343 INCI
-OL,16,FA7     SAGUNT/SAGUNTO   @F296 296 INCI
-OL,17,CA7     SAGUNT/SAGUNTO   @C305 306 INCI
+OL,11,CA3     BUNOL            @C314 317 INCI
+OL,12,FA3     BUNOL            @F318 315 INCI
+OL,13,CA3     RIBA-ROJA TURIA  @C340 340 INCI
+OL,14,FA3     MISLATA          @F352 352 INCI
+OL,15,CA7     LA VALL D'UIXO   @C285 285 INCI
+OL,16,FA7     SAGUNT/SAGUNTO   @F297 297 INCI
+OL,17,CA7     SAGUNT/SAGUNTO   @C306 306 INCI
 OL,18,FA7     BETERA           @F319 319 INCI
-OL,19,CA7     PATERNA          @C328 328 INCI
-OL,20,FA7     RIBA-ROJA TURIA  @F334 334 INCI
-OL,21,CA7     CHIVA            @C339 339 INCI
+OL,19,CA7     BETERA           BC319 321 INCI
+OL,20,FA7     PATERNA          @F326 326 INCI
+OL,21,CA7     PICASSENT        @C349 349 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgtDEJTguDEJTgvDEJTgzdDIrb
-OL,26,A|dISrj
+OL,26,@idJUrg_rdmdISrgsDEJTgtDEJTgudISrjwdJUrg
+OL,26,AzdDIrb{dDIrb
 PN,61402
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 2/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 2/11
 OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA7     CHIVA            @C340 340 INCI
-OL,8,FA7     TORRENT          @F340 340 INCI
-OL,9,CA7     PICASSENT        @C359 359 INCI
-OL,10,FA7     ALGINET          @F366 366 INCI
-OL,11,CA7     L'ALCUDIA        @C371 371 INCI
-OL,12,FA7     GUADASSUAR       @F375 377 INCI
-OL,13,CA7     L'ALCUDIA        @C376 375 INCI
-OL,14,FA7     MASSALAVES       @F377 377 INCI
-OL,15,CA7     LA LLOSA RANES   @C392 392 INCI
-OL,16,FA7     ROTGLA I CORBERA @F395 395 INCI
-OL,17,CA7     L'OLLERIA        @C409 408 INCI
-OL,18,FA7     L'OLLERIA        BF411 409 INCI
-OL,19,CA7     IBI              @C466 465 INCI
-OL,20,FA7     CASTALLA         @F473 473 INCI
-OL,21,CA7     ELX/ELCHE        @C516 516 INCI
+OL,7,CA7     GUADASSUAR       @C375 377 INCI
+OL,8,FA7     ALBERIC          @F386 386 INCI
+OL,9,CA7     LLANERA RANES    @C398 398 INCI
+OL,10,FA7     LLANERA RANES    @F398 398 INCI
+OL,11,CA7     CANALS           @C406 406 INCI
+OL,12,FA7     L'OLLERIA        @F409 408 INCI
+OL,13,CA7     AIELO MALFERIT   BC410 409 INCI
+OL,14,FA7     ALCOI/ALCOY      @F454 454 INCI
+OL,15,CA7     ELX/ELCHE        @C510 510 INCI
+OL,16,FA7     CREVILLENT       @F527 528 INCI
+OL,17,CA7     CREVILLENT       @C528 527 INCI
+OL,18,FA7     CREVILLENT       @F528 529 INCI
+OL,19,CA7     CREVILLENT       @C529 529 INCI
+OL,20,FA7     CREVILLENT       @F529 532 INCI
+OL,21,CA7     S.ISIDRO         @C532 529 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgsdFMrjudFMrjvDHPrbxdFMq`
-OL,26,AWq`
+OL,26,@idJUrg_rdmdISrg
 PN,61403
 SC,0003
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 3/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 3/11
 OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA7     CREVILLENT       @C527 528 INCI
-OL,8,FA7     CREVILLENT       @F528 527 INCI
-OL,9,CA7     CREVILLENT       @C528 529 INCI
-OL,10,FA7     CREVILLENT       @F529 529 INCI
-OL,11,CA7     CREVILLENT       @C529 532 INCI
-OL,12,FA7     CREVILLENT       BF531 530 INCI
-OL,13,CA7     S.ISIDRO         @C532 529 INCI
-OL,14,EA7     COX              EE541 541 INCI
-OL,15,CA7     ORIHUELA         @C552 526 INCI
-OL,16,FA31    ELDA             @F208 208 INCI
-OL,17,CA31    MONFORTE CID     @C220 220 INCI
-OL,18,FA31    ALACANT/ALICANTE @F227 227 INCI
-OL,19,CA31    ALACANT/ALICANTE @C230 230 INCI
-OL,20,FA31    ALACANT/ALICANTE @F232 232 INCI
-OL,21,CA38    SUECA            @C  8   9 INCI
+OL,7,CA7     COX              @C541 541 INCI
+OL,8,EA7     COX              EE541 541 INCI
+OL,9,CA23    SEGORBE          @C 31  31 INCI
+OL,10,FA23    JERICA           @F 36  36 INCI
+OL,11,CA31    VILLENA          @C178 178 INCI
+OL,12,FA35    MONTESA          @F 38  38 INCI
+OL,13,CA35    L'ALCUDIA CRESPIN@C 41  41 INCI
+OL,14,FA38    CULLERA          @F 17  17 INCI
+OL,15,CA70    ALACANT/ALICANTE BC 23  20 INCI
+OL,16,FA70    ELX/ELCHE        @F 35  35 INCI
+OL,17,CA77    ALACANT/ALICANTE @C  6   6 INCI
+OL,18,FAP7    PENISCOLA/PENISCO@F366 366 INCI
+OL,19,CAP7    TORREBLANCA      @C392 392 INCI
+OL,20,FAP7    ORPESA/OROPESA MA@F406 406 INCI
+OL,21,CAP7    CASTELLO PLANA   @C433 433 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
+OL,26,@idJUrg_rdmdISrgrdDIrbudFMrjzdEKrdTTgUrd
+OL,26,A}dGOrg
 PN,61404
 SC,0004
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 4/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 4/11
 OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA70    MUTXAMEL         @C  6   6 INCI
-OL,8,FA70    ALACANT/ALICANTE @F 16  16 INCI
-OL,9,CA70    ALACANT/ALICANTE @C 23  23 INCI
-OL,10,FA70    ALACANT/ALICANTE @F 24  24 INCI
-OL,11,CA70    ALACANT/ALICANTE @C 25  25 INCI
-OL,12,FAP7    BENICARLO        @F362 361 INCI
-OL,13,CAP7    ALCALA XIVERT    @C378 377 INCI
-OL,14,FAP7    CABANES          @F400 400 INCI
-OL,15,CAP7    ORPESA/OROPESA MA@C406 406 INCI
-OL,16,FAP7    ORPESA/OROPESA MA@F414 414 INCI
-OL,17,CAP7    LA LLOSA         @C462 461 INCI
-OL,18,FAP7    LA LLOSA         @F462 461 INCI
-OL,19,CAP7    ALMENARA         BC463 462 INCI
-OL,20,FAP7    TAVERNES VALLDIGN@F561 561 INCI
-OL,21,CAP7    TAVERNES VALLDIGN@C568 568 INCI
+OL,7,CAP7    CASTELLO PLANA   @C433 433 INCI
+OL,8,FAP7    CASTELLO PLANA   @F433 433 INCI
+OL,9,CAP7    LA LLOSA         @C462 461 INCI
+OL,10,FAP7    ALMENARA         BF464 461 INCI
+OL,11,CAP7    SOLLANA          @C539 539 INCI
+OL,12,FAP7    BENISSA          @F623 623 INCI
+OL,13,CAP7    BENISSA          @C629 629 INCI
+OL,14,FAP7    L'ALFAS PI       @F646 646 INCI
+OL,15,CAP7    EL CAMPELLO      @C672 672 INCI
+OL,16,FAP7    AGOST            @F696 698 INCI
+OL,17,CAP7    DAYA NUEVA       @C739 737 INCI
+OL,18,FAP7    DAYA NUEVA       @F739 739 INCI
+OL,19,CAP7    ALMORADI         @C742 742 INCI
+OL,20,FAP7    ROJALES          @F743 743 INCI
+OL,21,CV21    ALBUIXECH        @C 10  16 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgtDHPrgudFMq`
+OL,26,@idJUrg_rdmdISrgodGOrgpdGOrgvdFMq`{dGOrd
+OL,26,A
 PN,61405
 SC,0005
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 5/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 5/11
 OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CAP7    OLIVA            @C599 599 INCI
-OL,8,FAP7    EL VERGER        @F603 603 INCI
-OL,9,CAP7    GATA GORGOS      @C616 616 INCI
-OL,10,FAP7    ALTEA            @F634 634 INCI
-OL,11,CAP7    LA VILA JOIOSA/VI@C659 659 INCI
-OL,12,FAP7    EL CAMPELLO      @F672 672 INCI
-OL,13,CAP7    AGOST            @C696 698 INCI
-OL,14,FAP7    DAYA NUEVA       @F739 737 INCI
-OL,15,CAP7    DAYA NUEVA       @C740 740 INCI
-OL,16,FAP7    ROJALES          @F743 743 INCI
-OL,17,CV21    ALBUIXECH        @C 10  16 INCI
-OL,18,FV21    ALBORAIA/ALBORAYA@F 16  10 INCI
-OL,19,CV21    VALENCIA         @C 18  18 INCI
-OL,20,FV23    SAGUNT/SAGUNTO   @F  6   6 INCI
-OL,21,CV30    VALENCIA         @C  0   2 INCI
+OL,7,CV21    ALBORAIA/ALBORAYA@C 16  10 INCI
+OL,8,FV21    ALBORAIA/ALBORAYABF 17  18 INCI
+OL,9,CV23    SAGUNT/SAGUNTO   @C  5   5 INCI
+OL,10,FV30    VALENCIA         @F  0   0 INCI
+OL,11,CV30    VALENCIA         @C  2   0 INCI
+OL,12,FV30    VALENCIA         BF  7  10 INCI
+OL,13,CV30    XIRIVELLA        BC  9   8 INCI
+OL,14,FV30    QUART POBLET     @F 11  11 INCI
+OL,15,CV30    PATERNA          @C 12  12 INCI
+OL,16,FV30    PATERNA          BF 14  12 INCI
+OL,17,CV31    SILLA            BC  3   8 INCI
+OL,18,FV31    SILLA            @F  4   4 INCI
+OL,19,CV31    SEDAVI           @C 11  11 INCI
+OL,20,FCV10   ONDA             @F 12  12 INCI
+OL,21,CCV10   BORRIOL          @C 19  19 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg{dEKqb}dEKqb
+OL,26,@idJUrg_rdmdISrgrdEKqbsdEKqbtdEKqb{dFMrd
+OL,26,A
 PN,61406
 SC,0006
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 6/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 6/11
 OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CV30    VALENCIA         @C  2   0 INCI
-OL,8,FV30    VALENCIA         @F  2   0 INCI
-OL,9,CV30    VALENCIA         @C  5   4 INCI
-OL,10,FV30    VALENCIA         @F  5   4 INCI
-OL,11,CV30    XIRIVELLA        BC  8  10 INCI
-OL,12,FV31    SILLA            @F  4   4 INCI
-OL,13,CV31    SEDAVI           @C 11  11 INCI
-OL,14,FCS22   CASTELLO PLANA   @F  5   5 INCI
-OL,15,CCV10   BETXI            @C  5   5 INCI
-OL,16,FCV10   CASTELLO PLANA   @F 17  17 INCI
-OL,17,CCV16   BORRIOL          @C  4   4 INCI
-OL,18,FCV16   L'ALCORA         @F  9   9 INCI
-OL,19,CCV17   CASTELLO PLANA   @C  2   2 INCI
-OL,20,FCV32   VALENCIA         @F  0   0 INCI
-OL,21,CCV32   MASSAMAGRELL     @C  7   7 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgodEKqbpdEKqbqdEKqbrdEKqb
-OL,26,AudFMrdvdGOrgwDFLrdxdGOrg{dGOrg|dEKqb
-OL,26,B
-PN,61407
-SC,0007
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 7/14
-OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CCV35   BURJASSOT        @C  3   6 INCI
-OL,8,FCV35   BURJASSOT        @F  3   6 INCI
-OL,9,CCV35   S.ANTONIO BENAGEB@C 12  12 INCI
-OL,10,FCV35   LA POBLA VALLBONA@F 20  20 INCI
-OL,11,CCV35   LA POBLA VALLBONA@C 21  21 INCI
-OL,12,FCV35   LA POBLA VALLBONA@F 21  21 INCI
-OL,13,CCV35   TUEJAR           @C 82  82 INCI
-OL,14,FCV36   TORRENT          @F  9  10 INCI
-OL,15,CCV43   ALZIRA           @C  1   1 INCI
-OL,16,FCV50   ALZIRA           @F 17  17 INCI
-OL,17,CCV50   REAL             @C 50  50 INCI
+OL,7,CCV17   CASTELLO PLANA   @C  2   2 INCI
+OL,8,FCV18   CASTELLO PLANA   @F  0   0 INCI
+OL,9,CCV30   PATERNA          BC  1   0 INCI
+OL,10,FCV31   PATERNA          @F  0   0 INCI
+OL,11,CCV31   PATERNA          @C  2   2 INCI
+OL,12,FCV35   PATERNA          BF  6   4 INCI
+OL,13,CCV36   PICANYA          BC  2   0 INCI
+OL,14,FCV36   TORRENT          @F 11  11 INCI
+OL,15,CCV50   ALZIRA           @C 17  17 INCI
+OL,16,FCV50   REAL             @F 50  50 INCI
+OL,17,CCV58   XATIVA           @C  0   0 INCI
 OL,18,FCV70   BENILLOBA        @F  8   8 INCI
 OL,19,CCV70   BENILLOBA        @C  8   8 INCI
 OL,20,FCV70   LA NUCIA         @F 46  49 INCI
 OL,21,CCV83   MONOVER/MONOVAR  @C 10  10 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgqdKWrbuDEJrb}dEKqgSrg
-OL,26,A
+OL,26,@idJUrg_rdmdISrgodGOrgpdGOrgydDIq`}dEKqg
+OL,26,ASrg
+PN,61407
+SC,0007
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 7/11
+OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
+OL,3,S########### BActualizado:   21/12 17:40
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CCV83   MONOVER/MONOVAR  @C 10  10 INCI
+OL,8,FCV84   ASPE             @F  4   4 INCI
+OL,9,CEL20   ELX/ELCHE        @C  3   3 INCI
+OL,10,EN220   MANISES          EE  0   1 INCI
+OL,11,AN220   PATERNA          EA  1   0 INCI
+OL,12,FN332   TORREVIEJA       BF 54  57 INCI
+OL,13,CN332   GUARDAMAR SEGURA @C 71  71 INCI
+OL,14,FN332   GUARDAMAR SEGURA @F 73  74 INCI
+OL,15,CN332   S.FULGENCIO      @C 74  73 INCI
+OL,16,FN332   S.POLA           @F 90  90 INCI
+OL,17,CN332   ELX/ELCHE        BC 95  93 INCI
+OL,18,FN332   EL CAMPELLO      @F119 119 INCI
+OL,19,CN332   EL CAMPELLO      @C119 119 INCI
+OL,20,FN332   BENIDORM         @F148 150 INCI
+OL,21,CN332   BENIDORM         @C150 148 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgodEKqgSrg
 PN,61408
 SC,0008
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 8/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 8/11
 OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CCV83   MONOVER/MONOVAR  @C 10  10 INCI
-OL,8,EN220   MANISES          EE  0   1 INCI
-OL,9,AN220   PATERNA          EA  1   0 INCI
-OL,10,FN225   ALGAR PALANCIA   @F  0   1 INCI
-OL,11,CN225   SAGUNT/SAGUNTO   @C  8   6 INCI
-OL,12,FN232   LA JANA          @F 20  20 INCI
-OL,13,CN232   LA JANA          @C 22  24 INCI
-OL,14,FN232   MORELLA          @F 62  64 INCI
-OL,15,CN234   VIVER            @C 46  46 INCI
-OL,16,FN325   NOVELDA          @F  2   2 INCI
-OL,17,CN325   ASPE             @C 12  12 INCI
-OL,18,FN325   ASPE             @F 12  12 INCI
-OL,19,CN330   JALANCE          @C130 130 INCI
-OL,20,FN330   UTIEL            @F199 199 INCI
-OL,21,CN332   ORIHUELA         @C 52  52 INCI
+OL,7,CN332   DENIA            @C184 186 INCI
+OL,8,FN332   DENIA            @F186 184 INCI
+OL,9,CN332   ONDARA           @C196 196 INCI
+OL,10,FN332   CULLERA          @F251 251 INCI
+OL,11,CN340   COX              @C694 694 INCI
+OL,12,FN340   COX              @F694 694 INCI
+OL,13,AN340   ELX/ELCHE        EA722 722 INCI
+OL,14,EN340   ELX/ELCHE        EE722 722 INCI
+OL,15,CN340   COCENTAINA       @C798 798 INCI
+OL,16,FN340   SAGUNT/SAGUNTO   @F931 931 INCI
+OL,17,CN340   ALMENARA         @C943 945 INCI
+OL,18,FN340   ALMENARA         @F945 944 INCI
+OL,19,CN340   ORPESA/OROPESA MA@C995 992 INCI
+OL,20,FN420   CASTIELFABIB     @F526 526 INCI
+OL,21,CCV149  CASTELLO PLANA   @C  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgodEKqgSrg
+OL,26,@idJUrg_rdmdISrgodDIrbpdDIrb}dGOrg
 PN,61409
 SC,0009
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 9/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 9/11
 OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN332   TORREVIEJA       @C 63  63 INCI
-OL,8,FN332   TORREVIEJA       @F 63  63 INCI
-OL,9,CN332   GUARDAMAR SEGURA @C 73  74 INCI
-OL,10,FN332   S.FULGENCIO      @F 74  73 INCI
-OL,11,CN332   ALACANT/ALICANTE @C111 111 INCI
-OL,12,FN332   BENIDORM         @F148 150 INCI
-OL,13,CN332   BENIDORM         @C150 148 INCI
-OL,14,FN332   ALTEA            @F155 155 INCI
-OL,15,CN332   DENIA            @C184 186 INCI
-OL,16,FN332   DENIA            @F186 184 INCI
-OL,17,CN332   GANDIA           @C222 222 INCI
-OL,18,FN332   GANDIA           @F222 222 INCI
-OL,19,CN340   COX              @C694 694 INCI
-OL,20,FN340   COX              @F694 694 INCI
-OL,21,CN340   COX              @C696 696 INCI
+OL,7,CCV191  RIBESALBES       @C  4   4 INCI
+OL,8,FCV219  CHOVAR           @F  8  12 INCI
+OL,9,CCV219  ESLIDA           @C 12   8 INCI
+OL,10,FCV230  LA VALL D'UIXO   @F 23  23 INCI
+OL,11,CCV300  EL PUIG S.MARIA  @C  3   3 INCI
+OL,12,FCV309  SAGUNT/SAGUNTO   @F  6   6 INCI
+OL,13,CCV310  BETERA           @C 13  13 INCI
+OL,14,FCV410  ALDAIA           @F  4   4 INCI
+OL,15,CCV410  ALDAIA           @C  4   4 INCI
+OL,16,FCV425  BUNOL            @F  3   5 INCI
+OL,17,CCV425  BUNOL            @C  3   5 INCI
+OL,18,FCV425  BUNOL            @F  3   5 INCI
+OL,19,CCV425  ALBORACHE        @C  5   3 INCI
+OL,20,FCV425  ALBORACHE        @F  5   3 INCI
+OL,21,CCV425  ALBORACHE        @C  5   3 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgwdDIrbxdDIrb
+OL,26,@idJUrg_rdmdISrgpDEJrgrdJUrgudDIrbxDEJTg
+OL,26,AyDEJTgzDEJTg
 PN,61410
 SC,0010
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD10/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD10/11
 OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN340   ELX/ELCHE        @C722 722 INCI
-OL,8,EN340   ELX/ELCHE        EE722 722 INCI
-OL,9,AN340   ELX/ELCHE        EA722 722 INCI
-OL,10,FN340   COCENTAINA       @F798 798 INCI
-OL,11,CN340   SAGUNT/SAGUNTO   @C931 931 INCI
-OL,12,FN340   ALMENARA         @F943 945 INCI
-OL,13,CN340   ALMENARA         @C945 944 INCI
-OL,14,FN340   LES ALQUERIES/ALQ@F963 963 INCI
-OL,15,CN340   CASTELLO PLANA   @C977 977 INCI
-OL,16,FN340   ORPESA/OROPESA MA@F995 992 INCI
-OL,17,CN340   ORPESA/OROPESA MA@C995 994 INCI
-OL,18,FN340   ALCALA XIVERT    @F1018 1017 IN
-OL,19,CN340   ALCALA XIVERT    @C1026 1026 IN
-OL,20,FN420   CASTIELFABIB     @F526 526 INCI
-OL,21,CN430   ROTGLA I CORBERA @C644 644 INCI
+OL,7,CCV429  YATOVA           @C 11  19 INCI
+OL,8,FCV429  YATOVA           @F 19  11 INCI
+OL,9,CCV511  RIOLA            @C  1   1 INCI
+OL,10,FCV546  CARLET           @F  0   0 INCI
+OL,11,CCV600  LLOCNOU D'EN FENO@C  3   3 INCI
+OL,12,FCV600  LLOCNOU D'EN FENO@F  3   3 INCI
+OL,13,CCV682  LA FONT D'EN CARR@C  0   0 INCI
+OL,14,ECV683  LA FONT D'EN CARREE  2   5 INCI
+OL,15,CCV683  LA FONT D'EN CARR@C  4   5 INCI
+OL,16,FCV683  LA FONT D'EN CARR@F  5   4 INCI
+OL,17,ACV683  OLIVA            EA  5   2 INCI
+OL,18,FCV700  PLANES           @F 23  23 INCI
+OL,19,CCV720  PARCENT          @C 38  49 INCI
+OL,20,FCV720  PEDREGUER        @F 49  38 INCI
+OL,21,CCV775  EL CAMPELLO      @C  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgwdGOrgzdFMq`{dFMq`}dFMq`
-OL,26,AWq`
+OL,26,@idJUrg_rdmdISrgodDIr`pdDIr`
 PN,61411
 SC,0011
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD11/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD11/11
 OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
+OL,3,S########### BActualizado:   21/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CCV219  CHOVAR           @C  8  12 INCI
-OL,8,FCV219  ESLIDA           @F 12   8 INCI
-OL,9,CCV305  NAQUERA/NAQUERA  @C  0   0 INCI
-OL,10,FCV309  SAGUNT/SAGUNTO   @F  1   5 INCI
-OL,11,CCV309  SAGUNT/SAGUNTO   @C  1   5 INCI
-OL,12,FCV310  BETERA           @F 13  13 INCI
-OL,13,ACV365  PATERNA          EA  2   3 INCI
-OL,14,ECV365  PATERNA          EE  3   3 INCI
-OL,15,CCV370  MANISES          @C  2   2 INCI
-OL,16,FCV410  ALDAIA           @F  4   4 INCI
-OL,17,CCV425  BUNOL            @C  3   5 INCI
-OL,18,FCV425  BUNOL            @F  3   5 INCI
-OL,19,CCV425  BUNOL            @C  3   5 INCI
-OL,20,FCV425  ALBORACHE        @F  5   3 INCI
-OL,21,CCV425  ALBORACHE        @C  5   3 INCI
+OL,7,CCV790  BENILLOBA        @C  0   6 INCI
+OL,8,FCV790  COCENTAINA       @F  6   0 INCI
+OL,9,CCV800  MUTXAMEL         @C  0   0 INCI
+OL,10,FCV800  MUTXAMEL         @F  0   0 INCI
+OL,11,CCV849  ELX/ELCHE        @C  3   3 INCI
+OL,12,FCV904  CREVILLENT       @F  0   1 INCI
+OL,13,CCV904  CREVILLENT       @C  1   0 INCI
+OL,14,FCV920  JACARILLA        @F  1   1 INCI
+OL,15,CCV940  LOS MONTESINOS   @C  3   3 INCI
+OL,16,FN332a  LA VILA JOIOSA/VI@F140 140 INCI
+OL,17,CN340a  CASTELLO PLANA   @C975 975 INCI
+OL,18,FVSV30C VALENCIA         BF  6   8 INCI
+OL,19,CVSV30C MISLATA          @C  9   9 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDEJrgqdDIq`Qr`tdDIrbyDE
-OL,26,AJTgzDEJTg{DEJTg
-PN,61412
-SC,0012
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD12/14
-OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CCV425  ALBORACHE        @C  5   3 INCI
-OL,8,FCV429  YATOVA           @F 11  19 INCI
-OL,9,CCV429  YATOVA           @C 19  11 INCI
-OL,10,FCV435  MONTROI/MONTROY  @F  8   8 INCI
-OL,11,CCV500  VALENCIA         @C  0   3 INCI
-OL,12,FCV509  CORBERA          @F  3   3 INCI
-OL,13,CCV546  CARLET           @C  0   0 INCI
-OL,14,FCV560  CASTELLO         @F  5   5 INCI
-OL,15,CCV580  BICORP           @C 25  25 INCI
-OL,16,FCV600  LLOCNOU D'EN FENO@F  3   3 INCI
-OL,17,CCV600  LLOCNOU D'EN FENO@C  3   3 INCI
-OL,18,FCV615  BENIATJAR        @F 11  11 INCI
-OL,19,ACV683  LA FONT D'EN CARREA  2   5 INCI
-OL,20,FCV683  LA FONT D'EN CARR@F  4   5 INCI
-OL,21,CCV683  LA FONT D'EN CARR@C  5   4 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpdDIr`qdDIr`sdEKqbvdGOrg
-OL,26,A
-PN,61413
-SC,0013
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD13/14
-OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,ACV683  OLIVA            EA  5   2 INCI
-OL,8,FCV720  PARCENT          @F 38  49 INCI
-OL,9,CCV720  PEDREGUER        @C 49  38 INCI
-OL,10,FCV732  BENIARBEIG       @F  0   0 INCI
-OL,11,CCV743  TEULADA          @C  2   2 INCI
-OL,12,FCV790  BENILLOBA        @F  0   6 INCI
-OL,13,CCV790  BENILLOBA        @C  0   0 INCI
-OL,14,FCV790  COCENTAINA       @F  6   0 INCI
-OL,15,CCV800  MUTXAMEL         @C  0   0 INCI
-OL,16,FCV800  MUTXAMEL         @F  0   0 INCI
-OL,17,CCV821  ALACANT/ALICANTE @C  1   1 INCI
-OL,18,FCV821  ALACANT/ALICANTE @F  2   2 INCI
-OL,19,CCV849  ELX/ELCHE        @C  5   5 INCI
-OL,20,FCV851  ELX/ELCHE        @F 24  24 INCI
-OL,21,CCV854  ELX/ELCHE        @C  7   7 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
-PN,61414
-SC,0014
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD14/14
-OL,2,C]T u%e5j  A]CCOMUNITAT VALENCIANA
-OL,3,S########### BActualizado:   21/12 11:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CCV875  CREVILLENT       @C  6   6 INCI
-OL,8,FCV904  CREVILLENT       @F  0   1 INCI
-OL,9,CCV904  CREVILLENT       @C  1   0 INCI
-OL,10,FN330a  COFRENTES        @F139 138 INCI
-OL,11,CN330a  ADEMUZ           @C275 275 INCI
-OL,12,FCV7461 CALP             @F  1   1 INCI
-OL,13,CVSA79C ALACANT/ALICANTE @C  1   1 INCI
-OL,14,FVSV30C VALENCIA         @F  5   5 INCI
-OL,15,CVSV30C XIRIVELLA        @C  8   8 INCI
-OL,16,FVSV30C XIRIVELLA        BF  8   8 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgvdEKqb
+OL,26,@idJUrg_rdmdISrgydGOrgzdEKqb
