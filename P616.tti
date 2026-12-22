@@ -5,10 +5,10 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CCANTABRIA
-OL,3,S########### BActualizado:   21/12 22:50
+OL,3,S########### BActualizado:   22/12 05:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA8     REOCIN           @C235 235 INCI
+OL,7,CA67    LOS CORRALES BUEL@C171 171 INCI
 OL,8,FA67    POLANCO          @F186 186 INCI
 OL,9,CA67    MIENGO           @C188 189 INCI
 OL,10,FA67    MIENGO           @F188 189 INCI
@@ -24,27 +24,28 @@ OL,19,CA67    MIENGO           @C191 191 INCI
 OL,20,FA67    MIENGO           @F191 191 INCI
 OL,21,CA67    MIENGO           @C191 192 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDFLrd
+OL,26,@idJUrg_rdmdISrg
 PN,61602
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CCANTABRIA
-OL,3,S########### BActualizado:   21/12 22:50
+OL,3,S########### BActualizado:   22/12 05:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA67    MIENGO           @C192 191 INCI
 OL,8,FA67    MIENGO           @F192 191 INCI
 OL,9,CA67    PIELAGOS         @C194 194 INCI
 OL,10,FA67    PIELAGOS         @F194 194 INCI
-OL,11,CCA643  SOBA             @C 13   8 INCI
-OL,12,FCA665  SOBA             AF  5   8 NEVA
+OL,11,CN611   S.FELICES BUELNA @C176 176 INCI
+OL,12,FCA643  SOBA             @F 13   8 INCI
 OL,13,CCA665  SOBA             AC  5   8 NEVA
 OL,14,FCA665  SOBA             AF  5   8 NEVA
 OL,15,CCA665  SOBA             AC  5   8 NEVA
 OL,16,FCA665  SOBA             AF  5   8 NEVA
-OL,17,CCA700  TORRELAVEGA      @C  0   0 INUN
-OL,18,ECA916  HERMANDAD CAMPOO EE  0   4 NEVA
+OL,17,CCA665  SOBA             AC  5   8 NEVA
+OL,18,FCA700  TORRELAVEGA      @F  0   0 INUN
+OL,19,ACA916  HERMANDAD CAMPOO EA  0   4 NEVA
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrgqDEJrbrDEJrb

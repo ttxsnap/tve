@@ -3,13 +3,13 @@ PN,61701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/4
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CCASTILLA Y LEON
-OL,3,S########### BActualizado:   21/12 23:40
+OL,3,S########### BActualizado:   22/12 05:20
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN2     MEDINACELI       @C150 150 INCI
-OL,8,FN6     EL ESPINAR       BF 57  60 NIEB
+OL,7,CN6     EL ESPINAR       BC 57  60 NIEB
+OL,8,FN6     VILLACASTIN      @F 82  82 INCI
 OL,9,CN6     PONFERRADA       @C383 407 NIEB
 OL,10,FN6     PONFERRADA       @F385 414 NIEB
 OL,11,CA52    ASTURIANOS       @C 67  69 INCI
@@ -18,76 +18,61 @@ OL,13,CAP1    QUINTANAPALLA    @C 12  12 INCI
 OL,14,FAP1    BRIVIESCA        @F 36  36 INCI
 OL,15,CAP1    S.GADEA CID      @C 68  68 INCI
 OL,16,FAP1    S.GADEA CID      @F 68  68 INCI
-OL,17,CAP66   RIOSECO TAPIA    @C120 121 INCI
-OL,18,FAP66   VALVERDE VIRGEN  @F140 141 INCI
-OL,19,CN120   ARLANZON         @C 89  89 INCI
-OL,20,FN120   OSORNO LA MAYOR  @F178 178 INCI
-OL,21,CN120   OSORNO LA MAYOR  @C178 178 INCI
+OL,17,CN120   OSORNO LA MAYOR  @C178 178 INCI
+OL,18,FN120   OSORNO LA MAYOR  @F178 178 INCI
+OL,19,CN120   CARRACEDELO      @C426 436 NIEB
+OL,20,FN601   VALDEFRESNO      @F322 275 NIEB
+OL,21,AN611   AGUILAR CAMPOO   EA104 106 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdM[rgmdISrg{DGNrg
+OL,26,@idJUrg_rdjdM[rgmdISrgpdHQrd
 PN,61702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/4
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CCASTILLA Y LEON
-OL,3,S########### BActualizado:   21/12 23:40
+OL,3,S########### BActualizado:   22/12 05:20
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN120   CARRACEDELO      @C426 436 NIEB
-OL,8,FN601   VALDEFRESNO      @F322 275 NIEB
-OL,9,AN611   AGUILAR CAMPOO   EA104 106 INCI
-OL,10,EN611   AGUILAR CAMPOO   EE106 104 INCI
-OL,11,CN621   CREMENES         @C 74  74 INCI
-OL,12,FN623   MERINDAD RIO UBIE@F 17  17 INCI
-OL,13,CN627   MONTORIO         @C 29  31 INCI
-OL,14,FN630   LA POLA GORDON   @F102 101 INCI
-OL,15,CBU550  VALLE LOSA       @C 33  34 INCI
-OL,16,ECA893  BOCA HUERGANO    EE  0   1 NEVA
-OL,17,CCL101  NOVIERCAS        @C 25  24 INCI
-OL,18,FCL623  S.ANDRES RABANEDO@F  0   0 INCI
-OL,19,ACVBE2  CANDELARIO       EA  1   1 INCI
-OL,20,FLE164  PUENTE DOMINGO FL@F  0  42 INCI
-OL,21,CLE164  BENUZA           @C 18  19 INCI
+OL,7,AN611   AGUILAR CAMPOO   EA106 104 INCI
+OL,8,FN621   CREMENES         @F 74  74 INCI
+OL,9,CN623   MERINDAD RIO UBIE@C 17  17 INCI
+OL,10,FN627   MONTORIO         @F 29  31 INCI
+OL,11,CN630   LA POLA GORDON   @C102 101 INCI
+OL,12,FBU550  VALLE LOSA       @F 33  34 INCI
+OL,13,ACA893  BOCA HUERGANO    EA  0   1 NEVA
+OL,14,FCL101  NOVIERCAS        @F 25  24 INCI
+OL,15,CCL623  S.ANDRES RABANEDO@C  0   0 INCI
+OL,16,ECVBE2  CANDELARIO       EE  1   1 INCI
+OL,17,CLE164  PUENTE DOMINGO FL@C  0  42 INCI
+OL,18,FLE164  BENUZA           @F 18  19 INCI
+OL,19,CLE473  LA POLA GORDON   @C 13  17 HIEL
+OL,20,FLE723  BALBOA           @F  3   3 INUN
+OL,21,CSA100  VALLEJERA RIOFRIO@C  0   5 HIEL
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdM[rgmdISrgsDEJrbtDIRrdvDJTrg
-OL,26,AxdGOrbzDGNrb
+OL,26,@idJUrg_rdjdM[rgmdISrgpDEJrbqDIRrdsDJTrg
+OL,26,AudGOrbwDGNrb{DJTrg}dKWrd
 PN,61703
 SC,0003
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/4
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
 OL,2,C]T u%e5j  A]CCASTILLA Y LEON
-OL,3,S########### BActualizado:   21/12 23:40
+OL,3,S########### BActualizado:   22/12 05:20
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CLE420  BENAVIDES        @C 23  23 INCI
-OL,8,FLE473  LA POLA GORDON   @F 13  17 HIEL
-OL,9,CLE723  BALBOA           @C  3   3 INUN
-OL,10,FSA100  VALLEJERA RIOFRIO@F  0   5 HIEL
-OL,11,CSA203  EL CABACO        @C  0   8 HIEL
-OL,12,FSA203  MONSAGRO         @F  8  12 HIEL
-OL,13,CSO830  VINUESA          @C 12  22 HIEL
-OL,14,FSO830  VINUESA          @F 12  22 NEVA
-OL,15,AZA103  GALENDE          EA  8  16 NEVA
-OL,16,EDSA191 CANDELARIO       EE  7  10 INCI
-OL,17,ADSA291 EL CERRO         EA  0   9 INCI
-OL,18,FDSA610 VILLARES REINA   @F  3   3 INCI
-OL,19,ALE5238 PONFERRADA       EA  7  13 INCI
-OL,20,ELE7407 VILLAMONTAN VALDUEE  0   0 INCI
-OL,21,CSGP9112BOCEGUILLAS      @C  0   4 INCI
+OL,7,CSA203  EL CABACO        @C  0   8 HIEL
+OL,8,FSA203  MONSAGRO         @F  8  12 HIEL
+OL,9,CSO830  VINUESA          @C 12  22 HIEL
+OL,10,FSO830  VINUESA          @F 12  22 NEVA
+OL,11,AZA103  GALENDE          EA  8  16 NEVA
+OL,12,EDSA191 CANDELARIO       EE  7  10 INCI
+OL,13,ADSA291 EL CERRO         EA  0   9 INCI
+OL,14,FDSA610 VILLARES REINA   @F  3   3 INCI
+OL,15,ALE5238 PONFERRADA       EA  7  13 INCI
+OL,16,ELE7407 VILLAMONTAN VALDUEE  0   0 INCI
+OL,17,CSGP9112BOCEGUILLAS      @C  0   4 INCI
+OL,18,FSOP2106OLVEGA           @F  2   2 INCI
+OL,19,AZAP2102TORO             EA  1   1 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdM[rgmdISrgpDJTrgrdKWrd|dHQr`
-OL,26,A
-PN,61704
-SC,0004
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  4/4
-OL,2,C]T u%e5j  A]CCASTILLA Y LEON
-OL,3,S########### BActualizado:   21/12 23:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,AZAP2102TORO             EA  1   1 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdM[rgmdISrg
+OL,26,@idJUrg_rdjdM[rgmdISrgxdHQr`zDDHrg

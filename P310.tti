@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
-OL,3,E]Pb j5 n moj=5o5bj=5n G21/dic/26
-OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
-OL,5, Cielos  nubosos o cubiertos, aunque con
-OL,6, grandes  claros de madrugada. Probables
-OL,7, brumas  y nieblas matinales y nocturnas
-OL,8, generalizadas  en  cubres que seran mas
-OL,9, extensas  y  densas  en Ciudad Real asi
-OL,10, como  en  la serrania de Cuenca y en la
-OL,11, mitad occidental de Alcaraz y Segura en
-OL,12, la     segunda     mitad    del    dia.
-OL,13, Precipitaciones  debiles  en  la  mitad
-OL,14, occidental  de la Sierra de Guadalajara
-OL,15, durante  la  manana que se extenderan a
-OL,16, la  mitad  oriental de Guadalajara y al
-OL,17, cuadrante  noreste  de  Cuenca desde el
-OL,18, mediodia   y  al  extremo  suroeste  de
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Albacete A10F  4 W5GTarancon   A 8F  2
-OL,21, C.Real   A 8F  3 W5GGuadalajaraA10F  3
-OL,22, Cuenca   A 8F -1 W5GToledo     A10F  3
-OL,23, PuertollaA 8F  2 W5GTalavera R.A11F  3
-OL,26,@jDSfrgpDQbrpfrpqdSgrtrDJTrttdRertudISrr
-OL,26,AwDHPTwdrpzdCGrt|dM[rw
-FL,100,100,100,100,1FF,1FF
-PN,31002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
 OL,3,E]Pb j5 n moj=5o5bj=5n G22/dic/26
 OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
 OL,5, En  general  cielos nubosos o cubiertos
@@ -58,4 +28,34 @@ OL,22, Cuenca   A10F  2 W5GToledo     A13F  7
 OL,23, PuertollaA13F  5 W5GTalavera R.A14F  5
 OL,26,@jDSfrgpdACTwMrpqDABrtrdJUrp]rptdSgrtuDQ
 OL,26,AbrrvDSfrpwDSfrpyDO^rp|dM[rw
+FL,100,100,100,100,1FF,1FF
+PN,31002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
+OL,3,E]Pb j5 n moj=5o5bj=5n G23/dic/26
+OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
+OL,5, Cielos nubosos por la manana, tendiendo
+OL,6, a poco nuboso o con intervalos de nubes
+OL,7, altas,   salvo  en  el  nordeste  y  la
+OL,8, serrania  de  Cuenca  que  permaneceran
+OL,9, nubosos.  Brumas  y  probables  nieblas
+OL,10, matinales y nocturnas en cumbres de los
+OL,11, Sistemas     Central     e     Iberico.
+OL,12, Precipitaciones  debiles y dispersas en
+OL,13, las  sierra  de  Guadalajara  y  Cuenca
+OL,14, durante  la  madrugada,  de  nieve  por
+OL,15, encima  de  1000  metros.  Temperaturas
+OL,16, minimas    con    pocos    cambios   en
+OL,17, Guadalajara  y  Cuenca y en descenso en
+OL,18, el  resto;  maximas  con pocos cambios.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Albacete A11F  1 W5GTarancon   A10F  4
+OL,21, C.Real   A11F  5 W5GGuadalajaraA12F  3
+OL,22, Cuenca   A 9F  1 W5GToledo     A13F  5
+OL,23, PuertollaA12F  4 W5GTalavera R.A14F  3
+OL,26,@jDSfrgmdLYTwpdCGrtfrpsDQbrrtdISrrxDABrt
+OL,26,AzDGNrp|dM[rw
 FL,100,100,100,100,1FF,1FF

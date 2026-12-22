@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]Pppp`pp ppp`pp0  (%p0`0    PREDICCION
-OL,3,A]Pwjs5wjc1jk5?~5    G21/dic/26
-OL,4,C]P/'/*/#$/'/*/,%*/.%/%+%    Q,,,,,,,,,
-OL,5, En    el    Pirineo,    cubierto    con
-OL,6, precipitaciones       moderadas       y
-OL,7, persistentes  en  la  divisoria;  en el
-OL,8, resto,  muy  nuboso con precipitaciones
-OL,9, debiles en la mitad occidental. Cota de
-OL,10, nieve   entre   800   y   1000  m,  con
-OL,11, acumulaciones significativas por encima
-OL,12, de   1000-1200   m,   y  con  ventisca.
-OL,13, Temperaturas  minimas con pocos cambios
-OL,14, y  maximas  con  cambios  ligeros en el
-OL,15, tercio  norte,  y en ligero descenso en
-OL,16, el resto. Heladas en el Pirineo y zonas
-OL,17, colindantes,  moderadas en zonas altas,
-OL,18, y   en  el  sistema  Iberico,  debiles.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Huesca   A 8F  5 W5GTeruel     A 8F  2
-OL,21, Jaca     A 6F  2 W5GCalatayud  A 8F  5
-OL,22, Alcaniz  A11F  6 W5GDaroca     A 8F  3
-OL,23, MontalbanA 8F  2 W5GZaragoza   A11F  7
-OL,26,@jdRergqDABrruDHPrtvdBErpzDLXrrarr~dBETw
-OL,26,ADDHrp
-FL,100,100,100,100,1FF,1FF
-PN,30702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]Pppp`pp ppp`pp0  (%p0`0    PREDICCION
 OL,3,A]Pwjs5wjc1jk5?~5    G22/dic/26
 OL,4,C]P/'/*/#$/'/*/,%*/.%/%+%    Q,,,,,,,,,
 OL,5, Cielo  muy  nuboso  en el Pirineo y con
@@ -58,4 +28,34 @@ OL,22, Alcaniz  A10F  4 W5GDaroca     A 8F  1
 OL,23, MontalbanA 8F  1 W5GZaragoza   A11F  6
 OL,26,@jdRergpdDIrptdGOrtvdACrrWrwwDBDrpxdACrp
 OL,26,AOTwydGOrtzDIRrp~dBETwDDHrp
+FL,100,100,100,100,1FF,1FF
+PN,30702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]Pppp`pp ppp`pp0  (%p0`0    PREDICCION
+OL,3,A]Pwjs5wjc1jk5?~5    G23/dic/26
+OL,4,C]P/'/*/#$/'/*/,%*/.%/%+%    Q,,,,,,,,,
+OL,5, Cielo  con intervalos de nubes bajas en
+OL,6, el   sistema  Iberico  por  la  manana,
+OL,7, disminuyendo   a  poco  nuboso  por  la
+OL,8, tarde,  y cielo poco nuboso o despejado
+OL,9, en  el  resto.  Probabilidad  de nevada
+OL,10, debil  en  la  divisoria  del Pirineo e
+OL,11, Iberica  sur  de madrugada, tendiendo a
+OL,12, remitir.    Temperaturas   minimas   en
+OL,13, descenso  en Huesca y sin cambios en el
+OL,14, resto;  maximas  en ascenso en la mitad
+OL,15, norte y sin cambios o en ascenso ligero
+OL,16, en   el  resto.  Heladas  moderadas  en
+OL,17, Pirineos  y  debiles en el Prepirineo y
+OL,18, sistema  Iberico,  que  en  cotas altas
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Huesca   A11F  1 W5GTeruel     A 9F  0
+OL,21, Jaca     A 9F -2 W5GCalatayud  A10F  3
+OL,22, Alcaniz  A12F  3 W5GDaroca     A 9F  1
+OL,23, MontalbanA 9F  0 W5GZaragoza   A13F  6
+OL,26,@jdRergndHQrrcTwrDABrrsdACrrtdN]rtvDEJrp
+OL,26,AydGOrrzDFLrr~dBETwDDHrp
 FL,100,100,100,100,1FF,1FF

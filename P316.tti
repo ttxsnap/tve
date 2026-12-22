@@ -5,32 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
-OL,3,A]Tjj5,5  , o~5  j=n  G21/dic/26
-OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
-OL,6, Nuboso  sin  descartar  precipitaciones
-OL,7, debiles  y  dispersas.  Cota  de  nieve
-OL,8, entre  1000  y  1200 m, subiendo por la
-OL,9, tarde  a  1200-1400 m. Temperaturas sin
-OL,10, cambios  o  en  ligero descenso. Viento
-OL,11, del oeste y noroeste moderado a fuerte,
-OL,12, con rachas muy fuertes en el interior y
-OL,13, en  zonas  del prelitoral, puntualmente
-OL,14, huracanadas de madrugada en el interior
-OL,15, norte de Castellon.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Alicante A17F 10 W5GDenia      A17F  9
-OL,21, CastellonA16F 11 W5GValencia   A16F 10
-OL,22, Elche    A16F  9 W5GVinaros    A16F 11
-OL,23, Gandia   A16F  9 W5GAlcoy      A12F  6
-OL,26,@jDSfrgoDABrrwdHQrw|DKVrr}DDHrwdBErt
-OL,26,A
-FL,100,100,100,100,1FF,1FF
-PN,31602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
 OL,3,A]Tjj5,5  , o~5  j=n  G22/dic/26
 OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
 OL,6, Cielo     con    intervalos    nubosos,
@@ -51,5 +25,31 @@ OL,21, CastellonA16F 10 W5GValencia   A17F 10
 OL,22, Elche    A19F 10 W5GVinaros    A15F  9
 OL,23, Gandia   A17F  9 W5GAlcoy      A13F  6
 OL,26,@jDSfrgqDABrrvDABrpxdEKTw|DKVrr}DDHrwdB
+OL,26,AErt
+FL,100,100,100,100,1FF,1FF
+PN,31602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
+OL,3,A]Tjj5,5  , o~5  j=n  G23/dic/26
+OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
+OL,6, Cielo    poco   nuboso   o   despejado.
+OL,7, Temperaturas  minimas sin cambios en el
+OL,8, tercio norte y en descenso en el resto;
+OL,9, maximas  con  cambios  ligeros. Heladas
+OL,10, debiles  en  zonas  altas del interior.
+OL,11, Viento   moderado   del  noroeste,  con
+OL,12, intervalos   de  fuerte  y  rachas  muy
+OL,13, fuertes   en   el  tercio  norte  y  el
+OL,14, prelitoral   de  Alicante,  que  no  se
+OL,15, descartan en el resto.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Alicante A18F  7 W5GDenia      A16F  7
+OL,21, CastellonA17F  8 W5GValencia   A18F  6
+OL,22, Elche    A18F  6 W5GVinaros    A16F  9
+OL,23, Gandia   A16F  7 W5GAlcoy      A12F  4
+OL,26,@jDSfrgoDHPrtqDABrprDABrr|DKVrr}DDHrwdB
 OL,26,AErt
 FL,100,100,100,100,1FF,1FF

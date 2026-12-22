@@ -1,37 +1,28 @@
 DE,TVE Internacional HD
-PN,45201
-SC,0001
+PN,45200
+SC,0000
 PS,8240
-CT,8,T
-OL,1,A]MGRADIO NACIONAL     Pj GLunes
-OL,4,G00.00FEl ultimo tren.
-OL,6,G02.04FLunaticas en RNE.
-OL,8,G03.57FAlborada.
-OL,10,G04.05FEl despertador de RNE.
-OL,12, 06.00FLas mananas de RNE.
-OL,14,G07.45FInformativo territorial.
-OL,16, 08.00FLas mananas de RNE.
-OL,18,G12.15FMediodia en RNE.
-OL,20,D]C* Boletines RNE de 5'cada hora.
-OL,21,D]C* Desde las 7:45h hasta las 19:50h:
-OL,22,D]Ccada hora "Informativo Territorial"
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@lDEJrznDEJrptdFMTwxdFMTwzdFMrt
-PN,45202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,A]MGRADIO NACIONAL     Pj GLunes
-OL,4,G13.30FInformativo territorial.
-OL,6,G14.00FMediodia en RNE.
-OL,8,G14.10FInformativo Territorial.
-OL,10,G14.30FMediodia en RNE.
-OL,12,G15.00FClasicos populares.
-OL,14,G16.06FLas tardes de RNE.
-OL,16,G19.30F24 horas.
+OL,1,A]MGRADIO NACIONAL     Pj GMartes
+OL,4,G00.05FEl ultimo tren.
+OL,5,G02.05FLunaticas en RNE.
+OL,6,
+OL,7,G03.57FAlborada.
+OL,8,G04.05FEl despertador de RNE.
+OL,9,
+OL,10, 06.00FLas mananas de RNE.
+OL,11,G07.45FInformativo territorial.
+OL,12,
+OL,13,G12.15FMediodia en RNE.
+OL,14,G15.00FClasicos populares.
+OL,15,
+OL,16,G16.06FLas tardes de RNE.
+OL,17,G19.30F24 horas.
 OL,18,G20.30FTablero deportivo.
+OL,19,
 OL,20,D]C* Boletines RNE de 5'cada hora.
 OL,21,D]C* Desde las 7:45h hasta las 19:50h:
 OL,22,D]Ccada hora "Informativo Territorial"
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@ndFMrtrdFMrttdDIrp
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,
+OL,26,@lDEJrzmDEJrprdFMTwudFMrtvdDIrp
+FL,3FF,3FF,3FF,3FF,3FF,3FF

@@ -3,22 +3,23 @@ PN,45301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 3        Pj GLunes
-OL,4,G00.00FIslas de Robinson.
-OL,6,G01.00FEn un mundo feliz.
-OL,8,G02.00FEscribano Palustre.
-OL,10,G04.00FSateli 3.
-OL,12,G05.00FEl Radar En Radio 3.
-OL,14,G06.00FNanana.
-OL,16,G09.00FHoy empieza todo.
-OL,18,G11.00F180 grados.
-OL,20,G12.00FBandeja de entrada Radio 3.
+OL,1,A]MGRNE/RADIO 3        Pj GMartes
+OL,4,G00.00FFrank T presenta.
+OL,6,G01.00FTodos somos sospechosos.
+OL,8,G02.00FLos conciertos de Radio 3.
+OL,10,G03.00FA lo loco y con patines.
+OL,12,G04.00FSateli 3.
+OL,14,G05.00FEl Radar En Radio 3.
+OL,16,G06.00FNanana.
+OL,18,G09.00FHoy empieza todo 2.
+OL,20,G11.00F180 grados.
+OL,22,G12.00FBandeja de entrada Radio 3.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
 PN,45302
 SC,0002
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 3        Pj GLunes
+OL,1,A]MGRNE/RADIO 3        Pj GMartes
 OL,4,G13.00FAltagama.
 OL,6,G14.00FCuando los elefantes suenan con
 OL,7,G     Fla musica.

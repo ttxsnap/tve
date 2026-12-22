@@ -5,35 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
-OL,3, ]P.j=5*m4 jj=5/|j5 j    D21/dic/26
-OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,5, Cielos  cubiertos. Lluvias de debiles a
-OL,6, moderadas,  que  seran  persistentes en
-OL,7, Bizkaia y Gipuzkoa, con probabilidad de
-OL,8, chubascos  que pueden ir acompanados de
-OL,9, tormenta  en  el  litoral  a  partir de
-OL,10, ultimas  horas  del  dia. Cota de nieve
-OL,11, por encima de 1200 metros en Araba y de
-OL,12, 1400  en  Bizkaia  y  en  Gipuzkoa, que
-OL,13, subira  a 1600 a ultimas horas. Minimas
-OL,14, sin   cambios.   Maximas  sin  cambios.
-OL,15, Viento   de   flojo   a   moderado  con
-OL,16, predominio  de la componente oeste, con
-OL,17, rachas  muy  fuertes del noroeste en el
-OL,18, litoral  a  partir de ultimas horas del
-OL,19, dia.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA 9F  5 W5GS.SebastianA14F  9
-OL,23, Vitoria  A 8F  5 W5GBilbao     A13F  8
-OL,26,@jDSfrgmDP`rrndJUrppDP`Twrd@ArzWrtuDCFrp
-OL,26,ARrzbrtvdISrpzdKWrz{DABrt~DO^rp
-FL,100,100,100,100,1FF,1FF
-PN,32202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D22/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
 OL,5, Cielos  cubiertos. Lluvias de debiles a
@@ -52,8 +23,30 @@ OL,17, Gipuzkoa. Viento moderado del noroeste,
 OL,18, con  rachas muy fuertes del noroeste en
 OL,19, el litoral hasta la tarde.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA 9F  4 W5GS.SebastianA13F  8
-OL,23, Vitoria  A 8F  4 W5GBilbao     A11F  8
+OL,22, LaguardiaA 8F  4 W5GS.SebastianA13F  9
+OL,23, Vitoria  A 8F  3 W5GBilbao     A12F  8
 OL,26,@jDSfrgmDP`rrnDSfrpqdCGTwsdRerpudGOrzert
 OL,26,AvDABrtwDIRrp~DO^rp
+FL,100,100,100,100,1FF,1FF
+PN,32202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
+OL,3, ]P.j=5*m4 jj=5/|j5 j    D23/dic/26
+OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
+OL,6, Cielos cubiertos. Posibilidad de brumas
+OL,7, y  bancos  de  nieblas  en  Araba  y en
+OL,8, Gipuzkoa  a partir de ultimas horas del
+OL,9, dia. Lluvias debiles en Araba y Bizkaia
+OL,10, durante   la  primera  mitad  del  dia.
+OL,11, Minimas en ascenso ligero generalizado.
+OL,12, Maximas en ascenso ligero generalizado.
+OL,13, Viento flojo variable.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, LaguardiaA 9F  5 W5GS.SebastianA14F 10
+OL,23, Vitoria  A10F  5 W5GBilbao     A13F  9
+OL,26,@jDSfrgpdKWrzqDABrtOrrrdRertsDABrttDABrp
+OL,26,A~DO^rp
 FL,100,100,100,100,1FF,1FF

@@ -2,27 +2,29 @@ DE,TVE Internacional HD
 PN,55600
 SC,0000
 PS,8240
-OL,1,F]MDAgenda del diaD]GLunes    G21-12-26
+OL,1,F]MDAgenda del diaD]GMartes   G22-12-26
 OL,2,
 OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4,E]GREFERENCIA GREENWICH       SEMANA:52
 OL,5,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,6,C]D  SOL     \S) r0(! G]D  LUNA    \W+}0
-OL,7, Sale:C08:18h.S,j($ GSale:C14:10h.W {5
-OL,8, Pone:C17:38h.S8 c!(0 GPone:C04:37h.Wx?!
+OL,7, Sale:C08:18h.S,j($ GSale:C15:00h.W {5
+OL,8, Pone:C17:38h.S8 c!(0 GPone:C05:55h.Wx?!
 OL,9,T,,,,,,,,,,,,,,,,,,,,,,,,,,,CG.Creciente
 OL,10,D]GSANTORAL:\
 OL,11,
-OL,12, San Pedro Canisio
-OL,13, San Anastasio
-OL,14, San Miqueas
+OL,12, Santa Francisca Javiera
+OL,13, San Hungero
+OL,14, San Isquirion
 OL,15,
 OL,16,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,17,D]GFERIAS Y FIESTAS:  \
 OL,18,
-OL,19, La Feria del Capon de Vilalba (Lugo)
-OL,20, Feria de Santo Tomas. (San Sebastian)
+OL,19, Mercado de Nadal do Galo de Corral en
+OL,20, Meis (Pontevedra)
+OL,21, Dia Mundial del Termometro
+OL,22,
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
-OL,26,@iDHPrt{dHQrw|dISrpcrp
+OL,26,@iDHPrtvDFLrw}DABrtUrw
 FL,2FF,2FF,2FF,2FF,2FF,2FF

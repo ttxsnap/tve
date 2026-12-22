@@ -5,34 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
-OL,3,F]T(4n5  j5 j5n5        A21/dic/26
-OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
-OL,5, Cielos cubiertos. Posibilidad de brumas
-OL,6, y bancos de nieblas en el interior de A
-OL,7, Coruna  y Pontevedra, y en las montanas
-OL,8, de Lugo y Ourense durante la madrugada.
-OL,9, Lluvias  debiles  dispersas,  que seran
-OL,10, mas  generalizadas  a ultimas horas del
-OL,11, dia.  Cota  de  nieve por encima de los
-OL,12, 1400   metros,  que  subira  a  1800  a
-OL,13, ultimas   horas.   Minimas  en  ascenso
-OL,14, ligero  en Pontevedra y las montanas de
-OL,15, Lugo.   Maximas   en   ascenso   ligero
-OL,16, generalizado.   Viento   de   flojo   a
-OL,17, moderado de componente oeste.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A15F 11 W5GOurense    A12F  7
-OL,22, Santiago A13F  9 W5GPontevedra A14F 10
-OL,23, Lugo     A10F  6 W5GVigo       A15F 10
-OL,26,@jDSfrgodBETweTwqdEKrrfrprDABrpWrzsDABrt
-OL,26,AtdM[rpud@ArzUrtvDQbTwwDEJrp}dCGTw
-FL,100,100,100,100,1FF,1FF
-PN,31802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
 OL,3,F]T(4n5  j5 j5n5        A22/dic/26
 OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
 OL,6, Cielos cubiertos. Posibilidad de brumas
@@ -48,9 +20,36 @@ OL,15, sin cambios. Maximas en descenso ligero
 OL,16, en  la  mitad  norte  de  Lugo,  y en A
 OL,17, Coruna. Viento flojo del noroeste.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A15F 12 W5GOurense    A12F  9
-OL,22, Santiago A13F  9 W5GPontevedra A13F 10
-OL,23, Lugo     A 9F  6 W5GVigo       A14F 11
+OL,21, A Coruna A14F 12 W5GOurense    A12F  8
+OL,22, Santiago A12F 10 W5GPontevedra A13F 10
+OL,23, Lugo     A 9F  6 W5GVigo       A13F 12
 OL,26,@jDSfrgqdGOrzertrdEKrrsdEKTwtdKWrtudRerp
 OL,26,AvDEJrz]rtbrtwdGOrpydBETw}dCGTw
+FL,100,100,100,100,1FF,1FF
+PN,31802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
+OL,3,F]T(4n5  j5 j5n5        A23/dic/26
+OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
+OL,6, Cielos   cubiertos,   que   tenderan  a
+OL,7, nubosos   a   ultimas  horas  del  dia.
+OL,8, Posibilidad   de  brumas  y  bancos  de
+OL,9, nieblas en el interior de Pontevedra, y
+OL,10, en  las provincias de Lugo y de Ourense
+OL,11, durante la madrugada, y en Lugo y en la
+OL,12, costa  de  A Coruna a partir de ultimas
+OL,13, horas  del  dia.  Minimas  en  descenso
+OL,14, ligero   generalizado,  excepto  en  la
+OL,15, montana  de  Ourense  donde  ascenderan
+OL,16, ligeramente.    Maximas    en   ascenso
+OL,17, generalizado. Viento flojo variable.
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, A Coruna A16F  9 W5GOurense    A15F  6
+OL,22, Santiago A15F  6 W5GPontevedra A16F  6
+OL,23, Lugo     A12F  3 W5GVigo       A16F  8
+OL,26,@jDSfrgndQcrpodGOrzerttDIRTwarzuDGNrtTrt
+OL,26,AwDCFTwfrpxDIRrp}dCGTw
 FL,100,100,100,100,1FF,1FF

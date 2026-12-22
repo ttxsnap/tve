@@ -3,37 +3,37 @@ PN,45701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 4        Pj GLunes
-OL,4,G00.00FIrrepetibles a Radio 4.
-OL,6,G01.00FCafe d'idees a Radio 4
-OL,8,G02.00FEl Mati De Radio 4.
-OL,10,G03.00FEl pla B.
+OL,1,A]MGRNE/RADIO 4        Pj GMartes
+OL,4, 00.00FIrrepetibles a Radio 4.
+OL,6,G01.00FCafe d'idees a Radio 4.
+OL,8, 02.00FEl mati de Radio 4.
+OL,10, 03.00FEl pla B.
 OL,12,G04.00FLa tactica.
-OL,13,G05.00FLa tarda de Radio 4.
-OL,15,G06.00FImprescindibles R4.
-OL,16,G07.00FBon dia i bona sort.
-OL,18,G08.00FCafe d'idees a Radio 4.
-OL,19,G09.05FEl mati de Radio 4.
+OL,13, 05.00FLa tarda de Radio 4.
+OL,15, 06.00FBon dia i bona sort.
+OL,16, 08.00FCafe d'idees a Radio 4.
+OL,18, 10.05FEl mati de Radio 4.
+OL,19, 13.05FLa tactica.
 OL,21,D]C* Butlletins de noticies de 5' cada
 OL,22,D]C  hora.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@idDIq`ldKWqpnDEJqrWqptdEKqpuDJTqpzDEJqr
-OL,26,AWqp{dFMrtSqp}DKVrt
+OL,26,@idDIq`ldKWqpnDEJqrWqppdISqptdEKqpuDJTqp
+OL,26,AxDEJqrWqpzdFMrtSqp{dEKqp}DKVrt
 PN,45702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 4        Pj GLunes
-OL,4,G13.05FLa tactica.
-OL,6,G14.00FEdicio Migdia
-OL,8,G14.30FEl quart temps.
-OL,10,G15.05FIrrepetibles a Radio 4.
-OL,12,G16.05FLa tarda de Radio 4.
-OL,14,G19.05FEl pla B.
-OL,16,G19.00FSota sospita.
-OL,18,G22.05FMetropoli.
+OL,1,A]MGRNE/RADIO 4        Pj GMartes
+OL,4,G14.00FEdicio Migdia.
+OL,6,G14.30FEl quart temps.
+OL,8,G15.00FIrrepetibles a Radio 4.
+OL,10,G16.05FLa tarda de Radio 4
+OL,12,G19.00FEdicio Vespre.
+OL,14,G14.05FVida verda.
+OL,16,G19.30FEl pla B.
+OL,18,G22.05FSota sospita.
+OL,19,G23.00FMetropoli.
 OL,21,D]C* Butlletins de noticies de 5' cada
 OL,22,D]C  hora.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@idDIq`ldEKqpnDFLrwrdKWqptDJTqpzdEKqw}DK
-OL,26,AVrt
+OL,26,@idDIq`pdKWqprDJTqp{dEKqw}DKVrt

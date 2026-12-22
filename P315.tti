@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
-OL,3,A]Sjo~5=njj5=nj,1=fj,5G21/dic/26
-OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,5, Cielos   muy  nubosos  que  tenderan  a
-OL,6, cubiertos   a   partir  de  la  manana.
-OL,7, Posibilidad   de  brumas  y  bancos  de
-OL,8, nieblas  en  Bidasoa y Leitzaldea, y en
-OL,9, zonas   medias   y  altas  del  Pirineo
-OL,10, durante   la   madrugada.   Lluvias  de
-OL,11, debiles  a moderadas persistentes en la
-OL,12, mitad  norte  de  la  Comunidad, siendo
-OL,13, menos probables y dispersas en la mitad
-OL,14, sur.   Cota  de  nieve  por  encima  de
-OL,15, 900-1000  metros,  que  subira a 1600 a
-OL,16, ultimas horas. Nevadas debiles en zonas
-OL,17, medias  y  altas del Pirineo durante la
-OL,18, madrugada.   Minimas  sin  cambios.  Se
-OL,19, esperan  heladas  debiles en el Pirineo
-OL,20, navarro.  Maximas en descenso ligero en
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 5F -1 W5GPamplona   A 7F  5
-OL,23, Lekaroz  A10F  4 W5GTudela     A10F  7
-OL,26,@jDSfrgmdQcrpndQcTwsDABrrwDO^rpxd@ArzYrr
-OL,26,AzdGOrt{DJTrr|DFLrp
-FL,100,100,100,100,1FF,1FF
-PN,31502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G22/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
 OL,5, Cielos   muy   nubosos   o   cubiertos.
@@ -57,4 +27,34 @@ OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, Isaba    A 5F -2 W5GPamplona   A 7F  3
 OL,23, Lekaroz  A10F  3 W5GTudela     A10F  6
 OL,26,@jDSfrgqDABrtUrrsDJTrrwDABrt{dGOrt
+FL,100,100,100,100,1FF,1FF
+PN,31502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
+OL,3,A]Sjo~5=njj5=nj,1=fj,5G23/dic/26
+OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
+OL,5, Cielos    nubosos,   que   tenderan   a
+OL,6, cubiertos   a   partir   de   mediodia.
+OL,7, Posibilidad   de  brumas  y  bancos  de
+OL,8, nieblas  en  el  entorno  de  Sakana  a
+OL,9, partir  de la tarde. Lluvias debiles en
+OL,10, el   extremo   occidental   durante  la
+OL,11, madrugada.  Cota de nieve por encima de
+OL,12, 900-1000  metros,  que  subira a 1400 a
+OL,13, ultimas  horas del dia. Nevadas debiles
+OL,14, en   el   Pirineo  navarro  durante  la
+OL,15, madrugada. Minimas en ascenso ligero en
+OL,16, el  centro  y el norte de la Comunidad.
+OL,17, Se   esperan   heladas  debiles  en  el
+OL,18, Pirineo  navarro.  Maximas  en  ascenso
+OL,19, ligero  generalizado.  Viento flojo del
+OL,20, noroeste,  con  intervalos  de moderado
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Isaba    A 7F -2 W5GPamplona   A 9F  4
+OL,23, Lekaroz  A11F  4 W5GTudela     A12F  6
+OL,26,@jDSfrgmDQbrpndRertqdO_rrtDO^rpud@ArzUrt
+OL,26,AbrrwdFMrtyDMZrrzdJUrp
 FL,100,100,100,100,1FF,1FF

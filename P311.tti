@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
-OL,3, ]Pb1  /|/    , j5j?~5   D21/dic/26
-OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
-OL,5, Nuboso o cubierto, en el norte y tercio
-OL,6, este precipitaciones frecuentes, pueden
-OL,7, ser  persistentes  en el extremo norte,
-OL,8, debiles   y  ocasionalmente  moderadas,
-OL,9, probabilidad    de    lluvias   debiles
-OL,10, ocasionales  en  el  resto.  Cota de la
-OL,11, nieve de 1100 a 1400 metros, subiendo a
-OL,12, 1600  y 1900 metros. Brumas y bancos de
-OL,13, niebla    en    zonas    de    montana.
-OL,14, Temperaturas  minimas  sin cambios o en
-OL,15, ligero  descenso  y  maximas  en ligero
-OL,16, ascenso  en  el  norte  montanoso y sin
-OL,17, cambios  o  en  ligero  descenso  en el
-OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,19, Avila    A 7F  0 W5GSegovia    A 7F  1
-OL,20, Burgos   A 8F  3 W5GSoria      A 6F  2
-OL,21, Leon     A 8F  4 W5GValladolid A 9F  5
-OL,22, Palencia A 8F  4 W5GZamora     A10F  5
-OL,23, SalamancaA 8F  2 W5G
-OL,26,@jDSfrgpDABrrqDQbrrudReTwvDHPrtwdKWrpxDO
-OL,26,A^Tw{d@Ar`}dACrw
-FL,100,100,100,100,1FF,1FF
-PN,31102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
 OL,3, ]Pb1  /|/    , j5j?~5   D22/dic/26
 OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
 OL,5, Nuboso.  En  el  tercio  este y extremo
@@ -58,4 +28,34 @@ OL,22, Palencia A 8F  4 W5GZamora     A10F  6
 OL,23, SalamancaA 9F  4 W5G
 OL,26,@jDSfrgnDO^rrrDABrrvdKWrr{d@Ar`}dACrw
 OL,26,A
+FL,100,100,100,100,1FF,1FF
+PN,31102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
+OL,3, ]Pb1  /|/    , j5j?~5   D23/dic/26
+OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
+OL,5, Nuboso   en   el   norte  y  este,  con
+OL,6, precipitaciones  debiles en el nordeste
+OL,7, y  extremo  norte, principalmente en la
+OL,8, primera  mitad  del  dia.  En el resto,
+OL,9, intervalos   nubosos.   Cota  de  nieve
+OL,10, subiendo   por   encima   de  1400-1600
+OL,11, metros. Probabilidad de brumas y bancos
+OL,12, de  niebla.  Temperaturas  minimas  con
+OL,13, ligeros  cambios, y maximas sin cambios
+OL,14, o  en  ligero  ascenso,  moderado en el
+OL,15, noroeste.  Heladas  debiles en zonas de
+OL,16, montana.  Viento  de  componente norte,
+OL,17, flojo  con  intervalos de moderado, sin
+OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,19, Avila    A 8F  1 W5GSegovia    A 7F  2
+OL,20, Burgos   A 9F  3 W5GSoria      A 8F  2
+OL,21, Leon     A12F  1 W5GValladolid A10F  4
+OL,22, Palencia A10F  2 W5GZamora     A11F  4
+OL,23, SalamancaA10F  2 W5G
+OL,26,@jDSfrgndISrrpdKWrttdN]rtuDKVrpwDKVrrxDC
+OL,26,AFTw{d@Ar`}dACrw
 FL,100,100,100,100,1FF,1FF

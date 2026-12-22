@@ -5,30 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
-OL,3,G]Q= zu  =1= ?>5=55555=1=5A  21/dic/26
-OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
-OL,6, Intervalos nubosos, con probabilidad de
-OL,7, precipitaciones  debiles ocasionales en
-OL,8, el  norte,  que podran ser de nieve por
-OL,9, encima  de  1300  a  1800 metros. No se
-OL,10, descartan  brumas  y  algunos bancos de
-OL,11, niebla,   mas  probables  en  zonas  de
-OL,12, sierra.    Temperaturas    en    ligero
-OL,13, descenso.   Heladas  debiles  en  cotas
-OL,14, altas del norte. Viento del noroeste al
-OL,15, oeste, flojo a moderado.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Badajoz  A15F  6 W5GCaceres    A11F  5
-OL,23, Merida   A12F  4 W5GPlasencia  A10F  4
-OL,26,@jDSfrgodISrrpdJUrpsDFLrpudKWrr~DKVrpDA
-OL,26,ABrr
-FL,100,100,100,100,1FF,1FF
-PN,31702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
 OL,3,G]Q= zu  =1= ?>5=55555=1=5A  22/dic/26
 OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
 OL,6, Nuboso,  sin  descartar precipitaciones
@@ -42,4 +18,26 @@ OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, Badajoz  A17F  8 W5GCaceres    A13F  8
 OL,23, Merida   A16F  8 W5GPlasencia  A14F  7
 OL,26,@jDSfrgoDABrrqdCGrt~DKVrpDABrr
+FL,100,100,100,100,1FF,1FF
+PN,31702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
+OL,3,G]Q= zu  =1= ?>5=55555=1=5A  23/dic/26
+OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
+OL,6, Poco  nuboso,  sin  descartar  brumas y
+OL,7, bancos     de     niebla     matinales.
+OL,8, Temperaturas   minimas   en   ligero  o
+OL,9, moderado  descenso, y maximas con pocos
+OL,10, cambios.  Heladas  debiles dispersas en
+OL,11, el  norte  montanoso.  Viento variable,
+OL,12, tendiendo  del  norte o nordeste, flojo
+OL,13, con intervalos de moderado.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Badajoz  A16F  5 W5GCaceres    A13F  5
+OL,23, Merida   A15F  4 W5GPlasencia  A14F  5
+OL,26,@jDSfrgpdHQrtqDLXrprdJUrrsdHQTw~DKVrpDA
+OL,26,ABrr
 FL,100,100,100,100,1FF,1FF

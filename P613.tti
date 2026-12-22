@@ -4,7 +4,8 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
 OL,2,C]T u%e5j  A]CILLES BALEARS
-OL,3,S########### BActualizado:   21/12 23:40
+OL,3,S########### BActualizado:   22/12 05:30
+OL,4,
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CRM     MAO              @C  0   0 INCI
@@ -17,10 +18,14 @@ OL,13,CMa15   S.LLORENC DES CAR@C 56  57 INCI
 OL,14,FMa15   S.LLORENC DES CAR@F 57  56 INCI
 OL,15,CMa1032 PUIGPUNYENT      @C  7   7 INCI
 OL,16,EMa1131 VALLDEMOSSA      EE  0   2 INCI
-OL,17,CMa3017 PALMA            @C  1   1 INCI
-OL,18,FMa3017 PALMA            @F  1   1 INCI
+OL,17,CMa3030 S.MARIA CAMI     @C  3   3 INCI
+OL,18,FMa3030 S.MARIA CAMI     @F  3   3 INCI
 OL,19,CMa5018 ALGAIDA          @C  0   0 INCI
 OL,20,FMa5018 ALGAIDA          @F  0   0 INCI
+OL,21,
+OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDEJrguDHP{avDHP{a
+OL,24,
+OL,26,@idJUrg_rdmdISrgoDEJrguDHP{avDHP{aydFMrd
+OL,26,ASrdzdFMrdSrd
 FL,1FF,1FF,1FF,1FF,1FF,1FF

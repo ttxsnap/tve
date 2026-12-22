@@ -11,7 +11,6 @@ OL,6,G     Ciudad Real ................. 738
 OL,7,G     Cuenca ...................... 739
 OL,8,G     Guadalajara ................. 740
 OL,9,G     Toledo ...................... 741
-OL,10,
 OL,11,F   Cataluna ...................... 742
 OL,12,G     Barcelona ................... 743
 OL,13,G     Girona ...................... 744
@@ -22,6 +21,8 @@ OL,17,F   Comunidad Valenciana .......... 747
 OL,18,G     Alicante/Alacant ............ 748
 OL,19,G     Castellon/Castello .......... 749
 OL,20,G     Valencia .................... 750
+OL,21,
+OL,22,
 OL,23,Q,,,,,,,,^,,,S,,,,,,,,,,,,Q,,,,,,,,,,,,,
 OL,24,
 OL,26,@lDABP~sDABP~JTwyDABP~{dFMrwWqw
