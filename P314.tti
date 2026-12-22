@@ -24,7 +24,7 @@ OL,18, con   intervalos  fuertes  y  probables
 OL,19, rachas muy fuertes en la sierra.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A13F  3 W5GMadrid     A11F  7
-OL,22, Buitrago A 7F  2 W5GNavacerradaA 6F  2
+OL,22, Buitrago A 8F  3 W5GNavacerradaA 7F  2
 OL,23, Getafe   A12F  6 W5G
 OL,26,@jDSfrgmDQbrrnDLXrtpDN\rprDABrrsdBErptdE
 OL,26,AKrtuDQbrrxDABrr
@@ -37,22 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G23/dic/26
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
-OL,6, Nuboso en la sierra y poco nuboso en el
-OL,7, resto.   Brumas   y  probables  nieblas
-OL,8, matinales  y  nocturnas  en  la Sierra.
-OL,9, Probables precipitaciones debiles en la
-OL,10, Sierra  por  la  manana,  de  nieve por
-OL,11, encima  de  1400  metros.  Temperaturas
-OL,12, minimas en descenso ligero, sin cambios
-OL,13, en   la  sierra;  maximas  sin  cambios
-OL,14, significativos.     Heladas     debiles
-OL,15, dispersas  en  cumbres  de  la  sierra.
-OL,16, Viento flojo variable con predominio de
-OL,17, la componente norte.
+OL,5, A  primeras horas nuboso en la sierra e
+OL,6, intervalos    nubosos   en   el   resto
+OL,7, abriendose  amplios  claros  durante la
+OL,8, manana   y  desde  final  de  la  tarde
+OL,9, despejado.  Brumas  y probables nieblas
+OL,10, matinales  y  nocturnas  en  la  sierra
+OL,11, donde  no  se  descartan sean densas en
+OL,12, zonas  altas. Probables precipitaciones
+OL,13, debiles  en  la Sierra a primeras horas
+OL,14, que  podran  ser  de nieve en cotas por
+OL,15, encima  de  1200  metros  aumentando la
+OL,16, cota  desde  horas centrales hasta 1600
+OL,17, metros  al  final del dia. Temperaturas
+OL,18, minimas  en descenso salvo en la sierra
+OL,19, donde   no   habra  cambios  o  ligeros
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aranjuez A13F  4 W5GMadrid     A12F  5
-OL,22, Buitrago A 8F  2 W5GNavacerradaA 8F  1
-OL,23, Getafe   A12F  4 W5G
-OL,26,@jDSfrgqDN\rrrDJTTwtDABrtuDJTrpvDQbrr
-OL,26,A
+OL,21, Aranjuez A13F  3 W5GMadrid     A12F  4
+OL,22, Buitrago A 8F  3 W5GNavacerradaA 8F  1
+OL,23, Getafe   A12F  3 W5G
+OL,26,@jDSfrgodBErrpdACTwuDABrrvDEJrpyDLXrtzDA
+OL,26,ABrt{DIRrp
 FL,100,100,100,100,1FF,1FF

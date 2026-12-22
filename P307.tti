@@ -20,14 +20,14 @@ OL,14, Iberico.  La acumulacion de nieve nueva
 OL,15, sera  significativa  en  los Pirineos e
 OL,16, ira     acompanada     de     ventisca.
 OL,17, Temperaturas minimas en descenso ligero
-OL,18, en  general.
+OL,18, en  general  y  mas  apreciable  en  el
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Huesca   A 8F  3 W5GTeruel     A 8F  1
 OL,21, Jaca     A 5F  1 W5GCalatayud  A 9F  4
 OL,22, Alcaniz  A10F  4 W5GDaroca     A 8F  1
 OL,23, MontalbanA 8F  1 W5GZaragoza   A11F  6
 OL,26,@jdRergpdDIrptdGOrtvdACrrWrwwDBDrpxdACrp
-OL,26,AOTwydGOrt~dBETwDDHrp
+OL,26,AOTwydGOrtzDIRrp~dBETwDDHrp
 FL,100,100,100,100,1FF,1FF
 PN,30702
 SC,0002
@@ -37,25 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]Pppp`pp ppp`pp0  (%p0`0    PREDICCION
 OL,3,A]Pwjs5wjc1jk5?~5    G23/dic/26
 OL,4,C]P/'/*/#$/'/*/,%*/.%/%+%    Q,,,,,,,,,
-OL,5, Cielo  con intervalos de nubes bajas en
-OL,6, el   sistema  Iberico  por  la  manana,
-OL,7, disminuyendo   a  poco  nuboso  por  la
-OL,8, tarde,  y cielo poco nuboso o despejado
-OL,9, en  el  resto.  Probabilidad  de nevada
-OL,10, debil  en  la  divisoria  del Pirineo e
-OL,11, Iberica  sur  de madrugada, tendiendo a
-OL,12, remitir.    Temperaturas   minimas   en
+OL,5, En  el  sistema  Iberico y la divisoria
+OL,6, del  Pirineo, intervalos de nubes bajas
+OL,7, sin  descartar  precipitaciones debiles
+OL,8, de  madrugada,  de  nieve por encima de
+OL,9, los 1000-1200 m en el sistema Iberico y
+OL,10, los 700-900 m en el Pirineo, remitiendo
+OL,11, por  la manana. En el resto, cielo poco
+OL,12, nuboso.    Temperaturas    minimas   en
 OL,13, descenso  en Huesca y sin cambios en el
 OL,14, resto;  maximas  en ascenso en la mitad
 OL,15, norte y sin cambios o en ascenso ligero
-OL,16, en   el  resto.  Heladas  moderadas  en
-OL,17, Pirineos  y  debiles en el Prepirineo y
-OL,18, sistema  Iberico.
+OL,16, en  el  resto.  Heladas  en el Pirineo,
+OL,17, fuertes en cotas altas, y debiles en el
+OL,18, sistema  Iberico  y  zonas colindantes.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Huesca   A11F  1 W5GTeruel     A 9F  0
-OL,21, Jaca     A 9F -2 W5GCalatayud  A10F  3
+OL,20, Huesca   A11F  1 W5GTeruel     A 9F  1
+OL,21, Jaca     A 8F -2 W5GCalatayud  A10F  2
 OL,22, Alcaniz  A12F  3 W5GDaroca     A 9F  1
-OL,23, MontalbanA 9F  0 W5GZaragoza   A13F  6
-OL,26,@jdRergndHQrrcTwrDABrrsdACrrtdN]rtvDEJrp
-OL,26,AydGOrrzDFLrr~dBETwDDHrp
+OL,23, MontalbanA 8F  0 W5GZaragoza   A13F  6
+OL,26,@jdRergmDJTrroDQbrrqdParrsdEKTwtdN]rtvDE
+OL,26,AJrpyDN\rrzDFLrr~dBETwDDHrp
 FL,100,100,100,100,1FF,1FF

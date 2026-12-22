@@ -20,14 +20,14 @@ OL,14, nieve  en  torno a 1600 m al principio,
 OL,15, bajando  durante el dia a 600-800 m. La
 OL,16, acumulacion   de   nieve   nueva   sera
 OL,17, significativa  en  el norte del Pirineo
-OL,18, de  Lleida  y el Valle de Aran.
+OL,18, de  Lleida  y el Valle de Aran y vendra
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, BarcelonaA15F 10 W5GLleida     A12F  6
 OL,21, Sabadell A14F  4 W5GS.D'Urgel  A 7F -1
 OL,22, Figueres A13F  6 W5GReus       A14F  6
 OL,23, Girona   A14F  5 W5GTarragona  A15F  9
 OL,26,@jDSfrgpDJTrttdRertudEKTwwDKVrtxDEJrwgrp
-OL,26,AzdN]rp
+OL,26,AzdN]rpgrp
 FL,100,100,100,100,1FF,1FF
 PN,31202
 SC,0002
@@ -37,25 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]P|l4|l4|||h<|h4 h4|hvi4|l4 QPREDICCION
 OL,3,A]Pb1n5  j=j5 j5j?5n5 G23/dic/26
 OL,4,C]P/.%/*% / *%/*-,*-/*%*%/*% Q,,,,,,,,,
-OL,5, Cielo  con intervalos de nubes bajas en
-OL,6, el  Valle  de Aran a primeras y ultimas
-OL,7, horas  y cielo poco nuboso en el resto.
-OL,8, Probabilidad  de  nevada  debil  en  el
-OL,9, Valle    de    Aran    de    madrugada.
-OL,10, Temperaturas minimas en descenso ligero
-OL,11, en  general,  notable  en  el  Valle de
-OL,12, Aran,   y   en  ascenso  ligero  en  el
-OL,13, Ampurdan;  maximas  en  ascenso  en  la
-OL,14, vertiente  sur  del Pirineo y provincia
-OL,15, de  Girona  y con cambios ligeros en el
-OL,16, resto.  Heladas moderadas en Pirineos y
-OL,17, Prepirineo,  que seran fuertes en cotas
-OL,18, altas,  y  debiles en el interior.
+OL,5, En  el  valle  de  Aran  de  madrugada,
+OL,6, nuboso      con     probabilidad     de
+OL,7, precipitaciones  debiles,  de nieve por
+OL,8, encima  de  los  700-900 m, tendiendo a
+OL,9, poco nuboso por la manana. En el resto,
+OL,10, predominio  de poco nuboso o despejado.
+OL,11, Temperaturas   minimas   en   descenso,
+OL,12, ligero   en   el  litoral;  maximas  en
+OL,13, ascenso  en  el  tercio  norte  y en el
+OL,14, resto  con pocos cambios. Heladas en el
+OL,15, Pirineo,   fuertes  en  cotas  altas  y
+OL,16, debiles  en el resto del interior de la
+OL,17, mitad norte. En el Pirineo, Prepirineo,
+OL,18, Ampurdan  y  sur  de  Tarragona, viento
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, BarcelonaA15F  8 W5GLleida     A12F  3
-OL,21, Sabadell A14F  3 W5GS.D'Urgel  A11F -2
-OL,22, Figueres A16F  8 W5GReus       A15F  5
-OL,23, Girona   A16F  3 W5GTarragona  A15F  9
-OL,26,@jDSfrgndHQrparzpDN\rrqDIRrprdGOrttdACrp
-OL,26,AudCGrpMrpydJUrpzdFMrr
+OL,20, BarcelonaA15F  8 W5GLleida     A11F  2
+OL,21, Sabadell A14F  2 W5GS.D'Urgel  A11F -3
+OL,22, Figueres A15F  8 W5GReus       A15F  5
+OL,23, Girona   A15F  3 W5GTarragona  A15F  9
+OL,26,@jDSfrgmDKVrpodISrrqDKVTwsdHQrttDO^rpxDA
+OL,26,ABrrzdCGrp
 FL,100,100,100,100,1FF,1FF

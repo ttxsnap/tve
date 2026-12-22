@@ -3,48 +3,65 @@ PN,62001
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CEXTREMADURA
-OL,3,S########### BActualizado:   22/12 11:40
+OL,3,S########### BActualizado:   22/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA5     PERALEDA MATA    @C169 169 INCI
-OL,8,FA5     CASAS MIRAVETE   @F218 225 NIEB
-OL,9,CA5     PUERTO S.CRUZ    @C270 270 INCI
-OL,10,FA66    CACERES          @F553 557 INCI
-OL,11,CA66    CACERES          @C557 553 INCI
-OL,12,FCHG1   ALIA             @F  5   5 INCI
-OL,13,CN110   CABEZUELA VALLE  @C368 403 INCI
-OL,14,FN432   USAGRE           @F 86  86 INCI
-OL,15,CN432   AZUAGA           @C144 144 INCI
-OL,16,FN630   VILLAFRANCA BARRO@F665 665 INCI
-OL,17,CCC210  GUIJO GRANADILLA @C  0  11 INCI
-OL,18,FCC210  GUIJO GRANADILLA @F  0  11 INCI
-OL,19,CCC210  ZARZA GRANADILLA @C 11   0 INCI
-OL,20,FCC210  ZARZA GRANADILLA @F 11   0 INCI
-OL,21,ACC224  HERVAS           EA  0  31 INCI
+OL,7,CA5     CASAS MIRAVETE   @C218 225 NIEB
+OL,8,FA5     MERIDA           @F340 340 INCI
+OL,9,CA5     MERIDA           @C340 340 INCI
+OL,10,FA5     MERIDA           @F361 361 INCI
+OL,11,CA66    PLASENCIA        @C464 464 INCI
+OL,12,FA66    CACERES          @F553 557 INCI
+OL,13,CA66    CACERES          @C557 553 INCI
+OL,14,FA66    MERIDA           @F629 629 INCI
+OL,15,CA66    MERIDA           @C629 629 INCI
+OL,16,FCHG1   ALIA             @F  5   5 INCI
+OL,17,CEXA1   MORCILLO         @C 74  74 INCI
+OL,18,FN110   CABEZUELA VALLE  @F368 403 INCI
+OL,19,CN432   USAGRE           @C 86  86 INCI
+OL,20,FN630   ALMENDRALEJO     @F649 649 INCI
+OL,21,CN630   MONESTERIO       @C722 722 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgrdDIr`sdDIr`tDEJrd}DFLr`
-OL,26,A
+OL,26,@idJUrg_rdmdISrgpdDIrbqdDIrbrdDIrbtdDIr`
+OL,26,AudDIr`vdDIrbwdDIrbxDEJrd
 PN,62002
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CEXTREMADURA
-OL,3,S########### BActualizado:   22/12 11:40
+OL,3,S########### BActualizado:   22/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,ACC411  VALDECANAS TAJO  EA 19  19 INCI
-OL,8,FEX100  CACERES          @F  0   1 INCI
-OL,9,CEX100  CACERES          @C  1   0 INCI
-OL,10,FEX118  BOHONAL IBOR     @F 50  50 INCI
-OL,11,CEX206  CACERES          @C  0   0 INCI
-OL,12,FEX206  TORREORGAZ       @F 13  15 INCI
-OL,13,CEX206  TORREORGAZ       @C 15  13 INCI
-OL,14,FEX208  SERRADILLA       @F 21  21 INCI
-OL,15,CEX115R NAVALVILLAR PELA @C  1   1 INCI
-OL,16,ECV privALMARAZ          EE  0   0 INCI
+OL,7,CBA136  SIRUELA          @C 20  20 INCI
+OL,8,FCC210  GUIJO GRANADILLA @F  0  11 INCI
+OL,9,CCC210  GUIJO GRANADILLA @C  0  11 INCI
+OL,10,FCC210  ZARZA GRANADILLA @F 11   0 INCI
+OL,11,CCC210  ZARZA GRANADILLA @C 11   0 INCI
+OL,12,ECC224  HERVAS           EE  0  31 INCI
+OL,13,ACC411  VALDECANAS TAJO  EA 19  19 INCI
+OL,14,FCPII1  BELVIS MONROY    @F  1   1 INCI
+OL,15,CEX100  CACERES          @C  0   1 INCI
+OL,16,FEX100  CACERES          @F  1   0 INCI
+OL,17,CEX105  ACEUCHAL         @C 74  74 INCI
+OL,18,FEX206  TORREORGAZ       @F 13  15 INCI
+OL,19,CEX206  TORREORGAZ       @C 15  13 INCI
+OL,20,FEX365  LOS SANTOS MAIMON@F  0   0 INCI
+OL,21,CEX108R MORALEJA         @C  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgodGOTgpdDIr`qdDIr`sdDIr`
-OL,26,A
+OL,26,@idJUrg_rdmdISrgtDFLr`udGOTgvDFLrdwdDIr`
+OL,26,AxdDIr`
+PN,62003
+SC,0003
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
+OL,2,C]T u%e5j  A]CEXTREMADURA
+OL,3,S########### BActualizado:   22/12 17:40
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,ACV privALMARAZ          EA  0   0 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrg

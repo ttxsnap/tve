@@ -20,7 +20,7 @@ OL,14, dispersas en la mitad oriental que iran
 OL,15, remitiendo  por  la  tarde y que podran
 OL,16, ser  en  forma  de  nieve para cotas en
 OL,17, torno  a  1400  metros que iran bajando
-OL,18, hasta  1000-1100  metros.
+OL,18, hasta  1000-1100  metros  al  final del
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Albacete A12F  4 W5GTarancon   A11F  5
 OL,21, C.Real   A13F  6 W5GGuadalajaraA11F  6
@@ -37,25 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
 OL,3,E]Pb j5 n moj=5o5bj=5n G23/dic/26
 OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
-OL,5, Cielos nubosos por la manana, tendiendo
-OL,6, a poco nuboso o con intervalos de nubes
-OL,7, altas,   salvo  en  el  nordeste  y  la
-OL,8, serrania  de  Cuenca  que  permaneceran
-OL,9, nubosos.  Brumas  y  probables  nieblas
-OL,10, matinales y nocturnas en cumbres de los
-OL,11, Sistemas     Central     e     Iberico.
-OL,12, Precipitaciones  debiles y dispersas en
-OL,13, las  sierra  de  Guadalajara  y  Cuenca
-OL,14, durante  la  madrugada,  de  nieve  por
-OL,15, encima  de  1000  metros.  Temperaturas
-OL,16, minimas    con    pocos    cambios   en
-OL,17, Guadalajara  y  Cuenca y en descenso en
-OL,18, el  resto;  maximas  con pocos cambios.
+OL,5, Cielos  poco nubosos o despejados salvo
+OL,6, en  Guadalajara  que  seran nubosos con
+OL,7, nubes  bajas  y  en  Cuenca donde habra
+OL,8, intervalos  de  nubes  bajas  y  medias
+OL,9, primeras  horas. No se descartan brumas
+OL,10, y  nieblas  matinales  y  nocturnas  en
+OL,11, cumbres que seran mas densas y extensas
+OL,12, en   el   norte   de   la  serrania  de
+OL,13, Guadalajara  y  en Parameras de Molina.
+OL,14, Precipitaciones   debiles   durante  la
+OL,15, madrugada en el extremo norte y noreste
+OL,16, que  seran de nieve en cotas en torno a
+OL,17, 1000   metros  en  el  tercio  oriental
+OL,18, ascendiendo  desde  la tarde hasta 1400
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Albacete A11F  1 W5GTarancon   A10F  4
-OL,21, C.Real   A11F  5 W5GGuadalajaraA12F  3
-OL,22, Cuenca   A 9F  1 W5GToledo     A13F  5
-OL,23, PuertollaA12F  4 W5GTalavera R.A14F  3
-OL,26,@jDSfrgmdLYTwpdCGrtfrpsDQbrrtdISrrxDABrt
-OL,26,AzDGNrp|dM[rw
+OL,21, C.Real   A12F  4 W5GGuadalajaraA12F  3
+OL,22, Cuenca   A 9F  1 W5GToledo     A13F  4
+OL,23, PuertollaA12F  4 W5GTalavera R.A15F  3
+OL,26,@jDSfrgnDMZrpodSgrpsDHPrpTrptDQbrtvDJTrr
+OL,26,AxdDIrp|dM[rw
 FL,100,100,100,100,1FF,1FF

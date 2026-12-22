@@ -23,8 +23,8 @@ OL,17, Gipuzkoa. Viento moderado del noroeste,
 OL,18, con  rachas muy fuertes del noroeste en
 OL,19, el litoral hasta la tarde.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA 8F  4 W5GS.SebastianA13F  9
-OL,23, Vitoria  A 8F  3 W5GBilbao     A12F  8
+OL,22, LaguardiaA 9F  4 W5GS.SebastianA13F  9
+OL,23, Vitoria  A 9F  4 W5GBilbao     A12F  8
 OL,26,@jDSfrgmDP`rrnDSfrpqdCGTwsdRerpudGOrzert
 OL,26,AvDABrtwDIRrp~DO^rp
 FL,100,100,100,100,1FF,1FF
@@ -37,16 +37,18 @@ OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D23/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
 OL,6, Cielos cubiertos. Posibilidad de brumas
-OL,7, y  bancos  de  nieblas  en  Araba  y en
-OL,8, Gipuzkoa  a partir de ultimas horas del
-OL,9, dia. Lluvias debiles en Araba y Bizkaia
-OL,10, durante   la  primera  mitad  del  dia.
-OL,11, Minimas en ascenso ligero generalizado.
-OL,12, Maximas en ascenso ligero generalizado.
-OL,13, Viento flojo variable.
+OL,7, y  bancos  de nieblas en Araba a partir
+OL,8, de   ultimas  horas  del  dia.  Lluvias
+OL,9, debiles  en  Araba  durante  la primera
+OL,10, mitad   del  dia.  Minimas  en  ascenso
+OL,11, ligero generalizado. Maximas en ascenso
+OL,12, ligero  en  Bizkaia  y en el litoral de
+OL,13, Gipuzkoa.  Viento  flojo  variable, con
+OL,14, intervalos de moderado en Araba durante
+OL,15, la madrugada.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA 9F  5 W5GS.SebastianA14F 10
-OL,23, Vitoria  A10F  5 W5GBilbao     A13F  9
-OL,26,@jDSfrgpdKWrzqDABrtOrrrdRertsDABrttDABrp
-OL,26,A~DO^rp
+OL,22, LaguardiaA 9F  5 W5GS.SebastianA14F  8
+OL,23, Vitoria  A10F  5 W5GBilbao     A14F  9
+OL,26,@jDSfrgpDCFrz\rtqDABrrrdGOrtUrtsdKWrp~DO
+OL,26,A^rp
 FL,100,100,100,100,1FF,1FF

@@ -22,10 +22,10 @@ OL,16, 900-1000  metros.  Nevadas moderadas en
 OL,17, el  Pirineo navarro, que pueden superar
 OL,18, los 15 cm en 24 horas por encima de los
 OL,19, 900  metros. Minimas en descenso ligero
-OL,20, generalizado.
+OL,20, generalizado.    Se   esperan   heladas
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 5F -2 W5GPamplona   A 7F  3
-OL,23, Lekaroz  A10F  3 W5GTudela     A10F  6
+OL,22, Isaba    A 5F -1 W5GPamplona   A 8F  3
+OL,23, Lekaroz  A11F  4 W5GTudela     A10F  6
 OL,26,@jDSfrgqDABrtUrrsDJTrrwDABrt{dGOrt
 FL,100,100,100,100,1FF,1FF
 PN,31502
@@ -36,25 +36,23 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G23/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,5, Cielos    nubosos,   que   tenderan   a
-OL,6, cubiertos   a   partir   de   mediodia.
-OL,7, Posibilidad   de  brumas  y  bancos  de
-OL,8, nieblas  en  el  entorno  de  Sakana  a
-OL,9, partir  de la tarde. Lluvias debiles en
-OL,10, el   extremo   occidental   durante  la
-OL,11, madrugada.  Cota de nieve por encima de
-OL,12, 900-1000  metros,  que  subira a 1400 a
-OL,13, ultimas  horas del dia. Nevadas debiles
-OL,14, en   el   Pirineo  navarro  durante  la
-OL,15, madrugada. Minimas en ascenso ligero en
-OL,16, el  centro  y el norte de la Comunidad.
-OL,17, Se   esperan   heladas  debiles  en  el
-OL,18, Pirineo  navarro.  Maximas  en  ascenso
-OL,19, ligero  generalizado.  Viento flojo del
-OL,20, noroeste.
+OL,5, Cielos nubosos. Posibilidad de brumas y
+OL,6, bancos  de  nieblas  en  el  entorno de
+OL,7, Sakana  a  partir  de la tarde. Lluvias
+OL,8, debiles   en   la  mitad  norte  de  la
+OL,9, Comunidad durante la madrugada. Cota de
+OL,10, nieve  por  encima  de 900-1000 metros,
+OL,11, que  subira  a 1500 a ultimas horas del
+OL,12, dia.  Nevadas  debiles  en  el  Pirineo
+OL,13, navarro  durante  la madrugada. Minimas
+OL,14, en ascenso ligero en Sakana. Se esperan
+OL,15, heladas  debiles en el Pirineo navarro.
+OL,16, Maximas en ascenso ligero generalizado.
+OL,17, Viento  flojo del norte y del noroeste,
+OL,18, que sera moderado en la Ribera.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 7F -2 W5GPamplona   A 9F  4
-OL,23, Lekaroz  A11F  4 W5GTudela     A12F  6
-OL,26,@jDSfrgmDQbrpndRertqdO_rrtDO^rpud@ArzUrt
-OL,26,AbrrwdFMrtyDMZrrzdJUrp
+OL,22, Isaba    A 6F -3 W5GPamplona   A 9F  3
+OL,23, Lekaroz  A11F  4 W5GTudela     A11F  6
+OL,26,@jDSfrgpDABrrsdEKrpWrztDABrtQrruDQbrtwdE
+OL,26,AKrrxDABrpzDDHrp
 FL,100,100,100,100,1FF,1FF

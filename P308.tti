@@ -14,17 +14,17 @@ OL,8, probabilidad        de        llovizna,
 OL,9, principalmente en medianias, abriendose
 OL,10, claros  durante  las  horas  centrales.
 OL,11, Poco  nuboso  en el resto. Temperaturas
-OL,12, con  pocos cambios. Viento del nordeste
+OL,12, sin   cambios.   Viento   del  nordeste
 OL,13, moderado,  con  intervalos de fuerte en
 OL,14, zonas   de   interior  de  Lanzarote  y
 OL,15, Fuerteventura  y  vertientes  sudeste y
-OL,16, noroeste de las islas montanosas, donde
-OL,17, no se descartan rachas muy fuertes.
+OL,16, noroeste de las islas montanosas, y con
+OL,17, probables rachas muy fuertes.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A22F 17 W5GLas Palmas A21F 18
-OL,21, P.RosarioA21F 18 W5GS.S.Gomera A22F 18
-OL,22, S.C.PalmaA20F 17 W5GTenerife   A21F 18
-OL,23, Valverde A17F 14 W5G
+OL,20, Arrecife A21F 16 W5GLas Palmas A21F 19
+OL,21, P.RosarioA21F 18 W5GS.S.Gomera A22F 19
+OL,22, S.C.PalmaA21F 17 W5GTenerife   A22F 19
+OL,23, Valverde A15F 13 W5G
 OL,26,@jDSfrgoDGNTwqdLYrtbrrxDN\Tw
 FL,100,100,100,100,1FF,1FF
 PN,30802
@@ -40,20 +40,20 @@ OL,6, nubosos  tendiendo a poco nuboso por la
 OL,7, manana y a intervalos nubosos a ultimas
 OL,8, horas.   En   el  norte  de  las  islas
 OL,9, montanosas,     nuboso     con     baja
-OL,10, probabilidad        de        llovizna,
+OL,10, probabilidad   de  llovizna  ocasional,
 OL,11, principalmente en medianias, abriendose
 OL,12, claros  durante las horas centrales. En
 OL,13, el  resto  de  zonas,  poco  nuboso  en
-OL,14, general.  Temperaturas  sin  cambios  o
-OL,15, maximas  en  ligero ascenso. Viento del
-OL,16, nordeste  moderado,  con  intervalos de
-OL,17, fuerte   en   zonas   de   interior   y
-OL,18, vertientes    sur    de   Lanzarote.
+OL,14, general.  Temperaturas sin cambios para
+OL,15, las  minimas y predominando los ligeros
+OL,16, ascensos  para  las maximas. Viento del
+OL,17, nordeste  moderado,  con  intervalos de
+OL,18, fuerte   en   zonas   de   interior   y
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Arrecife A23F 17 W5GLas Palmas A23F 19
-OL,21, P.RosarioA24F 18 W5GS.S.Gomera A23F 18
-OL,22, S.C.PalmaA20F 17 W5GTenerife   A23F 18
-OL,23, Valverde A17F 14 W5G
-OL,26,@jDSfrgodACTwarzqDCFTwsdLYrtbrrwDABrp
-OL,26,A
+OL,21, P.RosarioA24F 18 W5GS.S.Gomera A23F 19
+OL,22, S.C.PalmaA21F 17 W5GTenerife   A23F 19
+OL,23, Valverde A15F 13 W5G
+OL,26,@jDSfrgodACTwarzqDCFTwsdLYrtbrrwdCGrtxDK
+OL,26,AVrp
 FL,100,100,100,100,1FF,1FF

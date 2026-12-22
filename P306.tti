@@ -20,12 +20,12 @@ OL,14, pueden  dar  al  final del dia. Heladas
 OL,15, debiles   en  las  sierras  orientales.
 OL,16, Vientos  moderados de componente oeste,
 OL,17, ocasionalmente   fuertes  en  la  mitad
-OL,18, oriental.
+OL,18, oriental,  con  rachas  que  pueden ser
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Almeria  A19F 10 W5GHuelva     A19F  9
 OL,21, Cadiz    A18F 13 W5GJaen       A14F  8
-OL,22, Cordoba  A18F  7 W5GMalaga     A19F 11
-OL,23, Granada  A12F  6 W5GSevilla    A21F  9
+OL,22, Cordoba  A18F  7 W5GMalaga     A20F 11
+OL,23, Granada  A13F  6 W5GSevilla    A21F  9
 OL,26,@jDSfrgnDQbrrodHQrppDRdrprDSfrttDO^rpuDO
 OL,26,A^rtvdN]rtwDABrr|DCFrt}DABrpWrr~DABrwVrp
 OL,26,B
@@ -39,24 +39,24 @@ OL,2,B]Wh<|hth4|,0|l4|  |h4|l4xh<|APREDICCION
 OL,3,B]Wj=j?~5 5n5  j5  |j=A23/dic/26
 OL,4,B]W*%/*%+%/,!/*%/,$/.%/.%/*%/ ,,,,,,,,,
 OL,5, Cielos  poco nubosos, con intervalos de
-OL,6, nubes   bajas  en  la  mitad  oriental.
-OL,7, Temperaturas  minimas en descenso o sin
-OL,8, cambios;  maximas  en  descenso  en  el
-OL,9, valle  del Guadalquivir y en el extremo
-OL,10, oriental,   con  pocos  cambios  en  el
-OL,11, resto.  Las  minimas se podran alcanzar
-OL,12, al  final del dia en la mitad oriental.
-OL,13, Heladas  debiles  a  moderadas  en  las
-OL,14, sierras  orientales.  Vientos  flojos a
-OL,15, moderados   de   componente  norte  sin
-OL,16, descartar   rachas  ocasionalmente  muy
-OL,17, fuertes  en cotas altas orientales, que
-OL,18, amainaran  a  flojos  variables.
+OL,6, nubes  bajas  ocasionales en el litoral
+OL,7, mediterraneo    y   en   las   sierras.
+OL,8, Temperaturas  minimas en descenso o sin
+OL,9, cambios;  maximas  en  descenso  en  el
+OL,10, valle  del  Guadalquivir y en el tercio
+OL,11, oriental,   con  pocos  cambios  en  el
+OL,12, resto.  Las  minimas se podran alcanzar
+OL,13, al  final del dia en la mitad oriental.
+OL,14, Heladas    debiles   en   el   interior
+OL,15, oriental. Vientos flojos a moderados de
+OL,16, componente  norte  sin descartar rachas
+OL,17, ocasionalmente  muy  fuertes  en  zonas
+OL,18, expuestas   del  tercio  oriental,  que
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Almeria  A19F 10 W5GHuelva     A19F  7
 OL,21, Cadiz    A17F 10 W5GJaen       A12F  5
-OL,22, Cordoba  A17F  4 W5GMalaga     A20F  9
-OL,23, Granada  A13F  2 W5GSevilla    A20F  7
-OL,26,@jDSfrgoDHPrtpDFLrpsdGOrt]rptDHPrtudEKrr
-OL,26,AzDDHrp|DCFrt}DABrpWrr~DABrwVrp
+OL,22, Cordoba  A16F  4 W5GMalaga     A19F  9
+OL,23, Granada  A13F  3 W5GSevilla    A19F  7
+OL,26,@jDSfrgodDIrppDHPrtqDFLrptdGOrt]rpuDHPrt
+OL,26,AvdFMrr|DCFrt}DABrpWrr~DABrwVrp
 FL,100,100,100,100,1FF,1FF
