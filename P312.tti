@@ -20,14 +20,14 @@ OL,14, nieve  en  torno a 1600 m al principio,
 OL,15, bajando  durante el dia a 600-800 m. La
 OL,16, acumulacion   de   nieve   nueva   sera
 OL,17, significativa  en  el norte del Pirineo
-OL,18, de  Lleida  y el Valle de Aran y vendra
+OL,18, de  Lleida  y el Valle de Aran.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, BarcelonaA15F 10 W5GLleida     A12F  6
 OL,21, Sabadell A14F  4 W5GS.D'Urgel  A 7F -1
 OL,22, Figueres A13F  6 W5GReus       A14F  6
 OL,23, Girona   A14F  5 W5GTarragona  A15F  9
 OL,26,@jDSfrgpDJTrttdRertudEKTwwDKVrtxDEJrwgrp
-OL,26,AzdN]rpgrp
+OL,26,AzdN]rp
 FL,100,100,100,100,1FF,1FF
 PN,31202
 SC,0002
@@ -50,7 +50,7 @@ OL,14, vertiente  sur  del Pirineo y provincia
 OL,15, de  Girona  y con cambios ligeros en el
 OL,16, resto.  Heladas moderadas en Pirineos y
 OL,17, Prepirineo,  que seran fuertes en cotas
-OL,18, altas,  y  debiles en el interior de la
+OL,18, altas,  y  debiles en el interior.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, BarcelonaA15F  8 W5GLleida     A12F  3
 OL,21, Sabadell A14F  3 W5GS.D'Urgel  A11F -2

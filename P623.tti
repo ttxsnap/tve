@@ -3,44 +3,63 @@ PN,62301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   22/12 05:30
+OL,3,S########### BActualizado:   22/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA7     LORCA            @C633 633 INCI
-OL,8,FA30    CARTAGENA        @F188 188 INCI
-OL,9,CA33    JUMILLA          @C 33  33 INCI
-OL,10,FA33    YECLA            @F 57  57 INCI
-OL,11,CMU33   MURCIA           @C  7   9 INCI
-OL,12,FN344   LAS TORRES COTILL@F  7   7 INCI
-OL,13,CRM15   CARAVACA CRUZ    @C 58  58 INCI
-OL,14,FRMA5   MOLINA SEGURA    @F  2   2 INCI
-OL,15,CRMA5   MOLINA SEGURA    @C 11  11 INCI
-OL,16,FRM300  MURCIA           @F  8   8 INCI
-OL,17,CRM300  MURCIA           @C  8   8 INCI
-OL,18,FRM513  ABARAN           @F  0   0 INCI
-OL,19,CRM517  CARAVACA CRUZ    @C  4   5 INCI
-OL,20,FRM517  CARAVACA CRUZ    @F  5   4 INCI
-OL,21,CRM560  ALCANTARILLA     @C  9   9 INCI
+OL,7,CA7     LORCA            @C620 620 INCI
+OL,8,FA7     LORCA            @F632 632 INCI
+OL,9,CA7     PUERTO LUMBRERAS @C650 650 INCI
+OL,10,FA30    ARCHENA          @F121 121 INCI
+OL,11,CA30    ARCHENA          @C122 122 INCI
+OL,12,FA30    LAS TORRES COTILL@F132 132 INCI
+OL,13,CA33    YECLA            @C 50  49 INCI
+OL,14,FAP7    MAZARRON         @F857 857 INCI
+OL,15,CMU32   MOLINA SEGURA    @C  8   8 INCI
+OL,16,FMU33   MURCIA           @F  1   1 INCI
+OL,17,CMU33   MURCIA           BC  6   9 INCI
+OL,18,FMU33   MURCIA           @F  7   9 INCI
+OL,19,CN301   CARTAGENA        @C441 441 INCI
+OL,20,FN340   MURCIA           @F662 662 INCI
+OL,21,CN344   LAS TORRES COTILL@C  5   5 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgzDFLr`
+OL,26,@idJUrg_rdmdISrgvDGNrg
 PN,62302
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   22/12 05:30
+OL,3,S########### BActualizado:   22/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CRM560  ALCANTARILLA     @C  9   9 INCI
-OL,8,FRM560  ALCANTARILLA     @F  9   9 INCI
-OL,9,CRM560  ALCANTARILLA     @C  9   9 INCI
-OL,10,FRM714  JUMILLA          @F  5   5 INCI
-OL,11,CRM730  CARAVACA CRUZ    @C  4   4 INCI
-OL,12,FRMF35  CARTAGENA        @F 22  22 INCI
-OL,13,CRMF35  CARTAGENA        @C 22  22 INCI
-OL,14,FT3121  CARTAGENA        @F  1   1 INCI
+OL,7,CRM15   CARAVACA CRUZ    @C 58  58 INCI
+OL,8,FRM19   S.JAVIER         @F 25  25 INCI
+OL,9,CRM19   S.JAVIER         @C 25  25 INCI
+OL,10,FRMB8   LORQUI           @F  2   2 INCI
+OL,11,CRM330  MURCIA           @C  2   2 INCI
+OL,12,FRM513  ABARAN           @F  0   0 INCI
+OL,13,CRM515  PLIEGO           @C  4   4 INCI
+OL,14,FRM517  CARAVACA CRUZ    @F  4   5 INCI
+OL,15,CRM517  CARAVACA CRUZ    @C  5   4 INCI
+OL,16,FRM560  ALCANTARILLA     @F  9   9 INCI
+OL,17,CRM560  ALCANTARILLA     @C  9   9 INCI
+OL,18,FRM560  ALCANTARILLA     @F  9   9 INCI
+OL,19,CRM560  ALCANTARILLA     @C  9   9 INCI
+OL,20,FRM730  CARAVACA CRUZ    @F  4   4 INCI
+OL,21,CRMF35  CARTAGENA        @C 22  22 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgrdFMrdtDFLr`
+PN,62303
+SC,0003
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
+OL,2,C]T u%e5j  A]CMURCIA
+OL,3,S########### BActualizado:   22/12 11:40
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CRMF35  CARTAGENA        @C 22  22 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg

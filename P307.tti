@@ -20,14 +20,14 @@ OL,14, Iberico.  La acumulacion de nieve nueva
 OL,15, sera  significativa  en  los Pirineos e
 OL,16, ira     acompanada     de     ventisca.
 OL,17, Temperaturas minimas en descenso ligero
-OL,18, en  general  y  mas  apreciable  en  el
+OL,18, en  general.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Huesca   A 8F  3 W5GTeruel     A 8F  1
 OL,21, Jaca     A 5F  1 W5GCalatayud  A 9F  4
 OL,22, Alcaniz  A10F  4 W5GDaroca     A 8F  1
 OL,23, MontalbanA 8F  1 W5GZaragoza   A11F  6
 OL,26,@jdRergpdDIrptdGOrtvdACrrWrwwDBDrpxdACrp
-OL,26,AOTwydGOrtzDIRrp~dBETwDDHrp
+OL,26,AOTwydGOrt~dBETwDDHrp
 FL,100,100,100,100,1FF,1FF
 PN,30702
 SC,0002
@@ -50,7 +50,7 @@ OL,14, resto;  maximas  en ascenso en la mitad
 OL,15, norte y sin cambios o en ascenso ligero
 OL,16, en   el  resto.  Heladas  moderadas  en
 OL,17, Pirineos  y  debiles en el Prepirineo y
-OL,18, sistema  Iberico,  que  en  cotas altas
+OL,18, sistema  Iberico.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Huesca   A11F  1 W5GTeruel     A 9F  0
 OL,21, Jaca     A 9F -2 W5GCalatayud  A10F  3

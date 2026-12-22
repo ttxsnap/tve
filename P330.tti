@@ -3,9 +3,9 @@ PN,33001
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]GMRADIACION ULTRAVIOLETAL C22/12/2026
+OL,1,D]GMRADIACION ULTRAVIOLETAL C23/12/2026
 OL,3,  GAlicante AB1      GCeuta        AB2
-OL,4,  GAlbacete AB1      GCiudad Real  AB1
+OL,4,  GAlbacete AB1      GCiudad Real  AB2
 OL,5,  GAlmeria  AB2      GCordoba      AB2
 OL,6,  GArrecife AC3      GA Coruna     AB1
 OL,7,  GAvila    AB1      GCuenca       AB1
@@ -33,7 +33,7 @@ PN,33002
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]GMRADIACION ULTRAVIOLETAL C22/12/2026
+OL,1,D]GMRADIACION ULTRAVIOLETAL C23/12/2026
 OL,3, Jaen   AB2GPalencia    AB1GSegovia  AB1
 OL,4, Leon   AB1GPalma       AB1GSevilla  AB2
 OL,5,GLerida AB1GLas Palmas  AC3GSoria    AB1

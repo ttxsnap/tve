@@ -4,131 +4,100 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     E]  G]E  CLAN    ]G]E]W8$5(l`l j
-OL,2,T]Gtve E]  G  Lunes,21    ]E]Wu0uj{jj j
+OL,2,T]Gtve E]  G Martes,22    ]E]Wu0uj{jj j
 OL,3,D]G    E]  W,,,,,,,,,,,,  ]E]G   rtveWj
 OL,5,C06.29GLos Amigos Del Bloque Slip.
 OL,6,      BTP.CSUB.
-OL,7,      Fc40.Companeros De Piso.
+OL,7,      Fc43.Los No Ninjas De La Street.
 OL,8,C06.41GLos Amigos Del Bloque Slip.
-OL,9,C06.41Fc41.Nueva Imagen..
+OL,9,C06.41Fc44.Primera Cita..
 OL,10,C06.52GLos Amigos Del Bloque Slip.
-OL,11,C06.52Fc42.Tok Tok Maniacos..
-OL,12,C07.03GLos Green En La Gran Ciudad.
-OL,13,      BNR-7CSUB.
-OL,14,      Fc03.Navidades A Lo Green.
-OL,15,C07.25GUna Casa De Locos.BTP.CSUB.
-OL,16,      Fc08.Felices Fiestas/El Cuento ...
-OL,17,C07.47GBluey.BTP.CSUB.
-OL,18,      Fc12.La Lagartija Loca.
-OL,19,C07.54Fc13.La Escuela De Mamas..
-OL,20,C08.01GLa Casa De Mickey Mouse.BTP.CSUB.
-OL,21,      Fc26.El Zoo De Goofy.
-OL,22,C08.25Fc32.La Aventura Espacial, Parte 1
-OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/5
-OL,26,@oDHPTw
+OL,11,C06.52Fc45.Adn Vikingo..
+OL,12,C07.03GLos Casagrande.BTP.CSUB.
+OL,13,      Fc06.Navidades Con Los Casagrande.
+OL,14,C07.25GUna Casa De Locos.BTP.CSUB.
+OL,15,      Fc17.Contienda De Navidad.
+OL,16,C07.47GBluey.BTP.CSUB.
+OL,17,      Fc14.Trenes.
+OL,18,C07.54Fc15.Ejercito..
+OL,19,C08.01GLa Casa De Mickey Mouse +.BTP.CSU
+OL,20,      Fc20.Spots El Perro-Bot.
+OL,21,C08.24Fc21.El Desfile De Patitos De M...
+OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/4
 PN,42002
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     E]  G]E  CLAN    ]G]E]W8$5(l`l j
-OL,2,T]Gtve E]  G  Lunes,21    ]E]Wu0uj{jj j
+OL,2,T]Gtve E]  G Martes,22    ]E]Wu0uj{jj j
 OL,3,D]G    E]  W,,,,,,,,,,,,  ]E]G   rtveWj
-OL,5,C08.48Fc33.A Aventura Espacial, Parte 2.
-OL,6,C09.12GBluey.BTP.CSUB.
-OL,7,      Fc03.Promesas.
-OL,8,C09.19Fc04.La Tortilla..
-OL,9,C09.26GLa Casa De Mickey Mouse +.BTP.CSU
-OL,10,      Fc05.La Fiesta De Pijamas En La...
-OL,11,C09.50GIron Man Y Su Superequipo.BTP.CSU
-OL,12,      Fc15.Una Navidad Con El Supereq...
-OL,13,C10.13GBluey.BTP.CSUB.
-OL,14,      Fc45.La Tienda De Las Teles.
-OL,15,C10.20Fc46.Pista De Agua..
-OL,16,C10.27Fc47.Cricket..
-OL,17,C10.39Fc25.A Dormir..
-OL,18,C10.46Fc26.Balancin..
-OL,19,C10.53Fc27.Cine..
-OL,20,C11.00Fc28.La Biblioteca..
-OL,21,C11.07Fc29.Barquitos De Corteza..
-OL,22,C11.14Fc30.La Hamburgueseria..
-OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/5
-OL,26,@zdHQrt
+OL,5,C08.48GLa Casa De Mickey Mouse+.BTP.CSUB
+OL,6,      Fc08.Los Doce Pasteles De Navidad.
+OL,7,C09.11GBluey.BTP.CSUB.
+OL,8,      Fc05.Naci Ayer.
+OL,9,C09.18Fc06.Mini Bluey..
+OL,10,C09.25GIron Man Y Su Superequipo.BTP.CSU
+OL,11,C09.49GSpidey Y Su Superequipo.BTP.CSUB.
+OL,12,      Fc08.Una Pausa En Las Fiestas -...
+OL,13,C10.12GBluey.BTP.CSUB.
+OL,14,      Fc48.El Cesto Fantasma.
+OL,15,C10.19Fc49.Sorpresa..
+OL,16,C10.26Fc01.El Xilofono Magico..
+OL,17,C10.33Fc31.Circo..
+OL,18,C10.40GLos Green En La Gran Ciudad.
+OL,19,      BNR-7CSUB.
+OL,20,      Fc03.Navidades A Lo Green.
+OL,21,C11.01GBluey.BTP.CSUB.
+OL,22,      Fc32.Clases De Natacion.
+OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/4
+OL,26,@xDLXrp~dM[rw
 PN,42003
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]     E]  G]E  CLAN    ]G]E]W8$5(l`l j
-OL,2,T]Gtve E]  G  Lunes,21    ]E]Wu0uj{jj j
+OL,2,T]Gtve E]  G Martes,22    ]E]Wu0uj{jj j
 OL,3,D]G    E]  W,,,,,,,,,,,,  ]E]G   rtveWj
-OL,5,C11.21GLos Amigos Del Bloque Slip.
-OL,6,      BTP.CSUB.
-OL,7,      Fc01.No Apta Para Menores De 12...
-OL,8,C11.33GLos Amigos Del Bloque Slip.
-OL,9,C11.33Fc02.Jason Tattoo..
-OL,10,C11.44GLos Amigos Del Bloque Slip.
-OL,11,C11.44Fc03.La Comicidad..
-OL,12,C11.55GLos Amigos Del Bloque Slip.
-OL,13,C11.55Fc04.El Diente De Cocodrilo..
-OL,14,C12.06GLos Amigos Del Bloque Slip.
-OL,15,C12.06Fc05.El Abuelo Cohetes..
-OL,16,C12.17GLos Amigos Del Bloque Slip.
-OL,17,C12.17Fc06.Super Talent Show..
-OL,18,C12.29GLos Green En La Gran Ciudad.
-OL,19,      BNR-7CSUB.
-OL,20,      Fc13.El Legado Familiar - Malas...
-OL,21,C12.50GLos Green En La Gran Ciudad.
-OL,22,C12.50Fc14.Apto Para Todos Los Cricke...
-OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/5
+OL,5,C11.08Fc33.Cafeteria..
+OL,6,C11.15Fc34.Cartera..
+OL,7,C11.22GUna Casa De Locos.BTP.CSUB.
+OL,8,      Fc08.Felices Fiestas/El Cuento ...
+OL,9,C11.44Fc20.El Clan De Los Loud/Injust...
+OL,10,C12.07Fc21.La Maquina De Decidir/Una ...
+OL,11,C12.29GCine.BTP.CSUB.AAD.
+OL,12,      FClan: Violeta, El Hada Traviesa..
+OL,13,C13.41FClan: Niko 2. Hermano Pequeno, Pr
+OL,14,C14.49FClan: Lluvia De Albondigas 2..-.
+OL,15,C16.10FClan: Lluvia De Albondigas..-.
+OL,16,C17.28FClan: El Grinch.
+OL,17,C18.43FClan: Superklaus.
+OL,18,C20.06GCine.BTP.CSUB.
+OL,19,      FClan: Una Navidad De Locos..-
+OL,20,C21.07GCine.BTP.CSUB.AAD.
+OL,21,      FClan: Las Aventuras De Pil..-
+OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/4
+OL,26,@rdGOrpuDQbTw
 PN,42004
 SC,0004
 PS,8240
 CT,8,T
 OL,1,D]     E]  G]E  CLAN    ]G]E]W8$5(l`l j
-OL,2,T]Gtve E]  G  Lunes,21    ]E]Wu0uj{jj j
+OL,2,T]Gtve E]  G Martes,22    ]E]Wu0uj{jj j
 OL,3,D]G    E]  W,,,,,,,,,,,,  ]E]G   rtveWj
-OL,5,C13.11GLos Green En La Gran Ciudad.
-OL,6,C13.11Fc15.Luna De Sangre..
-OL,7,C13.31GThe Black Diamond Race.
-OL,8,      BNR-7CSUB.AAD.
-OL,9,      Fc04.El Puerto De Marsella.
-OL,10,C14.14GThe Black Diamond Race.
-OL,11,C14.14Fc05. Por Fin En La India!..
-OL,12,C14.57GLos Casagrande.BTP.CSUB.
-OL,13,      Fc17.Batido De Frutas/Prisioner...
-OL,14,C15.19Fc18.Un Giro Inesperado/Problem...
-OL,15,C15.40Fc19.Operacion Estrella Del Pop..
-OL,16,C16.01GUna Casa De Locos.BTP.CSUB.
-OL,17,      Fc17.El Dia De Los Inocentes/Ce...
-OL,18,C16.24Fc18.Lincoln Loud: El Guru De L...
-OL,19,C16.46Fc19.Yendo De Duros/Bailando La...
-OL,20,C17.08Fc18.Cambio De Sentimientos/Pal...
-OL,21,C17.30GCine.BTP.CSUB.AAD.
-OL,22,      FClan: Violeta, El Hada Traviesa..
-OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/5
-OL,26,@sdEKoPydGOrtzdO_rz
-PN,42005
-SC,0005
-PS,8240
-CT,8,T
-OL,1,D]     E]  G]E  CLAN    ]G]E]W8$5(l`l j
-OL,2,T]Gtve E]  G  Lunes,21    ]E]Wu0uj{jj j
-OL,3,D]G    E]  W,,,,,,,,,,,,  ]E]G   rtveWj
-OL,5,C18.43FClan: Lluvia De Albondigas..-.
-OL,6,C20.01FClan: Lluvia De Albondigas 2..-.
-OL,7,C21.22FClan: Niko 2. Hermano Pequeno, Pr
-OL,8,C22.30GEntre Fantasmas.CNR-12CSUB.
-OL,9,      Fc07.Boxeo Entre Las Sombras.
-OL,10,C23.10Fc03.Esperanza Y Compasion..
-OL,11,C23.59GCine.BTP.CSUB.
-OL,12,      FClan: El Chico Ideal
-OL,13,C01.28GCuentame Como Paso..BNR-7CSUB.AAD
-OL,14,      Fc188.(187)La Poderosa O El Chi...
-OL,15,C02.38Fc189.(188)El Disputado Escano ...
-OL,16,C03.50Fc190.(189)Los Nombramientos Si...
-OL,17,C05.09GBakugan.BNR-7CSUB.
-OL,18,      Fc15.Lo Siento Papa De Mia/ Rem...
-OL,19,C05.31Fc16.Lo Mejor De Lo Mejor/ Todo...
-OL,20,C05.53GMya Go.BTP.CSUB.AAD.
-OL,21,      Fc80.Mya Go Y La Fiesta De Disf...
-OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 5/5
-OL,26,@oDQbTwudDIrrQrwXrwwDQbTw
+OL,5,C22.30GEntre Fantasmas.CNR-12CSUB.
+OL,6,      Fc12.Comico Desaparecido.
+OL,7,C23.13Fc09.En Las Alas De Una Paloma..
+OL,8,C23.56GCine.BTP.CSUB.
+OL,9,      FClan: Tienes Un E-Mail
+OL,10,C01.47GCuentame Como Paso..BNR-7CSUB.AAD
+OL,11,      Fc191.(190)El Vuelo De Icaro.
+OL,12,C02.59Fc192.(191)Donde Las Dan Las Toman
+OL,13,C04.16Fc193.(192)Orgullo Manchego..
+OL,14,C05.36GMya Go.BTP.CSUB.AAD.
+OL,15,      Fc85.Mya Go Y El Zoo Humedo (085).
+OL,16,C05.42Fc86.Mya Go Y Las Patatas (086)..
+OL,17,C05.48Fc87.Mya Go Y El Apagon (087)..
+OL,18,C05.54Fc88.Mya Go Y El Dia De Sammy (...
+OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/4
+OL,26,@rdDIrrQrwXrwsdN]rdwDN\rzydM[rwzDLXrt
+OL,26,A

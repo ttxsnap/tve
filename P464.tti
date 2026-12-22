@@ -3,6 +3,32 @@ PN,46401
 SC,0001
 PS,8240
 CT,8,T
+OL,1,D]     P5W5jk"7j3j;jj{    }zj{jjjjij{ji
+OL,2,T]Gtve P5W-*. %*,*****GDEW%+**"&**&***&
+OL,3,D]     P5VSORTEOG102/25 VFECHAG22/12/26
+OL,4, S       A]G PRIMER PREMIO    \
+OL,5, S 8,0   G]Q44 <4<4<4 <4<4<4  \ S 8,0
+OL,6, Sbw1    G]Q#%$-%-%-%$-%-%-%  \ Sbw1
+OL,7,LS ),!   G]MD    11.076       \LS ),!
+OL,9, D]G 2o PREMIO    \  B] @ 3o PREMIO   \
+OL,10, G]A1.250.000 E   \  G] A 500.000 E   \
+OL,11, G]MD 41.078      \  G] MD --.---     \
+OL,13,S pppppppppppppppp    pppppppppppppppp
+OL,14, C]@ 4o PREMIO    \  C] @ 4o PREMIO   \
+OL,15, G]A 200.000 E    \  G] A 200.000 E   \
+OL,16, G]D  83.256      \  G] D  63.042     \
+OL,17,V pppppppppppppppppppppppppppppppppppp
+OL,18, F]@8 QUINTOS PREMIOS deA60.000 Euros \
+OL,19, G]P################################# \
+OL,20, G]D46.081   94.529  09.445   68.127  \
+OL,21, G]D80.438   91.256  54.028   42.599  \
+OL,22, G]D                                  \
+OL,23, D]GTodos los premios en www.rtve.G 1/4
+OL,26,@qDCFou[ouvDCFou[ou
+PN,46402
+SC,0002
+PS,8240
+CT,8,T
 OL,1,TCG]A  EXTRA: DIA DE CONSTITUCION
 OL,2,T]GtveF \C]D     LOTERIA NACIONAL
 OL,3,T CSORTEOG98/2026CFECHAG06/12/26
@@ -21,12 +47,12 @@ OL,18,GPREMIOS DE 300 EUROSB   41          90
 OL,19,F---------------------------------------
 OL,20,GREINTEGROS DE 150 EUROS:B  8    1    9
 OL,22,F]DPara el resto de los premios compro-
-OL,23,F]Dbar lista oficial del sorteo.A D 1/4
+OL,23,F]Dbar lista oficial del sorteo.A D 2/4
 OL,24,ASORTEO DE LA PRIMITIVA
 OL,26,@iDKVrdfrgmdACrjndLYoq
 FL,465,6FF,6FF,6FF,7FF,100
-PN,46402
-SC,0002
+PN,46403
+SC,0003
 PS,8240
 CT,8,T
 OL,1,TC ] R C] DLOTERIA NACIONAL
@@ -50,9 +76,9 @@ OL,19, PREMIOS DE 300 EUROS: B  66B74 75 93 98
 OL,20,F---------------------------------------
 OL,21,GREINTEGROS DE 150 EUROS:B       6  7  8
 OL,22,F]DPara el resto de premios comprobar
-OL,23,F]D   la lista oficial del sorteo.D 2/4
-PN,46403
-SC,0003
+OL,23,F]D   la lista oficial del sorteo.D 3/4
+PN,46404
+SC,0004
 PS,8240
 CT,8,T
 OL,1,TCG]A  EXTRA: DIA DE HISPANIDAD
@@ -73,33 +99,7 @@ OL,18,GPREMIOS DE 300 EUROSB   19          45
 OL,19,F---------------------------------------
 OL,20,GREINTEGROS DE 150 EUROS:B  3    5    9
 OL,22,F]DPara el resto de los premios compro-
-OL,23,F]Dbar lista oficial del sorteo.A D 3/4
+OL,23,F]Dbar lista oficial del sorteo.A D 4/4
 OL,24,ASORTEO DE LA PRIMITIVA
 OL,26,@iDKVrdmdACrjndLYoq]oqfoq
 FL,465,6FF,6FF,6FF,7FF,100
-PN,46404
-SC,0004
-PS,8240
-CT,8,T
-OL,1,TC ] R C] DLOTERIA NACIONAL
-OL,2,T]GtveF \CSORTEOG72/2026CFECHAG05/09/26
-OL,3,TRA  EXTRAORDINARIO SEPTIEMBRE
-OL,4, FNUMEROS:                 EUROS:
-OL,5, MPrimer  premio: B26.246 G1.500.000 E
-OL,7,  Segundo premio: B22.443 G  300.000 E
-OL,8,  Tercer  Premio: B25.481   G150.000 E
-OL,9,F---------------------------------------
-OL,10, PREMIOS DE 75.000 EUROS:
-OL,11,B 17053 18507 19549  28771 51467 53528
-OL,12,B 56410 62862 76220  86850 97979 98945
-OL,13,F---------------------------------------
-OL,14, PREMIOS 3.700 EUROSB0025 1069 3105 8828
-OL,15,F---------------------------------------
-OL,16, PREMIOS DE 750 EUROS:B    067  102  304
-OL,17,B 442  503  512  641  711  748  781  950
-OL,18,F---------------------------------------
-OL,19, PREMIOS DE 300 EUROS: B  04B67 75 86 89
-OL,20,F---------------------------------------
-OL,21,GREINTEGROS DE 150 EUROS:B       3  5  6
-OL,22,F]DPara el resto de premios comprobar
-OL,23,F]D   la lista oficial del sorteo.D 4/4

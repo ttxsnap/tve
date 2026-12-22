@@ -3,27 +3,29 @@ PN,40100
 SC,0000
 PS,8240
 OL,1,D]     G]  A]G  LA 1    ]      T?905
-OL,2,T]Gtve  ]D    Lunes, 21        T7 j55
+OL,2,T]Gtve  ]D   Martes, 22        T7 j55
 OL,3,D]G     ]  Q,,,,,,,,,,,,       T *y5
 OL,4,
 OL,5,C06.00GTelediario matinal.CSUB.ELSE.
-OL,6,
-OL,7,C07.50GLa hora de La 1.CNR-16.CSUB.
-OL,8,
-OL,9,C10.35GMananeros 360.CNR-16.CSUB.ELSE.
-OL,11,C13.55GInformativo territorial 1.CSUB.
-OL,12,
-OL,13,C14.20GMananeros 360.CNR-16.CSUB.ELSE.
-OL,14,
-OL,15,C14.55GTelediario 1.CSUB.ELSE.
-OL,16,C15.30GDeportes 1CSUB.ELSE.
-OL,17,
-OL,18,C15.35GEl tiempoCSUB.ELSE.
-OL,19,C15.40GInformativo territorial 2.CSUB.
-OL,20,
-OL,21,C15.50GDirecto al grano.CNR-16.CSUB.
-OL,22,
+OL,6,C08.00GSorteo de Loteria de Navidad.CSUB
+OL,7,
+OL,8,C13.30GLa hora de La 1.CNR-16.CSUB.
+OL,9,C13.55GInformativo territorial 1.CSUB.
+OL,10,
+OL,11,C14.20GLa hora de La 1.CNR-16.CSUB.
+OL,12,C14.55GTelediario 1.CSUB.ELSE.
+OL,13,
+OL,14,C15.30GDeportes 1CSUB.ELSE.
+OL,15,C15.35GEl tiempoCSUB.ELSE.
+OL,16,
+OL,17,C15.40GInformativo territorial 2.CSUB.
+OL,18,C15.50GDirecto al grano.CNR-16.CSUB.
+OL,19,
+OL,20,GNOTA: Esta programacion puede variar en
+OL,21,Gfuncion de la retrasmision del Sorteo
+OL,22, de la Loteria de Navidad.
 OL,23,A]    GMas informacion en RTVE.es
 OL,24,
-OL,26,@qdDITwudDITwDDHrpTrw
+OL,26,@nDKVrt|DKVrw}DCFrwYrw~DFLrtDDHrpTrw
+OL,26,A
 FL,3FF,3FF,3FF,3FF,3FF,3FF

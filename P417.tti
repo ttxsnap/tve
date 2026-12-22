@@ -1,30 +1,41 @@
 DE,TVE Internacional HD
-PN,41700
-SC,0000
+PN,41701
+SC,0001
 PS,8240
+CT,8,T
 OL,1,D]     G]  A]G24 HORAS  ] Q `<l0xl4h4
-OL,2,T]Gtve  ]D   Martes,22    Q "a>!uzuj7k4
+OL,2,T]Gtve  ]D  Miercoles,23  Q "a>!uzuj7k4
 OL,3,D]G     ]  Q,,,,,,,,,,,,  Q */,$#+'*%*%
-OL,4,
-OL,5,C06.00GTelediario Matinal.CSUB.ELSE.
-OL,6,C08.00GNoticias 24H.CSUB.
-OL,7,C10.30GDiario 24.CSUB.
-OL,8,C14.00GNoticias 24H.CSUB.
-OL,9,C14.55GTelediario 1.CSUB.ELSE.
-OL,10,C15.32GTDP 1.CSUB.ELSE.
-OL,11,C15.45GNoticias 24H.
-OL,12,C17.00GLa Tarde En 24H.BTP.CSUB.
-OL,13,C20.00GNoticias 24H.CSUB.
-OL,14,C20.58GTelediario 2.CSUB.ELSE.
-OL,15,C21.55GLa Noche En 24H.CSUB.
-OL,16,C00.30GNoticias 24H.CSUB.
-OL,17,C02.00GTD Internacional 24Horas.CSUB.
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,
-OL,26,@
+OL,5,C06.00GTD Internacional 24Horas.CSUB.
+OL,6,C07.00GTelediario Matinal.CSUB.ELSE.
+OL,7,C08.30GLa Hora De La 1.CNR-16CSUB.
+OL,8,C09.55GEspeciales Informativos.CSUB.
+OL,9,C13.00GDiario 24.
+OL,10,C14.00GNoticias 24H.CSUB.
+OL,11,C14.55GTelediario 1.CSUB.ELSE.
+OL,12,C15.32GTDP 1.CSUB.ELSE.
+OL,13,C15.45GNoticias 24H.CSUB.
+OL,14,C17.00GLa Tarde En 24H.BTP.CSUB.
+OL,15,C20.00GNoticias 24H.CSUB.
+OL,16,C20.58GTelediario 2.CSUB.ELSE.
+OL,17,C21.55GLa Noche En 24H.CSUB.
+OL,18,C00.30GNoticias 24H.CSUB.
+OL,19,C02.00GTD Internacional 24Horas.CSUB.
+OL,20,C03.30GMetropolis.CNR-12CSUB.
+OL,21,      Fc368.Tendencias 7: Arte Y Espi...
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
+OL,26,@jDGNrr
 FL,100,101,300,230,1FF,1FF
+PN,41702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]     G]  A]G24 HORAS  ] Q `<l0xl4h4
+OL,2,T]Gtve  ]D  Miercoles,23  Q "a>!uzuj7k4
+OL,3,D]G     ]  Q,,,,,,,,,,,,  Q */,$#+'*%*%
+OL,5,C04.00GTD Internacional 24Horas.CSUB.
+OL,6,C04.30GConversatorios En Casa De America
+OL,7,      BTP.CSUB.
+OL,8,C05.00GTD Internacional 24Horas.CSUB.
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
+OL,26,@jDGNrrndQcrr

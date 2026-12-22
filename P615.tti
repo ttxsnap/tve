@@ -3,40 +3,64 @@ PN,61501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CCANARIAS
-OL,3,S########### BActualizado:   22/12 05:30
+OL,3,S########### BActualizado:   22/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CGC1    S.BARTOLOME TIRAJ@C 48  48 INCI
-OL,8,FLP3    BRENA ALTA       @F 15  15 INCI
+OL,7,CLP3    BRENA ALTA       @C 15  15 INCI
+OL,8,FTF1    CANDELARIA       @F 13  13 INCI
 OL,9,CTF1    ADEJE            @C 75  75 INCI
-OL,10,FTF5    GARACHICO        @F 61  62 INCI
-OL,11,CTF5    EL TANQUE        @C 62  61 INCI
-OL,12,FTF5    EL TANQUE        @F 62  61 INCI
-OL,13,CLZ10   HARIA            @C 16  21 INCI
-OL,14,FLZ10   HARIA            @F 16  21 INCI
-OL,15,CTF82   EL TANQUE        @C  9   9 INCI
-OL,16,FTF82   EL TANQUE        @F  9   9 INCI
-OL,17,AGC605  TEJEDA           EA  0   5 INCI
-OL,18,FTF342  S.JUAN RAMBLA    @F 12  12 INCI
-OL,19,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
-OL,20,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
-OL,21,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
+OL,10,FTF4    S.CRUZ TENERIFE  @F  0   0 INCI
+OL,11,CTF5    GARACHICO        @C 59  59 INCI
+OL,12,FTF5    GARACHICO        @F 61  62 INCI
+OL,13,CTF5    EL TANQUE        @C 62  61 INCI
+OL,14,FTF5    EL TANQUE        @F 62  61 INCI
+OL,15,CGC10   TELDE            @C  1   1 INCI
+OL,16,FGC15   S.BRIGIDA        @F  0   0 INCI
+OL,17,CLZ10   HARIA            @C 16  21 INCI
+OL,18,FLZ10   HARIA            @F 16  21 INCI
+OL,19,CTF31   LA OROTAVA       @C  0   0 INCI
+OL,20,FTF82   EL TANQUE        @F  9   9 INCI
+OL,21,CTF82   EL TANQUE        @C  9   9 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDIRrbpdEKTgudEKrdvdEKrd
+OL,26,@idJUrg_rdmdISrgodEKTgxDFLrdydEKrdzdEKrd
 OL,26,A
 PN,61502
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CCANARIAS
-OL,3,S########### BActualizado:   22/12 05:30
+OL,3,S########### BActualizado:   22/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
-OL,8,FTF436  BUENAVISTA NORTE @F 10  20 INCI
-OL,9,ATF445  BUENAVISTA NORTE EA  4   4 INCI
+OL,7,CGC101  TELDE            @C  1   1 INCI
+OL,8,FGC191  AG]IMES          @F  6   6 INCI
+OL,9,CGC200  LA ALDEA S.NICOLA@C 32  32 INCI
+OL,10,FGC310  LAS PALMAS GRAN C@F  4   4 INCI
+OL,11,AGC605  TEJEDA           EA  0   5 INCI
+OL,12,FGC752  MOYA             @F  1   1 INCI
+OL,13,CTF180  S.CRISTOBAL LAGUN@C  2   2 INCI
+OL,14,FTF226  TACORONTE        @F  6   6 INCI
+OL,15,CTF342  LOS REALEJOS     @C  7   7 INCI
+OL,16,FTF373  ICOD VINOS       @F  4   4 INCI
+OL,17,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
+OL,18,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
+OL,19,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
+OL,20,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
+OL,21,CTF436  BUENAVISTA NORTE @C 10  20 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgqDLXr`udGOrg
+PN,61503
+SC,0003
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
+OL,2,C]T u%e5j  A]CCANARIAS
+OL,3,S########### BActualizado:   22/12 11:40
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,ATF445  BUENAVISTA NORTE EA  4   4 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg

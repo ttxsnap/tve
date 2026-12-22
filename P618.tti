@@ -3,44 +3,73 @@ PN,61801
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CCASTILLA-LA MANCHA
-OL,3,S########### BActualizado:   22/12 05:30
+OL,3,S########### BActualizado:   22/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA2     TORIJA           @C 72 143 NIEB
-OL,8,FA3     HONRUBIA         @F170 150 LLUV
-OL,9,CA5     CAZALEGAS        @C107 107 INCI
-OL,10,FA43    S.CLEMENTE       @F142 144 INCI
-OL,11,CA43    S.CLEMENTE       @C144 142 INCI
-OL,12,FCM43   PANTOJA          @F  5   5 INCI
-OL,13,CM305   SESENA           @C  0   0 INCI
-OL,14,EM305   SESENA           EE  0   0 INCI
-OL,15,CN301   S.CLEMENTE       @C182 183 INCI
-OL,16,FN301   S.CLEMENTE       @F183 182 INCI
-OL,17,CN400   ONTIGOLA         @C 37  37 INCI
-OL,18,FN420   FUENTES          @F449 449 INCI
-OL,19,CAB201  FUENTEALBILLA    @C  7   0 INCI
-OL,20,EAB206  JORQUERA         EE 13  14 INCI
-OL,21,CCM412  VILLANUEVA FUENTE@C154 154 INCI
+OL,7,CA4     OCANA            @C 60  60 INCI
+OL,8,FA4     LA GUARDIA       @F 84  84 INCI
+OL,9,CA4     VALDEPENAS       @C210 210 INCI
+OL,10,FA5     CAZALEGAS        @F100 100 INCI
+OL,11,CA5     CAZALEGAS        @C107 107 INCI
+OL,12,FA30    HELLIN           @F 57  57 INCI
+OL,13,CA30    HELLIN           @C 84 112 INCI
+OL,14,FA31    LA GINETA        @F 51  51 INCI
+OL,15,CA42    OLIAS REY        @C 57  57 INCI
+OL,16,FA42    TOLEDO           @F 76  76 INCI
+OL,17,CA43    VILLARROBLEDO    @C111 111 INCI
+OL,18,FA43    S.CLEMENTE       @F142 144 INCI
+OL,19,CA43    S.CLEMENTE       @C144 142 INCI
+OL,20,FM305   SESENA           @F  0   0 INCI
+OL,21,AM305   SESENA           EA  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrguDFLTgvDFLTgydEKrd
+OL,26,@idJUrg_rdmdISrgodEKTgqdGOTgtDFLrduDFLrd
+OL,26,AwDEJrd|DFLTg}DFLTg
 PN,61802
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CCASTILLA-LA MANCHA
-OL,3,S########### BActualizado:   22/12 05:30
+OL,3,S########### BActualizado:   22/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,ACR201  DAIMIEL          EA  0  13 INCI
-OL,8,ECR201  VILLARRUBIA OJOS EE 13   0 INCI
-OL,9,CCM3218 JORQUERA         @C 27  31 INCI
-OL,10,FCM4019 ALMONACID TOLEDO @F  8   8 INCI
+OL,7,CN301   S.CLEMENTE       @C182 183 INCI
+OL,8,FN301   S.CLEMENTE       @F183 182 INCI
+OL,9,CN301   TOBARRA          @C304 304 INCI
+OL,10,FN320   CABANILLAS CAMPO @F292 292 INCI
+OL,11,CN322   ALBACETE         @C359 359 INCI
+OL,12,FN400   ONTIGOLA         @F 37  37 INCI
+OL,13,CN420   FUENTES          @C449 449 INCI
+OL,14,FAB200  VALDEGANGA       @F 12  12 INCI
+OL,15,CAB201  FUENTEALBILLA    @C  7   0 INCI
+OL,16,EAB206  JORQUERA         EE 13  14 INCI
+OL,17,CCM220  TARAZONA MANCHA  @C 29  29 INCI
+OL,18,ECR201  DAIMIEL          EE  0  13 INCI
+OL,19,ACR201  VILLARRUBIA OJOS EA 13   0 INCI
+OL,20,FN502a  TALAVERA REINA   @F111 111 INCI
+OL,21,CCM3202 VILLANUEVA FUENTE@C 33  33 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgtdEKrd
+PN,61803
+SC,0003
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
+OL,2,C]T u%e5j  A]CCASTILLA-LA MANCHA
+OL,3,S########### BActualizado:   22/12 11:40
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CCM3218 JORQUERA         @C 27  31 INCI
+OL,8,FCM4004 ANOVER TAJO      @F 41  41 INCI
+OL,9,CCM4102 TALAVERA REINA   @C  4   4 INCI
+OL,10,FCM4133 ALCAZAR S.JUAN   @F 42  42 INCI
 OL,11,ACR4124 CORRAL CALATRAVA EA 13  14 INCI
 OL,12,ECR4124 CORRAL CALATRAVA EE 14  13 INCI
-OL,13,ACUV5006FUENTELESPINO MOYEA  0   6 INCI
-OL,14,ECUV5006HENAREJOS        EE  6   0 INCI
+OL,13,CVSA42D ILLESCAS         @C 38  38 INCI
+OL,14,ECUV5006FUENTELESPINO MOYEE  0   6 INCI
+OL,15,ACUV5006HENAREJOS        EA  6   0 INCI
+OL,16,FVSAP36DCORRAL ALMAGUER  @F 40  40 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
+OL,26,@idJUrg_rdmdISrgpdDITgrdEKr`

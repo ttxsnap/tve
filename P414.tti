@@ -1,31 +1,57 @@
 DE,TVE Internacional HD
-PN,41400
-SC,0000
+PN,41401
+SC,0001
 PS,8240
+CT,8,T
 OL,1,D]     G]  A]G  LA 2    ]     Tj7`0k5
-OL,2,T]Gtve  ]D   Martes, 22       Tj'`~5
+OL,2,T]Gtve  ]D  Miercoles,23      Tj'`~5
 OL,3,D]G     ]  Q,,,,,,,,,,,,      Tj5 #k5
-OL,4,C]DCATALUNYA
-OL,5,C06:00GBon dia i bona sort.
-OL,6,C08:00GCafe d'idees.C11:00GL'Altaveu...
-OL,7,C13.55GL'informatiu.
-OL,8,C14.20GTurisme rural al mon:FBadajoz.
-OL,9,C15.00GRescat. C     16.20GL'Altaveu.
-OL,10,C19.45GAqui la terraC20.00GCuina brutal
-OL,11,C20.30GEl vespre. C C21.00GRescat.
-OL,12,C22.30GCatalunya fantastica:FEl dimoni.
-OL,13,C23.35GNous guerrersC00.15GFonamentals.
-OL,14,C00.40GCinema social:FLas ninas.
-OL,15,C02.20GAqui la terraGresum.
-OL,16,C02.20GCuina brutal.C03.30GRescat.
-OL,17,C04.05G5 dies a...  C04.30GHeveltica.
-OL,18,C05.00GCazador de veritats.
-OL,19,C05.25GTurisme ruarl al mon:FBadajoz.
+OL,5,C]DCATALUNYA
+OL,6,C06:00GBon Dia I Bona Sort
+OL,7,C08:00GCafe D'idees
+OL,8,C11:00G5 Dies A...FPort De Barcelona 2
+OL,9,C11:25GL'altaveu Resums
+OL,10,C11:30GHelveticaFDisseny I Cinema
+OL,11,C12:00GCazador de VeritatsFLes Mascotes
+OL,12,C12:30GCuina Brutal
+OL,13,C13:00GL'altaveu Al Pati
+OL,14,C13:55GL'informatiu
+OL,15,C14:20GTurisme Rural Al MonFFinlandia
+OL,16,C15:00GRescat
+OL,17,C15:35GSaber Y Ganar
+OL,18,C16:25GL'altaveu
+OL,19,C17:55GMalas Lenguas
+OL,20,C19:50GAqui La Terra Resums
+OL,21,C20:00GCuina Brutal
+OL,22,C20:30GEl Vespre
+OL,23,A]    GMas informacion en RTVE.es G 1/2
+OL,26,@jDGNrroDEJqrrdEKqrwdLYrw`qp|DEJrtDDHrp
+OL,26,ATrw
+PN,41402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]     G]  A]G  LA 2    ]     Tj7`0k5
+OL,2,T]Gtve  ]D  Miercoles,23      Tj'`~5
+OL,3,D]G     ]  Q,,,,,,,,,,,,      Tj5 #k5
+OL,5,C]DCATALUNYA
+OL,6,C20:30GEl Vespre.
+OL,7,C21:00GRescat.
+OL,8,C21:30GCifras Y Letras.
+OL,9,C22:35GCervells MinimsFEspecial Nadal.
+OL,10,C00:05GLa RuinaFEmpar Moliner.
+OL,11,C00:55GLa RuinaFMiki Esparbe.
+OL,12,C01:50GAqui La Terra Resums.
+OL,13,C02:10GCuina Brutal.
+OL,14,C03:10GRescat.
+OL,15,C03:45G5 Dies A...F Port De Barcelona 2.
+OL,16,C04:10GHelveticaFDisseny I Cinema.
+OL,17,C04:40GCazador de VeritatsFLes Mascotes.
+OL,18,C05:05GTurisme Rural Al Mon Finlandia.
+OL,19,C05:40GAqui La Terra.
 OL,20,C]DCANARIAS        Pj DHorario insular
-OL,21,C15.25GSomos 8.C     15.50G80 CM:F
-OL,22,C19.25GTelecanarias.C19.40GLa 2 Express.
-OL,23,A]    GMas informacion en RTVE.es
-OL,24,
-OL,26,@nDEJqrrDEJrttdJUqpvDN\TwwDEJrtyDO^rrDD
-OL,26,AHrpTrw
-FL,3FF,3FF,3FF,3FF,3FF,3FF
+OL,21,C15.25GSomos 8.     C15.45G80 CM:
+OL,22,C19.40GTelecanarias.
+OL,23,A]    GMas informacion en RTVE.es G 2/2
+OL,26,@jDGNrrqdHQrtsdM[rrtDEJrtxdEKqrzdLYrw`qp
+OL,26,A{DEJrtDDHrpTrw
