@@ -1,43 +1,26 @@
 DE,TVE Internacional HD
-PN,61901
-SC,0001
+PN,61900
+SC,0000
 PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   22/12 17:40
+OL,3,S########### BActualizado:   22/12 23:40
+OL,4,
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA2     RIBERA D'ONDARA  @C527 527 INCI
-OL,8,FAP7    MONTORNES VALLES @F133 133 INCI
-OL,9,CAP7    BARBERA VALLES   @C148 148 INCI
-OL,10,FB10    S.ADRIA BESOS    @F  2   2 INCI
-OL,11,CB10    BARCELONA        @C 12  12 INCI
-OL,12,FB23    MOLINS REI       @F 11  11 INCI
-OL,13,CC12    BALAGUER         @C163 163 INCI
-OL,14,FC17    LES MASIES VOLTRE@F 68  68 INCI
-OL,15,CC32    S.BOI LLOBREGAT  BC 53  55 INCI
-OL,16,FC33    MONTMELO         @F 88  88 INCI
-OL,17,CC58    CERDANYOLA VALLES@C  8   8 INCI
-OL,18,FC60    ARGENTONA        BF  0   3 INCI
-OL,19,CC66    SERINYA          @C 53  53 INCI
-OL,20,FB224   PIERA            @F  9   9 INCI
-OL,21,CN141   BOSSOST          AC  4   8 NEVA
+OL,7,CA2     CALDES MALAVELLA @C696 696 INCI
+OL,8,FAP7    S.JULIA RAMIS    @F 50  50 INCI
+OL,9,CAP7    GELIDA           @C176 176 INCI
+OL,10,FC16    S.CUGAT VALLES   @F 10  11 INCI
+OL,11,CC16    VILADECAVALLS    @C 29  29 INCI
+OL,12,FC32    GAVA             @F 48  48 INCI
+OL,13,CC147   ALT ANEU         AC135 138 NEVA
+OL,14,FN141   BOSSOST          AF  4   8 NEVA
+OL,15,CN240   TORREGROSSA      @C 81  81 INCI
+OL,16,EGI400  TOSES            EE  3   4 NEVA
+OL,17,AGI400  TOSES            EA  3   4 INCI
+OL,18,EBV4031 CASTELLAR N'HUG  EE 11  26 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgpdGOqbVqbqDGNq`Tqb
-OL,26,ArDGNq`SqgxdGOrgydKWqb{DGNq`}DFLqg
-PN,61902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
-OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   22/12 17:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CT300   MARCA            @C  0   0 INCI
-OL,8,FT323   MONT-ROIG CAMP   @F  0   0 INCI
-OL,9,ABV4031 CASTELLAR N'HUG  EA 11  26 INCI
-OL,10,FBV5207 TAVERTET         @F  9   9 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgodEK{aLq`
+OL,26,@idJUrg_rdjDJTTgmdISrgpDGNq`rDJTqbtdEKq`
+OL,26,AuDFLq`vDFLqg
+FL,1FF,1FF,1FF,1FF,1FF,1FF

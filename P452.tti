@@ -3,11 +3,8 @@ PN,45200
 SC,0000
 PS,8240
 OL,1,A]MGRADIO NACIONAL     Pj GMartes
-OL,2,
-OL,3,
 OL,4,G00.05FEl ultimo tren.
 OL,5,G02.05FLunaticas en RNE.
-OL,6,
 OL,7,G03.57FAlborada.
 OL,8,G04.05FEl despertador de RNE.
 OL,9,
@@ -16,6 +13,7 @@ OL,11,G07.45FInformativo territorial.
 OL,12,
 OL,13,G12.15FMediodia en RNE.
 OL,14,G15.00FClasicos populares.
+OL,15,
 OL,16,G16.06FLas tardes de RNE.
 OL,17,G19.30F24 horas.
 OL,18,G20.30FTablero deportivo.

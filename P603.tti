@@ -1,66 +1,24 @@
 DE,TVE Internacional HD
-PN,60301
+PN,60300
 SC,0000
 PS,8240
-CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA2: Madrid - Barcelona
-OL,3,S########### BActualizado:   22/12 17:30
+OL,3,S########### BActualizado:   22/12 23:40
+OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  MADRID               BC  5   4 INCI
-OL,8,FM  MADRID               @F  6   6 INCI
-OL,9,CM  MADRID               @C  8   8 INCI
-OL,10,FM  MADRID               BF 10  10 INCI
-OL,11,CM  MADRID               BC 13  12 INCI
-OL,12,FM  S.FERNANDO HENARES   @F 18  18 INCI
-OL,13,CM  TORREJON ARDOZ       BC 25  20 INCI
-OL,14,FGU AZUQUECA HENARES     @F 40  40 INCI
-OL,15,CGU MIRABUENO            BC107 110 INCI
-OL,16,FGU ALGORA               @F110 110 INCI
-OL,17,CSO ARCOS JALON          @C166 168 INCI
-OL,18,FZ  ZARAGOZA             @F308 308 INCI
-OL,19,CHU FRAGA                @C438 436 INCI
-OL,20,FL  RIBERA D'ONDARA      @F527 527 INCI
+OL,7,CM  MADRID               @C  6   6 INCI
+OL,8,FM  S.FERNANDO HENARES   @F 17  17 INCI
+OL,9,CM  S.FERNANDO HENARES   @C 18  18 INCI
+OL,10,FGU GUADALAJARA          @F 52  52 INCI
+OL,11,CSO ARCOS JALON          @C166 168 INCI
+OL,12,FZ  ZARAGOZA             @F320 320 INCI
+OL,13,CZ  ZARAGOZA             @C321 321 INCI
+OL,14,FZ  ZARAGOZA             @F321 321 INCI
+OL,15,CZ  ZARAGOZA             @C324 326 INCI
+OL,16,FHU FRAGA                @F438 436 INCI
+OL,17,CGI CALDES MALAVELLA     @C696 696 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,
-OL,26,@idJUrg]rdmdHQrguDEJrgydFMrg
+OL,26,@idJUrg]rdmdHQrgsdFMrg
 FL,1FF,1FF,1FF,1FF,1FF,1FF
-PN,60302
-SC,0001
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
-OL,2,C]T u%e5j  A]CA2: Madrid - Barcelona
-OL,3,S########### BActualizado:   22/12 17:40
-OL,5, PR       POBLACION       N KMI KMF  C
-OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  MADRID               BC  5   4 INCI
-OL,8,FM  MADRID               @F  6   6 INCI
-OL,9,CM  MADRID               BC 10  10 INCI
-OL,10,FM  MADRID               BF 13  12 INCI
-OL,11,CM  S.FERNANDO HENARES   @C 18  18 INCI
-OL,12,FM  TORREJON ARDOZ       BF 25  20 INCI
-OL,13,CGU ALGORA               @C110 110 INCI
-OL,14,FSO ARCOS JALON          @F166 168 INCI
-OL,15,CZ  ZARAGOZA             @C308 308 INCI
-OL,16,FZ  ZARAGOZA             @F308 308 INCI
-OL,17,CZ  ZARAGOZA             @C310 310 INCI
-OL,18,FZ  ZARAGOZA             @F310 310 INCI
-OL,19,CZ  ZARAGOZA             @C319 319 INCI
-OL,20,FZ  LA PUEBLA ALFINDEN   @F333 333 INCI
-OL,21,CHU FRAGA                @C438 436 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdmdHQrgtDEJrgvdFMrg|DJTrb
-PN,60303
-SC,0002
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
-OL,2,C]T u%e5j  A]CA2: Madrid - Barcelona
-OL,3,S########### BActualizado:   22/12 17:40
-OL,5, PR       POBLACION       N KMI KMF  C
-OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CL  RIBERA D'ONDARA      @C527 527 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdmdHQrg
