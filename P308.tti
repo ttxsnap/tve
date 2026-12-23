@@ -5,34 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
-OL,3,D]Qb1n5oj=jn1j=*-|   G22/dic/26
-OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,5, En     Lanzarote    y    Fuerteventura,
-OL,6, intervalos  nubosos. En el norte de las
-OL,7, islas   montanosas,   nuboso  con  baja
-OL,8, probabilidad        de        llovizna,
-OL,9, principalmente en medianias, abriendose
-OL,10, claros  durante  las  horas  centrales.
-OL,11, Poco  nuboso  en el resto. Temperaturas
-OL,12, sin   cambios.   Viento   del  nordeste
-OL,13, moderado,  con  intervalos de fuerte en
-OL,14, zonas   de   interior  de  Lanzarote  y
-OL,15, Fuerteventura  y  vertientes  sudeste y
-OL,16, noroeste de las islas montanosas, y con
-OL,17, probables rachas muy fuertes.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A21F 16 W5GLas Palmas A21F 19
-OL,21, P.RosarioA21F 18 W5GS.S.Gomera A22F 19
-OL,22, S.C.PalmaA21F 17 W5GTenerife   A22F 19
-OL,23, Valverde A15F 13 W5G
-OL,26,@jDSfrgoDGNTwqdLYrtbrrxDN\Tw
-FL,100,100,100,100,1FF,1FF
-PN,30802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
 OL,3,D]Qb1n5oj=jn1j=*-|   G23/dic/26
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
 OL,5, En  Lanzarote  y  Fuerteventura, cielos
@@ -56,4 +28,33 @@ OL,22, S.C.PalmaA21F 17 W5GTenerife   A23F 19
 OL,23, Valverde A15F 13 W5G
 OL,26,@jDSfrgodACTwarzqDCFTwsdLYrtbrrwdCGrtxDK
 OL,26,AVrp
+FL,100,100,100,100,1FF,1FF
+PN,30802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
+OL,3,D]Qb1n5oj=jn1j=*-|   G24/dic/26
+OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
+OL,5, En     Lanzarote    y    Fuerteventura,
+OL,6, intervalos    nubosos   de   madrugada,
+OL,7, tendiendo   a  cielos  despejados,  con
+OL,8, calima   a   partir   del   mediodia  y
+OL,9, probables               concentraciones
+OL,10, significativas  en  superficie.  En las
+OL,11, islas  montanosas, predominio de cielos
+OL,12, nubosos  en  el norte y poco nubosos en
+OL,13, el  sur,  tendiendo  a despejar, aunque
+OL,14, permaneceran mas compactos en las islas
+OL,15, mas occidentales, donde no se descartan
+OL,16, lloviznas   dispersas   y  ocasionales.
+OL,17, Calima  afectando  desde la tarde a las
+OL,18, islas    centrales    y    La   Gomera,
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Arrecife A23F 17 W5GLas Palmas A23F 19
+OL,21, P.RosarioA22F 18 W5GS.S.Gomera A24F 19
+OL,22, S.C.PalmaA21F 17 W5GTenerife   A24F 19
+OL,23, Valverde A15F 13 W5G
+OL,26,@jDSfrgpdQcrtsdFMTwvdEKrpOrpwDABrp
 FL,100,100,100,100,1FF,1FF

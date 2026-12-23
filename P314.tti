@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
-OL,3,A]Wjmo5=nj 5=fjj 5 !!! G22/dic/26
-OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
-OL,5, Cielos  nubosos  o cubiertos abriendose
-OL,6, claros  al  final del dia excepto en la
-OL,7, sierra.   Probables  brumas  y  nieblas
-OL,8, matinales dispersas que seran densas en
-OL,9, zonas   altas  de  la  sierra.  Lluvias
-OL,10, debiles  a moderadas en la Sierra donde
-OL,11, podran  ser  en forma de nieve a partir
-OL,12, del mediodia para cotas en torno a 1300
-OL,13, metros. No se descartan lluvias debiles
-OL,14, dispersas  en el resto de la comunidad.
-OL,15, Temperaturas en ligero ascenso. Heladas
-OL,16, debiles  y  dispersas  en cumbres de la
-OL,17, Sierra.  Vientos  moderados de noroeste
-OL,18, con   intervalos  fuertes  y  probables
-OL,19, rachas muy fuertes en la sierra.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aranjuez A13F  3 W5GMadrid     A11F  7
-OL,22, Buitrago A 8F  3 W5GNavacerradaA 7F  2
-OL,23, Getafe   A12F  6 W5G
-OL,26,@jDSfrgmDQbrrnDLXrtpDN\rprDABrrsdBErptdE
-OL,26,AKrtuDQbrrxDABrr
-FL,100,100,100,100,1FF,1FF
-PN,31402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G23/dic/26
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
 OL,5, A  primeras horas nuboso en la sierra e
@@ -54,8 +24,30 @@ OL,18, minimas  en descenso salvo en la sierra
 OL,19, donde   no   habra  cambios  o  ligeros
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A13F  3 W5GMadrid     A12F  4
-OL,22, Buitrago A 8F  3 W5GNavacerradaA 8F  1
+OL,22, Buitrago A 8F  3 W5GNavacerradaA 8F  2
 OL,23, Getafe   A12F  3 W5G
 OL,26,@jDSfrgodBErrpdACTwuDABrrvDEJrpyDLXrtzDA
 OL,26,ABrt{DIRrp
+FL,100,100,100,100,1FF,1FF
+PN,31402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
+OL,3,A]Wjmo5=nj 5=fjj 5 !!! G24/dic/26
+OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
+OL,6, Poco  nuboso  o despejado. Temperaturas
+OL,7, minimas  en  descenso  ligero y maximas
+OL,8, ascenso  ligero  excepto  en  la Sierra
+OL,9, donde  el  ascenso  en las maximas sera
+OL,10, notable. Heladas debiles extensas en el
+OL,11, extremo  norte de la comunidad. Vientos
+OL,12, flojos  variables  con predominio de la
+OL,13, componente norte.
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, Aranjuez A13F  1 W5GMadrid     A13F  2
+OL,22, Buitrago A16F  1 W5GNavacerradaA14F  2
+OL,23, Getafe   A13F  0 W5G
+OL,26,@jDSfrgoDABrtbrpqdN]rpgrprdISrr
 FL,100,100,100,100,1FF,1FF

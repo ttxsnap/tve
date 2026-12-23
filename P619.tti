@@ -4,23 +4,23 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   22/12 23:40
+OL,3,S########### BActualizado:   23/12 05:40
 OL,4,
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA2     CALDES MALAVELLA @C696 696 INCI
-OL,8,FAP7    S.JULIA RAMIS    @F 50  50 INCI
-OL,9,CAP7    GELIDA           @C176 176 INCI
-OL,10,FC16    S.CUGAT VALLES   @F 10  11 INCI
-OL,11,CC16    VILADECAVALLS    @C 29  29 INCI
-OL,12,FC32    GAVA             @F 48  48 INCI
+OL,7,CAP7    S.CUGAT VALLES   @C156 156 INCI
+OL,8,FC16    S.CUGAT VALLES   @F 10  11 INCI
+OL,9,CC17    LLICA D'AMUNT    @C 20  20 INCI
+OL,10,FC28    ALT ANEU         AF 56  49 NEVA
+OL,11,CC32    GAVA             @C 48  48 INCI
+OL,12,FT11    TARRAGONA        @F 17  17 INCI
 OL,13,CC147   ALT ANEU         AC135 138 NEVA
-OL,14,FN141   BOSSOST          AF  4   8 NEVA
-OL,15,CN240   TORREGROSSA      @C 81  81 INCI
-OL,16,EGI400  TOSES            EE  3   4 NEVA
-OL,17,AGI400  TOSES            EA  3   4 INCI
+OL,14,FL500   LA VALL BOI      AF 19  15 NEVA
+OL,15,AGI400  TOSES            EA  3   4 NEVA
+OL,16,EGI400  TOSES            EE  3   4 INCI
+OL,17,CN340a  L'ALDEA          @C1085 1085 IN
 OL,18,EBV4031 CASTELLAR N'HUG  EE 11  26 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgpDGNq`rDJTqbtdEKq`
-OL,26,AuDFLq`vDFLqg
+OL,26,@idJUrg_rdjDJTTgmdISrgoDJTqbpDJTqbqdEK{a
+OL,26,ALq`rDFLq`sdEKq`uDFLq`vDIRrd
 FL,1FF,1FF,1FF,1FF,1FF,1FF

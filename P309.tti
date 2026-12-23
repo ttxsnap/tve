@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]P|l4|l4|0|h||4|l4|l4|l4|h<|QPREDICCION
-OL,3,A]Pb1n5o j5 n5n1n1j=G22/dic/26
-OL,4, ]P/.%/*%/ / *% /*%/.%/*%/*%/Q,,,,,,,,,
-OL,5, Cielos cubiertos. Posibilidad de brumas
-OL,6, y bancos de niebla en zonas altas de la
-OL,7, Cordillera durante todo el dia. Lluvias
-OL,8, de  debiles  a moderadas generalizadas,
-OL,9, que  seran  persistentes en el centro y
-OL,10, valle  de  Villaverde,  y en el entorno
-OL,11, del Parque Nacional de Picos de Europa.
-OL,12, Cota   de  nieve  por  encima  de  1000
-OL,13, metros,  que  subira  a  1200 a ultimas
-OL,14, horas  del  dia.  Nevadas  de debiles a
-OL,15, moderadas   en   zonas   altas   de  la
-OL,16, Cordillera,  que  pueden superar los 15
-OL,17, cm  en  24 horas por encima de los 1300
-OL,18, metros.   Minimas  en  descenso  ligero
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A12F  7 W5GTorrelavegaA13F  9
-OL,21, Potes    A10F  4 W5GReinosa    A 6F  1
-OL,22, S.VicenteA13F  8 W5GSantander  A14F 10
-OL,23, Castro   A13F  9 W5G
-OL,26,@jDSfrgodN]rtpDCFrrqdDIrpuDJTrparzvDGNrt
-OL,26,A`rrzDFLrt|DCFrw
-FL,100,100,100,100,1FF,1FF
-PN,30902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]P|l4|l4|0|h||4|l4|l4|l4|h<|QPREDICCION
 OL,3,A]Pb1n5o j5 n5n1n1j=G23/dic/26
 OL,4, ]P/.%/*%/ / *% /*%/.%/*%/*%/Q,,,,,,,,,
 OL,5, Cielos  cubiertos,  que  tenderan a muy
@@ -43,19 +13,48 @@ OL,7, Posibilidad   de  brumas  y  bancos  de
 OL,8, nieblas en zonas altas de la Cordillera
 OL,9, durante  la primera mitad del dia, y en
 OL,10, toda  la  Comunidad a partir de ultimas
-OL,11, horas    del   dia.   Lluvias   debiles
-OL,12, generalizadas  durante la primera mitad
-OL,13, del  dia. Minimas en descenso ligero en
-OL,14, Liebana  y  en  la mitad occidental del
-OL,15, litoral,  y  en  ascenso  ligero  en la
-OL,16, mitad  oriental  de  la  Comunidad.  Se
-OL,17, esperan  heladas  debiles en el entorno
-OL,18, de  Campoo  de  Suso  y  en  el  sur de
+OL,11, horas  del  dia.  Lluvias  de debiles a
+OL,12, moderadas   generalizadas   durante  la
+OL,13, primera   mitad   del  dia,  que  seran
+OL,14, persistentes  en  el  centro y valle de
+OL,15, Villaverde    durante   la   madrugada.
+OL,16, Minimas en descenso ligero en Liebana y
+OL,17, en  la  mitad occidental del litoral, y
+OL,18, en  ascenso ligero en la mitad oriental
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A14F  6 W5GTorrelavegaA14F  8
-OL,21, Potes    A13F  1 W5GReinosa    A 8F  0
-OL,22, S.VicenteA15F  7 W5GSantander  A14F 10
-OL,23, Castro   A14F 10 W5G
-OL,26,@jDSfrgmDP`rpndGOrzertqDP`rtrdParzsdHQrt
-OL,26,AbrrudCGrtLrtvdACrryDJTrr|DCFrw
+OL,20, Cabezon  A15F  9 W5GTorrelavegaA15F 11
+OL,21, Potes    A13F  2 W5GReinosa    A10F  1
+OL,22, S.VicenteA16F  9 W5GSantander  A15F 12
+OL,23, Castro   A15F 11 W5G
+OL,26,@jDSfrgmDP`rpndGOrzertqDP`rtrdParzsDGNrt
+OL,26,A`rrudLYrtfrpxDABrtarr|DCFrw
+FL,100,100,100,100,1FF,1FF
+PN,30902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]P|l4|l4|0|h||4|l4|l4|l4|h<|QPREDICCION
+OL,3,A]Pb1n5o j5 n5n1n1j=G24/dic/26
+OL,4, ]P/.%/*%/ / *% /*%/.%/*%/*%/Q,,,,,,,,,
+OL,5, Cielos  despejados,  que tenderan a muy
+OL,6, nubosos   a  partir  de  mediodia,  con
+OL,7, predominio   de   la   nubosidad  alta.
+OL,8, Posibilidad   de  brumas  y  bancos  de
+OL,9, nieblas  en  el  centro y el este de la
+OL,10, Comunidad durante la madrugada. Minimas
+OL,11, en  descenso  ligero  generalizado.  Se
+OL,12, esperan  heladas  debiles en Campoo-Los
+OL,13, Valles, y en el sur de Liebana. Maximas
+OL,14, en ascenso notable generalizado, siendo
+OL,15, el ascenso menos acusado en el litoral.
+OL,16, Viento   flojo  con  predominio  de  la
+OL,17, componente sur.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Cabezon  A15F  6 W5GTorrelavegaA16F  7
+OL,21, Potes    A20F  1 W5GReinosa    A17F  1
+OL,22, S.VicenteA14F  6 W5GSantander  A15F  9
+OL,23, Castro   A16F  8 W5G
+OL,26,@jDSfrgmDP`rpnDP`rtrDQbrttDJTrruDMZrrbrp
+OL,26,A|DCFrw
 FL,100,100,100,100,1FF,1FF

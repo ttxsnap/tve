@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
-OL,3,E]Pb j5 n moj=5o5bj=5n G22/dic/26
-OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
-OL,5, En  general  cielos nubosos o cubiertos
-OL,6, con intervalos nubosos de nubes bajas y
-OL,7, medias  en  la  mitad oriental desde la
-OL,8, manana  y  mas  despejado  al final del
-OL,9, dia.  Brumas  y  nieblas de madrugada y
-OL,10, matinales  que  podran ser mas densas y
-OL,11, extensas  en la serrania de Cuenca y en
-OL,12, el  extremo  suroeste  de  Albacete asi
-OL,13, como  en  Ciudad  Real. Lluvias debiles
-OL,14, dispersas en la mitad oriental que iran
-OL,15, remitiendo  por  la  tarde y que podran
-OL,16, ser  en  forma  de  nieve para cotas en
-OL,17, torno  a  1400  metros que iran bajando
-OL,18, hasta  1000-1100  metros  al  final del
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Albacete A12F  4 W5GTarancon   A11F  5
-OL,21, C.Real   A13F  6 W5GGuadalajaraA11F  6
-OL,22, Cuenca   A10F  2 W5GToledo     A13F  7
-OL,23, PuertollaA13F  5 W5GTalavera R.A14F  5
-OL,26,@jDSfrgpdACTwMrpqDABrtrdJUrp]rptdSgrtuDQ
-OL,26,AbrrvDSfrpwDSfrpyDO^rp|dM[rw
-FL,100,100,100,100,1FF,1FF
-PN,31002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
 OL,3,E]Pb j5 n moj=5o5bj=5n G23/dic/26
 OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
 OL,5, Cielos  poco nubosos o despejados salvo
@@ -52,10 +22,40 @@ OL,16, que  seran de nieve en cotas en torno a
 OL,17, 1000   metros  en  el  tercio  oriental
 OL,18, ascendiendo  desde  la tarde hasta 1400
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Albacete A11F  1 W5GTarancon   A10F  4
+OL,20, Albacete A11F  0 W5GTarancon   A10F  3
 OL,21, C.Real   A12F  4 W5GGuadalajaraA12F  3
-OL,22, Cuenca   A 9F  1 W5GToledo     A13F  4
+OL,22, Cuenca   A 9F  0 W5GToledo     A13F  4
 OL,23, PuertollaA12F  4 W5GTalavera R.A15F  3
 OL,26,@jDSfrgnDMZrpodSgrpsDHPrpTrptDQbrtvDJTrr
 OL,26,AxdDIrp|dM[rw
+FL,100,100,100,100,1FF,1FF
+PN,31002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
+OL,3,E]Pb j5 n moj=5o5bj=5n G24/dic/26
+OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
+OL,5, Cielos poco nubosos o despejados, salvo
+OL,6, a   primeras   horas  en  el  cuadrante
+OL,7, noreste  de  Guadalajara  que tendremos
+OL,8, cielos  nubosos con nubes bajas. Brumas
+OL,9, y   probables   nieblas  matinales  que
+OL,10, podran  ser  mas densas en la mancha de
+OL,11, Ciudad  Real  y  en  Hellin  y Almansa.
+OL,12, Temperaturas    minimas   en   descenso
+OL,13, ligero,  mas  acusado en las manchas de
+OL,14, Toledo  y  el  tercio  occidental de la
+OL,15, Serrania  de Cuenca; maximas en ascenso
+OL,16, que  sera  notable  en  la  Serrania de
+OL,17, Guadalajara,  Parameras  y  Serrania de
+OL,18, Cuenca.  Vientos  flojos  variables con
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Albacete A12F -2 W5GTarancon   A13F  1
+OL,21, C.Real   A12F  1 W5GGuadalajaraA15F  2
+OL,22, Cuenca   A15F -3 W5GToledo     A13F  1
+OL,23, PuertollaA12F  1 W5GTalavera R.A14F  1
+OL,26,@jDSfrgrdBErpOrpsDMZrttDIRrtudEKrpwdCGrt
+OL,26,AWrpxdDIrpcrtydQcrt|dM[rw
 FL,100,100,100,100,1FF,1FF

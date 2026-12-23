@@ -3,7 +3,9 @@ PN,36800
 SC,0000
 PS,8240
 OL,1, ]MQ,,,,,,A    LA PROMESA     Q,,,,,,
+OL,2,
 OL,3, ]D Semana del 21 al 25 de diciembre
+OL,4,
 OL,5,FCapitulo 973 (Lunes) 1/2
 OL,6,
 OL,7, Sub Sinopsis Alonso se mantiene firme
@@ -26,3 +28,4 @@ OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
 OL,26,@mDBDrtpdLYrtqdJUrpsDO^rptDRdrrwdJUrtxDC
 OL,26,AFrrzDCFrw|DP`rp
+FL,4FF,4FF,4FF,4FF,4FF,4FF

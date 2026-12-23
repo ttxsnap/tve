@@ -5,32 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
-OL,3,A]Pn1n5  , n5,1, /l4  G22/dic/26
-OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
-OL,6, Cielo  nuboso  a cubierto con chubascos
-OL,7, que  ocasionalmente  pueden ser fuertes
-OL,8, ir  acompanados  de  tormenta,  granizo
-OL,9, pequeno y por la noche ser de nieve por
-OL,10, encima  de  1000  m.  Temperaturas  con
-OL,11, pocos   cambios,   o  en  descenso  las
-OL,12, nocturnas  al  final  del  dia.  Viento
-OL,13, moderado  a fuerte del oeste, girando a
-OL,14, norte  por  la tarde. Rachas de 70 a 80
-OL,15, km/h  a  partir  de  la manana y de 100
-OL,16, km/h en cumbres y cabos.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Ibiza    A16F 12 W5GP.Mallorca A15F 10
-OL,22, LlucmajorA14F  5 W5GMenorca    A15F 12
-OL,23, Mahon    A14F  8 W5GSa Pobla   A14F  8
-OL,26,@jDSfrgpdEKTwqDCFTwtdN]rtwdM[TwDBDrw
-OL,26,A
-FL,100,100,100,100,1FF,1FF
-PN,31902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
 OL,3,A]Pn1n5  , n5,1, /l4  G23/dic/26
 OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
 OL,6, Cielo  nuboso  a cubierto con chubascos
@@ -47,8 +21,33 @@ OL,16, rachas de 70 a 90 km/h y de 120 km/h en
 OL,17, cumbres y cabos.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Ibiza    A16F  9 W5GP.Mallorca A15F  6
-OL,22, LlucmajorA14F  5 W5GMenorca    A15F 11
+OL,22, LlucmajorA14F  4 W5GMenorca    A15F 11
 OL,23, Mahon    A14F 10 W5GSa Pobla   A16F  4
 OL,26,@jDSfrgodQcTwpdReTwrDP`TwuDABrpDBDrw
 OL,26,A
+FL,100,100,100,100,1FF,1FF
+PN,31902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
+OL,3,A]Pn1n5  , n5,1, /l4  G24/dic/26
+OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
+OL,6, Intervalos    nubosos    tendiendo   al
+OL,7, amanecer    a    cielo   poco   nuboso.
+OL,8, Temperaturas    nocturnas   con   pocos
+OL,9, cambios   o  en  descenso,  con  alguna
+OL,10, helada  debil en Mallorca, y diurnas en
+OL,11, ascenso.   En  Menorca  y  nordeste  de
+OL,12, Mallorca, viento moderado del norte con
+OL,13, intervalos  de  fuerte  girando  por la
+OL,14, tarde  a  noroeste; en el resto, viento
+OL,15, entre  flojo  y  moderado  del  oeste y
+OL,16, noroeste.
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, Ibiza    A17F  7 W5GP.Mallorca A17F  8
+OL,22, LlucmajorA16F  4 W5GMenorca    A17F 10
+OL,23, Mahon    A15F 10 W5GSa Pobla   A18F  5
+OL,26,@jDSfrgrDEJrrDBDrw
 FL,100,100,100,100,1FF,1FF

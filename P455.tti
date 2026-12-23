@@ -3,35 +3,35 @@ PN,45501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO CLASICA  Pj GMartes
-OL,5,G00.00FNuestro flamenco.
-OL,6, 01.00FLa casa del sonido.
-OL,8,G02.00FClasicos populares.
-OL,9,G03.00FBarroco.
-OL,11,G04.00FRubato.
-OL,12,G05.00FMaestros cantores.
-OL,14,G06.00FLa hora azul.
-OL,15,G07.00FAl amanecer.
-OL,17,G08.00FSinfonia de la manana.
-OL,18,G09.30FMusica a la carta.
-OL,20,G10.00FRubato.
-OL,21,G12.00FRadar clasico.
+OL,1,A]MGRNE/RADIO CLASICA  Pj GMiercoles
+OL,4,G00.00FSolo jazz.
+OL,5, 01.00FOrquesta de baile.
+OL,7,G02.00FClasicos populares.
+OL,8,G03.00FClasicismo.
+OL,10,G04.00FRubato
+OL,11,G05.00FEstudio 206.
+OL,13,G06.00FLa hora azul.
+OL,14,G07.00FAl amanecer.
+OL,16,G08.00FSinfonia de la manana.
+OL,17,G09.30FMusica a la carta.
+OL,19,G11.00FRubato.
+OL,20,G12.00FRadar clasico.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@iDHPr`pdDIrpydFMrtXTwzDDHrz}dGOrp
+OL,26,@iDHPr`]rrlDDHrwodDIrpxdFMrtXTwyDDHrz
+OL,26,A
 PN,45502
 SC,0002
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO CLASICA  Pj GMartes
-OL,5,G13.00FMaestros cantores.
-OL,6,G14.00FLa hora azul.
-OL,8,G15.00FClasicos populares.
-OL,9,G16.00FBarroco.
-OL,11,G17.00FPrograma de mano - Radio Clasica.
-OL,12,G19.00FGrandes ciclos.
-OL,14,G20.00FInstrumentarium.
-OL,15,G21.00FLa taberna del puerto.
-OL,17,G22.00FMusicas con alma.
-OL,18, 23.00FLa soledad sonora.
+OL,1,A]MGRNE/RADIO CLASICA  Pj GMiercoles
+OL,4,G13.00FEstudio 206.
+OL,5,G14.00FLa hora azul.
+OL,7,G15.00FClasicos populares.
+OL,8,G16.00FClasicismo.
+OL,10,G17.00FEn blanco y negro.
+OL,11, 18.00FFundacion Juan March.
+OL,13,G20.30FLa taberna del puerto.
+OL,14,G22.00FMusica con alma.
+OL,16,G23.00FDesmontando a Wagner.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@iDHPr`pdDIrpsDQbrpyDDHrz
+OL,26,@iDHPr`]rrodDIrpsDGNrwvDDHrz

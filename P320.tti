@@ -5,27 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
-OL,3,B]Q5 jn5 jn155h<j5=  A22/dic/26
-OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
-OL,6, Nuboso,       con       precipitaciones
-OL,7, generalizadas,   debiles  o  moderadas.
-OL,8, Cota  de  nieve entre 1000-1200 metros.
-OL,9, Temperaturas    minimas    en    ligero
-OL,10, descenso,   y   maximas   sin  cambios.
-OL,11, Heladas  debiles en cotas altas. Viento
-OL,12, del  oeste  y  noroeste,  moderado  con
-OL,13, intervalos de fuerte.
-OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, CalahorraA10F  5 W5GLogrono    A11F  6
-OL,26,@jDSfrgodISrrqDIRrtrDIRrpsdEKrrDMZTw
-OL,26,A
-FL,100,100,100,100,1FF,1FF
-PN,32002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
 OL,3,B]Q5 jn5 jn155h<j5=  A23/dic/26
 OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
 OL,6, Nuboso  o cubierto, con precipitaciones
@@ -39,6 +18,27 @@ OL,13, ascenso.   Heladas   debiles  en  cotas
 OL,14, altas.  Viento  del  noroeste  y norte,
 OL,15, flojo con intervalos de moderado.
 OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, CalahorraA12F  6 W5GLogrono    A11F  6
+OL,23, CalahorraA11F  6 W5GLogrono    A11F  6
 OL,26,@jDSfrgoDABrrqDABrtudKWrrDMZTw
+FL,100,100,100,100,1FF,1FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
+OL,3,B]Q5 jn5 jn155h<j5=  A24/dic/26
+OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
+OL,6, Intervalos  nubosos,  tendiendo  a poco
+OL,7, nuboso.   Probabilidad   de  bancos  de
+OL,8, niebla en la sierra y en la Rioja Alta.
+OL,9, Temperaturas  minimas en descenso o sin
+OL,10, cambios y maximas en ascenso, que podra
+OL,11, ser  notable  en  la  Iberica.  Heladas
+OL,12, debiles en zonas de montana. Viento del
+OL,13, noroeste o variable, flojo en general.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, CalahorraA16F  4 W5GLogrono    A14F  3
+OL,26,@jDSfrgqDHPrtrDFLrpgrpsdLYrrtDABrrZTwDM
+OL,26,AZTw
 FL,100,100,100,100,1FF,1FF

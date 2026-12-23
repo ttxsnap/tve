@@ -5,31 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
-OL,3,E]Pjmo55jj,15 jj,5S"22 G22/dic/26
-OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
-OL,6, Cielos  nubosos de nubes bajas y medias
-OL,7, que    pueden   dejar   precipitaciones
-OL,8, debiles  ocasionales,  mas probables en
-OL,9, las  sierras.  Temperaturas en ascenso,
-OL,10, minimas  sin cambios en el litoral. Las
-OL,11, minimas se podran alcanzar al final del
-OL,12, dia  en  puntos  del  interior. Vientos
-OL,13, moderados  del  noroeste con intervalos
-OL,14, fuertes,  con rachas ocasionalmente muy
-OL,15, fuertes.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA20F 10 W5GYecla      A13F  4
-OL,23, Murcia   A19F  9 W5GLorca      A18F  8
-OL,24,ATEMPERATURAS EN LAS CC.AA.
-OL,26,@jDSfrgpDABrrYrprDABrtsDABrtPrptDABrt
-OL,26,A
-FL,325,100,100,100,1FF,1FF
-PN,32402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
 OL,3,E]Pjmo55jj,15 jj,5S"22 G23/dic/26
 OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
 OL,6, Cielos   poco   nubosos  o  despejados.
@@ -50,4 +25,24 @@ OL,23, Murcia   A18F  7 W5GLorca      A15F  4
 OL,24,ATEMPERATURAS EN LAS CC.AA.
 OL,26,@jDSfrgoDHPrtpdFMrpqDABrprDABrtPrpsDABrt
 OL,26,AQrrwdEKrpxdLYrp
+FL,325,100,100,100,1FF,1FF
+PN,32402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
+OL,3,E]Pjmo55jj,15 jj,5S"22 G24/dic/26
+OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
+OL,6, Cielos   poco   nubosos  o  despejados.
+OL,7, Temperaturas   minimas   en   descenso;
+OL,8, maximas en ascenso en el interior y con
+OL,9, pocos  cambios  en  el  resto.  Heladas
+OL,10, debiles  en el interior. Vientos flojos
+OL,11, variables.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, CartagenaA18F  6 W5GYecla      A15F -2
+OL,23, Murcia   A18F  4 W5GLorca      A16F  2
+OL,24,ATEMPERATURAS EN LAS CC.AA.
+OL,26,@jDSfrgodHQrtpDABrprDABrr
 FL,325,100,100,100,1FF,1FF
