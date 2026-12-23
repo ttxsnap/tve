@@ -4,38 +4,40 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  DMiercoles,23  INTERNACIONAL
+OL,2,T]Gtve C]  D Jueves,24    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
 OL,5,C06.00GNoticias 24H.CSUB.
 OL,6,C07.00GTelediario Matinal.CSUB.
 OL,7,C08.30GLa Hora De La 1.CNR-16CSUB.
-OL,8,C09.55GEspeciales Informativos.CSUB.
-OL,9,C13.00GMananeros 360.CNR-16CSUB.
-OL,10,C14.55GTelediario 1.CSUB.
-OL,11,C15.35GSaber Y Ganar.BTP.CSUB.
-OL,12,C16.25GCifras Y Letras.BTP.CSUB.
-OL,13,C16.55GDirecto Al Grano.CNR-16CSUB.
-OL,14,C18.45GLa Promesa.CNR-12CSUB.
-OL,15,      Fc962.La Promesa.
-OL,16,C19.40GValle Salvaje.CNR-12CSUB.
-OL,17,      Fc525.Episodio 525.
-OL,18,C20.25GAqui La Tierra.BTP.CSUB.
-OL,19,C20.55GTelediario 2.CSUB.
-OL,20,C21.55GLa Revuelta.CNR-12
-OL,21,      Fc366.Javier Fesser & Dj Barret.
+OL,8,C10.35GMananeros 360.CNR-16CSUB.
+OL,9,C14.55GTelediario 1.CSUB.
+OL,10,C15.45GSaber Y Ganar.BTP.CSUB.
+OL,11,C16.30GCifras Y Letras.BTP.CSUB.
+OL,12,C17.00GLa Promesa.CNR-12CSUB.
+OL,13,      Fc963.La Promesa.
+OL,14,C17.50Fc964.La Promesa..
+OL,15,C18.55GValle Salvaje.CNR-12CSUB.
+OL,16,      Fc526.Episodio 526.
+OL,17,C19.40Fc527.Episodio 527..
+OL,18,C20.30GTelediario 2.CSUB.
+OL,19,C21.00GMensaje Navidad Sm El Rey.BTP.
+OL,20,      Fc01.Mensaje Navidad Sm El Rey.
+OL,21,C21.10GTelepasion 2026.BTP.CSUB.
 OL,23,A]GComo ver TVE Internacional ]A  D 1/2
-OL,26,@idISr`jDGNrrqdDITwzDEJrtDBDrw
+OL,26,@idISr`pdDITwDBDrw
 PN,42302
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  DMiercoles,23  INTERNACIONAL
+OL,2,T]Gtve C]  D Jueves,24    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C23.15GHitster: El Juego De Los Grandes
+OL,5,C22.10GYo Sigo Siendo Aquel - Raphael.
 OL,6,      BTP.CSUB.
-OL,7,C00.45GSukha.BTP.CSUB.
-OL,8,C01.30GLa Noche En 24H.CSUB.
-OL,9,C04.00GNoticias 24H.CSUB.
+OL,7,C23.20GNoche De Cuentos - Camilo.BTP.
+OL,8,C00.30GViaje Al Centro De La Tele.
+OL,9,      BTP.CSUB.
+OL,10,      Fc117.70 Superestrellas (Karaoke).
+OL,11,C02.50GNoticias 24H.
 OL,23,A]GComo ver TVE Internacional ]A  D 2/2
-OL,26,@idISr`jDGNrrDBDrw
+OL,26,@idISr`DBDrw

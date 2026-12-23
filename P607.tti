@@ -4,26 +4,27 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA6: Madrid - A Coruna
-OL,3,S########### BActualizado:   23/12 05:20
+OL,3,S########### BActualizado:   23/12 11:40
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CLU GUITIRIZ             @C538 480 INCI
-OL,9,
-OL,10,
-OL,11,
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
+OL,7,CM  MADRID               BC 10  17 INCI
+OL,8,FM  LAS ROZAS MADRID     @F 21  21 INCI
+OL,9,CM  LAS ROZAS MADRID     @C 25  25 INCI
+OL,10,FM  TORRELODONES         @F 27  27 INCI
+OL,11,CM  TORRELODONES         @C 32  32 INCI
+OL,12,FM  GALAPAGAR            @F 33  33 INCI
+OL,13,CM  GALAPAGAR            @C 35  35 INCI
+OL,14,FVA MEDINA CAMPO         @F159 158 INCI
+OL,15,CVA BERCERO              @C190 190 INCI
+OL,16,FZA S.CRISTOBAL ENTREVINA@F265 265 INCI
+OL,17,CLE CONGOSTO             @C377 377 INCI
+OL,18,FLE CONGOSTO             @F380 380 INCI
+OL,19,CLU GUITIRIZ             @C538 480 INCI
+OL,20,FLU GUITIRIZ             @F540 540 INCI
+OL,21,CLU GUITIRIZ             BC540 510 NIEB
 OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
-OL,26,@idJUrg]rdjdPaTwmdHQrg
+OL,26,@idJUrg]rdjdPaTwmdHQrgxdEKrgWTg
 FL,1FF,1FF,1FF,1FF,1FF,1FF

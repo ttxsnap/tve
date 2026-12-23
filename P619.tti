@@ -1,26 +1,69 @@
 DE,TVE Internacional HD
-PN,61900
-SC,0000
+PN,61901
+SC,0001
 PS,8240
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   23/12 05:40
-OL,4,
+OL,3,S########### BActualizado:   23/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CAP7    S.CUGAT VALLES   @C156 156 INCI
-OL,8,FC16    S.CUGAT VALLES   @F 10  11 INCI
-OL,9,CC17    LLICA D'AMUNT    @C 20  20 INCI
-OL,10,FC28    ALT ANEU         AF 56  49 NEVA
-OL,11,CC32    GAVA             @C 48  48 INCI
-OL,12,FT11    TARRAGONA        @F 17  17 INCI
-OL,13,CC147   ALT ANEU         AC135 138 NEVA
-OL,14,FL500   LA VALL BOI      AF 19  15 NEVA
-OL,15,AGI400  TOSES            EA  3   4 NEVA
-OL,16,EGI400  TOSES            EE  3   4 INCI
-OL,17,CN340a  L'ALDEA          @C1085 1085 IN
-OL,18,EBV4031 CASTELLAR N'HUG  EE 11  26 INCI
+OL,7,CA2     ABRERA           @C584 584 INCI
+OL,8,FA2     CORNELLA LLOBREGABF609 606 INCI
+OL,9,CN2     VIDRERES         @C692 692 INCI
+OL,10,FA27    EL ROURELL       @F 13  13 INCI
+OL,11,CAP7    LLINARS VALLES   @C119 119 INCI
+OL,12,FAP7    CAMBRILS         @F267 267 INCI
+OL,13,CB10    S.COLOMA GRAMENET@C  0   3 INCI
+OL,14,FB10    BARCELONA        BF 10   6 INCI
+OL,15,CB20    S.COLOMA GRAMENETBC 17  18 INCI
+OL,16,FB30    BARBERA VALLES   BF  9  10 INCI
+OL,17,CB30    BARBERA VALLES   @C 10  10 INCI
+OL,18,FC15    S.PERE RIBES     @F  2  44 INCI
+OL,19,CC25    S.SADURNI D'OSORM@C197 196 INCI
+OL,20,EC28    ALT ANEU         EE 51  50 INCI
+OL,21,CC28    ALT ANEU         AC 56  49 NEVA
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgoDJTqbpDJTqbqdEK{a
-OL,26,ALq`rDFLq`sdEKq`uDFLq`vDIRrd
-FL,1FF,1FF,1FF,1FF,1FF,1FF
+OL,26,@idJUrg_rdjDJTTgmdISrgpdGOq`sDJTqbxDGNq`
+OL,26,ATqbyDGNq`Tqb{DHPrd|DFLq`}DFLq`
+PN,61902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
+OL,2,C]T u%e5j  A]CCATALUNA
+OL,3,S########### BActualizado:   23/12 11:40
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CC32    MONTGAT          @C 84  84 INCI
+OL,8,FC33    BARCELONA        BF 77  81 INCI
+OL,9,CC42    TORTOSA          @C  8   8 INCI
+OL,10,FC58    BARCELONA        BF  0   3 INCI
+OL,11,CC58    RIPOLLET         BC  7   6 INCI
+OL,12,FC58    BADIA VALLES     BF  9  10 INCI
+OL,13,CC62    OLOST            @C 13  13 INCI
+OL,14,FC147   ALT ANEU         AF135 138 NEVA
+OL,15,CL500   LA VALL BOI      AC 19  15 NEVA
+OL,16,FN154   LLIVIA           @F  5   5 INCI
+OL,17,CN230   LLEIDA           @C  1   1 INCI
+OL,18,FN240   TARRAGONA        @F  0   0 INCI
+OL,19,CN340   TORREDEMBARRA    @C1179 1179 IN
+OL,20,EGI400  TOSES            EE  3   4 NEVA
+OL,21,AGI400  TOSES            EA  3   4 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdjDJTTgmdISrgtDIRqbvDFLq`wDIRrd
+OL,26,AxDEJrd
+PN,61903
+SC,0003
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
+OL,2,C]T u%e5j  A]CCATALUNA
+OL,3,S########### BActualizado:   23/12 11:40
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CBV1201 OLESA MONTSERRAT @C  2   3 INCI
+OL,8,EBV4031 CASTELLAR N'HUG  EE 11  26 INCI
+OL,9,CBV5114 S.CELONI         @C  0   0 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdjDJTTgmdISrg
