@@ -6,20 +6,22 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 23/12 hasta 08:00 UTC del 24/12
+OL,4,D]Cel 23/12 hasta 20:00 UTC del 24/12
 OL,6,FGRAN SOL:
-OL,7,GEn el norte: Principalmente W o SW 5  o
-OL,8,G6. Fuerte marejada o gruesa. En el sur:
-OL,9,GComponente W 4 o 5. Marejada  o  fuerte
-OL,10,Gmarejada. Ambas zonas: Mar de fondo del
-OL,11,GNW de 3 a 4 m aumentando a 5 o 6 a par-
-OL,12,Gtir de la noche.
-OL,14,FFINISTERRE:
-OL,15,GVariable 1 a 4. Rizada  o  marejadilla.
-OL,16,GMar de fondo del NW de 3 a 4  m  aumen-
-OL,17,Gtando a 4 a 5 m a partir de  la  madru-
-OL,18,Ggada.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/7
+OL,7,GSW 5 o 6, localmente 7 en el  noroeste.
+OL,8,GMarejada o fuerte marejada,  localmente
+OL,9,Ggruesa en el norte. Mar de fondo NW  de
+OL,10,G3 a 5 m en la mitad este y de 4 a  6  m
+OL,11,Gen la mitad oeste, salvo de a 6 a  7  m
+OL,12,Gen el noroeste al principio.  Aguaceros
+OL,13,Gdispersos.
+OL,15,FFINISTERRE:
+OL,16,GS o SW 3 o 4, localmente Variable 1 a 3
+OL,17,Gen el sur y la costa. Marejadilla o ma-
+OL,18,Grejada. Mar de fondo NW de  3  a  5  m,
+OL,19,Gdisminuyendo de 3 a 4 m al final. Regu-
+OL,20,Glar en costa.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/6
 OL,24,ARESERVA HIDRAULICA
 OL,26,@kdLYrw]rphdFMr`
 FL,329,100,100,100,7FF,6FF
@@ -30,25 +32,24 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 23/12 hasta 08:00 UTC del 24/12
+OL,4,D]Cel 23/12 hasta 20:00 UTC del 24/12
 OL,6,FAZORES:
-OL,7,GEn el oeste: S o SW 5 o 6 arreciando  a
-OL,8,G6 o 7 en el noroeste. Marejada o fuerte
-OL,9,Gmarejada aumentando a gruesa en el  no-
-OL,10,Groeste. Aguaceros en el extremo  oeste.
-OL,11,GEn el este: Componente S 3 a 5. Mareja-
-OL,12,Gdilla o marejada. Ambas zonas:  Mar  de
-OL,13,Gfondo del W o NW de 3 a 5 m.
-OL,15,FCANTABRICO:
-OL,16,GComponente W 3 a 5 tendiendo a Variable
-OL,17,G1 a 3 a partir de la noche. Marejadilla
-OL,18,Go marejada disminuyendo a rizada a par-
-OL,19,Gtir de la noche. Temporalmente  mar  de
-OL,20,Gfondo del NW de  3  m.  Aguaceros  oca-
-OL,21,Gsionales.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/7
+OL,7,GTercio este: S o SE 4 o  5,  localmente
+OL,8,Gen el norte. Marejada  o  fuerte  mare-
+OL,9,Gjada. En el resto: SW 5 o 6,  amainando
+OL,10,Gpronto a N o NW 4 a 6 de oeste  a  este
+OL,11,Gal avanzar el dia.  Marejada  o  fuerte
+OL,12,Gmarejada, localmente gruesa. Ambas  zo-
+OL,13,Gnas: Mar de fondo W de 3 a 4  m.  Agua-
+OL,14,Gceros.
+OL,16,FCANTABRICO:
+OL,17,GVariable 1 a 3, arreciando a SE 3  o  4
+OL,18,Gen la mitad este al  amanecer.  Mareja-
+OL,19,Gdilla. Mar de fondo NW de 2 a  3  m  al
+OL,20,Gprincipio, aumentando de 3 a 5 m.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/6
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rpwdBEr`hdFMr`
+OL,26,@kdLYrw]rpsDHPrtxdBEr`hdFMr`
 FL,329,100,100,100,7FF,6FF
 PN,32703
 SC,0003
@@ -57,21 +58,22 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 23/12 hasta 08:00 UTC del 24/12
+OL,4,D]Cel 23/12 hasta 20:00 UTC del 24/12
 OL,6,FSAO VICENTE:
-OL,7,GN o NE 4 o 5 arreciando a E o NE 5 o  6
-OL,8,Gen el tercio sur a partir de la  noche.
-OL,9,GMarejada o fuerte marejada.
-OL,11,FCADIZ:
-OL,12,GComponente N 4 o 5 arreciando a E o  NE
-OL,13,G5 o 6 a partir de la noche y a 6 o 7  a
-OL,14,Gsotavento del Estrecho y en  el  sur  a
-OL,15,Gpartir de la madrugada. Marejada aumen-
-OL,16,Gtando a fuerte marejada a partir de  la
-OL,17,Gnoche.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/7
+OL,7,GE o NE 5 o 6 en el tercio sur y 4  o  5
+OL,8,Gen el resto. Marejada  o  fuerte  mare-
+OL,9,Gjada, localmente gruesa en el  sureste.
+OL,10,GMar de fondo NW en torno a 3 m desde la
+OL,11,Gmadrugada.
+OL,13,FCADIZ:
+OL,14,GEn el norte, NE 4 o  5.  Marejadilla  o
+OL,15,Gmarejada. En la mitad sur, E o NE  5  o
+OL,16,G6, arreciando localmente  a  7  de  ma-
+OL,17,Gdrugada. Marejada  o  fuerte  marejada,
+OL,18,Gaumentando hasta gruesa.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/6
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rpsDABr`hdFMr`
+OL,26,@kdLYrw]rpuDABr`hdFMr`
 FL,329,100,100,100,7FF,6FF
 PN,32704
 SC,0004
@@ -80,23 +82,24 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 23/12 hasta 08:00 UTC del 24/12
+OL,4,D]Cel 23/12 hasta 20:00 UTC del 24/12
 OL,6,FESTRECHO:
-OL,7,GVariable 1 a 3 arreciando a E 4 o  5  a
-OL,8,Gpartir del mediodia, a E 5 o 6 a partir
-OL,9,Gde la noche y a E 6 o 7 a partir de  la
-OL,10,Gmadrugada. Rizada o marejadilla  aumen-
-OL,11,Gtando a marejada a partir de la noche y
-OL,12,Ga fuerte marejada a partir  de  la  ma-
-OL,13,Gdrugada.
-OL,15,FCANARIAS:
-OL,16,GNE 4 o 5 arreciando a 6 o localmente  7
-OL,17,Gen el nordeste y entre islas.  Marejada
-OL,18,Go fuerte marejada aumentando localmente
-OL,19,Ga gruesa en el nordeste.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/7
+OL,7,GE o NE 5 o 6, arreciando a 6 o 7 en  el
+OL,8,Goeste de madrugada, ocasionalmente 8 al
+OL,9,Gfinal. Marejada o fuerte marejada.
+OL,11,FCANARIAS:
+OL,12,GNE 4 a 6, ocasionalmente 7 en  torno  a
+OL,13,Glas islas, amainando por  la  manana  a
+OL,14,GComponente E 3 a 5, principalmente E  o
+OL,15,GNE. Marejada o fuerte marejada,  local-
+OL,16,Gmente gruesa en el tercio oeste, dismi-
+OL,17,Gnuyendo a marejadilla o  marejada.  Mar
+OL,18,Gde fondo N en torno a 3 m en el extremo
+OL,19,Gnoroeste desde mediodia. Calima  en  la
+OL,20,Gmitad oeste, con regular.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/6
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rppDIRrthdFMr`
+OL,26,@kdLYrw]rpudPaTw{DKVrthdFMr`
 FL,329,100,100,100,7FF,6FF
 PN,32705
 SC,0005
@@ -105,21 +108,23 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 23/12 hasta 08:00 UTC del 24/12
+OL,4,D]Cel 23/12 hasta 20:00 UTC del 24/12
 OL,6,FALBORAN:
-OL,7,GVariable 2 a 4 tendiendo pronto a E 4 a
-OL,8,G6. Marejadilla o marejada, temporalmen-
-OL,9,Gte fuerte marejada en el este y oeste.
-OL,11,FPALOS:
-OL,12,GNE 4 a 6 amainando a NE y E 3 o 4  y  a
-OL,13,Gvariable 2 a 4 en el noroeste desde  la
-OL,14,Gmadrugada.  Fuerte  marejada  o  gruesa
-OL,15,Gdisminuyendo a marejada o  marejadilla.
-OL,16,GMar de fondo del NE de 2 m. Algun agua-
-OL,17,Gcero en el este.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 5/7
+OL,7,GE 4 a 6. Marejada, fuerte  marejada  en
+OL,8,Gel oeste.
+OL,10,FPALOS:
+OL,11,GVariable 2 a 4, localmente E y NE 4 a 5
+OL,12,Gen el suroeste desde la tarde.  Mareja-
+OL,13,Gdilla o marejada. Mar de fondo  del  NE
+OL,14,Gde 2 m disminuyendo.
+OL,16,FARGELIA:
+OL,17,GComponente N 4 a 6. Fuerte  marejada  o
+OL,18,Ggruesa disminuyendo a  marejada  en  el
+OL,19,Goeste. Mar de fondo del sector N de 2 a
+OL,20,G3 m. Algun aguacero.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 5/6
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rpnDCFr`xDP`rzhdFMr`
+OL,26,@kdLYrw]rpnDCFr`|dDIrzhdFMr`
 FL,329,100,100,100,7FF,6FF
 PN,32706
 SC,0006
@@ -128,36 +133,16 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 23/12 hasta 08:00 UTC del 24/12
-OL,6,FARGELIA:
-OL,7,GComponente N 5 a 7 amainando a  4  o  5
-OL,8,Gdesde la madrugada. Gruesa o muy gruesa
-OL,9,Gdisminuyendo a marejada  o  fuerte  ma-
-OL,10,Grejada. Mar de fondo de componente N de
-OL,11,G2 a 3 m. Aguaceros y tormentas.
-OL,13,FBALEARES:
-OL,14,GN y NW 5 a 7, temporalmente variable  2
-OL,15,Go 3 en el oeste, amainando a NW 3  o  4
-OL,16,Gdesde la tarde. Marejada o fuerte mare-
-OL,17,Gjada disminuyendo a marejadilla. Mar de
-OL,18,Gfondo del NE de 2 a 3 m en  el  este  y
-OL,19,Gsur.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 6/7
+OL,4,D]Cel 23/12 hasta 20:00 UTC del 24/12
+OL,6,FBALEARES:
+OL,7,GW y NW 3 a 5. Marejadilla  o  marejada.
+OL,8,GMar de fondo del NE de 2 m en el este y
+OL,9,Gsur al principio.
+OL,11,FLEON:
+OL,12,GNW 6 a 8.  Rachas.  Fuerte  marejada  o
+OL,13,Ggruesa, localmente muy gruesa en el sur
+OL,14,Ghasta la madrugada.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 6/6
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rphdFMr`
-FL,329,100,100,100,7FF,6FF
-PN,32707
-SC,0007
-PS,8240
-CT,8,T
-OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
-OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
-OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 23/12 hasta 08:00 UTC del 24/12
-OL,6,FLEON:
-OL,7,GNW 6 a 8. Fuerte marejada o gruesa, lo-
-OL,8,Gcal muy gruesa al sur.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 7/7
-OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rpndACrghdFMr`
+OL,26,@kdLYrw]rpsdACrghdFMr`
 FL,329,100,100,100,7FF,6FF

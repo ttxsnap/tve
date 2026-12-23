@@ -14,8 +14,8 @@ OL,9,C07.35G-1/16 final:FInglaterra - Repu-
 OL,10,F       blica delFCongo.
 OL,11,C08.05G-1/16 final:FBelgica - Senegal.
 OL,12,C08.35G-1/16 final:FEstados Unidos -
-OL,13,F       Bosnia Y Herzegovina.
-OL,14,C09.05GBloque Deportes Td-Matinal.CSUB.
+OL,13,F       Bosnia y Herzegovina.
+OL,14,C09.05GBloque Deportes TD-Matinal.CSUB.
 OL,16,C09.10GFutbol Mundial de la FIFA 2026CSB
 OL,17,      G-1/16 final:FEspana - Austria.
 OL,18,C09.40G-1/16 final:FPortugal - Croacia.
@@ -35,24 +35,24 @@ OL,1,D]     G]A]GTELEDEPORTE  ]D]W`|0 h4|p j
 OL,2,T]Gtve G]D   Jueves, 24    ]W  ~k5j5j
 OL,3,D]G     ]Q,,,,,,,,,,,,,,,D ]W +$+.%/# j
 OL,5,C16.20GFutbol Mundial de la FIFA 2026CSB
-OL,6,C12.10G-1/8  final:FParaguay - Francia.
-OL,7,C12.40G-1/8  final:FCanada - Marruecos.
-OL,8,C13.10G-1/8  final:FBrasil - Noruega.
-OL,9,C13.40G-1/8  final:FMexico - Inglaterra.
-OL,10,C14.10G-1/8  final:FPortugal - Espana.
-OL,11,C14.40G-1/8  final:FEE.UU. - Belgica.
-OL,12,C15.10G-1/8  final:FArgentina - Egipto.
-OL,13,C15.45G-1/8  final:FSuiza - Colombia.
+OL,6,C12.10G-1/8 final:FParaguay - Francia.
+OL,7,C12.40G-1/8 final:FCanada - Marruecos.
+OL,8,C13.10G-1/8 final:FBrasil - Noruega.
+OL,9,C13.40G-1/8 final:FMexico - Inglaterra.
+OL,10,C14.10G-1/8 final:FPortugal - Espana.
+OL,11,C14.40G-1/8 final:FEE.UU. - Belgica.
+OL,12,C15.10G-1/8 final:FArgentina - Egipto.
+OL,13,C15.45G-1/8 final:FSuiza - Colombia.
 OL,15,C16.15GBloque Deportes Td-1.CSUB.
 OL,17,C16.20GFutbol Mundial de la FIFA 2026CSB
-OL,18,      G-1/4  final:FFrancia - Marruecos.
-OL,19,C17.20G-1/4  final:FEspana - Belgica.
+OL,18,      G-1/4 final:FFrancia - Marruecos.
+OL,19,C17.20G-1/4 final:FEspana - Belgica.
 OL,20,C18.20G-Semifinal:FFrancia - Espana.
 OL,21,C19.20G-SemifinalFInglaterra - Argentina
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/3
-OL,26,@mDDHrzndN]OhodLYrp[OhpdM[OhqdJUrr[OhrdN
-OL,26,A]OhcTwsdM[Oh^rrtDO^OhuDMZOhyDDHrzzDN\Oh
-OL,26,B{DLXTw[Oh^rr|dM[OhaTw}dN]Oh
+OL,26,@mDDHrznDN\OhoDLXrpZOhpDMZOhqDJTrrZOhrDN
+OL,26,A\OhbTwsDMZOh]rrtdN]OhudLYOhyDDHrzzdM[Oh
+OL,26,B{dKWTwZOh]rr|dM[OhaTw}dN]Oh
 PN,41903
 SC,0003
 PS,8240
@@ -66,11 +66,12 @@ OL,7,C21.20G-Final:FEspana - Argentina.
 OL,9,C00.00GBloque Deportes Td-2.CSUB.
 OL,11,C00.05GJJOO Invierno Patinaje Artistico.
 OL,12,C     GDanza Ritmica.CSUB.
-OL,14,C03.00GJJOO Milno-Cortina Esqui de Fondo
-OL,15,C     GSkiatlon Final 10 Km Clasicos
-OL,16,C     Gy 10 Km Libres.CSUB.
-OL,18,C04.00GJJOO Invierno Curling Final
-OL,19,C     GFemenina:F Suecia - Suiza.CSUB.
+OL,14,C03.00GJJ.OO. Invierno Milano-Cortina.
+OL,15,G      Esqui de Fondo Skiatlon Final 10
+OL,16,G      Km Clasicos y 10 KmGLibres.CSUB.
+OL,18,C04.00GJJ.OO.invierno Milano-Cortina. I
+OL,19,G      Curling finalGFemenina:FSuecia -
+OL,20,F      Suiza.CSUB.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/3
-OL,26,@mDDHrzndDIou[OhodISTwVOhsdParttDGNrtvDO
-OL,26,A^rtwDO^rp{dLYOh
+OL,26,@mDDHrzndDIou[OhodISTwVOhsdParttDGNrtwdE
+OL,26,AKrtxDFLrp{DSfOh
