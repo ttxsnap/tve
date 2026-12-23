@@ -22,8 +22,8 @@ OL,16, Maximas en ascenso ligero generalizado.
 OL,17, Viento  flojo del norte y del noroeste,
 OL,18, que sera moderado en la Ribera.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 7F -1 W5GPamplona   A 9F  4
-OL,23, Lekaroz  A11F  4 W5GTudela     A12F  6
+OL,22, Isaba    A 6F -1 W5GPamplona   A10F  4
+OL,23, Lekaroz  A11F  6 W5GTudela     A11F  6
 OL,26,@jDSfrgpDABrrsdEKrpWrztDABrtQrruDQbrtwdE
 OL,26,AKrrxDABrpzDDHrp
 FL,100,100,100,100,1FF,1FF
@@ -35,25 +35,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G24/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,5, Cielos  despejados,  que tenderan a muy
-OL,6, nubosos   a  partir  de  mediodia,  con
-OL,7, predominio    de   las   nubes   altas.
-OL,8, Posibilidad   de  brumas  y  bancos  de
-OL,9, nieblas   en   la  mitad  norte  de  la
-OL,10, Comunidad,   excepto   en   el  Pirineo
-OL,11, navarro,  durante la madrugada. Minimas
-OL,12, en descenso en la Ribera del Ebro, y en
-OL,13, Sang}esa. Se esperan heladas debiles en
-OL,14, el   Pirineo  navarro  y  en  Sang}esa.
-OL,15, Maximas  en ascenso notable en la mitad
-OL,16, norte   de   la  Comunidad,  siendo  el
-OL,17, ascenso menos acusado en la mitad sur y
-OL,18, en   la  vertiente  cantabrica.  Viento
-OL,19, flojo   del  noroeste,  que  tendera  a
-OL,20, variable  a  partir de la segunda mitad
+OL,5, Presencia   de  nubes  bajas  dispersas
+OL,6, durante   las   primeras  horas,  cielo
+OL,7, despejado  en  las  horas  centrales, e
+OL,8, intervalos de nubes altas por la tarde.
+OL,9, Posibilidad  de  brumas  en zonas altas
+OL,10, del  noroeste durante la madrugada y en
+OL,11, el   extremo  sur  al  final  del  dia.
+OL,12, Minimas  en  descenso en la Ribera y en
+OL,13, el entorno de Sang}esa, y sin cambios o
+OL,14, en  ligero ascenso en el resto. Maximas
+OL,15, en   ascenso   generalizado,  que  sera
+OL,16, notable  en  Urbasa y en el Pirineo. No
+OL,17, se   descarta   alguna   helada   debil
+OL,18, dispersa  en la Sierra de Leire. Viento
+OL,19, flojo    de   componente   norte,   con
+OL,20, intervalos   moderados   en  la  Ribera
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A15F  1 W5GPamplona   A15F  4
-OL,23, Lekaroz  A15F  4 W5GTudela     A14F  4
-OL,26,@jDSfrgmDP`rpnDP`rtsDQbrtudO_rrwDABrpzdL
-OL,26,AYrp{DRdrp
+OL,22, Isaba    A15F  0 W5GPamplona   A15F  4
+OL,23, Lekaroz  A15F  5 W5GTudela     A14F  4
+OL,26,@jDSfrgsdRerttDABrtvDQbrpwdSgrpyDRdrr
+OL,26,A
 FL,100,100,100,100,1FF,1FF

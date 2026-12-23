@@ -24,7 +24,7 @@ OL,18, minimas  en descenso salvo en la sierra
 OL,19, donde   no   habra  cambios  o  ligeros
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A13F  3 W5GMadrid     A12F  4
-OL,22, Buitrago A 8F  3 W5GNavacerradaA 8F  2
+OL,22, Buitrago A 9F  3 W5GNavacerradaA 8F  1
 OL,23, Getafe   A12F  3 W5G
 OL,26,@jDSfrgodBErrpdACTwuDABrrvDEJrpyDLXrtzDA
 OL,26,ABrt{DIRrp
@@ -37,17 +37,18 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G24/dic/26
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
-OL,6, Poco  nuboso  o despejado. Temperaturas
-OL,7, minimas  en  descenso  ligero y maximas
-OL,8, ascenso  ligero  excepto  en  la Sierra
-OL,9, donde  el  ascenso  en las maximas sera
-OL,10, notable. Heladas debiles extensas en el
-OL,11, extremo  norte de la comunidad. Vientos
-OL,12, flojos  variables  con predominio de la
-OL,13, componente norte.
+OL,6, Intervalos    nubosos    de   madrugada
+OL,7, tendiendo  a  poco  nuboso o despejado.
+OL,8, Temperaturas    minimas   con   cambios
+OL,9, ligeros  en  la Sierra y en descenso en
+OL,10, el   resto;   maximas  ascenso  ligero,
+OL,11, excepto  en  la Sierra donde el ascenso
+OL,12, de  las  maximas  sera notable. Heladas
+OL,13, debiles  en  cotas  altas de la Sierra.
+OL,14, Vientos flojos variables.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aranjuez A13F  1 W5GMadrid     A13F  2
-OL,22, Buitrago A16F  1 W5GNavacerradaA14F  2
-OL,23, Getafe   A13F  0 W5G
-OL,26,@jDSfrgoDABrtbrpqdN]rpgrprdISrr
+OL,21, Aranjuez A14F -2 W5GMadrid     A14F  1
+OL,22, Buitrago A16F  1 W5GNavacerradaA15F  1
+OL,23, Getafe   A13F  1 W5G
+OL,26,@jDSfrgpDIRrtrDHPrptdEKrpVrpuDABrr
 FL,100,100,100,100,1FF,1FF

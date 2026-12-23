@@ -23,9 +23,9 @@ OL,17, siendo  el  ascenso  mas  ligero  en el
 OL,18, interior  de la Comunidad. Viento flojo
 OL,19, variable.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A16F  9 W5GOurense    A14F  6
-OL,22, Santiago A14F  7 W5GPontevedra A16F  6
-OL,23, Lugo     A11F  4 W5GVigo       A16F  8
+OL,21, A Coruna A16F  9 W5GOurense    A15F  6
+OL,22, Santiago A14F  7 W5GPontevedra A17F  6
+OL,23, Lugo     A11F  5 W5GVigo       A16F  7
 OL,26,@jDSfrgrdEKTwtdGOrzertuDABrtvdQcTwwdQcTw
 OL,26,AxdDIrpydKWrp}dCGTw
 FL,100,100,100,100,1FF,1FF
@@ -37,25 +37,26 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
 OL,3,F]T(4n5  j5 j5n5        A24/dic/26
 OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
-OL,5, Cielos  nubosos,  que  tenderan  a  muy
+OL,5, Cielos  nubosos,  que  tenderan  a poco
 OL,6, nubosos   a  partir  de  mediodia,  con
-OL,7, predominio    de   las   nubes   altas.
-OL,8, Posibilidad   de  brumas  y  bancos  de
-OL,9, nieblas  en el interior de A Coruna, en
-OL,10, la   costa   de  Pontevedra,  y  en  la
-OL,11, provincia   Lugo,   siendo   densas   y
-OL,12, persistentes  en  el  centro  de  Lugo,
-OL,13, hasta  la  manana.  Minimas en descenso
-OL,14, ligero generalizado. Maximas en ascenso
-OL,15, en  las  montanas de Lugo y de Ourense,
-OL,16, en el suroeste de Ourense, y en el este
-OL,17, de  Pontevedra,  y en ascenso ligero en
-OL,18, el  resto de la Comunidad. Viento flojo
-OL,19, variable.
+OL,7, predominio  de nubes altas. Posibilidad
+OL,8, de  brumas  y  bancos  de nieblas en el
+OL,9, interior  de A Coruna y en la provincia
+OL,10, Lugo,  siendo  densas y persistentes en
+OL,11, el  centro  de  Lugo, hasta la manana y
+OL,12, donde  podrian  volver  a  aparecer  de
+OL,13, forma   dispersa   al  final  del  dia.
+OL,14, Temperaturas    minimas    en    ligero
+OL,15, descenso,  y maximas en ascenso, ligero
+OL,16, en  el litoral occidental y mas acusado
+OL,17, en   las   montanas  orientales,  donde
+OL,18, podria   ser   notable.   Viento  flojo
+OL,19, variable,    con   predominio   de   la
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A17F  8 W5GOurense    A15F  4
-OL,22, Santiago A16F  5 W5GPontevedra A17F  6
-OL,23, Lugo     A13F  3 W5GVigo       A16F  8
-OL,26,@jDSfrgmDO^rpnDP`rtqDQbTwuDGNTwVrtvdKWrp
-OL,26,AwdGOTw}dCGTw
+OL,21, A Coruna A17F  8 W5GOurense    A16F  4
+OL,22, Santiago A16F  5 W5GPontevedra A16F  6
+OL,23, Lugo     A14F  2 W5GVigo       A16F  7
+OL,26,@jDSfrgmDO^rpnDP`rtqDJTTwsDQbTwtDFLrtudR
+OL,26,AertvDIRrtwdGOrpxDO^rpydHQTwzdBErt}dCGTw
+OL,26,B
 FL,100,100,100,100,1FF,1FF

@@ -5,38 +5,37 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
 OL,2,C]T u%e5j  A]CA3: Madrid - Valencia
-OL,3,S########### BActualizado:   23/12 11:40
+OL,3,S########### BActualizado:   23/12 17:40
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  MADRID               @C  6   6 INCI
-OL,8,FM  MADRID               @F  7   7 INCI
-OL,9,CM  MADRID               BC 14  16 INCI
-OL,10,FM  ARGANDA REY          @F 29  29 INCI
-OL,11,CM  FUENTIDUENA TAJO     @C 58  58 INCI
-OL,12,FCU BELINCHON            @F 74  74 INCI
-OL,13,CCU HONRUBIA             @C167 167 INCI
+OL,7,CM  MADRID               @C  9   9 INCI
+OL,8,FM  MADRID               BF  9  10 INCI
+OL,9,CM  MADRID               @C 12  12 INCI
+OL,10,FM  RIVAS-VACIAMADRID    BF 14  16 INCI
+OL,11,CM  ARGANDA REY          BC 22  20 INCI
+OL,12,FCU CERVERA LLANO        @F140 140 INCI
+OL,13,CCU HONRUBIA             @C171 171 INCI
 OL,14,FV  VILLARGORDO CABRIEL  @F248 247 INCI
 OL,15,CV  VILLARGORDO CABRIEL  @C249 249 INCI
-OL,16,FV  SIETE AGUAS          @F308 310 INCI
-OL,17,CV  BUNOL                @C311 310 INCI
-OL,18,FV  BUNOL                BF313 311 INCI
+OL,16,FV  REQUENA              @F297 297 INCI
+OL,17,CV  SIETE AGUAS          @C301 301 INCI
+OL,18,FV  SIETE AGUAS          @F308 310 INCI
 OL,19,CV  BUNOL                @C314 317 INCI
 OL,20,FV  BUNOL                @F318 315 INCI
 OL,21,CV  CHIVA                @C325 325 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdmdHQrgsdFMTgtdEKrgyDCFTgzDCFTg
-OL,26,A{DCFTg|DCFTg
+OL,26,@idJUrg]rdmdHQrg{DCFTg|DCFTg
 PN,60402
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
 OL,2,C]T u%e5j  A]CA3: Madrid - Valencia
-OL,3,S########### BActualizado:   23/12 11:40
+OL,3,S########### BActualizado:   23/12 17:40
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CV  CHIVA                @C327 327 INCI
-OL,8,FV  CHESTE               @F330 330 INCI
-OL,9,CV  RIBA-ROJA TURIA      @C340 340 INCI
+OL,7,CV  CHESTE               @C330 330 INCI
+OL,8,FV  RIBA-ROJA TURIA      BF337 338 INCI
+OL,9,CV  QUART POBLET         BC349 352 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdmdHQrgqdGOrj
+OL,26,@idJUrg]rdmdHQrgpdGOrj

@@ -37,22 +37,23 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
 OL,3, ]Pb1  /|/    , j5j?~5   D24/dic/26
 OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
-OL,6, Intervalos  de nubes bajas, tendiendo a
-OL,7, poco  nuboso.  Brumas  y nieblas, sobre
-OL,8, todo  en la meseta y otras zonas bajas,
-OL,9, pueden  ser  engelantes y persistentes.
-OL,10, Temperaturas  minimas en descenso o sin
-OL,11, cambios  y  maximas  en  ascenso  en la
-OL,12, montana  y sin cambios o en descenso en
-OL,13, la  meseta. Heladas debiles, que pueden
-OL,14, ser  moderadas.  Viento  del nordeste o
-OL,15, variable, flojo en general.
+OL,6, Intervalos  nubosos,  predominando  las
+OL,7, nubes  bajas  y altas. Brumas y nieblas
+OL,8, en  la meseta y depresiones, que podran
+OL,9, ser    engelantes    y    persistentes.
+OL,10, Temperaturas  en descenso en la meseta,
+OL,11, mientras  que  en zonas de montana, las
+OL,12, minimas  variaran  poco  y  las maximas
+OL,13, ascenderan   moderada  o  notablemente.
+OL,14, Heladas   debiles,   que   podrian  ser
+OL,15, moderadas.   Viento   variable   o  del
+OL,16, noreste, flojo en general.
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,19, Avila    A13F -2 W5GSegovia    A10F -1
-OL,20, Burgos   A11F -2 W5GSoria      A14F -3
-OL,21, Leon     A14F -3 W5GValladolid A 9F  1
-OL,22, Palencia A10F -1 W5GZamora     A 8F  0
-OL,23, SalamancaA10F -1 W5G
-OL,26,@jDSfrgrDHPrtsDGNrptDCFTwuDKVrr{d@Ar`}dA
-OL,26,ACrw
+OL,19, Avila    A13F  2 W5GSegovia    A11F  2
+OL,20, Burgos   A10F  0 W5GSoria      A15F -1
+OL,21, Leon     A13F -2 W5GValladolid A 9F  1
+OL,22, Palencia A 9F -1 W5GZamora     A 7F  1
+OL,23, SalamancaA 9F  0 W5G
+OL,26,@jDSfrgpDSfrpsdPaTwtDABrtPrpbrpudDIrpvDF
+OL,26,ALrr`rt{d@Ar`}dACrw
 FL,100,100,100,100,1FF,1FF

@@ -20,8 +20,8 @@ OL,15, altas,   mas   probables   durante   la
 OL,16, madrugada,  que  amainaran  a  flojos a
 OL,17, moderados por la tarde.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA18F  8 W5GYecla      A13F  1
-OL,23, Murcia   A18F  7 W5GLorca      A15F  4
+OL,22, CartagenaA17F  8 W5GYecla      A13F  1
+OL,23, Murcia   A19F  7 W5GLorca      A16F  4
 OL,24,ATEMPERATURAS EN LAS CC.AA.
 OL,26,@jDSfrgoDHPrtpdFMrpqDABrprDABrtPrpsDABrt
 OL,26,AQrrwdEKrpxdLYrp
@@ -36,13 +36,11 @@ OL,3,E]Pjmo55jj,15 jj,5S"22 G24/dic/26
 OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
 OL,6, Cielos   poco   nubosos  o  despejados.
 OL,7, Temperaturas   minimas   en   descenso;
-OL,8, maximas en ascenso en el interior y con
-OL,9, pocos  cambios  en  el  resto.  Heladas
-OL,10, debiles  en el interior. Vientos flojos
-OL,11, variables.
+OL,8, maximas  en ascenso. Heladas debiles en
+OL,9, el interior. Vientos flojos variables.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA18F  6 W5GYecla      A15F -2
-OL,23, Murcia   A18F  4 W5GLorca      A16F  2
+OL,22, CartagenaA18F  6 W5GYecla      A16F  1
+OL,23, Murcia   A19F  5 W5GLorca      A17F  2
 OL,24,ATEMPERATURAS EN LAS CC.AA.
-OL,26,@jDSfrgodHQrtpDABrprDABrr
+OL,26,@jDSfrgodHQrtpDABrp_rr
 FL,325,100,100,100,1FF,1FF

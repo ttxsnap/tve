@@ -22,10 +22,10 @@ OL,16, componente  norte  sin descartar rachas
 OL,17, ocasionalmente  muy  fuertes  en  zonas
 OL,18, expuestas   del  tercio  oriental,  que
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Almeria  A19F 10 W5GHuelva     A19F  7
-OL,21, Cadiz    A17F 10 W5GJaen       A12F  5
-OL,22, Cordoba  A16F  4 W5GMalaga     A19F  9
-OL,23, Granada  A13F  3 W5GSevilla    A19F  7
+OL,20, Almeria  A19F 10 W5GHuelva     A18F  7
+OL,21, Cadiz    A17F 10 W5GJaen       A13F  5
+OL,22, Cordoba  A17F  4 W5GMalaga     A20F  9
+OL,23, Granada  A14F  3 W5GSevilla    A19F  7
 OL,26,@jDSfrgodDIrppDHPrtqDFLrptdGOrt]rpuDHPrt
 OL,26,AvdFMrr|DCFrt}DABrpWrr~DABrwVrp
 FL,100,100,100,100,1FF,1FF
@@ -39,10 +39,10 @@ OL,3,B]Wj=j?~5 5n5  j5  |j=A24/dic/26
 OL,4,B]W*%/*%+%/,!/*%/,$/.%/.%/*%/ ,,,,,,,,,
 OL,5, Cielos  poco nubosos, con intervalos de
 OL,6, nubes  bajas  en el area del Estrecho y
-OL,7, vertiente   mediterranea.  Temperaturas
-OL,8, minimas  en  descenso  o  sin  cambios,
-OL,9, salvo   en   ascenso  en  el  area  del
-OL,10, Estrecho; maximas en ligero descenso en
+OL,7, vertiente    mediterranea   occidental.
+OL,8, Temperaturas  minimas en descenso o sin
+OL,9, cambios,  salvo  en  ascenso en el area
+OL,10, del  Estrecho;  maximas  en descenso en
 OL,11, los   litorales,   en   ascenso  en  el
 OL,12, interior  oriental  y con pocos cambios
 OL,13, en  el  resto.  Heladas  debiles  en el
@@ -52,10 +52,10 @@ OL,16, este  con  intervalos  moderados  en la
 OL,17, vertiente  atlantica. Levante fuerte en
 OL,18, el  Estrecho, con rachas que pueden ser
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Almeria  A18F  8 W5GHuelva     A17F  7
-OL,21, Cadiz    A17F  8 W5GJaen       A14F  3
-OL,22, Cordoba  A15F  2 W5GMalaga     A18F 10
-OL,23, Granada  A14F  1 W5GSevilla    A19F  6
-OL,26,@jDSfrgndJUrpodJUrppDABrtqdO_rprDFLrpudM
+OL,20, Almeria  A18F  8 W5GHuelva     A18F  8
+OL,21, Cadiz    A17F  9 W5GJaen       A14F  4
+OL,22, Cordoba  A16F  3 W5GMalaga     A18F 10
+OL,23, Granada  A14F  2 W5GSevilla    A19F  6
+OL,26,@jDSfrgndJUrpoDKVrppDHPrtqDRdrprDIRrpudM
 OL,26,A[rrydGOrp|DCFrt}DABrpWrr~DABrwVrp
 FL,100,100,100,100,1FF,1FF

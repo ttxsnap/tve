@@ -3,65 +3,49 @@ PN,61301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CILLES BALEARS
-OL,3,S########### BActualizado:   23/12 11:40
+OL,3,S########### BActualizado:   23/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CRM     MAO              @C  0   0 INCI
-OL,8,FMa1    CALVIA           @F 15  15 INCI
-OL,9,CMa10   SOLLER           @C 51  51 INCI
-OL,10,FMa11   PALMA            @F  4   4 INCI
-OL,11,CMa11   PALMA            @C  4   4 INCI
-OL,12,FMa11   PALMA            @F  4   4 INCI
-OL,13,CMa11   PALMA            @C  6   6 INCI
-OL,14,FMa11   BUNYOLA          @F 16  16 INCI
-OL,15,AMa11   BUNYOLA          EA 16  29 INCI
-OL,16,EMa11   BUNYOLA          EE 16  29 INCI
-OL,17,AMa11   BUNYOLA          EA 16  29 INCI
-OL,18,FMa13   PALMA            @F  1   1 INCI
-OL,19,CMa15   S.LLORENC DES CAR@C 56  57 INCI
-OL,20,FMa15   S.LLORENC DES CAR@F 57  56 INCI
-OL,21,CMa15   CAPDEPERA        @C 74  74 INCI
+OL,8,FMa11   PALMA            @F  4   4 INCI
+OL,9,CMa11   PALMA            @C  4   4 INCI
+OL,10,EMa11   BUNYOLA          EE 16  29 INCI
+OL,11,AMa11   BUNYOLA          EA 16  29 INCI
+OL,12,EMa11   BUNYOLA          EE 16  29 INCI
+OL,13,CMa13   PALMA            BC  0   3 INCI
+OL,14,FMa13   PALMA            BF  2   0 INCI
+OL,15,CMa15   S.LLORENC DES CAR@C 56  57 INCI
+OL,16,FMa15   S.LLORENC DES CAR@F 57  56 INCI
+OL,17,CMa19   PALMA            BC  4   6 INCI
+OL,18,FMa20   PALMA            @F  1   1 INCI
+OL,19,CMa20   PALMA            BC  2   0 INCI
+OL,20,FMa20   PALMA            @F  4   4 INCI
+OL,21,CEI600  S.EULARIA DES RIU@C  1   1 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDEJrgpdFMq`qdDIrg{DHP{a
-OL,26,A|DHP{a
+OL,26,@idJUrg_rdmdISrgoDEJrgwDHP{axDHP{a}dFMq`
+OL,26,A
 PN,61302
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CILLES BALEARS
-OL,3,S########### BActualizado:   23/12 11:40
+OL,3,S########### BActualizado:   23/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CMa19   PALMA            BC  5   6 INCI
-OL,8,FMa1C   CALVIA           @F  9   9 INCI
-OL,9,CMa20   PALMA            @C  8   8 INCI
-OL,10,FEI600c S.ANTONI PORTMANY@F 11  11 INCI
-OL,11,CMa1032 PUIGPUNYENT      @C  7   7 INCI
-OL,12,FMa1044 PALMA            @F  4   4 INCI
-OL,13,AMa1131 VALLDEMOSSA      EA  0   2 INCI
-OL,14,FMa2131 SELVA            @F  3   3 INCI
-OL,15,CMa2220 ALCUDIA          @C 64  64 INCI
-OL,16,FMa3030 S.MARIA CAMI     @F  3   3 INCI
-OL,17,CMa3030 S.MARIA CAMI     @C  3   3 INCI
-OL,18,FMa4040 SON SERVERA      @F  0   0 INCI
-OL,19,CMa5018 ALGAIDA          @C  0   0 INCI
-OL,20,FMa5018 ALGAIDA          @F  0   0 INCI
-OL,21,CMa5020 PORRERES         @C  6   6 INCI
+OL,7,CEI600  S.EULARIA DES RIU@C  1   1 INCI
+OL,8,FEI800  S.JOSEP SA TALAIA@F  5   5 INCI
+OL,9,CMa13A  INCA             @C 25  25 INCI
+OL,10,FMa13A  INCA             @F 29  29 INCI
+OL,11,CMa13A  INCA             @C 29  29 INCI
+OL,12,FMa19A  LLUCMAJOR        @F 17  17 INCI
+OL,13,CMa1032 PUIGPUNYENT      @C  7   7 INCI
+OL,14,FMa3240 INCA             @F  1   1 INCI
+OL,15,CMa4023 S.LLORENC DES CAR@C  7   7 INCI
+OL,16,FMa5013 PALMA            @F  2   2 INCI
+OL,17,CMa5018 ALGAIDA          @C  0   0 INCI
+OL,18,FMa5018 ALGAIDA          @F  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpdFMq`wdEKrjxdFMrdSrdydF
-OL,26,AMrdSrd
-PN,61303
-SC,0003
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
-OL,2,C]T u%e5j  A]CILLES BALEARS
-OL,3,S########### BActualizado:   23/12 11:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CMa6011 PALMA            @C  0   0 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
+OL,26,@idJUrg_rdmdISrgodFMq`wDHP{a

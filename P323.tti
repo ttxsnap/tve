@@ -23,9 +23,9 @@ OL,17, sureste.  Se esperan heladas debiles en
 OL,18, el  extremo sur del Principado. Maximas
 OL,19, en  ascenso  generalizado. Viento flojo
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aviles   A16F 10 W5GLangreo    A15F  7
-OL,22, Cangas   A13F  3 W5GLlanes     A16F  9
-OL,23, Gijon    A16F  9 W5GOviedo     A14F  9
+OL,21, Aviles   A16F  9 W5GLangreo    A15F  4
+OL,22, Cangas   A14F  5 W5GLlanes     A16F 10
+OL,23, Gijon    A16F 10 W5GOviedo     A15F  6
 OL,26,@jDSfrgmdQcrpndGOrzertsDEJrz]rttDABrruDG
 OL,26,ANrtydO_rrzDQbrp}dBErrDBDrw
 FL,100,100,100,100,1FF,1FF
@@ -37,23 +37,22 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,D]S|l4|l4||4|h4|l4|h<|h<|  4 SPREDICCION
 OL,3,D]Sn5/l4j j5n1j=*-| (= G24/dic/26
 OL,4,D]S/*%/.%*/ /.%/*%/*%/*-/  % S,,,,,,,,,
-OL,5, Cielos poco nubosos, que tenderan a muy
-OL,6, nubosos   a  partir  de  mediodia,  con
-OL,7, predominio    de   las   nubes   altas.
-OL,8, Posibilidad  de  brumas en el litoral y
-OL,9, en  el  extremo noroeste del Principado
-OL,10, durante   la   madrugada.   Minimas  en
-OL,11, descenso  ligero  en la mitad norte del
-OL,12, Principado.  Se esperan heladas debiles
-OL,13, en  el  sur  del Principado. Maximas en
-OL,14, aumento  notable  en  la  mitad sur del
-OL,15, Principado,  siendo  el  ascenso  menos
-OL,16, acusado en la mitad norte. Viento flojo
-OL,17, variable.
+OL,6, Intervalos  de nubes altas durante toda
+OL,7, la  jornada  que  tenderan a cielo poco
+OL,8, nuboso al final del dia. Posibilidad de
+OL,9, brumas  al principio y al final del dia
+OL,10, en el entorno de Gijon y zonas aledanas
+OL,11, del  litoral. Minimas en descenso en la
+OL,12, mitad   norte   y  sin  cambios  en  la
+OL,13, Cordillera.  Maximas en aumento, ligero
+OL,14, en  el  litoral  y  notable en la mitad
+OL,15, sur. Heladas debiles dispersas en cotas
+OL,16, altas del extremo sur de la Cordillera.
+OL,17, Viento flojo variable.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aviles   A16F  5 W5GLangreo    A17F  2
-OL,22, Cangas   A18F  1 W5GLlanes     A16F 10
-OL,23, Gijon    A16F  6 W5GOviedo     A17F  4
-OL,26,@jDSfrgmDP`rpnDP`rtrDO^rttDQbrrudO_rp}dB
-OL,26,AErrDBDrw
+OL,21, Aviles   A15F  5 W5GLangreo    A17F  2
+OL,22, Cangas   A19F  2 W5GLlanes     A16F 10
+OL,23, Gijon    A16F  5 W5GOviedo     A16F  3
+OL,26,@jDSfrgodLYrppDKVrtqDSfrtrdJUrweTwsDHPrt
+OL,26,AudGOrpwdGOrr}dBErrDBDrw
 FL,100,100,100,100,1FF,1FF
