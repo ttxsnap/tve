@@ -3,6 +3,7 @@ PN,29900
 SC,0000
 PS,8240
 OL,1,E]MGCLASIFICACION L.GUERRERAS BALONMANO
+OL,2,
 OL,3,GFechaC18-11-2026
 OL,4,
 OL,5,E]C EQUIPOS     JU GA EM PE FAV CON PUN
@@ -24,5 +25,6 @@ OL,20,GSoliss Pozuelo 10  1  0  9 206 263   2\
 OL,21,
 OL,22,
 OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,CH2/2
+OL,24,
 OL,26,@idGOrgrDDHrpsdEKrrzdDITw
 FL,100,100,100,100,1FF,1FF

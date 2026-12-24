@@ -3,90 +3,99 @@ PN,45401
 SC,0001
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 5        Pj GMiercoles
+OL,1,A]MGRNE/RADIO 5        Pj GJueves
 OL,3,A]GTodo Noticias       Pj
 OL,5,G00.05FEl ultimo tren.
 OL,6,G02.05FLunaticas en RNE.
 OL,7,G03.57FAlborada.
 OL,8, 04.05FEl despertador de RNE.
-OL,10,G06.00FLas mananas de RNE.
-OL,11,G07.25FInformativo Local.
-OL,12,G07.45FInformativo Territorial.
-OL,13,G08.30FMas cerca:
-OL,15,G08.45F-Informativo Local.
-OL,16,G09.34F-Trafico.
-OL,17,G09.47F-Cronica internacional.
-OL,18,G10.04F-Informativo Territorial.
-OL,19,G10.06F-Trafico. / El tiempo.
+OL,9,G06.00FLas mananas de RNE.
+OL,10,G07.25FInformativo Local.
+OL,11,G07.45FInformativo Territorial.
+OL,12,G08.30FMas cerca:
+OL,13,G08.45F-Informativo Local.
+OL,14,G09.30FLos Desayunos.
+OL,15,G09.47F-Cronica internacional.
+OL,16,G10.04F-Informativo Territorial.
+OL,17,G10.06F-Trafico. / El tiempo.
+OL,18,G10.08FMas cerca.
+OL,19,G10.17F-Reportajes Emisoras.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/4
-OL,26,@idN]rrmDEJrznDEJrprdFMTwuDDHrpxDEJrpyDE
-OL,26,AJrw{DEJrp~DCFrt
+OL,26,@mDEJrznDEJrpqdFMTwtDDHrpwDEJrwyDEJrpzDD
+OL,26,AHrp~DCFrt
 PN,45402
 SC,0002
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 5        Pj GMiercoles
+OL,1,A]MGRNE/RADIO 5        Pj GJueves
 OL,3,A]GTodo Noticias       Pj
-OL,5,G10.08FMas cerca.
-OL,6,G10.17FHistoria y ciencia por un tubo.
-OL,7,G10.22F-Letras en juego.
-OL,8,G10.27F-Rebobinando.
-OL,10,G10.34F-Trafico. / La bolsa.
-OL,11,G10.47F-Reportajes Emisoras.
-OL,12,G10.52F-Mas alta,mas rapidas,mas fuertes
-OL,13,G10.57F-Sin rodeos.
-OL,15,G11.04F-Informativo Territorial.
-OL,16,G11.06F-Trafico. / El tiempo.
-OL,17,G11.17F-Ciencia y medio ambiente.
-OL,18,G11.25F-Memoria Beatle.
-OL,19,G11.47F-Donde ellas suenan.
+OL,5,G10.22F-El palabrero.
+OL,6,G10.28F-Rebobinando.
+OL,7,G10.34F-Trafico. / La bolsa.
+OL,8,G10.47F-Reportajes Emisoras.
+OL,9,G10.52F-El laboratorio de JAL.
+OL,10,G10.57F-Sin rodeos.
+OL,11,G11.04F-Informativo Territorial.
+OL,12,G11.06F-Trafico. / El tiempo.
+OL,13,G11.25F-Letra y musica: La cancion de
+OL,14,F       autor en Radio 5.
+OL,15,G11.47F-Memoria es democracia.
+OL,16,G11.57F-Tal Dia Como Hoy.
+OL,17,G12.04F-Informativo Territorial.
+OL,18,G12.06F-Trafico. / El tiempo.
+OL,19,G12.20F-Seguridad del internauta.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/4
-OL,26,@idN]rrmDDHrprDEJrptdDIrpRrpVrp^rpxDEJrp
-OL,26,A~DCFrt
+OL,26,@oDEJrptDEJrpudHQrz`rwxdFMrtzDEJrp~DCFrt
+OL,26,A
 PN,45403
 SC,0003
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 5        Pj GMiercoles
+OL,1,A]MGRNE/RADIO 5        Pj GJueves
 OL,3,A]GTodo Noticias       Pj
-OL,5,G11.57F-Mil mundos en Radio 5.
-OL,6,G12.04F-Informativo Territorial.
-OL,7,G12.06F-Trafico. / El tiempo.
-OL,8,G12.08F-Mas cerca.
-OL,10,G12.20F-A golpe de bit en Radio 5.
-OL,11,G12.25F-Planeta vivo.
-OL,12,G12.36F-El vestuario en Radio 5.
-OL,13,G13.08F-Mas cerca.
-OL,15,G13.17F-Reportajes emisoras.
-OL,16,G13.22F-Mundo rural.
-OL,17,G13.25F-Cinco pistas.
-OL,18,G13.30F-Mediodia en RNE Territorial.
-OL,19,G13.40F-Mediodia en RNE.
+OL,5,G12.25F-Pintalo de negro. El soul y sus
+OL,6,F       historias.
+OL,7,G12.35F-Trafico.
+OL,8,G12.36FEl vestuario en Radio 5.
+OL,9,G13.00F14 horas:
+OL,10,G13.04F-Informativo Territorial.
+OL,11,G13.15FDichosa cocina.
+OL,12,G13.22FEscapadas.
+OL,13,G15.06FEuropa abierta en Radio 5.
+OL,14,G15.34F-Trafico. / El tiempo.
+OL,15,G15.36FCinco pistas.
+OL,16,G16.04FInformativo Territorial.
+OL,17,G16.06FTrafico. / El tiempo.
+OL,18,G16.08FEl ojo critico.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/4
-OL,26,@idN]rroDEJrppdDIrpudDIrpzDGNrt{DGNrt~DC
-OL,26,AFrt
+OL,26,@mdDIrtoDEJrpvDEJrpydDIrpzDHPrt~DCFrt
+OL,26,A
 PN,45404
 SC,0004
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 5        Pj GMiercoles
+OL,1,A]MGRNE/RADIO 5        Pj GJueves
 OL,3,A]GTodo Noticias       Pj
-OL,5,G15.08FCuidate con Radio 5.
-OL,6,G16.08FEl ojo critico.
-OL,7,G17.08FFin de mes.
-OL,9,G18.08FCinco continentes.
-OL,10,G19.08FRueda de emisora territorial
-OL,11, 19.22FPara que veas.
-OL,13,G19.27FRebobinando.
-OL,14,G19.30F24 horas.
-OL,15,G23 30FEl ultimo tren.
-OL,21,D]C* Boletines RNE de 5' a lo largo del
+OL,5,G17.06F-Trafico. / El tiempo.
+OL,6,G17.08FFin de mes.
+OL,7,G18.05FTodo por hacer.
+OL,8,G18.35FCinco continentes.
+OL,9,G18.40FHora America en Radio 5.
+OL,10,G18.45FRebobinando.
+OL,11,G18.47FEl vestuario en Radio 5.
+OL,12,G19.06FTrafico. / El Tiempo.
+OL,13,G19.08FCinco continentes.
+OL,14,G19.22FPara que veas.
+OL,15,G19.27FRebobinando.
+OL,16,G19.30F24 horas.
+OL,17,G23.30FEl ultimo tren.
+OL,21,D]C* Boletines RNE de 5' a lo lardo del
 OL,22,D]C  dia.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/4
-OL,26,@idN]rrmdDIrtnDHPrtwDEJrz~DCFrt
+OL,26,@mDEJrpqDGNrrtdDIrpyDEJrz~DCFrt

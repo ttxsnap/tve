@@ -5,30 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
-OL,3, ]P.j=5*m4 jj=5/|j5 j    D23/dic/26
-OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,6, Cielos cubiertos. Posibilidad de brumas
-OL,7, y  bancos  de nieblas en Araba a partir
-OL,8, de   ultimas  horas  del  dia.  Lluvias
-OL,9, debiles  en  Araba  durante  la primera
-OL,10, mitad   del  dia.  Minimas  en  ascenso
-OL,11, ligero generalizado. Maximas en ascenso
-OL,12, ligero  en  Bizkaia  y en el litoral de
-OL,13, Gipuzkoa.  Viento  flojo  variable, con
-OL,14, intervalos de moderado en Araba durante
-OL,15, la madrugada.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA 9F  5 W5GS.SebastianA14F 10
-OL,23, Vitoria  A10F  6 W5GBilbao     A14F  9
-OL,26,@jDSfrgpDCFrz\rtqDABrrrdGOrtUrtsdKWrp~DO
-OL,26,A^rp
-FL,100,100,100,100,1FF,1FF
-PN,32202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D24/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
 OL,5, Intervalos  de  nubes  bajas durante la
@@ -45,8 +21,34 @@ OL,15, cuenca  del  Nervion y en el entorno de
 OL,16, Santa  Cruz  de  Campezo.  Viento flojo
 OL,17, variable.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA13F  4 W5GS.SebastianA16F  9
-OL,23, Vitoria  A14F  4 W5GBilbao     A17F  5
+OL,22, LaguardiaA14F  3 W5GS.SebastianA16F  9
+OL,23, Vitoria  A14F  4 W5GBilbao     A18F  5
 OL,26,@jDSfrgndJUrtrdQcTwsDIRrttDHPrpudJUrpwdI
 OL,26,ASrw~DO^rp
+FL,100,100,100,100,1FF,1FF
+PN,32202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
+OL,3, ]P.j=5*m4 jj=5/|j5 j    D25/dic/26
+OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
+OL,6, Cielos  poco  nubosos o despejados, con
+OL,7, alguna   nube  alta  ocasional.  No  se
+OL,8, descarta  alguna bruma costera al final
+OL,9, del   dia.   Temperaturas   minimas  en
+OL,10, descenso  ligero,  salvo  en  el tercio
+OL,11, oriental  donde  no se esperan cambios.
+OL,12, Maximas   sin  cambios  o  con  cambios
+OL,13, ligeros,  predominando los descensos en
+OL,14, los  litorales y los ascensos en Alava.
+OL,15, No  se  descarta  alguna  helada  debil
+OL,16, dispersa  en  zonas altas del suroeste.
+OL,17, Viento flojo variable.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, LaguardiaA15F  3 W5GS.SebastianA14F  9
+OL,23, Vitoria  A15F  2 W5GBilbao     A16F  3
+OL,26,@jDSfrgqDDHrt^rttDABrpvDQbr`wDRdrr~DO^rp
+OL,26,A
 FL,100,100,100,100,1FF,1FF

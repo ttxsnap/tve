@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
-OL,3,A]Wjmo5=nj 5=fjj 5 !!! G23/dic/26
-OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
-OL,5, A  primeras horas nuboso en la sierra e
-OL,6, intervalos    nubosos   en   el   resto
-OL,7, abriendose  amplios  claros  durante la
-OL,8, manana   y  desde  final  de  la  tarde
-OL,9, despejado.  Brumas  y probables nieblas
-OL,10, matinales  y  nocturnas  en  la  sierra
-OL,11, donde  no  se  descartan sean densas en
-OL,12, zonas  altas. Probables precipitaciones
-OL,13, debiles  en  la Sierra a primeras horas
-OL,14, que  podran  ser  de nieve en cotas por
-OL,15, encima  de  1200  metros  aumentando la
-OL,16, cota  desde  horas centrales hasta 1600
-OL,17, metros  al  final del dia. Temperaturas
-OL,18, minimas  en descenso salvo en la sierra
-OL,19, donde   no   habra  cambios  o  ligeros
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aranjuez A13F  3 W5GMadrid     A12F  4
-OL,22, Buitrago A 9F  3 W5GNavacerradaA 8F  1
-OL,23, Getafe   A12F  3 W5G
-OL,26,@jDSfrgodBErrpdACTwuDABrrvDEJrpyDLXrtzDA
-OL,26,ABrt{DIRrp
-FL,100,100,100,100,1FF,1FF
-PN,31402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G24/dic/26
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
 OL,6, Intervalos    nubosos    de   madrugada
@@ -48,7 +18,30 @@ OL,13, debiles  en  cotas  altas de la Sierra.
 OL,14, Vientos flojos variables.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A14F -2 W5GMadrid     A14F  1
-OL,22, Buitrago A16F  1 W5GNavacerradaA15F  1
+OL,22, Buitrago A17F  2 W5GNavacerradaA15F  1
 OL,23, Getafe   A13F  1 W5G
 OL,26,@jDSfrgpDIRrtrDHPrptdEKrpVrpuDABrr
+FL,100,100,100,100,1FF,1FF
+PN,31402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
+OL,3,A]Wjmo5=nj 5=fjj 5 !!! G25/dic/26
+OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
+OL,6, Cielos  poco  nubosos  o despejados con
+OL,7, intervalos de nubes altas. Temperaturas
+OL,8, minimas  en  ascenso en la Sierra y sin
+OL,9, cambios  o  en  descenso  ligero  en el
+OL,10, resto;   maximas  en  ascenso.  Heladas
+OL,11, debiles  en  la  mitad oriental de Sur,
+OL,12, Vegas  y  Oeste  y  en  el  noreste  de
+OL,13, Metropolitana y Henares. Vientos flojos
+OL,14, variables.
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, Aranjuez A15F -3 W5GMadrid     A15F  1
+OL,22, Buitrago A19F  3 W5GNavacerradaA17F  5
+OL,23, Getafe   A15F  0 W5G
+OL,26,@jDSfrgpDABrtrdEKrpsDABrr
 FL,100,100,100,100,1FF,1FF

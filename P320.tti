@@ -5,28 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
-OL,3,B]Q5 jn5 jn155h<j5=  A23/dic/26
-OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
-OL,6, Nuboso  o cubierto, con precipitaciones
-OL,7, debiles  en  la Rioja Alta y la sierra,
-OL,8, preferentemente en la primera mitad del
-OL,9, dia,  sin descartar alguna ocasional en
-OL,10, el  resto.  Cota  de la nieve de 1100 a
-OL,11, 1200    metros,    subiendo   a   1600.
-OL,12, Temperaturas  sin  cambios  o en ligero
-OL,13, ascenso.   Heladas   debiles  en  cotas
-OL,14, altas.  Viento  del  noroeste  y norte,
-OL,15, flojo con intervalos de moderado.
-OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, CalahorraA11F  6 W5GLogrono    A11F  6
-OL,26,@jDSfrgoDABrrqDABrtudKWrrDMZTw
-FL,100,100,100,100,1FF,1FF
-PN,32002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
 OL,3,B]Q5 jn5 jn155h<j5=  A24/dic/26
 OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
 OL,6, Intervalos nubosos, con nubes bajas por
@@ -42,4 +20,25 @@ OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,23, CalahorraA15F  5 W5GLogrono    A13F  4
 OL,26,@jDSfrgodCGTwrdEKTw_rtsdGOrptdBErpbrrudE
 OL,26,AKrrDMZTw
+FL,100,100,100,100,1FF,1FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
+OL,3,B]Q5 jn5 jn155h<j5=  A25/dic/26
+OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
+OL,6, Cielo poco nuboso o con nubes alta, sin
+OL,7, descartar   alguna  bruma  o  banco  de
+OL,8, niebla  matinal. Temperaturas en ligero
+OL,9, o  moderado  ascenso, menos las minimas
+OL,10, en  el  valle, que variaran poco. No se
+OL,11, descarta    alguna   helada   debil   y
+OL,12, dispersa.  Predominara  el  viento  del
+OL,13, suroeste o variable, flojo.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, CalahorraA16F  3 W5GLogrono    A15F  3
+OL,26,@jDSfrgqDQbrtrDMZrpsDP`rrtDKVrpDMZTw
+OL,26,A
 FL,100,100,100,100,1FF,1FF

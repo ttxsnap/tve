@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
-OL,3,D]Qb1n5oj=jn1j=*-|   G23/dic/26
-OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,5, En  Lanzarote  y  Fuerteventura, cielos
-OL,6, nubosos  tendiendo a poco nuboso por la
-OL,7, manana y a intervalos nubosos a ultimas
-OL,8, horas.   En   el  norte  de  las  islas
-OL,9, montanosas,     nuboso     con     baja
-OL,10, probabilidad   de  llovizna  ocasional,
-OL,11, principalmente en medianias, abriendose
-OL,12, claros  durante las horas centrales. En
-OL,13, el  resto  de  zonas,  poco  nuboso  en
-OL,14, general.  Temperaturas sin cambios para
-OL,15, las  minimas y predominando los ligeros
-OL,16, ascensos  para  las maximas. Viento del
-OL,17, nordeste  moderado,  con  intervalos de
-OL,18, fuerte   en   zonas   de   interior   y
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A23F 17 W5GLas Palmas A23F 19
-OL,21, P.RosarioA24F 18 W5GS.S.Gomera A23F 19
-OL,22, S.C.PalmaA21F 17 W5GTenerife   A23F 19
-OL,23, Valverde A15F 13 W5G
-OL,26,@jDSfrgodACTwarzqDCFTwsdLYrtbrrwdCGrtxDK
-OL,26,AVrp
-FL,100,100,100,100,1FF,1FF
-PN,30802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
 OL,3,D]Qb1n5oj=jn1j=*-|   G24/dic/26
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
 OL,5, Poco nuboso en las islas orientales con
@@ -57,4 +27,33 @@ OL,21, P.RosarioA22F 18 W5GS.S.Gomera A22F 19
 OL,22, S.C.PalmaA21F 17 W5GTenerife   A22F 18
 OL,23, Valverde A16F 13 W5G
 OL,26,@jDSfrgodQcrtqdJUrzuDLXrtwdLYrp
+FL,100,100,100,100,1FF,1FF
+PN,30802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
+OL,3,D]Qb1n5oj=jn1j=*-|   G25/dic/26
+OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
+OL,5, Despejado  con  intervalos matinales en
+OL,6, el este de las islas mas occidentales y
+OL,7, con  calima  generalizada. Temperaturas
+OL,8, en  general  con  pocos  cambios  salvo
+OL,9, descensos en cumbres y ligeros ascensos
+OL,10, de  las  maximas en zonas orientadas al
+OL,11, norte  y  oeste. Viento del sureste con
+OL,12, intervalos  de  fuerte  en  el oeste de
+OL,13, Lanzarote  y  de Fuerteventura asi como
+OL,14, en  vertientes  noreste  y suroeste del
+OL,15, resto de islas. En especial en el oeste
+OL,16, de Lanzarote, a sotavento del macizo de
+OL,17, Anaga  y  en  la zona de El Golfo en El
+OL,18, Hierro  las  rachas  muy fuertes podran
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Arrecife A22F 18 W5GLas Palmas A22F 18
+OL,21, P.RosarioA22F 18 W5GS.S.Gomera A23F 18
+OL,22, S.C.PalmaA23F 17 W5GTenerife   A23F 18
+OL,23, Valverde A16F 13 W5G
+OL,26,@jDSfrgndKWrprdEKrpuDQbrtzDSfrp
 FL,100,100,100,100,1FF,1FF

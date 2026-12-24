@@ -3,6 +3,7 @@ PN,29400
 SC,0000
 PS,8240
 OL,1,D]GM* * * *  PIRINEO CATALAN  * * * *
+OL,2,
 OL,3,F]DBAQUEIRA/BERET  \    FTel.973 639 025
 OL,4, 13RC 29PG 50km C  7>40 GPolvo dura
 OL,5,F]DBOI TA]LL RESORT  \  FTel.973 297 085
@@ -24,6 +25,8 @@ OL,20,   RC   PG   km C   >   GUso turistico
 OL,21,
 OL,22,B]AKm:Dkilometros de circuitos marcados
 OL,23,B]DR=RemontesAP=Pistas abiertas
+OL,24,
 OL,26,@iDMZr`lDJTbmnDJTbmpDJTbmrDJTbmtDJTbmudE
 OL,26,AKrbvDJTbmwdDIr`xDJTbm`rtzDJTbm`rt|DJTbm
 OL,26,B`rt~DEJrw
+FL,5FF,5FF,5FF,5FF,5FF,5FF

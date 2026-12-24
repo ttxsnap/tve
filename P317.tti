@@ -5,28 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
-OL,3,G]Q= zu  =1= ?>5=55555=1=5A  23/dic/26
-OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
-OL,6, Poco  nuboso,  sin  descartar  brumas y
-OL,7, bancos     de     niebla     matinales.
-OL,8, Temperaturas  minimas  en  descenso,  y
-OL,9, maximas   con  pocos  cambios.  Heladas
-OL,10, debiles    dispersas    en   el   norte
-OL,11, montanoso.    Viento   del   norte   al
-OL,12, nordeste, flojo, con algunos intervalos
-OL,13, de moderado.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Badajoz  A17F  5 W5GCaceres    A14F  5
-OL,23, Merida   A16F  4 W5GPlasencia  A14F  5
-OL,26,@jDSfrgpDHPrtqDABrprDABrrsDCFTw~DKVrpDA
-OL,26,ABrr
-FL,100,100,100,100,1FF,1FF
-PN,31702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
 OL,3,G]Q= zu  =1= ?>5=55555=1=5A  24/dic/26
 OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
 OL,6, Poco  nuboso  o despejado, sin descarta
@@ -42,4 +20,26 @@ OL,22, Badajoz  A17F  3 W5GCaceres    A14F  4
 OL,23, Merida   A16F  4 W5GPlasencia  A14F  4
 OL,26,@jDSfrgpDHPrtqDKVrpsDABrrtdEKrp~DKVrpDA
 OL,26,ABrr
+FL,100,100,100,100,1FF,1FF
+PN,31702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
+OL,3,G]Q= zu  =1= ?>5=55555=1=5A  25/dic/26
+OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
+OL,6, Poco nuboso, sin descartar alguna bruma
+OL,7, o   banco  de  niebla  a  ultima  hora.
+OL,8, Temperaturas  minimas  sin cambios o en
+OL,9, ligero descenso y maximas sin cambios o
+OL,10, en   ligero  ascenso.  Algunas  heladas
+OL,11, debiles   dispersas.   Predominara   el
+OL,12, viento  de  componentes  este  y norte,
+OL,13, flojo.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Badajoz  A17F  3 W5GCaceres    A16F  2
+OL,23, Merida   A16F  3 W5GPlasencia  A16F  5
+OL,26,@jDSfrgodM[rzpDHPrtqDJTrpsDABrrbrp~DKVrp
+OL,26,ADABrr
 FL,100,100,100,100,1FF,1FF

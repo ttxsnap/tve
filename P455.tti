@@ -1,37 +1,31 @@
 DE,TVE Internacional HD
-PN,45501
-SC,0001
+PN,45500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,A]MGRNE/RADIO CLASICA  Pj GMiercoles
-OL,4,G00.00FSolo jazz.
-OL,5, 01.00FOrquesta de baile.
-OL,7,G02.00FClasicos populares.
-OL,8,G03.00FClasicismo.
-OL,10,G04.00FRubato
-OL,11,G05.00FEstudio 206.
-OL,13,G06.00FLa hora azul.
-OL,14,G07.00FAl amanecer.
-OL,16,G08.00FSinfonia de la manana.
-OL,17,G09.30FMusica a la carta.
-OL,19,G11.00FRubato.
-OL,20,G12.00FRadar clasico.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@iDHPr`]rrlDDHrwodDIrpxdFMrtXTwyDDHrz
+OL,1,A]MGRNE/RADIO CLASICA  Pj GJueves
+OL,2,
+OL,3,
+OL,4,G00.00FEl tranvia de Broadway.
+OL,5, 01.00FClasicos del jazz y del swing.
+OL,6,
+OL,7,G02.00FCancion de cuna.
+OL,8,G03.00FVistas al mar.
+OL,9,
+OL,10,G07.00FAtriles entre los arboles.
+OL,11,G08.00FConcierto de verano.
+OL,12,
+OL,13,G10.00FVistas al mar.
+OL,14,G14.00FClasicos del jazz y del swing.
+OL,15,
+OL,16,G15.00FReflejos en el agua.
+OL,17,G19.00FFestivales de verano.
+OL,18,
+OL,19,G21.00FLa taberna del puerto.
+OL,20,G22.00FFila cero.
+OL,21,
+OL,22,
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,
+OL,26,@iDHPr`ldGOrtmdDIrpoDFLrwrdLYrpvdDIrp
 OL,26,A
-PN,45502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,A]MGRNE/RADIO CLASICA  Pj GMiercoles
-OL,4,G13.00FEstudio 206.
-OL,5,G14.00FLa hora azul.
-OL,7,G15.00FClasicos populares.
-OL,8,G16.00FClasicismo.
-OL,10,G17.00FEn blanco y negro.
-OL,11, 18.00FFundacion Juan March.
-OL,13,G20.30FLa taberna del puerto.
-OL,14,G22.00FMusica con alma.
-OL,16,G23.00FDesmontando a Wagner.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@iDHPr`]rrodDIrpsDGNrwvDDHrz
+FL,3FF,3FF,3FF,3FF,3FF,3FF

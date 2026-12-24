@@ -8,8 +8,11 @@ OL,3,T///////*///////////////////////////////
 OL,4,C]A         SORTEO TRIPLEX (MIERCOLES)
 OL,5,A ]GSORTEO 1 \A]GSORTEO 2 \A]GSORTEO 3 \
 OL,6,B ]MD5 5 5   \B]MD4 1 0   \B]MD3 8 6   \
+OL,7,
+OL,8,
 OL,9,       A]GSORTEO 4 \A]GSORTEO 5 \
 OL,10,      \B]MD0 7 4   \B] D1 1 0   \
+OL,11,
 OL,12,
 OL,13,D]G     CATEGORIA DE LOS PREMIOS
 OL,14, 1 Tres cifras y mismo orden....150,00 E

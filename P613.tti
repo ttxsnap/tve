@@ -1,67 +1,26 @@
 DE,TVE Internacional HD
-PN,61301
+PN,61300
 SC,0000
 PS,8240
-CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
 OL,2,C]T u%e5j  A]CILLES BALEARS
-OL,3,S########### BActualizado:   23/12 23:40
+OL,3,S########### BActualizado:   24/12 05:40
 OL,4,
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CRM     MAO              @C  0   0 INCI
-OL,8,FMa1    CALVIA           @F 15  15 INCI
+OL,8,FMa11   PALMA            @F  4   4 INCI
 OL,9,CMa11   PALMA            @C  4   4 INCI
-OL,10,FMa11   PALMA            @F  4   4 INCI
+OL,10,EMa11   BUNYOLA          EE 16  29 INCI
 OL,11,AMa11   BUNYOLA          EA 16  29 INCI
 OL,12,EMa11   BUNYOLA          EE 16  29 INCI
-OL,13,AMa11   BUNYOLA          EA 16  29 INCI
-OL,14,FMa15   S.LLORENC DES CAR@F 56  57 INCI
-OL,15,CMa15   S.LLORENC DES CAR@C 57  56 INCI
-OL,16,FMa1032 PUIGPUNYENT      @F  7   7 INCI
-OL,17,CMa2130 INCA             @C  0   0 INCI
+OL,13,CMa15   S.LLORENC DES CAR@C 56  57 INCI
+OL,14,FMa15   S.LLORENC DES CAR@F 57  56 INCI
+OL,15,CMa1032 PUIGPUNYENT      @C  7   7 INCI
+OL,16,FMa2130 INCA             @F  0   0 INCI
+OL,17,CMa3240 INCA             @C  0   0 INCI
 OL,18,FMa5018 ALGAIDA          @F  0   0 INCI
 OL,19,CMa5018 ALGAIDA          @C  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDEJrgpdFMq`vDHP{awDHP{a
-OL,26,A
+OL,26,@idJUrg_rdmdISrgoDEJrguDHP{avDHP{a
 FL,1FF,1FF,1FF,1FF,1FF,1FF
-PN,61302
-SC,0001
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
-OL,2,C]T u%e5j  A]CILLES BALEARS
-OL,3,S########### BActualizado:   23/12 23:30
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CRM     MAO              @C  0   0 INCI
-OL,8,FMa1    CALVIA           @F 15  15 INCI
-OL,9,CMa11   PALMA            @C  4   4 INCI
-OL,10,FMa11   PALMA            @F  4   4 INCI
-OL,11,AMa11   BUNYOLA          EA 16  29 INCI
-OL,12,EMa11   BUNYOLA          EE 16  29 INCI
-OL,13,AMa11   BUNYOLA          EA 16  29 INCI
-OL,14,FMa13   MARRATXI         @F  3   3 INCI
-OL,15,CMa13   MARRATXI         @C  4   4 INCI
-OL,16,FMa13   MARRATXI         @F  5   5 INCI
-OL,17,CMa15   S.LLORENC DES CAR@C 56  57 INCI
-OL,18,FMa15   S.LLORENC DES CAR@F 57  56 INCI
-OL,19,CMa13A  INCA             @C 32  32 INCI
-OL,20,FMa1032 PUIGPUNYENT      @F  7   7 INCI
-OL,21,CMa5018 ALGAIDA          @C  0   0 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDEJrgpdFMq`vdGOrdwdGOrd
-OL,26,AxdGOrdyDHP{azDHP{a
-PN,61303
-SC,0002
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
-OL,2,C]T u%e5j  A]CILLES BALEARS
-OL,3,S########### BActualizado:   23/12 23:30
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CMa5018 ALGAIDA          @C  0   0 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg

@@ -5,33 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
-OL,3,E]Pjmo55jj,15 jj,5S"22 G23/dic/26
-OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
-OL,6, Cielos   poco   nubosos  o  despejados.
-OL,7, Temperaturas  minimas  sin cambios o en
-OL,8, descenso,  mas  acusado en el interior;
-OL,9, maximas  en descenso o sin cambios. Las
-OL,10, minimas se podran alcanzar al final del
-OL,11, dia.  Heladas  debiles  en el interior.
-OL,12, Vientos    moderados   a   fuertes   de
-OL,13, componente  norte, sin descartar rachas
-OL,14, ocasionalmente  muy  fuertes  en  cotas
-OL,15, altas,   mas   probables   durante   la
-OL,16, madrugada,  que  amainaran  a  flojos a
-OL,17, moderados por la tarde.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA17F  8 W5GYecla      A13F  1
-OL,23, Murcia   A19F  7 W5GLorca      A16F  4
-OL,24,ATEMPERATURAS EN LAS CC.AA.
-OL,26,@jDSfrgoDHPrtpdFMrpqDABrprDABrtPrpsDABrt
-OL,26,AQrrwdEKrpxdLYrp
-FL,325,100,100,100,1FF,1FF
-PN,32402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
 OL,3,E]Pjmo55jj,15 jj,5S"22 G24/dic/26
 OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
 OL,6, Cielos   poco   nubosos  o  despejados.
@@ -39,8 +12,26 @@ OL,7, Temperaturas   minimas   en   descenso;
 OL,8, maximas  en ascenso. Heladas debiles en
 OL,9, el interior. Vientos flojos variables.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA18F  6 W5GYecla      A16F  1
+OL,22, CartagenaA18F  6 W5GYecla      A16F  0
 OL,23, Murcia   A19F  5 W5GLorca      A17F  2
 OL,24,ATEMPERATURAS EN LAS CC.AA.
 OL,26,@jDSfrgodHQrtpDABrp_rr
+FL,325,100,100,100,1FF,1FF
+PN,32402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
+OL,3,E]Pjmo55jj,15 jj,5S"22 G25/dic/26
+OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
+OL,6, Cielos   poco   nubosos  o  despejados.
+OL,7, Temperaturas  en  ascenso,  minimas sin
+OL,8, cambios.    Heladas   debiles   en   el
+OL,9, interior. Vientos flojos variables.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, CartagenaA20F  7 W5GYecla      A22F  2
+OL,23, Murcia   A24F  6 W5GLorca      A23F  4
+OL,24,ATEMPERATURAS EN LAS CC.AA.
+OL,26,@jDSfrgoDO^rtpDLXrr
 FL,325,100,100,100,1FF,1FF

@@ -5,34 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
-OL,3,A]Sjo~5=njj5=nj,1=fj,5G23/dic/26
-OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,5, Cielos nubosos. Posibilidad de brumas y
-OL,6, bancos  de  nieblas  en  el  entorno de
-OL,7, Sakana  a  partir  de la tarde. Lluvias
-OL,8, debiles   en   la  mitad  norte  de  la
-OL,9, Comunidad durante la madrugada. Cota de
-OL,10, nieve  por  encima  de 900-1000 metros,
-OL,11, que  subira  a 1500 a ultimas horas del
-OL,12, dia.  Nevadas  debiles  en  el  Pirineo
-OL,13, navarro  durante  la madrugada. Minimas
-OL,14, en ascenso ligero en Sakana. Se esperan
-OL,15, heladas  debiles en el Pirineo navarro.
-OL,16, Maximas en ascenso ligero generalizado.
-OL,17, Viento  flojo del norte y del noroeste,
-OL,18, que sera moderado en la Ribera.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 6F -1 W5GPamplona   A10F  4
-OL,23, Lekaroz  A11F  6 W5GTudela     A11F  6
-OL,26,@jDSfrgpDABrrsdEKrpWrztDABrtQrruDQbrtwdE
-OL,26,AKrrxDABrpzDDHrp
-FL,100,100,100,100,1FF,1FF
-PN,31502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G24/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
 OL,5, Presencia   de  nubes  bajas  dispersas
@@ -52,8 +24,35 @@ OL,18, dispersa  en la Sierra de Leire. Viento
 OL,19, flojo    de   componente   norte,   con
 OL,20, intervalos   moderados   en  la  Ribera
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A15F  0 W5GPamplona   A15F  4
-OL,23, Lekaroz  A15F  5 W5GTudela     A14F  4
+OL,22, Isaba    A16F  0 W5GPamplona   A15F  4
+OL,23, Lekaroz  A16F  5 W5GTudela     A14F  5
 OL,26,@jDSfrgsdRerttDABrtvDQbrpwdSgrpyDRdrr
+OL,26,A
+FL,100,100,100,100,1FF,1FF
+PN,31502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
+OL,3,A]Sjo~5=njj5=nj,1=fj,5G25/dic/26
+OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
+OL,5, Cielos  poco  nubosos,  con alguna nube
+OL,6, alta ocasional durante la tarde. Brumas
+OL,7, y  nieblas  en  la  Ribera  durante  la
+OL,8, madrugada   y   primeras  horas  de  la
+OL,9, manana. Minimas en descenso en la mitad
+OL,10, sur  de la Comunidad, en ascenso ligero
+OL,11, en  el  Pirineo,  y  sin  cambios en el
+OL,12, resto. Maximas en ascenso generalizado,
+OL,13, menos  acusado  en  la  Ribera. Heladas
+OL,14, debiles  en  la Sierra de Leire. Viento
+OL,15, flojo  de  componente  norte, con algun
+OL,16, intervalo  de  moderado en la Ribera al
+OL,17, final del dia.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Isaba    A16F  3 W5GPamplona   A17F  4
+OL,23, Lekaroz  A18F  6 W5GTudela     A16F  1
+OL,26,@jDSfrgqdACTwJrttdDIrpvDABrrwDSfrzyDFLrt
 OL,26,A
 FL,100,100,100,100,1FF,1FF
