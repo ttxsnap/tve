@@ -3,27 +3,29 @@ PN,40400
 SC,0000
 PS,8240
 OL,1,D]     G]  A]G  LA 1    ]      T?905
-OL,2,T]Gtve  ]D   Jueves, 24        T7 j55
+OL,2,T]Gtve  ]D   Viernes, 25       T7 j55
 OL,3,D]G     ]  Q,,,,,,,,,,,,       T *y5
 OL,4,
-OL,5,C06.00GNoticias 24 h.CSUB.
-OL,6,C07.00GTelediario matinal.CSUB.ELSE.
-OL,7,
-OL,8,C08.30GLa hora de La 1.CNR-16.CSUB.
-OL,9,
-OL,10,C10.35GMananeros 360.CNR-16.CSUB.ELSE.
-OL,11,
-OL,12,C13.55GInformativo territorial 1.CSUB.
-OL,14,C14.20GMananeros 360.CNR-16.CSUB.ELSE.
-OL,15,
-OL,16,C14.55GTelediario 1.CSUB.ELSE.
-OL,17,C15.30GDeportes 1CSUB.ELSE.
-OL,18,
-OL,19,C15.35GEl tiempoCSUB.ELSE.
-OL,20,
-OL,21,C15.40GInformativo territorial 2.CSUB.
+OL,5,C06.00GNoticias 24h.CSUB.
+OL,6,
+OL,7,C10.05GSintonias TD.BTP.CSUB.
+OL,8,      FSintonias Telediario 70o Aniver-
+OL,9,      Fsario
+OL,10,
+OL,11,C10.25GRaphael: Yo sigo siendo aquel.
+OL,12,      BTP.CSUB.
+OL,13,C11.30GTodo por Telepasion.BTP.CSUB.
+OL,14,C12.40GViaje al Centro de la TeleBTPCSUB
+OL,15,      F70 Superestrellas.
+OL,16,
+OL,17,C14.55GTelediario 1.CSUB.ELSE.
+OL,18,C15.50GDeportes 1CSUB.ELSE.
+OL,19,
+OL,20,C15.55GRuge conmigo.BTP.CSUB.
+OL,21,      FEl rey leon (p.433)
 OL,22,
 OL,23,A]    GMas informacion en RTVE.es
 OL,24,
-OL,26,@rdDITwvdDITwDDHrpTrw
+OL,26,@odFMrtpdFMrt^ouuDLXrw}DHPrwDDHrpTrw
+OL,26,A
 FL,3FF,3FF,3FF,3FF,3FF,3FF

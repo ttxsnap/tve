@@ -3,27 +3,28 @@ PN,40300
 SC,0000
 PS,8240
 OL,1,D]     G]  A]G  LA 1    ]      T?905
-OL,2,T]Gtve  ]D  Miercoles,23       T7 j55
+OL,2,T]Gtve  ]D   Jueves, 24        T7 j55
 OL,3,D]G     ]  Q,,,,,,,,,,,,       T *y5
 OL,4,
-OL,5,C02.15GLa Noche en 24h.CSUB.
-OL,6,
-OL,7,C05.10GNoticias 24h.CSUB.
-OL,8,
-OL,9,
-OL,10,C]DCATALUNYA
-OL,11,
-OL,12,C13.55GL'Informatiu.
-OL,14,C15.40GL'Informatiu 2.
-OL,15,
-OL,16,
-OL,17,C]DCANARIAS        Pj DHorario insular
-OL,18,
-OL,19,C13.35GTelecanarias 1.
-OL,20,
-OL,21,C14.35GTelecanarias.
+OL,5,C23.25GNoche de cuentos.BTP.CSUB.
+OL,6,      FCamilo.
+OL,7,C00.35GViaje al Centro de la TeleBTPCSUB
+OL,8,      F-Superestrellas.
+OL,9,C02.50F-Noche Ochentera.
+OL,10,
+OL,11,C05.15GNoticias 24h.CSUB.
+OL,12,
+OL,13,C]DCATALUNYA
+OL,14,
+OL,15,C13.55GL'Informatiu.
+OL,16,C15.40GL'Informatiu 2.
+OL,17,
+OL,18,C]DCANARIAS        Pj DHorario insular
+OL,19,
+OL,20,C13.35GTelecanarias 1.
+OL,21,C14.40GTelecanarias.
 OL,22,
 OL,23,A]    GMas informacion en RTVE.es
 OL,24,
-OL,26,@jDGNrrDDHrpTrw
+OL,26,@DDHrpTrw
 FL,3FF,3FF,3FF,3FF,3FF,3FF

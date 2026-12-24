@@ -4,28 +4,26 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA2: Madrid - Barcelona
-OL,3,S########### BActualizado:   24/12 05:20
+OL,3,S########### BActualizado:   24/12 11:40
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  TORREJON ARDOZ       @C 21  21 INCI
-OL,8,FGU SAUCA                @F125 140 NIEB
-OL,9,CZ  MONREAL ARIZA        @C185 186 INCI
-OL,10,FZ  LA PUEBLA ALFINDEN   @F336 336 INCI
-OL,11,CHU FRAGA                @C438 436 INCI
-OL,12,FL  CASTELLNOU SEANA     @F492 492 INCI
-OL,13,CB  CORNELLA LLOBREGAT   BC609 606 INCI
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,7,CM  MADRID               @C  3   3 INCI
+OL,8,FM  MADRID               @F 11  11 INCI
+OL,9,CM  MADRID               @C 12  12 INCI
+OL,10,FM  MADRID               @F 12  12 INCI
+OL,11,CM  TORREJON ARDOZ       @C 19  19 INCI
+OL,12,FM  TORREJON ARDOZ       @F 19  19 INCI
+OL,13,CM  TORREJON ARDOZ       @C 19  19 INCI
+OL,14,FM  TORREJON ARDOZ       @F 19  19 INCI
+OL,15,CGU CABANILLAS CAMPO     @C 48  48 INCI
+OL,16,FSO MEDINACELI           @F140 150 NIEB
+OL,17,CZ  MONREAL ARIZA        @C185 186 INCI
+OL,18,FZ  ZARAGOZA             @F314 314 INCI
+OL,19,CZ  ZARAGOZA             @C329 329 INCI
+OL,20,FHU FRAGA                @F438 436 INCI
+OL,21,CB  CORNELLA LLOBREGAT   BC609 606 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,
-OL,26,@idJUrg]rdmdHQrgoDEJrgpDCFrjrDJTrbudEKq`
-OL,26,A
+OL,26,@idJUrg]rdmdHQrgsDEJrgtDEJrguDEJrgvDEJrg
+OL,26,A}dEKq`
 FL,1FF,1FF,1FF,1FF,1FF,1FF
