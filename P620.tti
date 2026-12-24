@@ -5,7 +5,7 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CEXTREMADURA
-OL,3,S########### BActualizado:   24/12 17:40
+OL,3,S########### BActualizado:   24/12 23:10
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA66    CACERES          @C553 557 INCI
@@ -21,8 +21,8 @@ OL,16,ECC224  HERVAS           EE  0  31 INCI
 OL,17,ACC411  VALDECANAS TAJO  EA 19  19 INCI
 OL,18,FEX100  CACERES          @F  0   1 INCI
 OL,19,CEX100  CACERES          @C  1   0 INCI
-OL,20,FEX109  MORALEJA         @F 45  45 INCI
-OL,21,CEX206  TORREORGAZ       @C 13  15 INCI
+OL,20,FEX206  TORREORGAZ       @F 13  15 INCI
+OL,21,CEX206  TORREORGAZ       @C 15  13 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrgodDIr`pdDIr`qDEJrdxDFLr`
 OL,26,AydGOTgzdDIr`{dDIr`
@@ -32,11 +32,9 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CEXTREMADURA
-OL,3,S########### BActualizado:   24/12 17:40
+OL,3,S########### BActualizado:   24/12 23:10
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CEX206  TORREORGAZ       @C 15  13 INCI
-OL,8,FEX208  PLASENCIA        @F  0   0 INCI
-OL,9,ACV privALMARAZ          EA  0   0 INCI
+OL,7,ACV privALMARAZ          EA  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg

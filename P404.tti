@@ -11,6 +11,7 @@ OL,6,
 OL,7,C10.05GSintonias TD.BTP.CSUB.
 OL,8,      FSintonias Telediario 70o Aniver-
 OL,9,      Fsario
+OL,10,
 OL,11,C10.25GRaphael: Yo sigo siendo aquel.
 OL,12,      BTP.CSUB.
 OL,13,C11.30GTodo por Telepasion.BTP.CSUB.
@@ -20,7 +21,7 @@ OL,16,
 OL,17,C14.55GTelediario 1.CSUB.ELSE.
 OL,18,C15.50GDeportes 1CSUB.ELSE.
 OL,19,
-OL,20,C15.55GRuge conmigo.BTP.CSUB.
+OL,20,C15.55GRuge conmigo.BTP.CSUB.AAD.
 OL,21,      FEl rey leon (p.433)
 OL,22,
 OL,23,A]    GMas informacion en RTVE.es

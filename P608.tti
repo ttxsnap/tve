@@ -1,43 +1,30 @@
 DE,TVE Internacional HD
-PN,60801
-SC,0001
+PN,60800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
-OL,3,S########### BActualizado:   24/12 17:40
+OL,3,S########### BActualizado:   24/12 23:30
+OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CV  AIELO MALFERIT       @C410 407 INCI
-OL,8,FV  AIELO MALFERIT       @F413 413 INCI
-OL,9,CA  IBI                  @C458 458 INCI
-OL,10,FA  IBI                  @F458 458 INCI
-OL,11,CA  CREVILLENT           @C527 528 INCI
-OL,12,FA  CREVILLENT           @F528 527 INCI
-OL,13,CA  CREVILLENT           @C528 529 INCI
-OL,14,FA  CREVILLENT           @F529 529 INCI
-OL,15,CA  CREVILLENT           @C529 532 INCI
-OL,16,FA  S.ISIDRO             @F532 529 INCI
-OL,17,AA  COX                  EA541 541 INCI
-OL,18,FMU MURCIA               @F560 560 INCI
-OL,19,CMU MURCIA               @C568 568 INCI
-OL,20,FMU LORCA                @F637 637 INCI
-OL,21,CAL NIJAR                @C735 735 INCI
+OL,7,CV  TORRENT              @C342 342 INCI
+OL,8,FV  AIELO MALFERIT       @F410 407 INCI
+OL,9,CA  CREVILLENT           @C527 528 INCI
+OL,10,FA  CREVILLENT           @F528 527 INCI
+OL,11,CA  CREVILLENT           @C528 529 INCI
+OL,12,FA  CREVILLENT           @F529 529 INCI
+OL,13,CA  CREVILLENT           @C529 532 INCI
+OL,14,FA  S.ISIDRO             @F532 529 INCI
+OL,15,AA  COX                  EA541 541 INCI
+OL,16,FMA TORROX               @F935 938 INCI
+OL,17,CMA TORROX               @C935 938 INCI
+OL,18,FMA TORREMOLINOS         @F999 999 INCI
+OL,19,CMA TORREMOLINOS         @C999 999 INCI
+OL,20,FCA S.ROQUE              @F1102 1120 IN
+OL,21,
+OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdjdO_rpmdHQrg}dBErd
-PN,60802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
-OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
-OL,3,S########### BActualizado:   24/12 17:40
-OL,5, PR       POBLACION       N KMI KMF  C
-OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CMA TORROX               @C935 938 INCI
-OL,8,FMA TORROX               @F935 938 INCI
-OL,9,CMA MALAGA               @C997 997 INCI
-OL,10,FMA MALAGA               @F997 997 INCI
-OL,11,CCA S.ROQUE              @C1102 1120 IN
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdjdO_rpmdHQrgqdBEr`rdBEr`
+OL,24,
+OL,26,@idJUrg]rdjdO_rpmdHQrg
+FL,1FF,1FF,1FF,1FF,1FF,1FF

@@ -4,15 +4,24 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA5: Madrid - Badajoz
-OL,3,S########### BActualizado:   24/12 17:40
+OL,3,S########### BActualizado:   24/12 23:30
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  MADRID               @C  6   6 INCI
-OL,8,FM  MADRID               @F  7   7 INCI
-OL,9,CTO LOS CERRALBOS        @C 91  91 INCI
-OL,10,FTO CAZALEGAS            @F107 107 INCI
-OL,11,CTO TALAVERA REINA       @C130 130 INCI
+OL,7,CM  MADRID               @C 10  36 INCI
+OL,8,FTO S.OLALLA             @F 83  83 INCI
+OL,9,CTO CAZALEGAS            @C107 107 INCI
+OL,10,
+OL,11,
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,20,
+OL,21,
+OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,
 OL,26,@idJUrg]rdmdHQrg
 FL,1FF,1FF,1FF,1FF,1FF,1FF
