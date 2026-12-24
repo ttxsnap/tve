@@ -18,7 +18,7 @@ OL,13, debiles  en  cotas  altas de la Sierra.
 OL,14, Vientos flojos variables.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A14F -2 W5GMadrid     A14F  1
-OL,22, Buitrago A17F  2 W5GNavacerradaA15F  1
+OL,22, Buitrago A17F  1 W5GNavacerradaA15F  1
 OL,23, Getafe   A13F  1 W5G
 OL,26,@jDSfrgpDIRrtrDHPrptdEKrpVrpuDABrr
 FL,100,100,100,100,1FF,1FF
@@ -30,18 +30,21 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G25/dic/26
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
-OL,6, Cielos  poco  nubosos  o despejados con
-OL,7, intervalos de nubes altas. Temperaturas
-OL,8, minimas  en  ascenso en la Sierra y sin
-OL,9, cambios  o  en  descenso  ligero  en el
-OL,10, resto;   maximas  en  ascenso.  Heladas
-OL,11, debiles  en  la  mitad oriental de Sur,
-OL,12, Vegas  y  Oeste  y  en  el  noreste  de
-OL,13, Metropolitana y Henares. Vientos flojos
-OL,14, variables.
+OL,6, Cielo  poco  nuboso  o  despejado,  con
+OL,7, algun   intervalo  ocasional  de  nubes
+OL,8, altas    en    las   horas   centrales.
+OL,9, Temperaturas minimas en ligero descenso
+OL,10, en  el  sureste, en moderado ascenso en
+OL,11, la  Sierra,  que  podra  ser notable en
+OL,12, cumbres de Guadarrama, y sin cambios en
+OL,13, el    resto;    maximas    en   ascenso
+OL,14, generalizado.  Posibles heladas debiles
+OL,15, en  el  tercio  sur  de  la  Comunidad.
+OL,16, Vientos flojos variables.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aranjuez A15F -3 W5GMadrid     A15F  1
-OL,22, Buitrago A19F  3 W5GNavacerradaA17F  5
-OL,23, Getafe   A15F  0 W5G
-OL,26,@jDSfrgpDABrtrdEKrpsDABrr
+OL,21, Aranjuez A15F -2 W5GMadrid     A15F  2
+OL,22, Buitrago A19F  4 W5GNavacerradaA18F  6
+OL,23, Getafe   A15F  1 W5G
+OL,26,@jDSfrgoDBDrzqdGOrtsdKWrpuDIRrpvDQbrr
+OL,26,A
 FL,100,100,100,100,1FF,1FF

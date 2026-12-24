@@ -17,17 +17,17 @@ OL,11, sureste  y el norte y en descenso en el
 OL,12, resto;  maximas  en  ascenso,  que sera
 OL,13, notable  en la Serrania de Guadalajara,
 OL,14, Parameras, Serrania de Cuenca y notable
-OL,15, en  Alcaraz  y  Segura  y  La Mancha de
-OL,16, Ciudad  Real.  Heladas debiles en zonas
-OL,17, de  montana  del  nordeste  y  de forma
-OL,18, dispersa  en  Albacete.  Vientos flojos
+OL,15, en  Alcaraz y La Mancha de Ciudad Real.
+OL,16, Heladas debiles en zonas de montana del
+OL,17, nordeste   y   de   forma  dispersa  en
+OL,18, Albacete.  Vientos flojos variables con
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Albacete A13F  0 W5GTarancon   A13F  0
 OL,21, C.Real   A13F  1 W5GGuadalajaraA16F  2
 OL,22, Cuenca   A15F -1 W5GToledo     A13F  3
 OL,23, PuertollaA14F  2 W5GTalavera R.A15F -1
 OL,26,@jDSfrgpDEJrpRrprDABrttDEJrpgrpuDKVrtvDI
-OL,26,ARrtxdLYrryDEJTw|dM[rw
+OL,26,ARrtxDEJrrbTw|dM[rw
 FL,100,100,100,100,1FF,1FF
 PN,31002
 SC,0002
@@ -37,23 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
 OL,3,E]Pb j5 n moj=5o5bj=5n G25/dic/26
 OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
-OL,6, Cielos  poco  nubosos  o despejados con
-OL,7, intervalos de nubes altas. Temperaturas
-OL,8, minimas en ascenso en Albacete, extremo
-OL,9, sur  de Parameras, cumbres de sierra de
-OL,10, Guadalajara   y  Cuenca,  asi  como  en
-OL,11, Montes  de Toledo y con cambios ligeros
-OL,12, en  el  resto.  Maximas en ascenso, mas
-OL,13, acusado  en  las provincias orientales.
-OL,14, Heladas  debiles en el nordeste y en La
-OL,15, Mancha.  Vientos  flojos variables, con
-OL,16, predominio  de la componente este en la
-OL,17, mitad occidental.
+OL,5, Cielos  poco  nubosos  o despejados con
+OL,6, intervalos   de   nubes   altas  en  el
+OL,7, nordeste.   Temperaturas   minimas  sin
+OL,8, cambios  o en ligero descenso en valles
+OL,9, y   zonas   llanas  del  centro  de  la
+OL,10, Comunidad,  y  en  ligero ascenso en el
+OL,11, sureste  y en zonas de montana. Podrian
+OL,12, darse  ascensos notables de las minimas
+OL,13, en cumbres del Alto Tajo y de la Sierra
+OL,14, Norte   de   Guadalajara.   Maximas  en
+OL,15, ascenso  generalizado,  mas  acusado en
+OL,16, las   provincias   orientales.  Heladas
+OL,17, debiles en amplias zonas de La Mancha y
+OL,18, mas dispersas en el valle del Guadiana,
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Albacete A16F  1 W5GTarancon   A15F  2
-OL,21, C.Real   A15F  0 W5GGuadalajaraA17F  2
-OL,22, Cuenca   A18F -1 W5GToledo     A15F  2
-OL,23, PuertollaA16F  1 W5GTalavera R.A16F  0
-OL,26,@jDSfrgpDABrtrdN]rttDIRrpfrpvdEKrr|dM[rw
-OL,26,A
+OL,20, Albacete A17F  0 W5GTarancon   A15F  2
+OL,21, C.Real   A15F  0 W5GGuadalajaraA17F  3
+OL,22, Cuenca   A19F  1 W5GToledo     A16F  1
+OL,23, PuertollaA17F  1 W5GTalavera R.A16F  1
+OL,26,@jDSfrgodN]rtsdN]TwerttDQbrtvDO^rpwDMZrp
+OL,26,AyDABrrzDABrp|dM[rw
 FL,100,100,100,100,1FF,1FF

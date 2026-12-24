@@ -37,17 +37,21 @@ OL,3, ]Pb1  /|/    , j5j?~5   D25/dic/26
 OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
 OL,6, Poco nuboso, con brumas y nieblas en la
 OL,7, meseta  y  depresiones,  que podran ser
-OL,8, persitentes  y engelantes. Temperaturas
-OL,9, sin  cambios o en ligero descenso en la
-OL,10, meseta   y  sin  cambios  o  en  ligero
-OL,11, ascenso en la montana. Heladas debiles,
-OL,12, que  pueden ser moderadas en la meseta.
-OL,13, Viento variable, flojo.
+OL,8, persistentes y engelantes. Temperaturas
+OL,9, minimas en ligero descenso en la meseta
+OL,10, y  en  ascenso  en montana, donde puede
+OL,11, ser notable; maximas en ascenso, ligero
+OL,12, a moderado en el tercio sur y este y en
+OL,13, ligero  descenso  o  sin  cambios en el
+OL,14, resto.  Heladas debiles, que pueden ser
+OL,15, moderadas  en  la meseta. Viento flojo,
+OL,16, variable o del este o noreste.
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,19, Avila    A17F  2 W5GSegovia    A15F  4
-OL,20, Burgos   A11F -1 W5GSoria      A17F  2
-OL,21, Leon     A11F -1 W5GValladolid A 7F -1
-OL,22, Palencia A 5F -3 W5GZamora     A 5F -1
+OL,19, Avila    A18F  3 W5GSegovia    A16F  4
+OL,20, Burgos   A13F -1 W5GSoria      A18F  2
+OL,21, Leon     A12F  1 W5GValladolid A 8F -2
+OL,22, Palencia A 7F -3 W5GZamora     A 5F -1
 OL,23, SalamancaA11F -1 W5G
-OL,26,@jDSfrgoDQbrpsDJTTwarr{d@Ar`}dACrw
+OL,26,@jDSfrgoDQbrpqDABrtrdLYTwsdGOrpvDIRrr{d@
+OL,26,AAr`}dACrw
 FL,100,100,100,100,1FF,1FF

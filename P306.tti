@@ -22,9 +22,9 @@ OL,16, este  con  intervalos  moderados  en la
 OL,17, vertiente  atlantica. Levante fuerte en
 OL,18, el  Estrecho, con rachas que pueden ser
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Almeria  A18F  9 W5GHuelva     A18F  8
-OL,21, Cadiz    A17F  9 W5GJaen       A14F  4
-OL,22, Cordoba  A16F  3 W5GMalaga     A18F 10
+OL,20, Almeria  A18F  9 W5GHuelva     A17F  8
+OL,21, Cadiz    A17F  8 W5GJaen       A14F  4
+OL,22, Cordoba  A16F  3 W5GMalaga     A18F  5
 OL,23, Granada  A14F  2 W5GSevilla    A19F  6
 OL,26,@jDSfrgndJUrpoDKVrppDHPrtqDRdrprDIRrpudM
 OL,26,A[rrydGOrp|DCFrt}DABrpWrr~DABrwVrp
@@ -41,20 +41,21 @@ OL,5, Cielos  poco  nubosos o despejados, con
 OL,6, intervalos  de  nubes  bajas en el area
 OL,7, del  Estrecho  y vertiente mediterranea
 OL,8, occidental.   Temperaturas  minimas  en
-OL,9, ascenso en la mitad oriental, con pocos
-OL,10, cambios  el  resto; maximas en ascenso.
-OL,11, Heladas  debiles en puntos del interior
-OL,12, oriental. Vientos flojos variables, con
-OL,13, intervalos  moderados  en  la vertiente
-OL,14, atlantica.   Levante   fuerte   en   el
-OL,15, Estrecho,  con  rachas  que  pueden ser
-OL,16, ocasionalmente  muy  fuertes durante la
-OL,17, primera mitad del dia.
+OL,9, descenso  en  el  area del Estrecho, en
+OL,10, ascenso en la mitad oriental, que puede
+OL,11, ser   notable,  con  pocos  cambios  el
+OL,12, resto;  maximas  en ascenso, notable en
+OL,13, el extremo oriental. Heladas debiles en
+OL,14, puntos  de  Sierra Morena y las sierras
+OL,15, orientales.  Vientos  flojos variables,
+OL,16, con  intervalos moderados de componente
+OL,17, este en la vertiente atlantica. Levante
+OL,18, fuerte  en  el Estrecho, con rachas que
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Almeria  A19F 10 W5GHuelva     A19F  8
-OL,21, Cadiz    A19F  9 W5GJaen       A17F  5
+OL,20, Almeria  A19F 10 W5GHuelva     A19F  7
+OL,21, Cadiz    A18F  8 W5GJaen       A17F  5
 OL,22, Cordoba  A17F  2 W5GMalaga     A20F  9
-OL,23, Granada  A18F  4 W5GSevilla    A21F  6
-OL,26,@jDSfrgnDRdrpoDRdrppDO^rtrDKVrpsdEKrrvDB
-OL,26,ADrpyDJTrt|DCFrt}DABrpWrr~DABrwVrp
+OL,23, Granada  A17F  4 W5GSevilla    A21F  7
+OL,26,@jDSfrgnDRdrpoDRdrppDO^rtqdISrptDEJrpudO
+OL,26,A_rrydLYrp|DCFrt}DABrpWrr~DABrwVrp
 FL,100,100,100,100,1FF,1FF

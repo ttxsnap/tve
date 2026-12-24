@@ -24,8 +24,8 @@ OL,18, dispersa  en la Sierra de Leire. Viento
 OL,19, flojo    de   componente   norte,   con
 OL,20, intervalos   moderados   en  la  Ribera
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A16F  0 W5GPamplona   A15F  4
-OL,23, Lekaroz  A16F  5 W5GTudela     A14F  5
+OL,22, Isaba    A15F  1 W5GPamplona   A16F  4
+OL,23, Lekaroz  A17F  7 W5GTudela     A14F  4
 OL,26,@jDSfrgsdRerttDABrtvDQbrpwdSgrpyDRdrr
 OL,26,A
 FL,100,100,100,100,1FF,1FF
@@ -37,22 +37,23 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G25/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,5, Cielos  poco  nubosos,  con alguna nube
-OL,6, alta ocasional durante la tarde. Brumas
-OL,7, y  nieblas  en  la  Ribera  durante  la
-OL,8, madrugada   y   primeras  horas  de  la
-OL,9, manana. Minimas en descenso en la mitad
-OL,10, sur  de la Comunidad, en ascenso ligero
-OL,11, en  el  Pirineo,  y  sin  cambios en el
-OL,12, resto. Maximas en ascenso generalizado,
-OL,13, menos  acusado  en  la  Ribera. Heladas
-OL,14, debiles  en  la Sierra de Leire. Viento
-OL,15, flojo  de  componente  norte, con algun
-OL,16, intervalo  de  moderado en la Ribera al
-OL,17, final del dia.
+OL,5, Cielos  poco  nubosos  o despejados con
+OL,6, algun   intervalo   de   nubes   altas.
+OL,7, Posibilidad  de brumas o algun banco de
+OL,8, niebla    matinal    en    la   Ribera.
+OL,9, Temperaturas  minimas en descenso en el
+OL,10, entorno  del  Ebro,  y sin cambios o en
+OL,11, ligero  ascenso en el resto. Maximas en
+OL,12, ascenso  ligero,  mas  acusado  en  las
+OL,13, comarcas   orientales,   donde  todavia
+OL,14, podrian  darse  heladas  debiles por la
+OL,15, manana.  Viento flojo con predominio de
+OL,16, la   componente   norte,  arreciando  a
+OL,17, moderado  del  noroeste en el valle del
+OL,18, Ebro por la tarde.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A16F  3 W5GPamplona   A17F  4
-OL,23, Lekaroz  A18F  6 W5GTudela     A16F  1
-OL,26,@jDSfrgqdACTwJrttdDIrpvDABrrwDSfrzyDFLrt
-OL,26,A
+OL,22, Isaba    A17F  4 W5GPamplona   A18F  4
+OL,23, Lekaroz  A18F  6 W5GTudela     A15F  1
+OL,26,@jDSfrgnDBDrzodN]rzqDHPrtsdO_rptDJTrpuDS
+OL,26,AfrtvdBErt[rrwdACTw
 FL,100,100,100,100,1FF,1FF

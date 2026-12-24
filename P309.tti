@@ -22,10 +22,10 @@ OL,16, flojo  con intervalos de moderado en el
 OL,17, litoral donde el viento del este rolara
 OL,18, a oeste al final de la manana.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A16F  6 W5GTorrelavegaA16F  6
-OL,21, Potes    A20F  2 W5GReinosa    A17F  2
-OL,22, S.VicenteA14F  6 W5GSantander  A15F  8
-OL,23, Castro   A17F  7 W5G
+OL,20, Cabezon  A15F  6 W5GTorrelavegaA15F  6
+OL,21, Potes    A20F  4 W5GReinosa    A17F  3
+OL,22, S.VicenteA15F  6 W5GSantander  A15F  7
+OL,23, Castro   A18F  7 W5G
 OL,26,@jDSfrgpdGOrtsdGOrptDHPrpudKWrrvDQbrrydS
 OL,26,AgrpzDMZTw|DCFrw
 FL,100,100,100,100,1FF,1FF
@@ -37,19 +37,22 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]P|l4|l4|0|h||4|l4|l4|l4|h<|QPREDICCION
 OL,3,A]Pb1n5o j5 n5n1n1j=G25/dic/26
 OL,4, ]P/.%/*%/ / *% /*%/.%/*%/*%/Q,,,,,,,,,
-OL,6, Predominio  de  cielos  poco  nubosos o
-OL,7, despejados,   con   alguna   nube  alta
-OL,8, ocasional.  No  se  descartan brumas en
-OL,9, zonas  costeras  al  final del dia, mas
-OL,10, probables  en  el entorno de Santander.
-OL,11, Temperaturas con pocos cambios. Heladas
-OL,12, debiles  en  el  extremo  sur.  Vientos
-OL,13, flojos, variables en el interior, y del
-OL,14, oeste rolando a este en el litoral.
+OL,6, Cielos  poco  nubosos  o despejados con
+OL,7, algun  intervalo  de nubes altas, y sin
+OL,8, descartar    posibles   intervalos   de
+OL,9, nubosidad  baja con alguna bruma en las
+OL,10, costas  durante  la tarde. Temperaturas
+OL,11, minimas  en  ligero  ascenso, y maximas
+OL,12, sin  cambios o en ligero descenso en la
+OL,13, mitad  oriental.  Heladas debiles en el
+OL,14, extremo    sur.    Viento   flojo   con
+OL,15, predominio  de la componente este en el
+OL,16, litoral,  y  del  sur en el resto de la
+OL,17, Comunidad.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Cabezon  A15F  8 W5GTorrelavegaA15F  6
-OL,21, Potes    A20F  3 W5GReinosa    A17F  3
+OL,21, Potes    A20F  4 W5GReinosa    A17F  4
 OL,22, S.VicenteA14F  7 W5GSantander  A14F  8
-OL,23, Castro   A15F  7 W5G
-OL,26,@jDSfrgqdPartfrptDABrr|DCFrw
+OL,23, Castro   A14F  7 W5G
+OL,26,@jDSfrgoDBDrzsDABrtbrpuDN\rr|DCFrw
 FL,100,100,100,100,1FF,1FF

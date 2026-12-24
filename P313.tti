@@ -24,13 +24,14 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]Q|l4|,$|h4h||4|l4          PPREDICCION
 OL,3,@]Qb1, j5 j5 n5          C25/dic/26
 OL,4, ]Q/.%/,$/.% *% /*%          P,,,,,,,,,
-OL,6, Cielos   poco   nubosos  o  despejados.
-OL,7, Temperaturas   sin   cambios.   Vientos
-OL,8, moderados  de  levante,  sin  descartar
-OL,9, rachas  que  pueden  ser ocasionalmente
-OL,10, muy  fuertes  durante  la primera mitad
-OL,11, del dia.
+OL,6, Cielos  poco  nubosos o despejados, con
+OL,7, intervalos  ocasionales de nubes bajas.
+OL,8, Temperaturas con pocos cambios. Vientos
+OL,9, moderados  de  levante,  sin  descartar
+OL,10, rachas  que  pueden  ser ocasionalmente
+OL,11, muy  fuertes  durante  la primera mitad
+OL,12, del dia.
 OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,23, Ceuta    A18F 15 W5G
-OL,26,@jDSfrgsDCFrt
+OL,26,@jDSfrgtDCFrt
 FL,100,100,100,100,1FF,1FF

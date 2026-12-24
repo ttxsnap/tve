@@ -3,13 +3,13 @@ PN,61001
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 1/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 1/12
 OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:40
+OL,3,S########### BActualizado:   24/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA4     MARMOLEJO        @C340 341 INCI
-OL,8,FA4     LOPERA           @F344 344 INCI
+OL,7,CA4     ANDUJAR          @C316 316 INCI
+OL,8,FA4     MARMOLEJO        @F340 341 INCI
 OL,9,CA4     SEVILLA          @C531 534 INCI
 OL,10,FA4     SEVILLA          @F531 534 INCI
 OL,11,CA4     SEVILLA          @C531 534 INCI
@@ -19,353 +19,298 @@ OL,14,FA4     SEVILLA          @F535 534 INCI
 OL,15,CA4     SEVILLA          @C535 534 INCI
 OL,16,FA4     SEVILLA          @F535 534 INCI
 OL,17,CA4     PUERTO REAL      @C668 669 INCI
-OL,18,FA7     HUERCAL ALMERIA  @F781 781 INCI
-OL,19,CA7     MOTRIL           @C882 882 INCI
-OL,20,FA7     NERJA            @F934 934 INCI
-OL,21,CA7     TORROX           @C935 938 INCI
+OL,18,FA7     NIJAR            @F735 735 INCI
+OL,19,CA7     TORROX           @C935 938 INCI
+OL,20,FA7     TORROX           @F935 938 INCI
+OL,21,CA7     MALAGA           @C997 997 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrgzDEJrbUrd
+OL,26,@idJUrg_rdjdJUrdmdISrgodEKrjzdDIrd}dDIr`
+OL,26,A
 PN,61002
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 2/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 2/12
 OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:40
+OL,3,S########### BActualizado:   24/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA7     TORROX           @C935 938 INCI
-OL,8,FA7     VELEZ-MALAGA     @F957 957 INCI
-OL,9,CA7     MALAGA           @C977 977 INCI
-OL,10,FA7     MALAGA           @F980 980 INCI
-OL,11,CA7     ALHAURIN TORRE   @C995 995 INCI
-OL,12,FA7     BENALMADENA      @F1007 1007 IN
-OL,13,CA7     MIJAS            @C1011 1011 IN
-OL,14,FA7     MIJAS            @F1015 1015 IN
-OL,15,CA7     MIJAS            @C1016 1016 IN
-OL,16,FA7     MARBELLA         @F1042 1042 IN
-OL,17,CA7     S.ROQUE          @C1102 1120 IN
-OL,18,FN4     EL CUERVO SEVILLA@F615 615 INCI
-OL,19,CA32    VILLACARRILLO    @C 61  64 INCI
-OL,20,FA32    VILLACARRILLO    @F 63  63 INCI
-OL,21,CA32    VILLACARRILLO    @C 64  61 INCI
+OL,7,CA7     MALAGA           @C997 997 INCI
+OL,8,FA7     S.ROQUE          @F1102 1120 IN
+OL,9,CA32    UBEDA            @C 35  35 INCI
+OL,10,FA32    VILLACARRILLO    @F 61  64 INCI
+OL,11,CA32    VILLACARRILLO    @C 63  63 INCI
+OL,12,FA32    VILLACARRILLO    @F 64  61 INCI
+OL,13,CA32    VILLACARRILLO    @C 64  61 INCI
+OL,14,FA44    BAILEN           @F  3   3 INCI
+OL,15,CA44    NIG]ELAS         @C157 159 INCI
+OL,16,FA45    LA RAMBLA        @F 12  12 INCI
+OL,17,CA45    LA RAMBLA        @C 12  12 INCI
+OL,18,FA45    ANTEQUERA        @F115 115 INCI
+OL,19,CA45    ANTEQUERA        @C115 115 INCI
+OL,20,FA45    ANTEQUERA        @F115 115 INCI
+OL,21,CA45    ANTEQUERA        @C120 120 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrgpdDIrbOr`qdDIr`rdD
-OL,26,AIr`sDGNrdtDGNr`
+OL,26,@idJUrg_rdjdJUrdmdISrgodDIr`qDDHrjvDFLrb
+OL,26,A
 PN,61003
 SC,0003
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 3/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 3/12
 OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:40
+OL,3,S########### BActualizado:   24/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA32    VILLACARRILLO    @C 64  61 INCI
-OL,8,FA44    LA GUARDIA JAEN  @F 49  49 INCI
-OL,9,CA44    CAMBIL           @C 63  63 INCI
-OL,10,FA44    CAMBIL           @F 64  64 INCI
-OL,11,CA44    CAMPILLO ARENAS  @C 74  74 INCI
-OL,12,FA44    NIG]ELAS         @F157 159 INCI
-OL,13,CA45    AGUILAR FRONTERA @C 41  41 INCI
-OL,14,FA45    ANTEQUERA        @F115 115 INCI
-OL,15,CA45    ANTEQUERA        @C120 120 INCI
-OL,16,FA45    CASABERMEJA      @F123 123 INCI
-OL,17,CA45    MALAGA           @C132 132 INCI
-OL,18,FA48    VEJER FRONTERA   @F 35  35 INCI
-OL,19,CA49    BENACAZON        @C 16  16 INCI
-OL,20,FA49    NIEBLA           @F 63  63 INCI
-OL,21,CA92    ESTEPA           @C 97  97 INCI
+OL,7,CA49    HUEVAR ALJARAFE  @C 21  21 INCI
+OL,8,FA49    TRIGUEROS        @F 72  72 INCI
+OL,9,CA92    S.FE             @C232 232 INCI
+OL,10,FA92    FINANA           @F327 345 VIEN
+OL,11,CAP4    JEREZ FRONTERA   @C 72  72 INCI
+OL,12,FAP7    ESTEPONA         @F1061 1061 IN
+OL,13,CA316   BAEZA            @C 10  10 INCI
+OL,14,EA333   PRIEGO CORDOBA   EE 14  16 INCI
+OL,15,AA333   PRIEGO CORDOBA   EA 16  14 INCI
+OL,16,FA338   LAS GABIAS       @F  2   2 INCI
+OL,17,CA339   ALCALA LA REAL   @C 42  42 INCI
+OL,18,FA339   ALMEDINILLA      @F 42  42 INCI
+OL,19,AA343   ANTEQUERA        EA  0   5 INCI
+OL,20,FA348   LANJARON         @F  4   4 INCI
+OL,21,CA348   LANJARON         @C  4   4 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrgpdJUrbydDIr`{dGOrg
-OL,26,A
+OL,26,@idJUrg_rdjdJUrdmdISrgoDEJrbrDEJTgvDHPrg
+OL,26,AwDHPrgydFMr`|DGNrg}DGNrg
 PN,61004
 SC,0004
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 4/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 4/12
 OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:40
+OL,3,S########### BActualizado:   24/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA92    HUETOR SANTILLAN @C266 266 INCI
-OL,8,FA92    ALDEIRE          @F310 310 INCI
-OL,9,CA92    FINANA           @C327 345 VIEN
-OL,10,EA92    PECHINA          EE390 392 INCI
-OL,11,CA92    VIATOR           @C391 392 INCI
-OL,12,FAP4    LEBRIJA          @F 55  55 INCI
-OL,13,CAP4    JEREZ FRONTERA   @C 72  72 INCI
-OL,14,FA315   POZO ALCON       @F 72  72 INCI
-OL,15,CA315   ZUJAR            @C101 101 INCI
-OL,16,FA324   HUELMA           @F 24  24 INCI
-OL,17,AA333   PRIEGO CORDOBA   EA 14  16 INCI
-OL,18,EA333   PRIEGO CORDOBA   EE 16  14 INCI
-OL,19,CA339   ALCALA LA REAL   @C 42  42 INCI
-OL,20,FA339   ALMEDINILLA      @F 42  42 INCI
-OL,21,CA348   LANJARON         @C  4   4 INCI
+OL,7,CA348   LANJARON         @C  5   5 INCI
+OL,8,FA357   MALAGA           @F 67  67 INCI
+OL,9,CA361   MORON FRONTERA   @C  7   7 INCI
+OL,10,FA366   COIN             @F 56  56 INCI
+OL,11,CA368   FUENGIROLA       @C  4   4 INCI
+OL,12,FA370   LOS GALLARDOS    @F  0   6 INCI
+OL,13,CA372   ARCOS FRONTERA   @C  1   1 INCI
+OL,14,FA372   ARCOS FRONTERA   @F  1   1 INCI
+OL,15,CA372   ARCOS FRONTERA   @C  1   1 INCI
+OL,16,FA372   ARCOS FRONTERA   @F  1   1 INCI
+OL,17,CA372   EL BOSQUE        @C 29  47 INCI
+OL,18,FA372   GRAZALEMA        @F 35  35 INCI
+OL,19,CA372   GRAZALEMA        @C 35  35 INCI
+OL,20,FA372   GRAZALEMA        @F 40  40 INCI
+OL,21,CA372   GRAZALEMA        @C 40  40 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrgoDEJrbVr`qDEJTgvDH
-OL,26,APrgwdDIrjyDHPrgzDHPrg{dFMr`}DGNrg
+OL,26,@idJUrg_rdjdJUrdmdISrgoDGNrgpdDIr`qdEKrg
+OL,26,ArDEJrd
 PN,61005
 SC,0005
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 5/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 5/12
 OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:40
+OL,3,S########### BActualizado:   24/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA348   LANJARON         @C  4   4 INCI
-OL,8,FA348   LANJARON         @F  5   5 INCI
-OL,9,CA354   ALOZAINA         @C  3   3 INCI
-OL,10,FA357   MALAGA           @F 64  64 INCI
-OL,11,CA361   MORON FRONTERA   @C  7   7 INCI
-OL,12,FA370   LOS GALLARDOS    @F  0   6 INCI
-OL,13,CA370   GARRUCHA         @C  9   9 INCI
-OL,14,FA372   ARCOS FRONTERA   @F  1   1 INCI
-OL,15,CA372   ARCOS FRONTERA   @C  1   1 INCI
-OL,16,FA372   ARCOS FRONTERA   @F  1   1 INCI
-OL,17,CA372   ARCOS FRONTERA   @C  1   1 INCI
-OL,18,FA372   EL BOSQUE        @F 29  47 INCI
-OL,19,CA372   GRAZALEMA        @C 35  35 INCI
-OL,20,FA372   GRAZALEMA        @F 35  35 INCI
-OL,21,CA372   GRAZALEMA        @C 40  40 INCI
+OL,7,CA372   GRAZALEMA        @C 42  43 INCI
+OL,8,FA372   GRAZALEMA        @F 43  42 INCI
+OL,9,CA372   GRAZALEMA        @C 45  52 INCI
+OL,10,FA372   GRAZALEMA        @F 50  50 INCI
+OL,11,AA380   MARCHENA         EA  8   9 INCI
+OL,12,EA380   MARCHENA         EE  9   8 INCI
+OL,13,CA381   MEDINA SIDONIA   @C 25  31 INCI
+OL,14,FA381   MEDINA SIDONIA   @F 25  31 INCI
+OL,15,CA381   MEDINA SIDONIA   @C 31  25 INCI
+OL,16,FA381   LOS BARRIOS      @F 63  64 INCI
+OL,17,CA381   LOS BARRIOS      @C 64  64 INCI
+OL,18,FA381   LOS BARRIOS      @F 64  64 INCI
+OL,19,CA381   LOS BARRIOS      @C 64  63 INCI
+OL,20,FA381   LOS BARRIOS      @F 65  64 INCI
+OL,21,CA381   LOS BARRIOS      @C 65  65 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrgoDGNrgpDGNrgrdDIr`
-OL,26,AsdEKrg
+OL,26,@idJUrg_rdjdJUrdmdISrg
 PN,61006
 SC,0006
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 6/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 6/12
 OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:30
+OL,3,S########### BActualizado:   24/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA372   GRAZALEMA        @C 45  52 INCI
-OL,8,FA372   GRAZALEMA        @F 50  50 INCI
-OL,9,CA376   DOS HERMANAS     @C  2   2 INCI
-OL,10,FA376   ALCALA GUADAIRA  @F  8   8 INCI
-OL,11,CA379   LA CARLOTA       @C 56  56 INCI
-OL,12,EA380   MARCHENA         EE  8   9 INCI
-OL,13,AA380   MARCHENA         EA  9   8 INCI
-OL,14,FA381   MEDINA SIDONIA   @F 20  20 INCI
-OL,15,CA381   MEDINA SIDONIA   @C 25  31 INCI
-OL,16,FA381   MEDINA SIDONIA   @F 25  31 INCI
-OL,17,CA381   MEDINA SIDONIA   @C 31  25 INCI
-OL,18,FA381   LOS BARRIOS      @F 63  64 INCI
-OL,19,CA381   LOS BARRIOS      @C 64  63 INCI
-OL,20,FA381   LOS BARRIOS      @F 64  64 INCI
-OL,21,CA381   LOS BARRIOS      @C 64  64 INCI
+OL,7,CA384   ALGODONALES      @C 47  47 INCI
+OL,8,EA393   ESPERA           EE  9  18 INCI
+OL,9,AA393   ARCOS FRONTERA   EA 18   9 INCI
+OL,10,FA395   G]EJAR SIERRA    @F 23  23 INCI
+OL,11,AA395   MONACHIL         EA 36  39 INCI
+OL,12,FA405   JIMENA FRONTERA  @F 23  22 INCI
+OL,13,CA406   VILLANUEVA S.JUAN@C 35  35 INCI
+OL,14,FA406   VILLANUEVA S.JUAN@F 35  35 INCI
+OL,15,AA436   CANTILLANA       EA  7  15 INCI
+OL,16,EA436   VILLANUEVA RIO Y EE 15   7 INCI
+OL,17,CA472   VILLARRASA       @C 39  39 INCI
+OL,18,FA483   ALMONTE          @F 14  23 INCI
+OL,19,CA483   ALMONTE          @C 23  14 INCI
+OL,20,FA92N   CULLAR           @F 75  75 INCI
+OL,21,CCA33   PUERTO REAL      @C 12  13 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrgrdFMr`Trd
+OL,26,@idJUrg_rdjdJUrdmdISrgrDEJrbxDJTrd|dDIrj
+OL,26,A
 PN,61007
 SC,0007
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 7/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 7/12
 OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:30
+OL,3,S########### BActualizado:   24/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA381   LOS BARRIOS      @C 65  64 INCI
-OL,8,EA393   ESPERA           EE  9  18 INCI
-OL,9,AA393   ARCOS FRONTERA   EA 18   9 INCI
-OL,10,FA394   UTRERA           @F 24  24 INCI
-OL,11,AA395   MONACHIL         EA 36  39 INCI
-OL,12,FA404   ALHAURIN TORRE   @F 22  22 INCI
-OL,13,CA405   JIMENA FRONTERA  @C 23  22 INCI
-OL,14,FA405   S.ROQUE          @F 51  51 INCI
-OL,15,CA406   VILLANUEVA S.JUAN@C 35  35 INCI
-OL,16,FA406   VILLANUEVA S.JUAN@F 35  35 INCI
-OL,17,AA436   CANTILLANA       EA  7  15 INCI
-OL,18,EA436   VILLANUEVA RIO Y EE 15   7 INCI
-OL,19,CA455   LORA RIO         @C 46  46 INCI
-OL,20,FA472   SANLUCAR LA MAYOR@F  0   0 INCI
-OL,21,CA473   SANLUCAR LA MAYOR@C  0   0 INCI
+OL,7,CCO31   CORDOBA          @C268 268 INCI
+OL,8,FGR30   ARMILLA          @F 15  15 INCI
+OL,9,CGR30   ARMILLA          @C 15  15 INCI
+OL,10,FGR30   ARMILLA          @F 15  15 INCI
+OL,11,CGR30   ARMILLA          @C 15  15 INCI
+OL,12,FN323   JABALQUINTO      @F  7   7 INCI
+OL,13,CN331   MONTILLA         @C 49  49 INCI
+OL,14,FN340   TARIFA           @F 89  91 INCI
+OL,15,CN340   TARIFA           @C 91  89 INCI
+OL,16,FN340   ALGECIRAS        @F102 102 INCI
+OL,17,CN340   SALOBRENA        @C327 327 INCI
+OL,18,FN340   MOTRIL           @F343 343 INCI
+OL,19,CN435   LA NAVA          @C120 120 INCI
+OL,20,FN435   LA NAVA          @F120 120 INCI
+OL,21,CN435   ALMONASTER LA REA@C149 150 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrgtDGNrdzDJTrd{DGNrd
-OL,26,A|DFLrj}DFLrj
+OL,26,@idJUrg_rdjdJUrdmdISrgodDIrgydGOTg
 PN,61008
 SC,0008
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 8/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 8/12
 OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:30
+OL,3,S########### BActualizado:   24/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA474   BOLLULLOS MITACIO@C  9   9 INCI
-OL,8,FA483   ALMONTE          @F 14  23 INCI
-OL,9,CA483   ALMONTE          @C 23  14 INCI
-OL,10,FA92G   S.FE             @F  2   2 INCI
-OL,11,CCA33   PUERTO REAL      @C 12  13 INCI
-OL,12,FGR30   PELIGROS         @F  4   4 INCI
-OL,13,CMA20   MALAGA           @C  6   6 INCI
-OL,14,FN323   MOTRIL           @F193 193 INCI
-OL,15,CN323   MOTRIL           @C193 193 INCI
-OL,16,FN331   MONTILLA         @F 42  42 INCI
-OL,17,CN331   MONTILLA         @C 42  42 INCI
-OL,18,FN331   MONTILLA         @F 49  49 INCI
-OL,19,CN339   SEVILLA          @C  2   2 INCI
-OL,20,FN340   TARIFA           @F 89  91 INCI
-OL,21,CN340   TARIFA           @C 91  89 INCI
+OL,7,CN435   ZALAMEA LA REAL  @C174 174 INCI
+OL,8,FN630   CAMAS            @F810 810 INCI
+OL,9,CSE30   SEVILLA          @C  9  12 INCI
+OL,10,FA2002  JEREZ FRONTERA   @F  7   7 INCI
+OL,11,CA2003  JEREZ FRONTERA   @C 15  15 INCI
+OL,12,EA2103  S.ROQUE          EE  0   0 INCI
+OL,13,AA2103  S.ROQUE          EA  0   0 INCI
+OL,14,FA2229  VEJER FRONTERA   @F  0   1 INCI
+OL,15,CA2229  VEJER FRONTERA   @C  1   0 INCI
+OL,16,EA2300  ZAHARA           EE 10  17 INCI
+OL,17,AA2300  EL GASTOR        EA 13  17 INCI
+OL,18,EA2300  GRAZALEMA        EE 17  13 INCI
+OL,19,AA2300  GRAZALEMA        EA 17  10 INCI
+OL,20,FA2304  ALCALA GAZULES   @F 44  43 INCI
+OL,21,CA309a  MONTILLA         @C  3   3 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrgoDLXrgudDIr`
+OL,26,@idJUrg_rdjdJUrdmdISrg|dFMr`
 PN,61009
 SC,0009
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 9/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD 9/12
 OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:30
+OL,3,S########### BActualizado:   24/12 17:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN340   ALGECIRAS        @C 95  95 INCI
-OL,8,FN340   ALGECIRAS        @F102 102 INCI
-OL,9,CN340   S.ROQUE          @C130 130 INCI
-OL,10,FN432   GRANADA          @F431 431 INCI
-OL,11,CN435   LA NAVA          @C120 120 INCI
-OL,12,FN435   LA NAVA          @F120 120 INCI
-OL,13,CN435   ALMONASTER LA REA@C149 150 INCI
-OL,14,FN435   TRIGUEROS        @F214 214 INCI
-OL,15,CN630   SEVILLA          @C815 815 INCI
-OL,16,FSE30   SEVILLA          @F  1   1 INCI
-OL,17,CSE30   SEVILLA          @C  9  12 INCI
-OL,18,FSE30   CAMAS            @F 21  21 INCI
-OL,19,CA1204  ALBOX            @C  3   3 INCI
-OL,20,EA2103  S.ROQUE          EE  0   0 INCI
-OL,21,AA2103  S.ROQUE          EA  0   0 INCI
+OL,7,AA3133  LA RAMBLA        EA 27  28 INCI
+OL,8,EA3133  LA RAMBLA        EE 28  27 INCI
+OL,9,CA4003  HUETOR SANTILLAN @C  1   1 INCI
+OL,10,FA4004  HUETOR SANTILLAN @F  5   5 INCI
+OL,11,AA4025  G]EJAR SIERRA    EA  0   7 INCI
+OL,12,EA5300  ARROYOMOLINOS LEOEE 27  30 INCI
+OL,13,AA5300  ARROYOMOLINOS LEOEA 30  27 INCI
+OL,14,FA7054  CARTAMA          @F 14  14 INCI
+OL,15,CA7054  CARTAMA          @C 14  14 INCI
+OL,16,FA8002  LA RINCONADA     @F  2   2 INCI
+OL,17,CA8005  SEVILLA          @C  0   2 INCI
+OL,18,FA8057  S.JUAN AZNALFARAC@F  1   1 INCI
+OL,19,CA8057  S.JUAN AZNALFARAC@C  1   1 INCI
+OL,20,FA8058  GELVES           @F  2   2 INCI
+OL,21,CA8077  OLIVARES         @C 12  12 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrg
+OL,26,@idJUrg_rdjdJUrdmdISrgqDEJrbVr`rDEJrbVr`
+OL,26,AsDEJrbtDLXrguDLXrgvdDIr`wdDIr`
 PN,61010
 SC,0010
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD10/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD10/12
 OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:40
+OL,3,S########### BActualizado:   24/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA2229  VEJER FRONTERA   @C  0   1 INCI
-OL,8,FA2229  VEJER FRONTERA   @F  1   0 INCI
-OL,9,AA2300  ZAHARA           EA 10  17 INCI
-OL,10,EA2300  EL GASTOR        EE 13  17 INCI
-OL,11,AA2300  GRAZALEMA        EA 17  13 INCI
-OL,12,EA2300  GRAZALEMA        EE 17  10 INCI
-OL,13,CA2304  ALCALA GAZULES   @C 44  43 INCI
-OL,14,FA3050  CORDOBA          @F  3   3 INCI
-OL,15,AA3133  LA RAMBLA        EA 27  28 INCI
-OL,16,EA3133  LA RAMBLA        EE 28  27 INCI
-OL,17,AA4025  G]EJAR SIERRA    EA  0   7 INCI
-OL,18,FA4028  CAJAR            @F  2   2 INCI
-OL,19,AA5300  ARROYOMOLINOS LEOEA 27  30 INCI
-OL,20,EA5300  ARROYOMOLINOS LEOEE 30  27 INCI
-OL,21,CA6000  VILLATORRES      @C 15  15 INCI
+OL,7,AA8100  CARMONA          EA  2  11 INCI
+OL,8,EA8126  ALGODONALES      EE 30  33 INCI
+OL,9,AA8126  ALGODONALES      EA 33  30 INCI
+OL,10,FN340a  RINCON VICTORIA  @F251 251 INCI
+OL,11,CVSA4C  LA CAROLINA      @C269 269 INCI
+OL,12,FVSA4D  ANDUJAR          @F315 315 INCI
+OL,13,CVSA7C  MARBELLA         @C1032 1032 IN
+OL,14,FA457R1 LORA RIO         @F  1   1 INCI
+OL,15,CAL3105 TURRILLAS        @C  0   3 INCI
+OL,16,FAL3105 LUCAINENA LAS TOR@F  3   0 INCI
+OL,17,ACA3110 JEREZ FRONTERA   EA  8  15 INCI
+OL,18,FCO3204 CORDOBA          @F  0   6 INCI
+OL,19,CCO3204 CORDOBA          @C  3   3 INCI
+OL,20,FCO3204 CORDOBA          @F  3   3 INCI
+OL,21,CCO3204 CORDOBA          @C  6   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrgudFMr`vdDIrgyDEJrb
-OL,26,AzdDIr`{DLXrg|DLXrg
+OL,26,@idJUrg_rdjdJUrdmdISrgrDFLrgtdEKrjvDGNrd
+OL,26,AzdDIrg{dDIrg|dDIrg}dDIrg
 PN,61011
 SC,0011
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD11/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD11/12
 OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:40
+OL,3,S########### BActualizado:   24/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA7054  CARTAMA          @C 14  14 INCI
-OL,8,FA7054  CARTAMA          @F 14  14 INCI
-OL,9,CA7275  CASARABONELA     @C  0   0 INCI
-OL,10,FA8005  SEVILLA          @F  0   2 INCI
-OL,11,CA8058  S.JUAN AZNALFARAC@C  0   0 INCI
-OL,12,FA8058  S.JUAN AZNALFARAC@F  2   2 INCI
-OL,13,CA8059  BOLLULLOS MITACIO@C  3   3 INCI
-OL,14,FA8077  CAMAS            @F  0   0 INCI
-OL,15,CA8078  VALENCINA CONCEPC@C  1   1 INCI
-OL,16,FA8078  VALENCINA CONCEPC@F  1   1 INCI
-OL,17,AA8100  CARMONA          EA  2  11 INCI
-OL,18,FA8126  CORIPE           @F 19  19 INCI
-OL,19,AA8126  ALGODONALES      EA 30  33 INCI
-OL,20,EA8126  ALGODONALES      EE 33  30 INCI
-OL,21,CA8152  LEBRIJA          @C  1   1 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrgodDIr`pdDIr`uDLXrg
-OL,26,A
-PN,61012
-SC,0012
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD12/14
-OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA8325  BADOLATOSA       @C  8   8 INCI
-OL,8,FN340a  RINCON VICTORIA  @F252 252 INCI
-OL,9,CN340a  LUCAINENA LAS TOR@C487 487 INCI
-OL,10,FN340a  VERA             @F530 530 INCI
-OL,11,CVSA4C  LA RINCONADA     @C524 524 INCI
-OL,12,FAL3105 TURRILLAS        @F  0   3 INCI
-OL,13,CAL3105 LUCAINENA LAS TOR@C  3   0 INCI
-OL,14,ECA3110 JEREZ FRONTERA   EE  8  15 INCI
-OL,15,CCO3204 CORDOBA          @C  0   6 INCI
-OL,16,FCO3204 CORDOBA          @F  3   3 INCI
-OL,17,CCO3204 CORDOBA          @C  3   3 INCI
-OL,18,FCO3204 CORDOBA          @F  6   0 INCI
-OL,19,CCO3406 OBEJO            @C  6   6 INCI
-OL,20,FCO3406 OBEJO            @F  6   6 INCI
-OL,21,CCO3406 OBEJO            @C 11  11 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrgpDFLrgwdDIrgxdDIrg
-OL,26,AydDIrgzdDIrg
-PN,61013
-SC,0013
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD13/14
-OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CCO3406 OBEJO            @C 11  11 INCI
-OL,8,FCO8204 ALMEDINILLA      @F  0   0 INCI
-OL,9,ACO8405 LA GRANJUELA     EA 12  12 INCI
-OL,10,ECO8405 LA GRANJUELA     EE 12  12 INCI
-OL,11,CGR3100 DOMINGO PEREZ GRA@C 14  14 INCI
-OL,12,FGR3201 PINOS GENIL      @F  0   6 INCI
-OL,13,CGR5209 MOTRIL           @C  1   1 INCI
-OL,14,FGR780a BAZA             @F  0   0 INCI
+OL,7,CCO3406 OBEJO            @C  6   6 INCI
+OL,8,FCO3406 OBEJO            @F  6   6 INCI
+OL,9,CCO3406 OBEJO            @C 11  11 INCI
+OL,10,FCO3406 OBEJO            @F 11  11 INCI
+OL,11,CCO8204 ALMEDINILLA      @C  0   0 INCI
+OL,12,ECO8405 LA GRANJUELA     EE 12  12 INCI
+OL,13,ACO8405 LA GRANJUELA     EA 12  12 INCI
+OL,14,FGR3201 PINOS GENIL      @F  0   6 INCI
 OL,15,CHU4103 LA PALMA CONDADO @C  7   8 INCI
 OL,16,FHU4103 LA PALMA CONDADO @F  7   8 INCI
 OL,17,CHU4103 LA PALMA CONDADO @C  8   7 INCI
 OL,18,FHU4103 LA PALMA CONDADO @F  8   7 INCI
 OL,19,AHU6109 MANZANILLA       EA  3   3 INCI
 OL,20,EHU6109 MANZANILLA       EE  3   3 INCI
-OL,21,CMA7401 RONDA            @C  0   9 INCI
+OL,21,CJA4302 ALCALA LA REAL   @C  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrgsdHQrb
-PN,61014
-SC,0014
+OL,26,@idJUrg_rdjdJUrdmdISrg}dFMr`
+PN,61012
+SC,0012
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD14/14
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD12/12
 OL,2,C]T u%e5j  A]CANDALUCIA
-OL,3,S########### BActualizado:   24/12 11:40
+OL,3,S########### BActualizado:   24/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CMA7401 BENAOJAN         @C  6   6 INCI
+OL,7,CMA7401 RONDA            @C  0   9 INCI
 OL,8,FMA7401 BENAOJAN         @F  6   6 INCI
-OL,9,CMA7401 BENAOJAN         @C  9   0 INCI
-OL,10,FSE3304 S.JUAN AZNALFARAC@F  0   0 INCI
-OL,11,CSE3403 TOMARES          @C  0   0 INCI
-OL,12,FSE3403 TOMARES          @F  0   0 INCI
-OL,13,ASE6102 LORA RIO         EA  8  18 INCI
-OL,14,ESE6102 LA PUEBLA INFANTEEE 18   8 INCI
-OL,15,ASE9105 ECIJA            EA  0  12 INCI
-OL,16,ESE9105 ECIJA            EE 12   0 INCI
-OL,17,CA4000R1IZNALLOZ         @C  0   0 INCI
-OL,18,FA4000R1IZNALLOZ         @F  0   0 INCI
+OL,9,CMA7401 BENAOJAN         @C  6   6 INCI
+OL,10,FMA7401 BENAOJAN         @F  9   0 INCI
+OL,11,ASE6102 LORA RIO         EA  8  18 INCI
+OL,12,ESE6102 LA PUEBLA INFANTEEE 18   8 INCI
+OL,13,ASE9105 ECIJA            EA  0  12 INCI
+OL,14,ESE9105 ECIJA            EE 12   0 INCI
+OL,15,CA4000R1IZNALLOZ         @C  0   0 INCI
+OL,16,FA4000R1IZNALLOZ         @F  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdJUrdmdISrgoDGNr`pDGNr`qDGNr`
-OL,26,AuDGNrdwDDHrbxDDHrb
+OL,26,@idJUrg_rdjdJUrdmdISrgpDGNr`qDGNr`rDGNr`
+OL,26,AsDGNrduDDHrbvDDHrb
