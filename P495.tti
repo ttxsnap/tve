@@ -3,17 +3,13 @@ PN,49500
 SC,0000
 PS,8240
 OL,1,D]P5 R`|,|0|0|h<,$|,, G
-OL,2,T]Gtve P5 R*}p~%+jup0sp G24/12/2026
+OL,2,T]Gtve P5 R*}p~%+jup0sp G25/12/2026
 OL,3,T///////*///////////////////////////////
-OL,4,C]A         SORTEO TRIPLEX (JUEVES)
-OL,5,A ]GSORTEO 1 \A]GSORTEO 2 \A]GSORTEO 3 \
-OL,6,B ]MD7 4 4   \B]MD0 9 7   \B]MD6 0 0   \
-OL,7,
-OL,8,
-OL,9,       A]GSORTEO 4 \A]GSORTEO 5 \
-OL,10,      \B]MD8 2 2   \B] D8 9 4   \
-OL,11,
-OL,12,
+OL,4,C]A         SORTEO TRIPLEX (VIERNES)
+OL,5,A ]GSORTEO 1 \A]G 12:00   \A]G 14:00   \
+OL,6,B ]MD5 7 6   \B]MD- - -   \B]MD- - -   \
+OL,9,       A]G 17:00   \A]G 21:15   \
+OL,10,      \B]MD- - -   \B] D- - -   \
 OL,13,D]G     CATEGORIA DE LOS PREMIOS
 OL,14, 1 Tres cifras y mismo orden....150,00 E
 OL,15,F2 Tres cifras y orden distinto..10,00 E

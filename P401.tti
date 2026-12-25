@@ -3,27 +3,26 @@ PN,40100
 SC,0000
 PS,8240
 OL,1,D]     G]  A]G  LA 1    ]      T?905
-OL,2,T]Gtve  ]D   Jueves, 24        T7 j55
+OL,2,T]Gtve  ]D   Viernes, 25       T7 j55
 OL,3,D]G     ]  Q,,,,,,,,,,,,       T *y5
-OL,5,C06.00GNoticias 24 h.CSUB.
-OL,6,C07.00GTelediario matinal.CSUB.ELSE.
-OL,7,
-OL,8,C08.30GLa hora de La 1.CNR-16.CSUB.
-OL,9,
-OL,10,C10.35GMananeros 360.CNR-16.CSUB.ELSE.
-OL,11,
-OL,12,C13.55GInformativo territorial 1.CSUB.
-OL,13,
-OL,14,C14.20GMananeros 360.CNR-16.CSUB.ELSE.
-OL,15,
-OL,16,C14.55GTelediario 1.CSUB.ELSE.
-OL,17,C15.30GDeportes 1CSUB.ELSE.
-OL,18,
-OL,19,C15.35GEl tiempoCSUB.ELSE.
-OL,20,
-OL,21,C15.40GInformativo territorial 2.CSUB.
+OL,4,
+OL,5,C17.45GSesion de tarde.BNR-7.CSUB.AAD.
+OL,6,C     FEl cazador y la reina del hielo
+OL,7,     F (p.434)
+OL,9,C19.25GSesion de tarde.BTP.CSUB.
+OL,10,      FAhora los padres son ellos.
+OL,11,      F(p.435)
+OL,13,C20.55GTelediario 2.CSUB.ELSE.
+OL,14,C21.50GTeledeporte 2.CSUB.ELSE.
+OL,15,C21.55GLa suerte en tus manos.BTP.CSUB.
+OL,16,
+OL,17,C22.00GRuge conmigo.BTP.CSUB.AAD.
+OL,18,      FMufasa, el rey leon (p.436)
+OL,19,
+OL,20,C23.50GCine.BNR-7.CSUB.
+OL,21,      FEmma y el jaguar negro (p.437)
 OL,22,
 OL,23,A]    GMas informacion en RTVE.es
 OL,24,
-OL,26,@rdDITwvdDITwDDHrpTrw
+OL,26,@mdEKrwqdEKrwzDLXrwDDHrpTrw
 FL,3FF,3FF,3FF,3FF,3FF,3FF

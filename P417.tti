@@ -4,38 +4,42 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     G]  A]G24 HORAS  ] Q `<l0xl4h4
-OL,2,T]Gtve  ]D   Viernes,25   Q "a>!uzuj7k4
+OL,2,T]Gtve  ]D   Sabado,26    Q "a>!uzuj7k4
 OL,3,D]G     ]  Q,,,,,,,,,,,,  Q */,$#+'*%*%
-OL,5,C06.00GTD Internacional 24Horas.CSUB.
+OL,5,C06.00GTD Internacional 24H.CSUB.
 OL,6,C07.00GNoticias 24H.CSUB.
-OL,7,C10.00GSintonias Telediario 70o Aniversa
-OL,8,      BTP.CSUB.
-OL,9,C10.16GDiario 24.CSUB.
-OL,10,C14.00GNoticias 24H.CSUB.
-OL,11,C14.55GTelediario 1.CSUB.ELSE.
-OL,12,C15.41GTDP 1.CSUB.ELSE.
-OL,13,C15.50GNoticias 24H.CSUB.
-OL,14,C16.30GObjetivo Planeta.BTP.CSUB.
-OL,15,C17.00GLa Tarde En 24H.BTP.CSUB.
-OL,16,C20.00GNoticias 24H.CSUB.
-OL,17,C20.58GTelediario 2.CSUB.ELSE.
-OL,18,C21.50GTDP 2.CSUB.ELSE.
-OL,19,C22.00GNoticias 24H.CSUB.
-OL,20,C23.30GLa Hora Cultural.BTP.CSUB.
-OL,21,C00.00GNoticias 24H.CSUB.
+OL,7,C10.00GAudiencia Abierta.BTP.
+OL,8,C10.30GNoticias 24H.CSUB.
+OL,9,C14.55GTelediario 1.CSUB.
+OL,10,C15.41GTDP 1.
+OL,11,C15.49GPagina Dos.BTP.
+OL,12,C16.19GObjetivo Planeta.BTP.CSUB.
+OL,13,C16.54G**Cierre Disco Saxo "A Ritmo De S
+OL,14,      CSUB.
+OL,15,C17.00GNoticias 24H.CSUB.
+OL,16,C20.58GTelediario 2.CSUB.
+OL,17,C21.31GInforme Semanal.BNR-7CSUB.
+OL,18,C22.04GNoticias 24H.CSUB.
+OL,19,C23.30GSecuencias En 24.BTP.CSUB.
+OL,20,C00.00GNoticias 24H.CSUB.
+OL,21,C00.30GAtencion Obras.BNR-7CSUB.
+OL,22,      Fc373.Javier Bardem Y Juan Carl...
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@oDO^ou
+OL,26,@jDGNrpsDDHrp}dFMrw
 FL,100,101,300,230,1FF,1FF
 PN,41702
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     G]  A]G24 HORAS  ] Q `<l0xl4h4
-OL,2,T]Gtve  ]D   Viernes,25   Q "a>!uzuj7k4
+OL,2,T]Gtve  ]D   Sabado,26    Q "a>!uzuj7k4
 OL,3,D]G     ]  Q,,,,,,,,,,,,  Q */,$#+'*%*%
-OL,5,C00.30GConversatorios En Casa De America
-OL,6,      BTP.CSUB.
-OL,7,C01.00GNoticias 24H.CSUB.
-OL,8,C02.00GTD Internacional 24Horas.CSUB.
+OL,5,C01.00GNoticias 24H.CSUB.
+OL,6,C01.30GPagina Dos.BTP.
+OL,7,C02.00GTD Internacional 24H.CSUB.
+OL,8,C02.30GAudiencia Abierta.BTP.
+OL,9,C03.00GTD Internacional 24H.CSUB.
+OL,10,C05.30GConversatorios En Casa De America
+OL,11,      BTP.CSUB.
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@mdQcrr
+OL,26,@jDGNrpnDDHrprdQcrr

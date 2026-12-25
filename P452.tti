@@ -9,6 +9,7 @@ OL,4,G00.05FEl ultimo tren.
 OL,5, 02 05FLunaticas en RNE.
 OL,6,G03.05FManana mas.
 OL,7,G03.57FAlborada.
+OL,8,
 OL,9,G04.05FEl despertador de RNE.
 OL,10, 06.00FLas mananas de RNE.
 OL,11,G07.45FInformativo territorial.
@@ -19,7 +20,6 @@ OL,15,G15.00FClasicos populares.
 OL,16,G16.06FLas tardes de RNE.
 OL,17,G19.30F24 horas.
 OL,18,G23.30FMente abierta.
-OL,19,
 OL,20,D]C* Boletines RNE de 5'cada hora.
 OL,21,D]C* Desde las 7:45h hasta las 19:50h:
 OL,22,D]Ccada hora "Informativo Territorial"

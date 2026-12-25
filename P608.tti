@@ -1,25 +1,43 @@
 DE,TVE Internacional HD
-PN,60800
-SC,0000
+PN,60801
+SC,0001
 PS,8240
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
 OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
-OL,3,S########### BActualizado:   25/12 05:40
-OL,4,
+OL,3,S########### BActualizado:   25/12 11:40
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CV  L'OLLERIA            @C410 408 INCI
-OL,8,FA  CREVILLENT           @F527 528 INCI
-OL,9,CA  CREVILLENT           @C528 527 INCI
-OL,10,FA  CREVILLENT           @F528 529 INCI
-OL,11,CA  CREVILLENT           @C529 529 INCI
-OL,12,FA  CREVILLENT           @F529 532 INCI
-OL,13,CA  S.ISIDRO             @C532 529 INCI
-OL,14,EA  COX                  EE541 541 INCI
-OL,15,CMA TORROX               @C935 938 INCI
-OL,16,FMA TORROX               @F935 938 INCI
-OL,17,CMA MARBELLA             @C1053 1053 IN
-OL,18,FCA S.ROQUE              @F1102 1120 IN
+OL,7,CV  SAGUNT/SAGUNTO       @C300 300 INCI
+OL,8,FV  BETERA               @F317 317 INCI
+OL,9,CV  BETERA               @C318 318 INCI
+OL,10,FV  PICASSENT            @F347 347 INCI
+OL,11,CV  L'OLLERIA            @C410 408 INCI
+OL,12,FA  TIBI                 @F478 478 INCI
+OL,13,CA  CREVILLENT           @C527 528 INCI
+OL,14,FA  CREVILLENT           @F528 527 INCI
+OL,15,CA  CREVILLENT           @C528 529 INCI
+OL,16,FA  CREVILLENT           @F529 529 INCI
+OL,17,CA  CREVILLENT           @C529 532 INCI
+OL,18,FA  S.ISIDRO             @F532 529 INCI
+OL,19,CA  ALBATERA             @C533 533 INCI
+OL,20,EA  COX                  EE541 541 INCI
+OL,21,CMA TORROX               @C935 938 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg]rdjdO_rpmdHQrgpdBErbqdBErb
+PN,60802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
+OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
+OL,3,S########### BActualizado:   25/12 11:40
+OL,5, PR       POBLACION       N KMI KMF  C
+OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CMA TORROX               @C935 938 INCI
+OL,8,FMA MIJAS                @F1014 1014 IN
+OL,9,CMA MARBELLA             @C1051 1051 IN
+OL,10,FCA S.ROQUE              @F1097 1097 IN
+OL,11,CCA S.ROQUE              @C1102 1120 IN
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg]rdjdO_rpmdHQrg
-FL,1FF,1FF,1FF,1FF,1FF,1FF

@@ -4,11 +4,11 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA4: Madrid - Cadiz
-OL,3,S########### BActualizado:   25/12 05:40
+OL,3,S########### BActualizado:   25/12 11:40
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  MADRID               @C  6   6 INCI
+OL,7,CJ  GUARROMAN            @C279 279 INCI
 OL,8,FJ  MARMOLEJO            @F340 341 INCI
 OL,9,CSE SEVILLA              @C531 534 INCI
 OL,10,FSE SEVILLA              @F531 534 INCI
@@ -20,5 +20,5 @@ OL,15,CSE SEVILLA              @C535 534 INCI
 OL,16,FSE SEVILLA              @F535 534 INCI
 OL,17,CCA PUERTO REAL          @C668 669 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdjDN\rpmdHQrg
+OL,26,@idJUrg]rdjDN\rpmdHQrgodEKr`
 FL,1FF,1FF,1FF,1FF,1FF,1FF

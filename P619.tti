@@ -5,34 +5,34 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   25/12 05:40
+OL,3,S########### BActualizado:   25/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA2     CORNELLA LLOBREGABC609 606 INCI
 OL,8,FN2     VIDRERES         @F692 692 INCI
-OL,9,CB10    S.COLOMA GRAMENET@C  0   3 INCI
-OL,10,FB10    BARCELONA        BF 10   6 INCI
-OL,11,CB20    S.COLOMA GRAMENETBC 17  18 INCI
-OL,12,FB30    BARBERA VALLES   BF  9  10 INCI
-OL,13,CC15    S.PERE RIBES     @C  2  44 INCI
-OL,14,FC25    S.SADURNI D'OSORM@F197 196 INCI
-OL,15,AC28    ALT ANEU         EA 51  50 INCI
-OL,16,FC28    ALT ANEU         AF 56  49 NEVA
-OL,17,CC32    PREMIA DALT      @C 90  90 INCI
+OL,9,CAP7    S.CUGAT VALLES   @C160 160 INCI
+OL,10,FB10    S.COLOMA GRAMENET@F  0   3 INCI
+OL,11,CB10    BARCELONA        BC 10   6 INCI
+OL,12,FB20    S.COLOMA GRAMENETBF 17  18 INCI
+OL,13,CB30    BARBERA VALLES   BC  9  10 INCI
+OL,14,FC15    S.PERE RIBES     @F  2  44 INCI
+OL,15,CC25    S.SADURNI D'OSORM@C197 196 INCI
+OL,16,EC28    ALT ANEU         EE 51  50 INCI
+OL,17,CC28    ALT ANEU         AC 56  49 NEVA
 OL,18,FC33    BARCELONA        BF 77  81 INCI
 OL,19,CC58    BARCELONA        BC  0   3 INCI
 OL,20,FC58    RIPOLLET         BF  7   6 INCI
 OL,21,CC58    BADIA VALLES     BC  9  10 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgodGOq`tDGNq`TqbvDH
-OL,26,APrdwDFLq`xDFLq`ydFMq`}DIRqb
+OL,26,@idJUrg_rdjDJTTgmdISrgodGOq`qDJTqbuDGNq`
+OL,26,ATqbwDHPrdxDFLq`yDFLq`}DIRqb
 PN,61902
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   25/12 05:40
+OL,3,S########### BActualizado:   25/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CC147   ALT ANEU         AC135 138 NEVA
@@ -40,6 +40,8 @@ OL,8,FL500   LA VALL BOI      AF 19  15 NEVA
 OL,9,AGI400  TOSES            EA  3   4 NEVA
 OL,10,EGI400  TOSES            EE  3   4 INCI
 OL,11,CBV1201 OLESA MONTSERRAT @C  2   3 INCI
-OL,12,EBV4031 CASTELLAR N'HUG  EE 11  26 INCI
+OL,12,FBV2127 VILAFRANCA PENEDE@F  0   0 INCI
+OL,13,ABV4031 CASTELLAR N'HUG  EA 11  26 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDJTTgmdISrgoDFLq`pDIRrd
+OL,26,@idJUrg_rdjDJTTgmdISrgoDFLq`pDIRrdtDLXqb
+OL,26,A

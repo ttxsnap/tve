@@ -4,14 +4,15 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA2: Madrid - Barcelona
-OL,3,S########### BActualizado:   25/12 05:10
-OL,4,
+OL,3,S########### BActualizado:   25/12 11:10
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CZ  MONREAL ARIZA        @C185 186 INCI
-OL,8,FHU FRAGA                @F438 436 INCI
-OL,9,CHU FRAGA                @C443 432 NIEB
-OL,10,FB  CORNELLA LLOBREGAT   BF609 606 INCI
+OL,7,CM  S.FERNANDO HENARES   @C 18  18 INCI
+OL,8,FM  ALCALA HENARES       @F 32  32 INCI
+OL,9,CZ  MONREAL ARIZA        @C185 186 INCI
+OL,10,FHU FRAGA                @F438 436 INCI
+OL,11,CHU FRAGA                @C443 432 NIEB
+OL,12,FB  CORNELLA LLOBREGAT   BF609 606 INCI
 OL,13,
 OL,14,
 OL,15,
@@ -24,5 +25,5 @@ OL,21,
 OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
-OL,26,@idJUrg]rdmdHQrgrdEKq`
+OL,26,@idJUrg]rdmdHQrgpdDIr`tdEKq`
 FL,1FF,1FF,1FF,1FF,1FF,1FF

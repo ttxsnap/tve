@@ -4,20 +4,23 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
 OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   25/12 05:40
+OL,3,S########### BActualizado:   25/12 11:40
 OL,4,
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CMU33   MURCIA           @C  7   9 INCI
-OL,8,FN340a  TOTANA           @F614 614 INCI
-OL,9,CRM517  CARAVACA CRUZ    @C  4   5 INCI
-OL,10,FRM517  CARAVACA CRUZ    @F  5   4 INCI
-OL,11,CRM560  ALCANTARILLA     @C  9   9 INCI
-OL,12,FRM560  ALCANTARILLA     @F  9   9 INCI
+OL,7,CA30    MURCIA           @C157 157 INCI
+OL,8,FRM2    FUENTE ALAMO MURC@F 28  28 INCI
+OL,9,CMU33   MURCIA           @C  7   9 INCI
+OL,10,FRMF4   MURCIA           @F  0   0 INCI
+OL,11,CRM517  CARAVACA CRUZ    @C  4   5 INCI
+OL,12,FRM517  CARAVACA CRUZ    @F  5   4 INCI
 OL,13,CRM560  ALCANTARILLA     @C  9   9 INCI
 OL,14,FRM560  ALCANTARILLA     @F  9   9 INCI
-OL,15,CRMF35  CARTAGENA        @C 22  22 INCI
-OL,16,FRMF35  CARTAGENA        @F 22  22 INCI
+OL,15,CRM560  ALCANTARILLA     @C  9   9 INCI
+OL,16,FRM560  ALCANTARILLA     @F  9   9 INCI
+OL,17,CRMF28  TORRE-PACHECO    @C  9   9 INCI
+OL,18,FRMF35  CARTAGENA        @F 22  22 INCI
+OL,19,CRMF35  CARTAGENA        @C 22  22 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
+OL,26,@idJUrg_rdmdISrgpdGOr`
 FL,1FF,1FF,1FF,1FF,1FF,1FF

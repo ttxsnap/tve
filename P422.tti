@@ -4,40 +4,42 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D Jueves,24    INTERNACIONAL
+OL,2,T]Gtve C]  D Viernes,25   INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
 OL,5,C06.00GNoticias 24H.CSUB.
-OL,6,C07.00GTelediario Matinal.CSUB.
-OL,7,C08.30GLa Hora De La 1.CNR-16CSUB.
-OL,8,C10.35GMananeros 360.CNR-16CSUB.
-OL,9,C14.55GTelediario 1.CSUB.
-OL,10,C15.35GSaber Y Ganar.BTP.CSUB.
-OL,11,C16.20GCifras Y Letras.BTP.CSUB.
-OL,12,C16.50GLa Promesa.CNR-12CSUB.
-OL,13,      Fc963.La Promesa.
-OL,14,C17.40Fc964.La Promesa..
-OL,15,C18.55GValle Salvaje.CNR-12CSUB.
-OL,16,      Fc526.Episodio 526.
-OL,17,C19.40Fc527.Episodio 527..
-OL,18,C20.30GTelediario 2.CSUB.
-OL,19,C21.00GMensaje Navidad Sm El Rey.BTP.
-OL,20,      Fc01.Mensaje Navidad Sm El Rey.
-OL,21,C21.10GTelepasion 2026.BTP.CSUB.
+OL,6,C07.00GNoticias 24H.CSUB.
+OL,7,C10.15GDe Tapas Por Espana.BTP.CSUB.
+OL,8,C11.08GDe Tapas Por Espana.BTP.CSUB.
+OL,9,C11.53GDe Tapas Por Espana.BTP.CSUB.
+OL,10,C12.40GViaje Al Centro De La Tele.
+OL,11,      BTP.CSUB.
+OL,12,      Fc117.70 Superestrellas (Karaoke).
+OL,13,C14.55GTelediario 1.CSUB.
+OL,14,C15.45GReyes Contra Santa.BNR-7CSUB.
+OL,15,      Fc01.Reyes Contra Santa.
+OL,16,C17.20GLa Pequena Suiza.BNR-7CSUB.
+OL,17,      Fc01.La Pequena Suiza.
+OL,18,C18.45GRosario.De Ley.BTP.CSUB.
+OL,19,C20.00GViaje Al Centro De La Tele.
+OL,20,      BTP.CSUB.
+OL,21,      Fc82.El Ultimo Guateque.
 OL,23,A]GComo ver TVE Internacional ]A  D 1/2
-OL,26,@idISr`pdDITwDBDrw
+OL,26,@idISr`oDLXTwpDLXTwqDLXTwxdGOTwydISTw}DG
+OL,26,ANrjDBDrw
 PN,42202
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D Jueves,24    INTERNACIONAL
+OL,2,T]Gtve C]  D Viernes,25   INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C22.10GYo Sigo Siendo Aquel - Raphael.
-OL,6,      BTP.CSUB.
-OL,7,C23.15GNoche De Cuentos - Camilo.BTP.CSU
-OL,8,C00.25GViaje Al Centro De La Tele.
-OL,9,      BTP.CSUB.
-OL,10,      Fc117.70 Superestrellas (Karaoke).
-OL,11,C02.45GNoticias 24H.CSUB.
+OL,5,C20.55GTelediario 2.CSUB.
+OL,6,C21.50GTDP 2.CSUB.
+OL,7,C22.00GCifras Y Letras Especiales.
+OL,8,      BTP.CSUB.
+OL,9,C22.50GExplota, Explota.BTP.CSUB.
+OL,10,      Fc01.Explota, Explota.
+OL,11,C00.35G25 Anos Dando Estopa.BTP.
+OL,12,C01.55GNoticias 24H.CSUB.
 OL,23,A]GComo ver TVE Internacional ]A  D 2/2
-OL,26,@idISr`DBDrw
+OL,26,@idISr`sdEKTwDBDrw
