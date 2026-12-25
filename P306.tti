@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,B]Wh<|hth4|,0|l4|  |h4|l4xh<|APREDICCION
-OL,3,B]Wj=j?~5 5n5  j5  |j=A24/dic/26
-OL,4,B]W*%/*%+%/,!/*%/,$/.%/.%/*%/ ,,,,,,,,,
-OL,5, Cielos  poco nubosos, con intervalos de
-OL,6, nubes  bajas  en el area del Estrecho y
-OL,7, vertiente    mediterranea   occidental.
-OL,8, Temperaturas  minimas en descenso o sin
-OL,9, cambios,  salvo  en  ascenso en el area
-OL,10, del  Estrecho;  maximas  en descenso en
-OL,11, los   litorales,   en   ascenso  en  el
-OL,12, interior  oriental  y con pocos cambios
-OL,13, en  el  resto.  Heladas  debiles  en el
-OL,14, interior   oriental.   Vientos   flojos
-OL,15, variables,  predominando  la componente
-OL,16, este  con  intervalos  moderados  en la
-OL,17, vertiente  atlantica. Levante fuerte en
-OL,18, el  Estrecho, con rachas que pueden ser
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Almeria  A18F  9 W5GHuelva     A17F  8
-OL,21, Cadiz    A17F  8 W5GJaen       A14F  4
-OL,22, Cordoba  A16F  3 W5GMalaga     A18F  5
-OL,23, Granada  A14F  2 W5GSevilla    A19F  6
-OL,26,@jDSfrgndJUrpoDKVrppDHPrtqDRdrprDIRrpudM
-OL,26,A[rrydGOrp|DCFrt}DABrpWrr~DABrwVrp
-FL,100,100,100,100,1FF,1FF
-PN,30602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,B]Wh<|hth4|,0|l4|  |h4|l4xh<|APREDICCION
 OL,3,B]Wj=j?~5 5n5  j5  |j=A25/dic/26
 OL,4,B]W*%/*%+%/,!/*%/,$/.%/.%/*%/ ,,,,,,,,,
 OL,5, Cielos  poco  nubosos o despejados, con
@@ -58,4 +28,31 @@ OL,22, Cordoba  A17F  2 W5GMalaga     A20F  9
 OL,23, Granada  A17F  4 W5GSevilla    A21F  7
 OL,26,@jDSfrgnDRdrpoDRdrppDO^rtqdISrptDEJrpudO
 OL,26,A_rrydLYrp|DCFrt}DABrpWrr~DABrwVrp
+FL,100,100,100,100,1FF,1FF
+PN,30602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,B]Wh<|hth4|,0|l4|  |h4|l4xh<|APREDICCION
+OL,3,B]Wj=j?~5 5n5  j5  |j=A26/dic/26
+OL,4,B]W*%/*%+%/,!/*%/,$/.%/.%/*%/ ,,,,,,,,,
+OL,6, Cielos   poco   nubosos  o  despejados.
+OL,7, Temperaturas  minimas en descenso o sin
+OL,8, cambios  en  la  mitad  occidental y en
+OL,9, ascenso   generalizado   en  el  resto,
+OL,10, notable   en  puntos  de  las  sierras;
+OL,11, maximas  sin  cambios  en  las campinas
+OL,12, sevillana  y gaditana, en ascenso en el
+OL,13, resto,    notable   en   la   vertiente
+OL,14, mediterranea. Heladas debiles en Sierra
+OL,15, Morena.  Vientos  flojos variables, con
+OL,16, intervalos moderados en los litorales.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Almeria  A21F 13 W5GHuelva     A21F  4
+OL,21, Cadiz    A18F  8 W5GJaen       A19F  9
+OL,22, Cordoba  A19F  2 W5GMalaga     A24F 10
+OL,23, Granada  A21F  7 W5GSevilla    A21F  4
+OL,26,@jDSfrgoDHPrtsDABrpeTwvdDIrpXrr|DCFrt}DA
+OL,26,ABrpWrr~DABrwVrp
 FL,100,100,100,100,1FF,1FF

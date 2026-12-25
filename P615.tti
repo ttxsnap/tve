@@ -5,35 +5,38 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CCANARIAS
-OL,3,S########### BActualizado:   24/12 23:40
+OL,3,S########### BActualizado:   25/12 05:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CLP3    BRENA ALTA       @C 15  15 INCI
-OL,8,FTF5    LA OROTAVA       @F 32  32 INCI
-OL,9,CTF5    GARACHICO        @C 61  62 INCI
-OL,10,FTF5    EL TANQUE        @F 62  61 INCI
+OL,7,CGC1    TELDE            @C  8   8 INCI
+OL,8,FLP3    BRENA ALTA       @F 15  15 INCI
+OL,9,CLZ2    ARRECIFE         @C  0   0 INCI
+OL,10,FTF5    GARACHICO        @F 61  62 INCI
 OL,11,CTF5    EL TANQUE        @C 62  61 INCI
-OL,12,FLZ10   HARIA            @F 16  21 INCI
+OL,12,FTF5    EL TANQUE        @F 62  61 INCI
 OL,13,CLZ10   HARIA            @C 16  21 INCI
-OL,14,FTF82   EL TANQUE        @F  9   9 INCI
+OL,14,FLZ10   HARIA            @F 16  21 INCI
 OL,15,CTF82   EL TANQUE        @C  9   9 INCI
-OL,16,EGC605  TEJEDA           EE  0   5 INCI
-OL,17,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
-OL,18,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
-OL,19,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
+OL,16,FTF82   EL TANQUE        @F  9   9 INCI
+OL,17,AGC605  TEJEDA           EA  0   5 INCI
+OL,18,FTF352  LA GUANCHA       @F  2   2 INCI
+OL,19,CTF352  LA GUANCHA       @C  2   2 INCI
 OL,20,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
-OL,21,CTF436  BUENAVISTA NORTE @C 10  20 INCI
+OL,21,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgodEKTgtdEKrdudEKrd
+OL,26,@idJUrg_rdmdISrgpdEKTgudEKrdvdEKrd
 PN,61502
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CCANARIAS
-OL,3,S########### BActualizado:   24/12 23:40
+OL,3,S########### BActualizado:   25/12 05:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,ATF445  BUENAVISTA NORTE EA  4   4 INCI
+OL,7,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
+OL,8,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
+OL,9,CTF436  BUENAVISTA NORTE @C 10  20 INCI
+OL,10,ETF445  BUENAVISTA NORTE EE  4   4 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg

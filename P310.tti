@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
-OL,3,E]Pb j5 n moj=5o5bj=5n G24/dic/26
-OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
-OL,5, Intervalos    nubosos    de   madrugada
-OL,6, tendiendo  a  poco  nuboso o despejado.
-OL,7, Brumas  y  probables  nieblas matinales
-OL,8, que  podran ser mas densas en La Mancha
-OL,9, de Ciudad Real y Albacete. Temperaturas
-OL,10, minimas   con  cambios  ligeros  en  el
-OL,11, sureste  y el norte y en descenso en el
-OL,12, resto;  maximas  en  ascenso,  que sera
-OL,13, notable  en la Serrania de Guadalajara,
-OL,14, Parameras, Serrania de Cuenca y notable
-OL,15, en  Alcaraz y La Mancha de Ciudad Real.
-OL,16, Heladas debiles en zonas de montana del
-OL,17, nordeste   y   de   forma  dispersa  en
-OL,18, Albacete.  Vientos flojos variables con
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Albacete A13F  0 W5GTarancon   A13F  0
-OL,21, C.Real   A13F  1 W5GGuadalajaraA16F  2
-OL,22, Cuenca   A15F -1 W5GToledo     A13F  3
-OL,23, PuertollaA14F  2 W5GTalavera R.A15F -1
-OL,26,@jDSfrgpDEJrpRrprDABrttDEJrpgrpuDKVrtvDI
-OL,26,ARrtxDEJrrbTw|dM[rw
-FL,100,100,100,100,1FF,1FF
-PN,31002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
 OL,3,E]Pb j5 n moj=5o5bj=5n G25/dic/26
 OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
 OL,5, Cielos  poco  nubosos  o despejados con
@@ -58,4 +28,33 @@ OL,22, Cuenca   A19F  1 W5GToledo     A16F  1
 OL,23, PuertollaA17F  1 W5GTalavera R.A16F  1
 OL,26,@jDSfrgodN]rtsdN]TwerttDQbrtvDO^rpwDMZrp
 OL,26,AyDABrrzDABrp|dM[rw
+FL,100,100,100,100,1FF,1FF
+PN,31002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
+OL,3,E]Pb j5 n moj=5o5bj=5n G26/dic/26
+OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
+OL,5, Cielos  poco  nubosos  o despejados con
+OL,6, intervalos  ocasionales de nubes altas.
+OL,7, Temperaturas    minimas    en   ascenso
+OL,8, generalizado,  salvo  en el noroeste de
+OL,9, Toledo  y  Guadalajara donde se esperan
+OL,10, descensos.   Temperaturas   maximas  en
+OL,11, ascenso  en el valle del Segura y en el
+OL,12, entorno  de  Puertollano,  y  con pocos
+OL,13, cambios   en  el  resto.  Podria  darse
+OL,14, alguna helada debil y dispersa en zonas
+OL,15, llanas  de la Comunidad. Vientos flojos
+OL,16, variables   con   predominio   de   las
+OL,17, componentes norte y oeste.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Albacete A18F  2 W5GTarancon   A15F  4
+OL,21, C.Real   A16F  0 W5GGuadalajaraA18F  2
+OL,22, Cuenca   A20F  3 W5GToledo     A16F  2
+OL,23, PuertollaA18F  3 W5GTalavera R.A16F  1
+OL,26,@jDSfrgoDIRrtrDO^rpudO_rtvDHPrr|dM[rw
+OL,26,A
 FL,100,100,100,100,1FF,1FF

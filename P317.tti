@@ -5,28 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
-OL,3,G]Q= zu  =1= ?>5=55555=1=5A  24/dic/26
-OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
-OL,6, Poco  nuboso  o despejado, sin descarta
-OL,7, alguna bruma o banco de niebla matinal.
-OL,8, Temperaturas  minimas  sin cambios o en
-OL,9, ligero  descenso, y maximas sin cambios
-OL,10, o  en  ligero  ascenso.  Alguna  helada
-OL,11, debil   y   dispersa   en   el   norte.
-OL,12, Predominara  el  viento  del  noreste y
-OL,13, este, flojo.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Badajoz  A17F  3 W5GCaceres    A14F  4
-OL,23, Merida   A16F  4 W5GPlasencia  A14F  4
-OL,26,@jDSfrgpDHPrtqDKVrpsDABrrtdEKrp~DKVrpDA
-OL,26,ABrr
-FL,100,100,100,100,1FF,1FF
-PN,31702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
 OL,3,G]Q= zu  =1= ?>5=55555=1=5A  25/dic/26
 OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
 OL,6, Poco  nuboso o despejado, sin descartar
@@ -41,4 +19,24 @@ OL,22, Badajoz  A18F  3 W5GCaceres    A16F  3
 OL,23, Merida   A16F  3 W5GPlasencia  A16F  4
 OL,26,@jDSfrgoDQbrzpDKVrtqDO^rpsdHQrz~DKVrpDA
 OL,26,ABrr
+FL,100,100,100,100,1FF,1FF
+PN,31702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
+OL,3,G]Q= zu  =1= ?>5=55555=1=5A  26/dic/26
+OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
+OL,6, Poco    nuboso    o    despejado,   con
+OL,7, probabilidad   de   brumas   y  nieblas
+OL,8, matinales  dispersas,  mas probables en
+OL,9, los  valles  del  Tajo  y del Guadiana.
+OL,10, Temperaturas con cambios ligeros. No se
+OL,11, descarta    alguna   helada   debil   y
+OL,12, dispersa. Viento flojo variable.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Badajoz  A16F  1 W5GCaceres    A15F  3
+OL,23, Merida   A15F  1 W5GPlasencia  A15F  4
+OL,26,@jDSfrgpdLYrpsDP`rr~DKVrpDABrr
 FL,100,100,100,100,1FF,1FF

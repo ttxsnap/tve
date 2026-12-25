@@ -5,35 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
-OL,3,D]Qb1n5oj=jn1j=*-|   G24/dic/26
-OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,5, Poco nuboso en las islas orientales con
-OL,6, intervalos matinales en el norte y este
-OL,7, y  con  calima a partir del mediodia en
-OL,8, Lanzarote  y Fuerteventura, afectando a
-OL,9, Gran  Canaria desde ultimas horas de la
-OL,10, tarde. En el resto de islas, intervalos
-OL,11, nubosos  con  predominio  de los cielos
-OL,12, nubosos en el norte en especial durante
-OL,13, la  primera mitad del dia. Temperaturas
-OL,14, con  pocos  cambios  en  general  salvo
-OL,15, ligeros ascenso de las maximas en zonas
-OL,16, orientadas  al norte y oeste. Viento de
-OL,17, componente   este   en   la   provincia
-OL,18, oriental  con  intervalos  de fuerte en
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A23F 17 W5GLas Palmas A22F 20
-OL,21, P.RosarioA23F 18 W5GS.S.Gomera A23F 18
-OL,22, S.C.PalmaA20F 19 W5GTenerife   A23F 19
-OL,23, Valverde A19F 14 W5G
-OL,26,@jDSfrgodQcrtqdJUrzuDLXrtwdLYrp
-FL,100,100,100,100,1FF,1FF
-PN,30802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
 OL,3,D]Qb1n5oj=jn1j=*-|   G25/dic/26
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
 OL,5, Despejado  con  intervalos matinales en
@@ -56,4 +27,33 @@ OL,21, P.RosarioA21F 17 W5GS.S.Gomera A22F 19
 OL,22, S.C.PalmaA21F 16 W5GTenerife   A21F 17
 OL,23, Valverde A18F 14 W5G
 OL,26,@jDSfrgndKWrprdEKrpuDQbrtzDSfrp
+FL,100,100,100,100,1FF,1FF
+PN,30802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
+OL,3,D]Qb1n5oj=jn1j=*-|   G26/dic/26
+OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
+OL,5, Despejado   con  calima,  remitiendo  a
+OL,6, partir   del   mediodia   o  la  tarde.
+OL,7, Temperaturas  con  pocos  cambios  o en
+OL,8, ligero  descenso.  Baja probabilidad de
+OL,9, heladas  debiles  en  El  Teide. Viento
+OL,10, moderado  del sureste con intervalos de
+OL,11, fuerte.  Se  esperan rachas muy fuertes
+OL,12, en zonas bajas y medianias del norte de
+OL,13, El  Hierro,  que pueden alcanzar los 90
+OL,14, km/h.  En  el resto de islas montanosas
+OL,15, no  se descartan las rachas muy fuertes
+OL,16, en  zonas  altas  a partir de la tarde,
+OL,17, salvo  en  La  Gomera que se esperan de
+OL,18, madrugada.  En Tenerife son probables y
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Arrecife A21F 16 W5GLas Palmas A21F 18
+OL,21, P.RosarioA21F 17 W5GS.S.Gomera A21F 18
+OL,22, S.C.PalmaA21F 15 W5GTenerife   A21F 17
+OL,23, Valverde A17F 14 W5G
+OL,26,@jDSfrgnDKVrtqdEKrrtDLXrtvdQcTw
 FL,100,100,100,100,1FF,1FF

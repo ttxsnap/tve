@@ -5,32 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
-OL,3,A]Tjj5,5  , o~5  j=n  G24/dic/26
-OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
-OL,6, Cielo  poco  nuboso  con  intervalos de
-OL,7, nubes  altas.  Temperaturas  minimas en
-OL,8, descenso  salvo en el interior norte de
-OL,9, Castellon,  que  ascienden;  maximas en
-OL,10, ascenso,  notable  en el interior de la
-OL,11, mitad  norte. Heladas debiles en puntos
-OL,12, del  interior de Alicante. Viento flojo
-OL,13, de  componente oeste, con intervalos de
-OL,14, moderado   en   el  interior  norte  de
-OL,15, Castellon por la manana.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Alicante A18F  6 W5GDenia      A18F  8
-OL,21, CastellonA17F  6 W5GValencia   A19F  6
-OL,22, Elche    A19F  5 W5GVinaros    A16F  8
-OL,23, Gandia   A18F  7 W5GAlcoy      A17F  5
-OL,26,@jDSfrgodO_rtqDDHrw_rpsDLXrrwDDHrwTTw|DK
-OL,26,AVrr}DDHrwdBErt
-FL,100,100,100,100,1FF,1FF
-PN,31602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
 OL,3,A]Tjj5,5  , o~5  j=n  G25/dic/26
 OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
 OL,6, Cielo  poco  nuboso  con  intervalos de
@@ -49,4 +23,29 @@ OL,22, Elche    A24F  7 W5GVinaros    A17F  8
 OL,23, Gandia   A22F  8 W5GAlcoy      A22F  9
 OL,26,@jDSfrgpDP`rtqdLYrprDABrrvDFLrt|DKVrr}DD
 OL,26,AHrwdBErt
+FL,100,100,100,100,1FF,1FF
+PN,31602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
+OL,3,A]Tjj5,5  , o~5  j=n  G26/dic/26
+OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
+OL,6, Cielo  despejado.  Temperaturas minimas
+OL,7, en  ligero ascenso; maximas en descenso
+OL,8, en el litoral de Castellon y Valencia y
+OL,9, con  pocos  cambios en el resto. Viento
+OL,10, flojo   de   direccion   variable,  con
+OL,11, predominio   de   la  componente  oeste
+OL,12, durante   la  primera  mitad  del  dia,
+OL,13, tendiendo  por  la  tarde  a  flojo del
+OL,14, noroeste en el litoral.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Alicante A21F 11 W5GDenia      A19F 11
+OL,21, CastellonA19F  8 W5GValencia   A19F  9
+OL,22, Elche    A24F  9 W5GVinaros    A17F 10
+OL,23, Gandia   A19F 10 W5GAlcoy      A23F 11
+OL,26,@jDSfrgnDQbrtoDKVrppdLYrwrdJUrwtdRert|DK
+OL,26,AVrr}DDHrwdBErt
 FL,100,100,100,100,1FF,1FF

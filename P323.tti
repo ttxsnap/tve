@@ -5,33 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,D]S|l4|l4||4|h4|l4|h<|h<|  4 SPREDICCION
-OL,3,D]Sn5/l4j j5n1j=*-| (= G24/dic/26
-OL,4,D]S/*%/.%*/ /.%/*%/*%/*-/  % S,,,,,,,,,
-OL,6, Intervalos  de nubes altas durante toda
-OL,7, la  jornada  que  tenderan a cielo poco
-OL,8, nuboso al final del dia. Posibilidad de
-OL,9, brumas  al principio y al final del dia
-OL,10, en el entorno de Gijon y zonas aledanas
-OL,11, del  litoral. Minimas en descenso en la
-OL,12, mitad   norte   y  sin  cambios  en  la
-OL,13, Cordillera.  Maximas en aumento, ligero
-OL,14, en  el  litoral  y  notable en la mitad
-OL,15, sur. Heladas debiles dispersas en cotas
-OL,16, altas del extremo sur de la Cordillera.
-OL,17, Viento flojo variable.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aviles   A15F  4 W5GLangreo    A18F  2
-OL,22, Cangas   A20F  3 W5GLlanes     A17F 10
-OL,23, Gijon    A16F  4 W5GOviedo     A16F  3
-OL,26,@jDSfrgodLYrppDKVrtqDSfrtrdJUrweTwsDHPrt
-OL,26,AudGOrpwdGOrr}dBErrDBDrw
-FL,100,100,100,100,1FF,1FF
-PN,32302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,D]S|l4|l4||4|h4|l4|h<|h<|  4 SPREDICCION
 OL,3,D]Sn5/l4j j5n1j=*-| (= G25/dic/26
 OL,4,D]S/*%/.%*/ /.%/*%/*%/*-/  % S,,,,,,,,,
 OL,5, Cielos  poco  nubosos  o despejados con
@@ -50,8 +23,37 @@ OL,17, este  en  el  litoral,  y del sur en el
 OL,18, resto del Principado.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aviles   A16F  4 W5GLangreo    A19F  1
-OL,22, Cangas   A20F  1 W5GLlanes     A16F 10
-OL,23, Gijon    A16F  4 W5GOviedo     A17F  2
+OL,22, Cangas   A19F  2 W5GLlanes     A16F 10
+OL,23, Gijon    A16F  4 W5GOviedo     A18F  2
 OL,26,@jDSfrgnDBDrzrDHPrtuDHPrpvDO^rr}dBErrDB
 OL,26,ADrw
+FL,100,100,100,100,1FF,1FF
+PN,32302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,D]S|l4|l4||4|h4|l4|h<|h<|  4 SPREDICCION
+OL,3,D]Sn5/l4j j5n1j=*-| (= G26/dic/26
+OL,4,D]S/*%/.%*/ /.%/*%/*%/*-/  % S,,,,,,,,,
+OL,5, Cielo  poco  nuboso  al  principio, que
+OL,6, tendera  a  cubrirse  de oeste a este a
+OL,7, partir de la tarde con la llegada de un
+OL,8, frente,   que   dejara  precipitaciones
+OL,9, debiles   o   moderadas   en   todo  el
+OL,10, Principado a ultimas horas. Minimas con
+OL,11, pocos   cambios.   Maximas   en  ligero
+OL,12, ascenso en los litorales, y sin cambios
+OL,13, o  en  ligero  descenso  en  el  resto.
+OL,14, Heladas  debiles en zonas altas del sur
+OL,15, y suroeste. Viento flojo con predominio
+OL,16, de   la  componente  oeste,  rolando  a
+OL,17, noroeste  a  ultimas horas tras el paso
+OL,18, del frente.
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, Aviles   A16F  3 W5GLangreo    A18F  1
+OL,22, Cangas   A18F  0 W5GLlanes     A18F 10
+OL,23, Gijon    A17F  4 W5GOviedo     A17F  1
+OL,26,@jDSfrgndCGrppDKVrpqDABrrrDGNrz^rtsdJUrp
+OL,26,AvdEKrryDGNrz}dBErrDBDrw
 FL,100,100,100,100,1FF,1FF

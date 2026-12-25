@@ -5,35 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
-OL,3,A]Pn1n5  , n5,1, /l4  G24/dic/26
-OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
-OL,5, En  Menorca  y  mitad este de Mallorca,
-OL,6, intervalos nubosos sin descartar alguna
-OL,7, precipitacion      debil     ocasional,
-OL,8, tendiendo  por  la  manana a cielo poco
-OL,9, nuboso; en el resto, cielo poco nuboso.
-OL,10, Temperaturas    nocturnas   con   pocos
-OL,11, cambios  o  en  descenso, sin descartar
-OL,12, alguna  helada debil local en Mallorca,
-OL,13, y   diurnas  en  ascenso.  En  Menorca,
-OL,14, viento  fuerte  del norte con rachas de
-OL,15, 60 a 70 km/h disminuyendo por la manana
-OL,16, a  moderado  del noroeste; en el resto,
-OL,17, viento entre flojo y moderado del oeste
-OL,18, y noroeste.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Ibiza    A17F  7 W5GP.Mallorca A18F  5
-OL,22, LlucmajorA16F  6 W5GMenorca    A17F 12
-OL,23, Mahon    A15F 11 W5GSa Pobla   A18F  4
-OL,26,@jDSfrgoDFLrwUrrpdKWTwtdHQrrwDRdTwDBDrw
-OL,26,A
-FL,100,100,100,100,1FF,1FF
-PN,31902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
 OL,3,A]Pn1n5  , n5,1, /l4  G25/dic/26
 OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
 OL,6, Cielo  poco  nuboso  con  intervalos de
@@ -47,4 +18,24 @@ OL,21, Ibiza    A18F  9 W5GP.Mallorca A20F  5
 OL,22, LlucmajorA19F  7 W5GMenorca    A18F 14
 OL,23, Mahon    A18F 10 W5GSa Pobla   A21F  4
 OL,26,@jDSfrgoDP`rzDBDrw
+FL,100,100,100,100,1FF,1FF
+PN,31902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
+OL,3,A]Pn1n5  , n5,1, /l4  G26/dic/26
+OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
+OL,6, Cielo    poco   nuboso   o   despejado.
+OL,7, Temperaturas   con  pocos  cambios.  En
+OL,8, Menorca  viento  entre flojo y moderado
+OL,9, del  norte  y  noroeste;  en  el resto,
+OL,10, viento flojo o en calma predominando la
+OL,11, componente norte.
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, Ibiza    A19F  9 W5GP.Mallorca A20F  6
+OL,22, LlucmajorA18F  6 W5GMenorca    A18F 11
+OL,23, Mahon    A17F  9 W5GSa Pobla   A19F  6
+OL,26,@jDSfrgDBDrw
 FL,100,100,100,100,1FF,1FF
