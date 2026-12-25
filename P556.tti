@@ -12,16 +12,14 @@ OL,7, Sale:C08:19h.S,j($ GSale:C18:39h.W {5
 OL,8, Pone:C17:40h.S8 c!(0 GPone:C09:06h.Wx?!
 OL,9,T,,,,,,,,,,,,,,,,,,,,,,,,,,,CLuna llena
 OL,10,D]GSANTORAL:\
+OL,11,
 OL,12, Natividad de nuestro Senor Jesucristo
 OL,13, Nuestra Senora del Belen
 OL,14, Santa Anastasia, Santa Eugenia
 OL,15,
 OL,16,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,17,D]GFERIAS Y FIESTAS:  \
-OL,18,
 OL,19, Navidad
-OL,20,
-OL,21,
 OL,22,
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,

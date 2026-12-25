@@ -3,25 +3,25 @@ PN,24600
 SC,0000
 PS,8240
 OL,1,D]GMCLASIFICACION HOCKEY PATINES OK LIGA
+OL,2,
 OL,3,GFechaC22-12-2026
 OL,4,
 OL,5,D]C EQUIPOS     JU GA EM PE FAV CON PUN
 OL,6,
 OL,7,GReus Deportiu  10  8  1  1  42  17  25\
-OL,8,FDep.Liceo      10  7  1  2  29  17  22\
-OL,9,GPons Lleida    10  7  0  3  45  30  21\
-OL,10,FBarcelona       9  6  1  2  37  21  19\
-OL,11,GCP Voltrega     9  6  0  3  34  32  18\
-OL,12,FP.Calafell     10  4  3  3  41  32  15\
-OL,13,GIgualada HC     9  4  2  3  20  17  14\
-OL,14,
+OL,8,FBarcelona      10  7  1  2  41  22  22\
+OL,9,GDep.Liceo      10  7  1  2  29  17  22\
+OL,10,FPons Lleida    10  7  0  3  45  30  21\
+OL,11,GCP Voltrega    10  7  0  3  36  33  21\
+OL,12,FIgualada HC    10  5  2  3  22  18  17\
+OL,13,GP.Calafell     10  4  3  3  41  32  15\
 OL,15,FPas Alcoi      10  4  0  6  37  30  12\
-OL,16,GAdiss Rivas     9  3  3  3  23  33  12\
-OL,17,FCE Noia         9  3  0  6  28  33   9\
-OL,18,GLloret Vila     9  2  3  4  22  32   9\
+OL,16,GLloret Vila    10  3  3  4  27  33  12\
+OL,17,FAdiss Rivas    10  3  3  4  24  35  12\
+OL,18,GCE Noia        10  3  0  7  29  35   9\
 OL,19,FShum Macanet   10  2  2  6  21  36   8\
-OL,20,GCH Caldes       9  1  0  8  16  37   3\
-OL,21,FAmetller O.     9  1  0  8  17  45   3\
+OL,20,GCH Caldes      10  1  0  9  17  41   3\
+OL,21,FAmetller O.    10  1  0  9  18  50   3\
 OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,ACopa Rey

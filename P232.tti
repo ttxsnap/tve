@@ -62,36 +62,6 @@ OL,26,@iDABP~CP~DP~EP~mDGNrwsdEKrpvdISrgydEKrp
 OL,26,A{DCFrp
 FL,100,100,231,233,1FF,1FF
 PN,23203
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]     P5       W| |
-OL,2,D]Gtve P5        W/p   ]DMoto2  ]
-OL,3,T///////*///////////////////////////////
-OL,4,A]CGP E.ROMAGNA        G]A29-11-2026  A]
-OL,5,A]GClasificacion de Carrera
-OL,6,D]G  PILOTOS   P5GPAIS/EQUIPO   TIEMPO
-OL,7,G 1 S. Agius    FAUS/KALEX    B34:09.493
-OL,8,C 2 Alex Escrig FESP/FORWARD    B+02.157
-OL,9,C 3 I.Lekuona   FESP/Ducati     B+02.853
-OL,10,C 4 A.Bautista  FESP/Ducati     B+05.328
-OL,11,G 5 Y.Montella  FITA/Ducati     B+06.615
-OL,12,G 6 A.Surra     FITA/Ducati     B+12.074
-OL,13,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,14,A]GClasificacion de Carrera 2
-OL,15,D]G  PILOTOS   P5GPAIS/EQUIPO   TIEMPO
-OL,16,G 1 N.Bulega    FITA/Ducati   B32:56.372
-OL,17,C 2 I.Lekuona   FESP/Ducati     B+04.696
-OL,18,G 3 Sam Lowes   FGBR/Ducati     B+13.349
-OL,19,C 4 A.Bautista  FESP/Ducati     B+14.928
-OL,20,G 5 Y.Montella  FITA/Ducati     B+17.192
-OL,21,G 6 L.BaldassarrFITA/Ducati     B+18.120
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/3
-OL,24,AFormula 1
-OL,26,@iDABP~CP~DP~EP~mDGNrwsdEKrpvdISrgydEKrp
-OL,26,A{DCFrp
-FL,100,100,231,233,1FF,1FF
-PN,23204
 SC,0003
 PS,8240
 CT,8,T

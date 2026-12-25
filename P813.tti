@@ -4,6 +4,8 @@ SC,0000
 PS,8240
 OL,1,Rpppppppppppppp]DGACETA SORDOS  AGENDA
 OL,2,G]DMTrayecto de 55 minutos de duracion
+OL,3,
+OL,4,
 OL,5, Bilbao City View  pondra en marcha por
 OL,6, un  servicio  especial  de Navidad que
 OL,7, permitira recorrer las principales ca-
@@ -11,7 +13,6 @@ OL,8, lles de Bilbao para contemplar la ilu-
 OL,9, minacion festiva. Los recorridos comen-
 OL,10, zaran el viernes, 4 de diciembre, y es-
 OL,11, taran disponibles hasta el domingo 27.
-OL,12,
 OL,13, El  servicio funcionara los viernes a
 OL,14, domingo, asi  como los  dias 7 y 8 de
 OL,15, diciembre, con  tres  salidas diarias
@@ -26,3 +27,4 @@ OL,23,R,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
 OL,26,@jDRdrwmDLXrpodDIrpqdCGrwrDBDrpsDBDrpudK
 OL,26,AWrpvDFLrtZrtzdDIrz|DIRrr}DLXrw_rt
+FL,7FF,7FF,7FF,7FF,7FF,7FF

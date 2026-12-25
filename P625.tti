@@ -4,8 +4,7 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
 OL,2,C]T u%e5j  A]CPAIS VASCO
-OL,3,S########### BActualizado:   25/12 17:00
-OL,4,
+OL,3,S########### BActualizado:   25/12 23:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,
@@ -19,7 +18,11 @@ OL,14,
 OL,15,
 OL,16,
 OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
 OL,26,@idJUrg_rdjDHPrdmdISrg
-FL,1FF,1FF,1FF,1FF,1FF,1FF

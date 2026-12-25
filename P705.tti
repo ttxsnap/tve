@@ -3,11 +3,12 @@ PN,70500
 SC,0000
 PS,8240
 OL,1,D]MGELECCIONES GENERALES  ]A29 NOV 2026
+OL,2,
 OL,3,MC                  Senado 208 Senadores
+OL,4,
 OL,5,D]G                        99,36 Escrut.
 OL,6,\  79,24 Partici.        20,75 Abstenc.
 OL,7,\   2,00 Blanco           2,20 Nulo
-OL,8,
 OL,9,D]G  29 NOV 2026          23 JUL 2023
 OL,10,D]BPartido    CSen.   BPartido   C Sen.
 OL,11,APP          126      FPP          120
@@ -24,4 +25,5 @@ OL,21,A3e            0      FADELANTE AN   0
 OL,22,AADELANTE AN   0      GAHORA CANAR   0
 OL,23,A                     FALM           0
 OL,24,
+OL,26,@
 FL,100,100,100,100,1FF,1FF

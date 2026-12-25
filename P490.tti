@@ -3,28 +3,30 @@ PN,49000
 SC,0000
 PS,8240
 OL,1,D]P5 R`|,|0|0|h<,$|,, G
-OL,2,T]Gtve P5 R*}p~%+jup0sp G24/12/2026
+OL,2,T]Gtve P5 R*}p~%+jup0sp G25/12/2026
 OL,3,T///////*///////////////////////////////
-OL,4,C]A         SORTEO MI DIA A(JUEVES)
+OL,4,C]A         SORTEO MI DIA A(VIERNES)
 OL,5,
-OL,6,B]MDFecha G]A07 DIC 2006 C]DSuerteG]A11
+OL,6,B]MDFecha G]A07 OCT 1950 C]DSuerteG]A08
 OL,7,
 OL,8,
 OL,9,D]GCATEGORIA  ]AACERTANTES D]GPREMIOS
 OL,10,
-OL,11, 1a (Dia+Mes+Ano)........0.......CBOTE
-OL,12,F2a (Dia+Ano)...........32.......65,00 E
-OL,13, 3a (Mes+Ano)...........83.......32,00 E
-OL,14,F4a (Dia+Mes)..........292.......16,00 E
+OL,11, 1a (Dia+Mes+Ano)........2....3.000,00 E
+OL,12,F2a (Dia+Ano)...........13.......65,00 E
+OL,13, 3a (Mes+Ano)...........36.......32,00 E
+OL,14,F4a (Dia+Mes)..........164.......16,00 E
 OL,15,
-OL,16, 5a (Ano)..............857........8,00 E
-OL,17,F6a (Dia)............3.264........4,00 E
-OL,18,G7a (Mes)............9.812........2,00 E
-OL,19,F8a (No Suerte)......8.779........1,00 E
-OL,21,C    RECAUDACION: 110.805,00 Euros
+OL,16, 5a (Ano)..............392........8,00 E
+OL,17,F6a (Dia)............1.721........4,00 E
+OL,18,G7a (Mes)............5.135........2,00 E
+OL,19,F8a (No Suerte)......4.589........1,00 E
+OL,20,
+OL,21,C     RECAUDACION: 58.942,00 Euros
+OL,22,
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,ASORTEO MI DIA JUEVESBNUEVOS SORTEOS
 OL,26,@ldKWrdqDEJrdsDABoqFrtNTwtDABoqFrtJTwuDA
 OL,26,ABoqJTwvDABoqFrtxDABoqFTwyDABoqFrtzDABoq
-OL,26,B{DABoqFou}DGNrghDFLrd
+OL,26,B{DABoqFou}dGOrghDFLrd
 FL,491,460,6FF,6FF,7FF,100

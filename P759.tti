@@ -3,13 +3,14 @@ PN,75900
 SC,0000
 PS,8240
 OL,1,D]MGELECCIONES GENERALES  ]A29 NOV 2026
+OL,2,
 OL,3,MC     Comunidad de Madrid  38 Diputados
+OL,4,
 OL,5,D]
 OL,6,\MDatos oficiales       100,00 Escrutado
 OL,7,
 OL,8,\  83,03 Partici.        16,96 Abstenc.
 OL,9,\   1,34 Blanco           0,86 Nulo
-OL,10,
 OL,11,D]G  29 NOV 2026          23 JUL 2023
 OL,12,D]BPartido  CDip. %  BPartido  Dip.  %
 OL,13,APP          17 40,04FPP         16 40,5
@@ -24,4 +25,5 @@ OL,21,AFO           0  0,37FRECORTES CE 0  0,1
 OL,22,AIE           0  0,16GPH          0  0,0
 OL,23,Q,,,,,,,,^,,,S,,,,,,,,,,,,Q,,,,,,,,,,,,,
 OL,24,
+OL,26,@
 FL,100,100,100,100,1FF,1FF

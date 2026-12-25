@@ -2,28 +2,30 @@ DE,TVE Internacional HD
 PN,43200
 SC,0000
 PS,8240
-OL,1,C]MDCine en TVE ]C  La 1     ]DSabado
+OL,1,C]MDCine en TVE ]C  La 1     ]DViernes
 OL,2,
 OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4, SESION DE TARDE.
-OL,5,CFECHA EMISION:G26 DICIEMBRECHORA:G17:30
+OL,5,CFECHA EMISION:G25 DICIEMBRECHORA:G17:45
 OL,6,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,7,D]MGSolo en casa 2:perdido en Nueva York
+OL,7,D]MG  El cazador y la reina de hielo
 OL,8,
 OL,9,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,10,CANO:G(1992)   (EE.UU.)  CDURACION:G113'
-OL,11,CDIRECCION:GChris Columbus.
-OL,12,CINTERPRETES:GMacaulay Culkin,Joe Pesci,
-OL,13, Daniel Stern,John Heard,Ctherine O'Hara
-OL,14,
-OL,15,CARGUMENTO:GEn plenas fiesta  navidenas,
-OL,16, el  pequeno Kevin y su  familia estan a
-OL,17, punto de coger un  avion para disfrutar
-OL,18, de unas pequenas vacaciones, pero Kevin
-OL,19, se  equivoca y embarca  en un avion que
-OL,20, lo lleva  a Nueva York, donde  vuelve a
-OL,21, encontrarse solo y desprotegido.
+OL,10,CANO:G(2016)   (EE.UU.)  CDURACION:G110'
+OL,11,CDIRECCION:GCedric Nicolas-Troyan.
+OL,12,CINTERPRETES:GChris Hemsworth, Emily
+OL,13, Blunt,Jessica Chastain,Charlize Theron
+OL,14,CARGUMENTO:GMucho antes de ser apunalada
+OL,15, y vencida  por Blancanieves, la malvada
+OL,16, reina Ravenna fue  testigo  de como  su
+OL,17, hermana  Freya sufria  una desgarradora
+OL,18, traicion y  huia  del reino. Freya vive
+OL,19, desde entonces en un lejano palacio in-
+OL,20, vernal, donde ha  creado una  legion de
+OL,21, cazadores...
 OL,22,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,23,BTP.CSubtitulada.AAudiodescripcion.
-OL,26,@iDP`rpldBErgmDFLrgrDABTg`rgsDDHrgwDRdTw
-OL,26,AxDEJTwdrpydKWrwzDGNTw{DQbrwDP`rw
+OL,23,BNR-7.CSubtitulada.AAudiodescripcion.
+OL,24,
+OL,26,@ldBErgmDFLrgrDABTg`rgsDDHrgvDQbTwxdParw
+OL,26,AyDJTrtzdCGrwOrt|dQcrwDQbrw
+FL,3FF,3FF,3FF,3FF,3FF,3FF

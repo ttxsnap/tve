@@ -4,15 +4,14 @@ SC,0000
 PS,8240
 OL,1,B]DAgrosfera G]DTABLILLA PRECIOS:A1.381
 OL,2,B]T#########G ]ADe 14/12/26 al 20/12/26
+OL,3,
+OL,4,
 OL,5,CLonja de Barcelona
 OL,6, Fuente: Coop. Agro-Alimentarias
 OL,7,
-OL,8,
 OL,9,S7#########################k###########k
 OL,10,S5]DCEREALES  \    SPRECIO j DIFERENCIAj
 OL,11,Supppppppppppppppppppppppppzpppppppppppz
-OL,12,
-OL,13,
 OL,14, Trigo panificable   283 E/TmBC= 00,00
 OL,15,
 OL,16, Trigo forrajero     277 E/TmBC= 00,00
@@ -25,3 +24,4 @@ OL,22,                                    CH>
 OL,23,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
 OL,26,@|dACrtOrw~DSfbm
+FL,2FF,2FF,2FF,2FF,2FF,2FF
