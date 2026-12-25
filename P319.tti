@@ -8,16 +8,14 @@ OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
 OL,3,A]Pn1n5  , n5,1, /l4  G25/dic/26
 OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
 OL,6, Cielo  poco  nuboso  con  intervalos de
-OL,7, nubes altas. No se descarta algun banco
-OL,8, de    niebla   matinal   en   Mallorca.
-OL,9, Temperaturas  en  ascenso especialmente
-OL,10, las   diurnas.  Viento  entre  flojo  y
-OL,11, moderado del oeste y noroeste.
+OL,7, nubes  altas.  Temperaturas en ascenso.
+OL,8, Viento entre flojo y moderado del oeste
+OL,9, y noroeste.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Ibiza    A18F  9 W5GP.Mallorca A20F  5
-OL,22, LlucmajorA19F  7 W5GMenorca    A18F 14
-OL,23, Mahon    A18F 10 W5GSa Pobla   A21F  4
-OL,26,@jDSfrgoDP`rzDBDrw
+OL,21, Ibiza    A19F  6 W5GP.Mallorca A20F  7
+OL,22, LlucmajorA19F  7 W5GMenorca    A18F 15
+OL,23, Mahon    A19F 11 W5GSa Pobla   A21F  5
+OL,26,@jDSfrgDBDrw
 FL,100,100,100,100,1FF,1FF
 PN,31902
 SC,0002
@@ -27,15 +25,18 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
 OL,3,A]Pn1n5  , n5,1, /l4  G26/dic/26
 OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
-OL,6, Cielo    poco   nuboso   o   despejado.
-OL,7, Temperaturas   con  pocos  cambios.  En
-OL,8, Menorca  viento  entre flojo y moderado
-OL,9, del  norte  y  noroeste;  en  el resto,
-OL,10, viento flojo o en calma predominando la
-OL,11, componente norte.
+OL,6, Cielo    poco   nuboso   o   despejado,
+OL,7, aumentando   en  Menorca  a  intervalos
+OL,8, nubosos.  Temperaturas sin cambios o en
+OL,9, ligero   descenso,   en   ascenso   las
+OL,10, nocturnas.  En  Menorca,  viento  entre
+OL,11, flojo  y  moderado de componente norte;
+OL,12, en el resto, viento flojo o en calma de
+OL,13, componente  oeste  girando a componente
+OL,14, norte.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Ibiza    A19F  9 W5GP.Mallorca A20F  6
-OL,22, LlucmajorA18F  6 W5GMenorca    A18F 11
-OL,23, Mahon    A17F  9 W5GSa Pobla   A19F  6
+OL,21, Ibiza    A19F 10 W5GP.Mallorca A21F  7
+OL,22, LlucmajorA19F  6 W5GMenorca    A17F 11
+OL,23, Mahon    A16F 10 W5GSa Pobla   A19F  5
 OL,26,@jDSfrgDBDrw
 FL,100,100,100,100,1FF,1FF

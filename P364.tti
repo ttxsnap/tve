@@ -8,24 +8,25 @@ OL,2,D]W>!  +?!  +4  h4  ($h4
 OL,3,D]W5    5    5  j5  j5j7k4h?!~#} ~#-
 OL,4,D]W5x||05x||05  j5  j5j5j5j5   r#}
 OL,5,D]W/# "+/#  +%  "##!"!"## "! "#! "#!
-OL,6,A]G+VENDIDOS ]ANO FICCION ]GG18/12/2026
+OL,6,A]G+VENDIDOS ]ANO FICCION ]GG24/12/2026
 OL,8,D]PGTituloC/FAutor        P5GANT.P5GSEM.
-OL,9,C 1GIntimo                    C N C   1
+OL,9,C 1GIntimo                    C 1 C   2
 OL,10,F   Isabel Diaz Ayuso     BPlaneta
 OL,11,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,12,C 2GCorona Nostra.  De...     C 1 C   3
-OL,13,F   Nieves Concostrina    BL.E.D Libros
+OL,12,C 2GEl diario intimo del...   C10 C   3
+OL,13,F   Cardenal V. M....     BDebate
 OL,14,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,15,C 3GEstado de golpe.  Una...  C 4 C   3
-OL,16,F   Ernesto Ekaizer       BAkal
+OL,15,C 3GEl gran libro de Karlos...C 6 C   4
+OL,16,F   Karlos Arguinano      BPlaneta
 OL,17,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,18,C 4GEl libro de los motes     C 2 C   2
-OL,19,F   Federico J. Losantos  BEspasa
+OL,18,C 4GCorona Nostra.  De...     C 2 C   4
+OL,19,F   Nieves Concostrina    BL.E.D Libros
 OL,20,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,21,C 5GAmarte                    C 6 C   2
-OL,22,F   Carlos Del Amor       BEspasa
+OL,21,C 5GEl hijo del oligarca      C11 C  13
+OL,22,F   Patrick Radden Keefe  BSeix Barral
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@ndKWrgpdBErtqDBDrdrDFLrt
+OL,26,@ndKWrgpdBErtqDBDrdrDFLrttDGNrtxDHPTw
+OL,26,A
 FL,364,6FF,6FF,6FF,7FF,6FF
 PN,36402
 SC,0002
@@ -36,22 +37,22 @@ OL,2,D]W>!  +?!  +4  h4  ($h4
 OL,3,D]W5    5    5  j5  j5j7k4h?!~#} ~#-
 OL,4,D]W5x||05x||05  j5  j5j5j5j5   r#}
 OL,5,D]W/# "+/#  +%  "##!"!"## "! "#! "#!
-OL,6,A]G+VENDIDOS ]ANO FICCION ]GG18/12/2026
+OL,6,A]G+VENDIDOS ]ANO FICCION ]GG24/12/2026
 OL,8,D]PGTituloC/FAutor        P5GANT.P5GSEM.
-OL,9,C 6GEl gran libro de Karlos...C 9 C   3
-OL,10,F   Karlos Arguinano      BPlaneta
+OL,9,C 6GEl rey de la baraja....   C18 C   3
+OL,10,F   Nacho Nava            BAltamarea
 OL,11,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,12,C 7GFantasma                  C10 C  14
-OL,13,F   Nerea P. De Las Heras BAlfaguara
+OL,12,C 7GAmarte                    C 5 C   3
+OL,13,F   Carlos Del Amor       BEspasa
 OL,14,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,15,C 8GEl director               C14 C   2
-OL,16,F   David Jimenez         BL.D K.O.
+OL,15,C 8GEl libro de los motes     C 4 C   3
+OL,16,F   Federico J. Losantos  BEspasa
 OL,17,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,18,C 9GVidas con nombre....      C 8 C   5
+OL,18,C 9GVidas con nombre....      C 9 C   6
 OL,19,F   ALMUDENA A. /. F....  B
 OL,20,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,21,C10GEl diario intimo del...   C 3 C   2
-OL,22,F   Cardenal V. M....     BDebate
+OL,21,C10GEl director               C 8 C   3
+OL,22,F   David Jimenez         BL.D K.O.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@ndKWrgpdBErtrDHPTwxdFMrr}DGNrt
+OL,26,@ndKWrgpdBErt~dFMrr
 FL,364,6FF,6FF,6FF,7FF,6FF

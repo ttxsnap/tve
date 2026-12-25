@@ -20,7 +20,7 @@ OL,14, en  ascenso  en  el resto, ligero en el
 OL,15, caso de las maximas. Heladas debiles en
 OL,16, puntos  del interior de la mitad norte.
 OL,17, Viento   del  noroeste  en  el  sur  de
-OL,18, Tarragona  y  el  norte  del  Ampurdan,
+OL,18, Tarragona  y  el  norte  del  Ampurdan.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, BarcelonaA19F 11 W5GLleida     A10F  1
 OL,21, Sabadell A19F  6 W5GS.D'Urgel  A18F  2
@@ -37,25 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]P|l4|l4|||h<|h4 h4|hvi4|l4 QPREDICCION
 OL,3,A]Pb1n5  j=j5 j5j?5n5 G26/dic/26
 OL,4,C]P/.%/*% / *%/*-,*-/*%*%/*% Q,,,,,,,,,
-OL,5, Cielo  poco  nuboso  o  despejado,  con
-OL,6, intervalos de nubes bajas en el litoral
-OL,7, al  final  del  dia. Brumas matinales y
-OL,8, probables   bancos   de  niebla  en  la
-OL,9, depresion Central. Temperaturas minimas
-OL,10, con  pocos cambios; maximas en descenso
-OL,11, en  la mitad oriental, en ascenso en el
-OL,12, Pirineo  y  la  depresion Central y con
-OL,13, pocos  cambios  en  el  resto.  Heladas
-OL,14, debiles en el Pirineo. Viento del norte
-OL,15, en  el  Ampurdan  y  flojo de direccion
-OL,16, variable  en el resto, tendiendo por la
-OL,17, tarde   a  flojo  del  nordeste  en  el
-OL,18, litoral   de  la  mitad  oriental,  con
+OL,5, Cielo    poco   nuboso,   con   algunos
+OL,6, intervalos  de  nubes  altas, y algunas
+OL,7, brumas  y bancos de niebla matinales en
+OL,8, la   depresion   Central.  Temperaturas
+OL,9, minimas  en descenso en la divisoria de
+OL,10, los  Pirineos y Valle de Aran, asi como
+OL,11, en  el  litoral  central,  con  cambios
+OL,12, ligeros   en   el   resto;  maximas  en
+OL,13, descenso  en el tercio este, en ascenso
+OL,14, en  los  Pirineos,  Valle  de Aran y la
+OL,15, depresion  Central, y con pocos cambios
+OL,16, en  el  resto.  Heladas  debiles  en el
+OL,17, Pirineo.  Viento  moderado del norte en
+OL,18, el   Ampurdan.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, BarcelonaA17F 10 W5GLleida     A12F  0
-OL,21, Sabadell A18F  6 W5GS.D'Urgel  A20F  2
-OL,22, Figueres A18F  7 W5GReus       A18F  5
-OL,23, Girona   A18F  3 W5GTarragona  A19F  7
-OL,26,@jDSfrgoDIRrtqDDHrwbrtrDKVrptDLXrwvDABrr
-OL,26,AwdGOrpfrw
+OL,20, BarcelonaA17F 10 W5GLleida     A12F  2
+OL,21, Sabadell A18F  6 W5GS.D'Urgel  A20F  0
+OL,22, Figueres A18F  8 W5GReus       A19F  6
+OL,23, Girona   A17F  7 W5GTarragona  A19F  7
+OL,26,@jDSfrgpdFMrwqDABrtrDN\rpbrttDO^rpvdParp
+OL,26,AwDDHrwxdM[rrzDFLrp
 FL,100,100,100,100,1FF,1FF

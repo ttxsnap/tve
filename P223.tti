@@ -6,21 +6,21 @@ CT,8,T
 OL,1,D]     P5D]^ThPE]GLIGA ENDESA FEMENINAD]
 OL,2,T]Gtve P5DG^TjPE]GTEMPORADA 2025/2026 D]
 OL,3,D]     P5D]P   "######################!
-OL,5,CM       JORNADA 13E 19-12-2026
+OL,5,CM       JORNADA 15E 29-12-2026
 OL,7,D]C      Encuentros          Resultados
-OL,9,GAzulmarino     Lointek G.     76 55 AF
-OL,10,EC.Zaragoza     Baxi Ferrol    89 65 AF
-OL,12,GCelta F.       P.Avenida      71 79 AF
-OL,13,EDuran M.E.     Estudiantes    62 59 AF
-OL,15,GHozono G.J.    Kutxabank A    92 71 AF
-OL,16,EImpulso 360    Euskotren      64 54 AF
-OL,18,GSpar Girona    Innova-TSN     83 53 AF
-OL,19,EValencia BC    Cadi La Seu    91 63 AF
+OL,9,GAzulmarino     Innova-TSN      -  - A
+OL,10,EC.Zaragoza     Valencia BC     -  - A
+OL,12,GCelta F.       Duran M.E.      -  - A
+OL,13,EHozono G.J.    Lointek G.      -  - A
+OL,15,GImpulso 360    Kutxabank A     -  - A
+OL,16,EP.Avenida      Estudiantes     -  - A
+OL,18,GEuskotren      Cadi La Seu     -  - A
+OL,19,ESpar Girona    Baxi Ferrol     -  - A
 OL,21,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
 OL,24,A  Euroliga Femenina  BLiga Guerreras
-OL,26,@uDBDrp{dISrt
+OL,26,@tdISrpzdISrt
 FL,227,299,100,100,1FF,1FF
 PN,22302
 SC,0002

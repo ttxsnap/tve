@@ -3,8 +3,6 @@ PN,59100
 SC,0000
 PS,8240
 OL,1,B]MDAgrosfera, sabados, 10:15h, La 2.
-OL,2,
-OL,3,
 OL,4, -Programa especial sobre alimentos y
 OL,5,  recetas de la Navidad. Comenzamos el
 OL,6,  menu jamon iberico y una receta con
@@ -14,6 +12,8 @@ OL,9,
 OL,10, -De segundos, cordero, cabrito, capon o
 OL,11,  merluza. Para el postre, turron, guir-
 OL,12,  lache y roscon.
+OL,13,
+OL,14,
 OL,15, -Y la actualidad de esta semana viene
 OL,16,  marcada por el Consejo de Pesca y el
 OL,17,  acuerdo de posibilidades de pesca en
@@ -26,4 +26,3 @@ OL,23,R,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
 OL,26,@iDHPrpndBErzJrwOrrrDRdrwsdO_rwtDGNrwzdF
 OL,26,AMrp
-FL,2FF,2FF,2FF,2FF,2FF,2FF

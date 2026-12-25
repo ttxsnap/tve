@@ -32,20 +32,17 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
 OL,3,A]Tjj5,5  , o~5  j=n  G26/dic/26
 OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
-OL,6, Cielo  despejado.  Temperaturas minimas
-OL,7, en  ligero ascenso; maximas en descenso
-OL,8, en el litoral de Castellon y Valencia y
-OL,9, con  pocos  cambios en el resto. Viento
-OL,10, flojo   de   direccion   variable,  con
-OL,11, predominio   de   la  componente  oeste
-OL,12, durante   la  primera  mitad  del  dia,
-OL,13, tendiendo  por  la  tarde  a  flojo del
-OL,14, noroeste en el litoral.
+OL,6, Cielo    poco   nuboso,   con   algunos
+OL,7, intervalos de nubes altas. Temperaturas
+OL,8, minimas  en  ligero ascenso; maximas en
+OL,9, descenso en el litoral, y sin cambios o
+OL,10, en  ligero  ascenso en el resto. Viento
+OL,11, flojo de direccion variable.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Alicante A21F 11 W5GDenia      A19F 11
-OL,21, CastellonA19F  8 W5GValencia   A19F  9
-OL,22, Elche    A24F  9 W5GVinaros    A17F 10
-OL,23, Gandia   A19F 10 W5GAlcoy      A23F 11
-OL,26,@jDSfrgnDQbrtoDKVrppdLYrwrdJUrwtdRert|DK
-OL,26,AVrr}DDHrwdBErt
+OL,21, CastellonA19F  7 W5GValencia   A19F  8
+OL,22, Elche    A23F  9 W5GVinaros    A18F 11
+OL,23, Gandia   A19F 11 W5GAlcoy      A23F 12
+OL,26,@jDSfrgpDABrt_rpsdHQrw|DKVrr}DDHrwdBErt
+OL,26,A
 FL,100,100,100,100,1FF,1FF

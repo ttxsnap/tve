@@ -20,7 +20,7 @@ OL,15, en  el  tercio  sur  de  la  Comunidad.
 OL,16, Vientos flojos variables.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A15F -2 W5GMadrid     A15F  2
-OL,22, Buitrago A19F  4 W5GNavacerradaA18F  6
+OL,22, Buitrago A19F  3 W5GNavacerradaA17F  6
 OL,23, Getafe   A15F  1 W5G
 OL,26,@jDSfrgoDBDrzqdGOrtsdKWrpuDIRrpvDQbrr
 OL,26,A
@@ -33,24 +33,19 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G26/dic/26
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
-OL,5, Predominio  de  cielo  poco nuboso, mas
-OL,6, despejado   durante  la  manana  y  con
-OL,7, algunos   intervalos   de  nubes  altas
-OL,8, durante   la  tarde.  Temperaturas  sin
-OL,9, cambios  significativos,  salvo  en  la
-OL,10, Sierra  donde  se  esperan descensos de
-OL,11, las  minimas  y  algun  ligero  ascenso
-OL,12, local  de  las maximas. No se descartan
-OL,13, heladas debiles dispersas en el entorno
-OL,14, de   Aranjuez  y  en  el  Alto  Jarama.
-OL,15, Vientos     flojos    variables,    con
-OL,16, intervalos   de   viento  moderado  del
-OL,17, noroeste  en  zonas  altas de la Sierra
-OL,18, durante la segunda mitad del dia.
+OL,6, Intervalos de nubes altas. Temperaturas
+OL,7, minimas en descenso en la Sierra, donde
+OL,8, se  esperan  al  final  del  dia,  y en
+OL,9, aumento    ligero    en    el    resto.
+OL,10, Temperaturas   maximas  en  aumento  en
+OL,11, zonas  bajas de la Sierra y con cambios
+OL,12, ligeros  en  el  resto.  Posibilidad de
+OL,13, alguna helada debil y dispersa en zonas
+OL,14, bajas  del  valle  del  Tajo  y  de sus
+OL,15, tributarios. Vientos flojos variables.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aranjuez A16F -1 W5GMadrid     A15F  2
-OL,22, Buitrago A19F  1 W5GNavacerradaA18F  3
+OL,21, Aranjuez A16F -2 W5GMadrid     A15F  3
+OL,22, Buitrago A19F  1 W5GNavacerradaA19F  3
 OL,23, Getafe   A15F  1 W5G
-OL,26,@jDSfrgmDSfrpnDN\TwsdCGrtUrztdHQrpuDEJrr
-OL,26,AzdO_rt
+OL,26,@jDSfrgoDABrtpdO_rtrdHQrpuDHPrr
 FL,100,100,100,100,1FF,1FF

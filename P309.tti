@@ -21,9 +21,9 @@ OL,16, litoral,  y  del  sur en el resto de la
 OL,17, Comunidad.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Cabezon  A16F  7 W5GTorrelavegaA15F  6
-OL,21, Potes    A20F  3 W5GReinosa    A17F  3
-OL,22, S.VicenteA14F  7 W5GSantander  A14F  8
-OL,23, Castro   A14F  7 W5G
+OL,21, Potes    A19F  3 W5GReinosa    A17F  2
+OL,22, S.VicenteA14F  7 W5GSantander  A14F  7
+OL,23, Castro   A14F  6 W5G
 OL,26,@jDSfrgoDBDrzsDABrtbrpuDN\rr|DCFrw
 FL,100,100,100,100,1FF,1FF
 PN,30902
@@ -37,22 +37,22 @@ OL,4, ]P/.%/*%/ / *% /*%/.%/*%/*%/Q,,,,,,,,,
 OL,5, Cielo  poco  nuboso  al  principio, que
 OL,6, tendera  a  cubrirse  de oeste a este a
 OL,7, partir de la tarde con la llegada de un
-OL,8, frente,    que    empezara    a   dejar
-OL,9, precipitaciones  debiles  o moderadas a
-OL,10, ultimas  horas  de  la  jornada,  menos
-OL,11, probables  en  la  comarca  de  Campoo.
-OL,12, Temperaturas  en ligero descenso, salvo
-OL,13, en  el litoral donde podria darse algun
-OL,14, ligero  ascenso de las maximas. Heladas
-OL,15, debiles  en  el  entorno  del Ebro y en
-OL,16, zonas  altas del suroeste. Viento flojo
-OL,17, variable  en  el  interior,  con  algun
-OL,18, intervalo  moderado  del  oeste  en  el
+OL,8, frente,    que   podra   dejar   alguna
+OL,9, precipitacion   debil   y   dispersa  a
+OL,10, ultimas    horas    de    la   jornada.
+OL,11, Temperaturas  en ligero descenso, salvo
+OL,12, en  el litoral donde podria darse algun
+OL,13, ligero  ascenso de las maximas. Heladas
+OL,14, debiles  en  el  entorno  del Ebro y en
+OL,15, zonas  altas del suroeste. Viento flojo
+OL,16, variable  en  el  interior,  con  algun
+OL,17, intervalo  moderado  del  oeste  en  el
+OL,18, litoral.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A17F  6 W5GTorrelavegaA16F  5
-OL,21, Potes    A19F  3 W5GReinosa    A17F  0
+OL,20, Cabezon  A16F  6 W5GTorrelavegaA16F  6
+OL,21, Potes    A18F  2 W5GReinosa    A16F  0
 OL,22, S.VicenteA16F  7 W5GSantander  A15F  7
-OL,23, Castro   A16F  7 W5G
-OL,26,@jDSfrgndCGrppDMZrpqdISrrrd@ArzuDMZrtfrz
-OL,26,AvdLYrpwDABrryDSfrz|DCFrw
+OL,23, Castro   A16F  6 W5G
+OL,26,@jDSfrgndCGrppDKVrpqDFLrwRrrrd@ArztDMZrt
+OL,26,AfrzudLYrpvDABrrxDSfrz|DCFrw
 FL,100,100,100,100,1FF,1FF

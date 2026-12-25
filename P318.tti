@@ -21,9 +21,9 @@ OL,15, ascenso  en  la mitad occidental, y sin
 OL,16, cambios en el resto. Vientos flojos con
 OL,17, predominio de la componente sur.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A18F  8 W5GOurense    A17F  3
-OL,22, Santiago A16F  3 W5GPontevedra A18F  6
-OL,23, Lugo     A14F  1 W5GVigo       A17F  6
+OL,21, A Coruna A18F  8 W5GOurense    A16F  4
+OL,22, Santiago A16F  3 W5GPontevedra A18F  5
+OL,23, Lugo     A13F  1 W5GVigo       A17F  6
 OL,26,@jDSfrgnDBDrzsDIRrptdReTwuDHPrtvDLXrp}dC
 OL,26,AGTw
 FL,100,100,100,100,1FF,1FF
@@ -41,19 +41,19 @@ OL,7, partir  del  mediodia con la llegada de
 OL,8, un   frente.   Posibilidad  de  algunas
 OL,9, brumas dispersas en el interior de Lugo
 OL,10, y   en   los  litorales  de  madrugada.
-OL,11, Precipitaciones   debiles  o  moderadas
-OL,12, durante  la  segunda mitad del dia, mas
-OL,13, probables  y  frecuentes  en  la  mitad
-OL,14, noroccidental,  y  especialmente en sus
-OL,15, litorales.   Temperaturas  minimas  con
-OL,16, cambios   ligeros,   predominando   los
-OL,17, ascensos   en   los   litorales  y  los
-OL,18, descensos  en zonas bajas del interior.
-OL,19, Temperaturas    maximas   en   descenso
+OL,11, Probabilidad de precipitaciones debiles
+OL,12, y  dispersas  durante  la segunda mitad
+OL,13, del  dia  en  la  mitad  noroccidental.
+OL,14, Temperaturas    minimas   con   cambios
+OL,15, ligeros,  predominando  los ascensos en
+OL,16, los  litorales y los descensos en zonas
+OL,17, bajas    del   interior.   Temperaturas
+OL,18, maximas   en   descenso   generalizado,
+OL,19, especialmente  en  la mitad occidental.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, A Coruna A17F  8 W5GOurense    A15F  3
 OL,22, Santiago A15F  4 W5GPontevedra A16F  7
 OL,23, Lugo     A13F  1 W5GVigo       A16F  7
-OL,26,@jDSfrgndCGrpoDJTrtsDJTrrtdPartfrpwdN]rt
-OL,26,A{DIRrp}dCGTw
+OL,26,@jDSfrgndCGrpoDJTrtsDQbrrudCGrtvDIRrtzDA
+OL,26,ABrp}dCGTw
 FL,100,100,100,100,1FF,1FF

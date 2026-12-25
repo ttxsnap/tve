@@ -14,8 +14,8 @@ OL,9, las  sierras.  Heladas  debiles  en  el
 OL,10, interior. Vientos flojos variables, con
 OL,11, intervalos moderados.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA19F  7 W5GYecla      A22F  2
-OL,23, Murcia   A23F  6 W5GLorca      A23F  4
+OL,22, CartagenaA19F  6 W5GYecla      A22F  1
+OL,23, Murcia   A23F  4 W5GLorca      A22F  2
 OL,24,ATEMPERATURAS EN LAS CC.AA.
 OL,26,@jDSfrgoDHPrtpdEKrpqDMZrr
 FL,325,100,100,100,1FF,1FF
@@ -29,10 +29,11 @@ OL,3,E]Pjmo55jj,15 jj,5S"22 G26/dic/26
 OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
 OL,6, Cielos   poco   nubosos  o  despejados.
 OL,7, Temperaturas en ascenso. Vientos flojos
-OL,8, variables, con intervalos moderados.
+OL,8, variables,  con intervalos moderados de
+OL,9, componente oeste por la manana.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, CartagenaA23F 10 W5GYecla      A22F  4
 OL,23, Murcia   A24F 10 W5GLorca      A25F  7
 OL,24,ATEMPERATURAS EN LAS CC.AA.
-OL,26,@jDSfrg
+OL,26,@jDSfrgqdM[Tw
 FL,325,100,100,100,1FF,1FF

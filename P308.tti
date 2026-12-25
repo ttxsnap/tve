@@ -20,13 +20,13 @@ OL,14, en  vertientes  noreste  y suroeste del
 OL,15, resto de islas. En especial en el oeste
 OL,16, de Lanzarote, a sotavento del macizo de
 OL,17, Anaga  y  en  la zona de El Golfo en El
-OL,18, Hierro  las  rachas  muy fuertes podran
+OL,18, Hierro, las  rachas, muy fuertes.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A21F 16 W5GLas Palmas A21F 18
-OL,21, P.RosarioA21F 17 W5GS.S.Gomera A22F 19
-OL,22, S.C.PalmaA21F 16 W5GTenerife   A21F 17
-OL,23, Valverde A18F 14 W5G
-OL,26,@jDSfrgndKWrprdEKrpuDQbrtzDSfrp
+OL,20, Arrecife A21F 19 W5GLas Palmas A22F 19
+OL,21, P.RosarioA21F 18 W5GS.S.Gomera A23F 20
+OL,22, S.C.PalmaA22F 18 W5GTenerife   A22F 18
+OL,23, Valverde A16F 14 W5G
+OL,26,@jDSfrgndKWrprdEKrpuDQbrt
 FL,100,100,100,100,1FF,1FF
 PN,30802
 SC,0002
@@ -44,16 +44,17 @@ OL,9, heladas  debiles  en  El  Teide. Viento
 OL,10, moderado  del sureste con intervalos de
 OL,11, fuerte.  Se  esperan rachas muy fuertes
 OL,12, en zonas bajas y medianias del norte de
-OL,13, El  Hierro,  que pueden alcanzar los 90
-OL,14, km/h.  En  el resto de islas montanosas
-OL,15, no  se descartan las rachas muy fuertes
-OL,16, en  zonas  altas  a partir de la tarde,
-OL,17, salvo  en  La  Gomera que se esperan de
-OL,18, madrugada.  En Tenerife son probables y
+OL,13, El  Hierro y a ultimas horas en la zona
+OL,14, de  El Paso, que pueden alcanzar los 90
+OL,15, km/h.  En  el resto de islas montanosas
+OL,16, no  se descartan las rachas muy fuertes
+OL,17, en  zonas  altas  a partir de la tarde,
+OL,18, salvo  en  La  Gomera.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A21F 16 W5GLas Palmas A21F 18
-OL,21, P.RosarioA21F 17 W5GS.S.Gomera A21F 18
-OL,22, S.C.PalmaA21F 15 W5GTenerife   A21F 17
-OL,23, Valverde A17F 14 W5G
-OL,26,@jDSfrgnDKVrtqdEKrrtDLXrtvdQcTw
+OL,20, Arrecife A21F 18 W5GLas Palmas A21F 18
+OL,21, P.RosarioA20F 18 W5GS.S.Gomera A23F 18
+OL,22, S.C.PalmaA22F 17 W5GTenerife   A22F 18
+OL,23, Valverde A16F 14 W5G
+OL,26,@jDSfrgnDKVrtqdEKrrtDLXrtuDHPrzwdQcTw
+OL,26,A
 FL,100,100,100,100,1FF,1FF

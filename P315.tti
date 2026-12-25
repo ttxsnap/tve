@@ -22,8 +22,8 @@ OL,16, la   componente   norte,  arreciando  a
 OL,17, moderado  del  noroeste en el valle del
 OL,18, Ebro por la tarde.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A16F  4 W5GPamplona   A17F  4
-OL,23, Lekaroz  A17F  6 W5GTudela     A16F  1
+OL,22, Isaba    A15F  3 W5GPamplona   A17F  4
+OL,23, Lekaroz  A16F  6 W5GTudela     A15F  1
 OL,26,@jDSfrgnDBDrzodN]rzqDHPrtsdO_rptDJTrpuDS
 OL,26,AfrtvdBErt[rrwdACTw
 FL,100,100,100,100,1FF,1FF
@@ -35,20 +35,22 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G26/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,6, Cielos   poco  nubosos,  aumentando  la
-OL,7, nubosidad de tipo medio y alto a partir
-OL,8, de  la  tarde precediendo la llegada de
-OL,9, un   frente   a  ultimas  horas  de  la
-OL,10, jornada.  Temperaturas en ascenso en la
-OL,11, Ribera  del  Ebro y con cambios ligeros
-OL,12, en el resto, predominando los descensos
-OL,13, ligeros en zonas montanosas de Urbasa y
-OL,14, del Pirineo. Viento flojo del noroeste,
+OL,5, Cielos   poco  nubosos,  aumentando  la
+OL,6, nubosidad de tipo medio y alto a partir
+OL,7, de  la  tarde precediendo la llegada de
+OL,8, un   frente   a  ultimas  horas  de  la
+OL,9, jornada.    Temperaturas   minimas   en
+OL,10, ascenso  en  la  Ribera  del Ebro y con
+OL,11, cambios    ligeros    en    el   resto.
+OL,12, Temperaturas maximas en ligero aumento,
+OL,13, mas   acusado   en   el   norte  de  la
+OL,14, Comunidad.  Viento  flojo del noroeste,
 OL,15, que  arreciara  a  moderado en la mitad
 OL,16, sur   de   la  Comunidad  a  partir  de
 OL,17, mediodia.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A17F  2 W5GPamplona   A19F  5
-OL,23, Lekaroz  A21F  5 W5GTudela     A16F  5
-OL,26,@jDSfrgqDIRrzudKWTwwDGNrpydCGrt
+OL,22, Isaba    A17F  2 W5GPamplona   A19F  4
+OL,23, Lekaroz  A20F  5 W5GTudela     A16F  5
+OL,26,@jDSfrgpDIRrzqdN]rttdGOrpuDABrpwDGNrpydC
+OL,26,AGrt
 FL,100,100,100,100,1FF,1FF

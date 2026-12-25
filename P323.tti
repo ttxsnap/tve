@@ -22,8 +22,8 @@ OL,16, flojo  con  predominio de la componente
 OL,17, este  en  el  litoral,  y del sur en el
 OL,18, resto del Principado.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aviles   A16F  4 W5GLangreo    A19F  1
-OL,22, Cangas   A19F  2 W5GLlanes     A16F 10
+OL,21, Aviles   A16F  4 W5GLangreo    A18F  1
+OL,22, Cangas   A19F  1 W5GLlanes     A16F 10
 OL,23, Gijon    A16F  4 W5GOviedo     A18F  2
 OL,26,@jDSfrgnDBDrzrDHPrtuDHPrpvDO^rr}dBErrDB
 OL,26,ADrw
@@ -39,10 +39,10 @@ OL,4,D]S/*%/.%*/ /.%/*%/*%/*-/  % S,,,,,,,,,
 OL,5, Cielo  poco  nuboso  al  principio, que
 OL,6, tendera  a  cubrirse  de oeste a este a
 OL,7, partir de la tarde con la llegada de un
-OL,8, frente,   que   dejara  precipitaciones
-OL,9, debiles   o   moderadas   en   todo  el
-OL,10, Principado a ultimas horas. Minimas con
-OL,11, pocos   cambios.   Maximas   en  ligero
+OL,8, frente,    que   podra   dejar   alguna
+OL,9, precipitacion   debil   y   dispersa  a
+OL,10, ultimas  horas  de  la jornada. Minimas
+OL,11, con  pocos  cambios.  Maximas en ligero
 OL,12, ascenso en los litorales, y sin cambios
 OL,13, o  en  ligero  descenso  en  el  resto.
 OL,14, Heladas  debiles en zonas altas del sur
@@ -51,9 +51,9 @@ OL,16, de   la  componente  oeste,  rolando  a
 OL,17, noroeste  a  ultimas horas tras el paso
 OL,18, del frente.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aviles   A16F  3 W5GLangreo    A18F  1
-OL,22, Cangas   A18F  0 W5GLlanes     A18F 10
-OL,23, Gijon    A17F  4 W5GOviedo     A17F  1
-OL,26,@jDSfrgndCGrppDKVrpqDABrrrDGNrz^rtsdJUrp
-OL,26,AvdEKrryDGNrz}dBErrDBDrw
+OL,21, Aviles   A16F  3 W5GLangreo    A17F  1
+OL,22, Cangas   A17F  0 W5GLlanes     A17F  9
+OL,23, Gijon    A17F  4 W5GOviedo     A16F  1
+OL,26,@jDSfrgndCGrppDKVrpqDFLrwRrrrd@ArzbrtsDL
+OL,26,AXrpvdEKrryDGNrz}dBErrDBDrw
 FL,100,100,100,100,1FF,1FF

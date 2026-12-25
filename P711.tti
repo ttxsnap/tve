@@ -3,9 +3,7 @@ PN,71100
 SC,0000
 PS,8240
 OL,1,D]MGELECCIONES GENERALES  ]A29 NOV 2026
-OL,2,
 OL,3,MC                 Granada   7 Diputados
-OL,4,
 OL,5,D]
 OL,6,\MDatos oficiales       100,00 Escrutado
 OL,7,
@@ -26,5 +24,4 @@ OL,21,AFO           0  0,16FFO         0  0,12
 OL,22,AMUNDO+JUSTO  0  0,11GCJ         0  0,08
 OL,23,Q,,,,,,,,^,,,S,,,,,,,,,,,,Q,,,,,,,,,,,,,
 OL,24,
-OL,26,@
 FL,100,100,100,100,1FF,1FF

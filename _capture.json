@@ -1,46 +1,51 @@
 {
  "service": "TVE Internacional HD",
  "pid": 3525,
- "pages": 417,
- "subpages": 609,
+ "pages": 416,
+ "subpages": 603,
  "hex_pages": [],
- "saved": "2026-12-25T10:42:23+0000",
+ "saved": "2026-12-25T16:45:23+0000",
  "header": {
   "page": "100",
-  "raw": "100\u0007TVE-EUROPA V-25-DIC\u000311:42:14"
+  "raw": "100\u0007TVE-EUROPA V-25-DIC\u000317 45 11"
  },
- "x26_pages": 601,
+ "x26_pages": 561,
  "rolling_pages": [
-  "100"
+  "100",
+  "232"
  ],
  "data_pages": {},
  "dvr_overflows": 0,
- "cn_db": 31.57,
+ "cn_db": 31.45,
  "mhz": 322,
  "kept_missing": {
   "116": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-25T04:44:37+0000"
   },
   "117": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-25T04:44:37+0000"
   },
   "134": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-25T04:44:37+0000"
   },
   "145": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-25T04:44:37+0000"
   },
   "146": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-25T04:44:37+0000"
   },
   "147": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-25T04:44:37+0000"
+  },
+  "326": {
+   "runs": 1,
+   "last_seen": "2026-12-25T10:42:23+0000"
   }
  }
 }

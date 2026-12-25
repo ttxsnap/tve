@@ -3,9 +3,7 @@ PN,73500
 SC,0000
 PS,8240
 OL,1,D]MGELECCIONES GENERALES  ]A29 NOV 2026
-OL,2,
 OL,3,MC                  Zamora   3 Diputados
-OL,4,
 OL,5,D]
 OL,6,\MDatos oficiales       100,00 Escrutado
 OL,7,
@@ -26,5 +24,4 @@ OL,21,APCTE         0  0,10FFO          0  0,1
 OL,22,A                    GPCTE        0  0,0
 OL,23,Q,,,,,,,,^,,,S,,,,,,,,,,,,Q,,,,,,,,,,,,,
 OL,24,
-OL,26,@
 FL,100,100,100,100,1FF,1FF

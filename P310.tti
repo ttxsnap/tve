@@ -20,7 +20,7 @@ OL,14, Norte   de   Guadalajara.   Maximas  en
 OL,15, ascenso  generalizado,  mas  acusado en
 OL,16, las   provincias   orientales.  Heladas
 OL,17, debiles en amplias zonas de La Mancha y
-OL,18, mas dispersas en el valle del Guadiana,
+OL,18, mas dispersas en el valle del Guadiana.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Albacete A17F  0 W5GTarancon   A15F  2
 OL,21, C.Real   A15F  0 W5GGuadalajaraA17F  3
@@ -37,24 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
 OL,3,E]Pb j5 n moj=5o5bj=5n G26/dic/26
 OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
-OL,5, Cielos  poco  nubosos  o despejados con
-OL,6, intervalos  ocasionales de nubes altas.
-OL,7, Temperaturas    minimas    en   ascenso
-OL,8, generalizado,  salvo  en el noroeste de
-OL,9, Toledo  y  Guadalajara donde se esperan
-OL,10, descensos.   Temperaturas   maximas  en
-OL,11, ascenso  en el valle del Segura y en el
-OL,12, entorno  de  Puertollano,  y  con pocos
-OL,13, cambios   en  el  resto.  Podria  darse
-OL,14, alguna helada debil y dispersa en zonas
-OL,15, llanas  de la Comunidad. Vientos flojos
-OL,16, variables   con   predominio   de   las
-OL,17, componentes norte y oeste.
+OL,5, Intervalos   de   nubes  altas.  No  se
+OL,6, descarta alguna niebla matinal dispersa
+OL,7, en  los  valles del Tajo del Guadiana y
+OL,8, en  la  Mancha. Temperaturas minimas en
+OL,9, aumento,  mas  acusado  en las zonas de
+OL,10, montana  y  que se esperan al final del
+OL,11, dia  en  las  sierras  de  los sistemas
+OL,12, Central e Iberico. Temperaturas maximas
+OL,13, en  aumento  en  las zonas de montana y
+OL,14, con   cambios   ligeros  en  el  resto.
+OL,15, Posibilidad  de  alguna  helada debil y
+OL,16, dispersa  en  los valles del Tajo y del
+OL,17, Guadiana y en la Mancha. Vientos flojos
+OL,18, variables.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Albacete A18F  2 W5GTarancon   A15F  4
-OL,21, C.Real   A16F  0 W5GGuadalajaraA18F  2
-OL,22, Cuenca   A20F  3 W5GToledo     A16F  2
-OL,23, PuertollaA18F  3 W5GTalavera R.A16F  1
-OL,26,@jDSfrgoDIRrtrDO^rpudO_rtvDHPrr|dM[rw
-OL,26,A
+OL,20, Albacete A18F  1 W5GTarancon   A15F  4
+OL,21, C.Real   A17F -1 W5GGuadalajaraA18F  0
+OL,22, Cuenca   A21F  2 W5GToledo     A16F  1
+OL,23, PuertollaA18F  1 W5GTalavera R.A16F  2
+OL,26,@jDSfrgpdO_rtqDFLrprDCFTwsDABrttdFMrrbrp
+OL,26,AuDRdTwwDQbrr|dM[rw
 FL,100,100,100,100,1FF,1FF

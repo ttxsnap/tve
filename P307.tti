@@ -37,23 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]Pppp`pp ppp`pp0  (%p0`0    PREDICCION
 OL,3,A]Pwjs5wjc1jk5?~5    G26/dic/26
 OL,4,C]P/'/*/#$/'/*/,%*/.%/%+%    Q,,,,,,,,,
-OL,6, Cielo despejado. No se descartan brumas
-OL,7, y  bancos  de niebla matinales en zonas
-OL,8, del sur de Huesca. Temperaturas minimas
-OL,9, en  ascenso en la mitad sur y en ligero
-OL,10, ascenso  o  sin  cambios  en  el resto;
-OL,11, maximas  en  ascenso  en el Pirineo, en
-OL,12, ligero descenso en el resto de Huesca y
-OL,13, sin   cambios  en  Zaragoza  y  Teruel.
-OL,14, Heladas  debiles  en el Pirineo. Viento
-OL,15, flojo   de   direccion   variable,  con
-OL,16, intervalos de viento flojo del noroeste
-OL,17, en el valle del Ebro a ultimas horas.
+OL,5, Cielo    poco   nuboso,   con   algunos
+OL,6, intervalos   de   nubes  altas.  No  se
+OL,7, descartan  brumas  y  bancos  de niebla
+OL,8, matinales  locales en el sur de Huesca.
+OL,9, Temperaturas    minimas   con   cambios
+OL,10, ligeros  en  Huesca, salvo en Pirineos,
+OL,11, donde  descienden,  especialmente en la
+OL,12, divisoria,  y  en  ascenso ligero en el
+OL,13, resto;  maximas en ascenso ligero, y en
+OL,14, ligero  descenso en el resto de Huesca.
+OL,15, Heladas debiles en el Pirineo y sistema
+OL,16, Iberico.   Viento  flojo  de  direccion
+OL,17, variable,   con  intervalos  de  viento
+OL,18, moderado  del  noroeste.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Huesca   A13F  5 W5GTeruel     A19F  3
-OL,21, Jaca     A19F  4 W5GCalatayud  A17F  1
-OL,22, Alcaniz  A18F  4 W5GDaroca     A18F  3
-OL,23, MontalbanA21F  6 W5GZaragoza   A17F  5
-OL,26,@jdRergpDQbrtsDABrpvdEKrrwdJUrwyDLXrz~dB
-OL,26,AETwDDHrp
+OL,20, Huesca   A14F  3 W5GTeruel     A18F  2
+OL,21, Jaca     A19F  1 W5GCalatayud  A17F  2
+OL,22, Alcaniz  A17F  4 W5GDaroca     A17F  1
+OL,23, MontalbanA20F  4 W5GZaragoza   A17F  4
+OL,26,@jdRergqDIRrtuDEJrpwDEJrrxdACrrfrw~dBETw
+OL,26,ADDHrp
 FL,100,100,100,100,1FF,1FF

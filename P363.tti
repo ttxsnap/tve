@@ -8,21 +8,21 @@ OL,2,D]W>!  +?!  +4  h4  ($h4
 OL,3,D]W5    5    5  j5  j5j7k4h?!~#} ~#-
 OL,4,D]W5x||05x||05  j5  j5j5j5j5   r#}
 OL,5,D]W/# "+/#  +%  "##!"!"## "! "#! "#!
-OL,6,A]G+VENDIDOS ]A FICCION   ]GG18/12/2026
+OL,6,A]G+VENDIDOS ]A FICCION   ]GG24/12/2026
 OL,8,D]PGTituloC/FAutor        P5GANT.P5GSEM.
-OL,9,C 1GCosamala                  C 3 C   8
-OL,10,F   Alana S. Portero      BSeix Barral
+OL,9,C 1GLa hora antes del alba    C 2 C   6
+OL,10,F   Isabel Allende        BPlaneta
 OL,11,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,12,C 2GLa hora antes del alba    C 2 C   5
-OL,13,F   Isabel Allende        BPlaneta
+OL,12,C 2GCosamala                  C 1 C   9
+OL,13,F   Alana S. Portero      BSeix Barral
 OL,14,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,15,C 3GEspinas en el aire        C 1 C   2
+OL,15,C 3GEspinas en el aire        C 3 C   3
 OL,16,F   Javier Castillo       BSuma
 OL,17,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,18,C 4GTodas las noches, todas...C 4 C   7
+OL,18,C 4GTodas las noches, todas...C 4 C   8
 OL,19,F   Dolores Redondo       BDestino
 OL,20,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,21,C 5GLa hipotesis mas peligrosaC 5 C   7
+OL,21,C 5GLa hipotesis mas peligrosaC 5 C   8
 OL,22,F   Arturo Perez-Reverte  BAlfaguara
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
 OL,26,@ndJUrgpdBErt}DEJrwRrp~DFLrr
@@ -36,23 +36,22 @@ OL,2,D]W>!  +?!  +4  h4  ($h4
 OL,3,D]W5    5    5  j5  j5j7k4h?!~#} ~#-
 OL,4,D]W5x||05x||05  j5  j5j5j5j5   r#}
 OL,5,D]W/# "+/#  +%  "##!"!"## "! "#! "#!
-OL,6,A]G+VENDIDOS ]A FICCION   ]GG18/12/2026
+OL,6,A]G+VENDIDOS ]A FICCION   ]GG24/12/2026
 OL,8,D]PGTituloC/FAutor        P5GANT.P5GSEM.
-OL,9,C 6GEl viaje                  C 6 C   3
-OL,10,F   Eloy Moreno           BEdiciones B
+OL,9,C 6GLos fuegos de diciembre   C N C   1
+OL,10,F   Brandon Sanderson     BNova
 OL,11,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,12,C 7GLa madre.  La gran...     C10 C   4
-OL,13,F   Jose Maria Zavala     BEdiciones B
+OL,12,C 7GEl viaje                  C 6 C   4
+OL,13,F   Eloy Moreno           BEdiciones B
 OL,14,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,15,C 8GUna familia moderna       C 8 C  12
-OL,16,F   Julia Navarro         BPlaza & Janes
+OL,15,C 8GLa madre.  La gran...     C 7 C   5
+OL,16,F   Jose Maria Zavala     BEdiciones B
 OL,17,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,18,C 9GLa mala costumbre         C14 C 102
+OL,18,C 9GLa mala costumbre         C 9 C 103
 OL,19,F   Alana S. Portero      BSeix Barral
 OL,20,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,21,C10GLa anoranza               C11 C   5
-OL,22,F   Sergio Hernandez      BPlaneta
+OL,21,C10GUna familia moderna       C 8 C  13
+OL,22,F   Julia Navarro         BPlaza & Janes
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@ndJUrgpdBErtudCGrrLrtxDSfrr}DDHTw~dGOrp
-OL,26,A
+OL,26,@ndJUrgpdBErtxdCGrrLrt~DSfrr
 FL,364,6FF,6FF,6FF,7FF,6FF
