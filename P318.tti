@@ -23,9 +23,9 @@ OL,17, bajas    del   interior.   Temperaturas
 OL,18, maximas   en   descenso   generalizado,
 OL,19, especialmente  en  la mitad occidental.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A17F  8 W5GOurense    A15F  3
-OL,22, Santiago A15F  4 W5GPontevedra A16F  7
-OL,23, Lugo     A13F  1 W5GVigo       A16F  7
+OL,21, A Coruna A17F  9 W5GOurense    A14F  3
+OL,22, Santiago A16F  4 W5GPontevedra A15F  7
+OL,23, Lugo     A13F  1 W5GVigo       A16F  8
 OL,26,@jDSfrgndCGrpoDJTrtsDQbrrudCGrtvDIRrtzDA
 OL,26,ABrp}dCGTw
 FL,100,100,100,100,1FF,1FF
@@ -37,25 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
 OL,3,F]T(4n5  j5 j5n5        A27/dic/26
 OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
-OL,5, Cielos  nubosos  o  muy  nubosos, sobre
-OL,6, todo   en   el   norte,   donde  podran
-OL,7, producirse  algunas  lluvias  debiles y
-OL,8, dispersas, y algunas brumas en zonas de
-OL,9, montana   del   interior.  Temperaturas
-OL,10, minimas  en ligero ascenso, mas acusado
-OL,11, en   el   interior   de  la  Comunidad.
-OL,12, Temperaturas    maximas   en   descenso
-OL,13, generalizado, especialmente en la mitad
-OL,14, oriental,  y  notable en zonas altas de
-OL,15, las montanas de Lugo y Ourense. Heladas
-OL,16, debiles en zonas de montana de Ourense.
-OL,17, Vientos  flojos a moderados del norte y
-OL,18, nordeste,  mas intenso en los litorales
-OL,19, y zonas altas del interior.
+OL,5, Cielos    nubosos    o   muy   nubosos,
+OL,6, especialmente   en  el  norte.  Algunas
+OL,7, brumas   en   zonas   de   montana  del
+OL,8, interior.  Baja probabilidad de lluvias
+OL,9, debiles   y   dispersas  en  el  norte.
+OL,10, Temperaturas    minimas   con   cambios
+OL,11, ligeros, predominando los ascensos, mas
+OL,12, acusados  en  el  norte  y en zonas del
+OL,13, interior  de Lugo. Temperaturas maximas
+OL,14, en descenso, notable en zonas altas del
+OL,15, interior  oriental.  Heladas debiles en
+OL,16, zonas  altas de Ourense. Viento flojo a
+OL,17, moderado   del  norte  y  noreste,  mas
+OL,18, intenso  en los litorales y zonas altas
+OL,19, del interior.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A15F 11 W5GOurense    A14F  7
-OL,22, Santiago A14F  8 W5GPontevedra A14F  9
-OL,23, Lugo     A10F  6 W5GVigo       A15F 11
-OL,26,@jDSfrgnDSfrpoDP`rrqDCFTwrDABrt^rptDIRrp
-OL,26,AwDEJTwxDABrrZTwzdFMrp}dCGTw
+OL,21, A Coruna A15F 11 W5GOurense    A13F  7
+OL,22, Santiago A13F  8 W5GPontevedra A14F 10
+OL,23, Lugo     A 9F  6 W5GVigo       A15F 11
+OL,26,@jDSfrgodPaTwqDABrrrDIRrtsDSfrpuDQbrpwdO
+OL,26,A_rryDSfrp}dCGTw
 FL,100,100,100,100,1FF,1FF

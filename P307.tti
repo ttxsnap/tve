@@ -38,24 +38,25 @@ OL,2,C]Pppp`pp ppp`pp0  (%p0`0    PREDICCION
 OL,3,A]Pwjs5wjc1jk5?~5    G27/dic/26
 OL,4,C]P/'/*/#$/'/*/,%*/.%/%+%    Q,,,,,,,,,
 OL,5, Intervalos   nubosos.   Precipitaciones
-OL,6, debiles en la divisoria del Pirineo, no
-OL,7, descartables  en  el  sistema  Iberico,
-OL,8, donde seran muy debiles y dispersas. La
-OL,9, cota  de  nieve  en  el  Pirineo  y  el
-OL,10, sistema  Iberico descendera rapidamente
-OL,11, desde unos 1800-2000 m a primeras horas
-OL,12, hasta  unos  900-1100  m al final de la
-OL,13, jornada.    Temperaturas   minimas   en
-OL,14, ascenso  en la depresion del Ebro, y en
-OL,15, ligero  descenso  en  el resto; maximas
-OL,16, con  cambios  ligeros en el extremo sur
-OL,17, de  Huesca,  y  en  descenso notable en
-OL,18, resto,  puntualmente  extraordinario en
+OL,6, debiles  en  la  divisoria del Pirineo,
+OL,7, que  no  se  descartan  en  el  sistema
+OL,8, Iberico  de Teruel. La cota de nieve en
+OL,9, el   Pirineo   y   el  sistema  Iberico
+OL,10, oscilara  entre  unos  1400  y  1900 m.
+OL,11, Temperaturas  minimas  en ascenso en la
+OL,12, depresion del Ebro y en ligero descenso
+OL,13, en   el  resto;  maximas  en  descenso,
+OL,14, notable  en  el  sistema  Iberico  y el
+OL,15, Pirineo,  y  en  ligero  descenso o sin
+OL,16, cambios  en  el  resto.  Heladas  en el
+OL,17, Pirineo  y  el sistema Iberico, debiles
+OL,18, en   general.   Viento   moderado   del
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Huesca   A11F  2 W5GTeruel     A 9F -2
-OL,21, Jaca     A 9F  0 W5GCalatayud  A10F  0
-OL,22, Alcaniz  A13F  7 W5GDaroca     A 9F  1
-OL,23, MontalbanA 9F  3 W5GZaragoza   A14F  8
-OL,26,@jdRergnDABrroDQbrrpDEJrpRrrrDFLrr[rp^rp
-OL,26,AudN]rtvdKWrwwDQbrp~dBETwDDHrp
+OL,20, Huesca   A13F  1 W5GTeruel     A10F -3
+OL,21, Jaca     A10F  0 W5GCalatayud  A10F -1
+OL,22, Alcaniz  A14F  7 W5GDaroca     A 9F -1
+OL,23, MontalbanA10F  3 W5GZaragoza   A14F  8
+OL,26,@jdRergnDABrrpdACrrqdQcrrrDDHrpsDHPrttDD
+OL,26,AHrwudISrpvdN]rryDMZrrbrr~dBETwDDHrp
+OL,26,B
 FL,100,100,100,100,1FF,1FF

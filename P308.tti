@@ -22,10 +22,10 @@ OL,16, no  se descartan las rachas muy fuertes
 OL,17, en  zonas  altas  a partir de la tarde,
 OL,18, salvo  en  La  Gomera que se esperan de
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A21F 18 W5GLas Palmas A21F 18
-OL,21, P.RosarioA20F 18 W5GS.S.Gomera A23F 18
-OL,22, S.C.PalmaA22F 17 W5GTenerife   A22F 18
-OL,23, Valverde A16F 14 W5G
+OL,20, Arrecife A21F 16 W5GLas Palmas A22F 17
+OL,21, P.RosarioA21F 17 W5GS.S.Gomera A23F 19
+OL,22, S.C.PalmaA22F 14 W5GTenerife   A22F 17
+OL,23, Valverde A18F 13 W5G
 OL,26,@jDSfrgnDKVrtqdEKrrtDLXrtuDHPrzwdQcTw
 OL,26,A
 FL,100,100,100,100,1FF,1FF
@@ -49,9 +49,9 @@ OL,14, rachas muy fuertes. Seran mas probables
 OL,15, al inicio de la madrugada en la zona de
 OL,16, El Paso.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A22F 17 W5GLas Palmas A21F 17
-OL,21, P.RosarioA21F 18 W5GS.S.Gomera A22F 17
-OL,22, S.C.PalmaA21F 17 W5GTenerife   A22F 17
-OL,23, Valverde A16F 13 W5G
+OL,20, Arrecife A22F 16 W5GLas Palmas A21F 17
+OL,21, P.RosarioA21F 17 W5GS.S.Gomera A22F 18
+OL,22, S.C.PalmaA21F 14 W5GTenerife   A22F 17
+OL,23, Valverde A18F 13 W5G
 OL,26,@jDSfrgqdJUrprDABrpuDCFTwvDLXrp\rp
 FL,100,100,100,100,1FF,1FF

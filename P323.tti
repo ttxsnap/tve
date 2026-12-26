@@ -22,9 +22,9 @@ OL,16, de   la  componente  oeste,  rolando  a
 OL,17, noroeste  a  ultimas horas tras el paso
 OL,18, del frente.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aviles   A16F  3 W5GLangreo    A18F  1
-OL,22, Cangas   A17F  1 W5GLlanes     A17F  9
-OL,23, Gijon    A17F  3 W5GOviedo     A17F  1
+OL,21, Aviles   A16F  4 W5GLangreo    A17F  1
+OL,22, Cangas   A16F  1 W5GLlanes     A17F  8
+OL,23, Gijon    A17F  4 W5GOviedo     A16F  1
 OL,26,@jDSfrgndCGrppDKVrpqDFLrwRrrrd@ArzbrtsDL
 OL,26,AXrpvdEKrryDGNrz}dBErrDBDrw
 FL,100,100,100,100,1FF,1FF
@@ -39,22 +39,22 @@ OL,4,D]S/*%/.%*/ /.%/*%/*%/*-/  % S,,,,,,,,,
 OL,5, Cielos  muy  nubosos  o  cubiertos, con
 OL,6, abundante nubosidad baja que dara lugar
 OL,7, a  brumas  y  bancos de niebla en zonas
-OL,8, altas    durante   toda   la   jornada.
-OL,9, Precipitaciones  debiles dispersas, mas
-OL,10, probables  durante  la  madrugada  y  a
-OL,11, partir de ultimas horas de la tarde. La
-OL,12, cota de nieve se situara en torno a los
-OL,13, 1800  metros  al  inicio de la jornada,
-OL,14, pudiendo  bajar  puntualmente hasta los
-OL,15, 1300  metros. Las temperaturas minimas,
-OL,16, en ascenso que puede ser notable en las
-OL,17, comarcas  centrales  del  Principado  y
-OL,18, entorno del Cabo de Penas. Temperaturas
-OL,19, maximas  en  descenso generalizado, que
+OL,8, altas  hasta  el  mediodia  y a ultimas
+OL,9, horas  de  la  jornada. Precipitaciones
+OL,10, debiles   y  dispersas,  mas  probables
+OL,11, durante  la madrugada. Cota de nieve en
+OL,12, torno   a   1800  metros.  Temperaturas
+OL,13, minimas en ascenso, notable en comarcas
+OL,14, centrales  y  occidentales  proximas al
+OL,15, litoral.    Temperaturas   maximas   en
+OL,16, descenso,  notable  en  buena parte del
+OL,17, interior.   Heladas  debiles  en  zonas
+OL,18, altas  de  la  Cordillera. Viento flojo
+OL,19, del  noroeste, con intervalos moderados
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aviles   A14F 10 W5GLangreo    A12F  8
-OL,22, Cangas   A10F  6 W5GLlanes     A14F 10
-OL,23, Gijon    A15F  9 W5GOviedo     A12F  8
-OL,26,@jDSfrgndParpqdISrrfrpsdEKrztDLXrpwdPart
-OL,26,AzdKWTw{DABrp}dBErrDBDrw
+OL,21, Aviles   A14F 10 W5GLangreo    A12F  7
+OL,22, Cangas   A10F  7 W5GLlanes     A14F 10
+OL,23, Gijon    A15F 10 W5GOviedo     A12F  9
+OL,26,@jDSfrgndParppdLYrtarzrDABrr[rpuDABrtvdO
+OL,26,A_rwwdN]rpydKWrr}dBErrDBDrw
 FL,100,100,100,100,1FF,1FF

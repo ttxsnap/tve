@@ -18,7 +18,7 @@ OL,13, componente  oeste  girando a componente
 OL,14, norte.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Ibiza    A19F 10 W5GP.Mallorca A21F  7
-OL,22, LlucmajorA19F  6 W5GMenorca    A17F 11
+OL,22, LlucmajorA20F  6 W5GMenorca    A17F 11
 OL,23, Mahon    A16F 10 W5GSa Pobla   A19F  5
 OL,26,@jDSfrgDBDrw
 FL,100,100,100,100,1FF,1FF
@@ -32,17 +32,18 @@ OL,3,A]Pn1n5  , n5,1, /l4  G27/dic/26
 OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
 OL,6, Cielo poco nuboso aumentando a nuboso a
 OL,7, cubierto  a  partir  de  la  tarde  con
-OL,8, algunos    chubascos   ocasionales   en
-OL,9, Mallorca  y Menorca. Brumas y bancos de
-OL,10, niebla   matinales.   Temperaturas   en
-OL,11, descenso  principalmente  las  diurnas.
-OL,12, Viento  flojo  o en calma de componente
-OL,13, norte,   aumentando   por  la  tarde  a
-OL,14, moderado  y  en  Menorca por la noche a
-OL,15, fuerte.
+OL,8, probabilidad  de  alguna  precipitacion
+OL,9, debil  ocasional  en Menorca y la mitad
+OL,10, este  de  Mallorca.  Brumas y bancos de
+OL,11, niebla   matinales.   Temperaturas  con
+OL,12, pocos   cambios   o   las   diurnas  en
+OL,13, descenso.  Viento  flojo  de componente
+OL,14, norte,   aumentando  por  la  noche  en
+OL,15, Menorca  a moderado con algun intervalo
+OL,16, de fuerte.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Ibiza    A18F  8 W5GP.Mallorca A17F  6
-OL,22, LlucmajorA17F  6 W5GMenorca    A16F 10
-OL,23, Mahon    A15F  9 W5GSa Pobla   A17F  5
-OL,26,@jDSfrgDBDrw
+OL,21, Ibiza    A17F  6 W5GP.Mallorca A18F  4
+OL,22, LlucmajorA18F  6 W5GMenorca    A17F 11
+OL,23, Mahon    A17F 10 W5GSa Pobla   A18F  4
+OL,26,@jDSfrgpDSfrwqDABrrwDN\rzDBDrw
 FL,100,100,100,100,1FF,1FF

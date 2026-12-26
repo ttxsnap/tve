@@ -19,7 +19,7 @@ OL,14, bajas  del  valle  del  Tajo  y  de sus
 OL,15, tributarios. Vientos flojos variables.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A16F -2 W5GMadrid     A15F  3
-OL,22, Buitrago A19F  1 W5GNavacerradaA19F  4
+OL,22, Buitrago A19F  0 W5GNavacerradaA19F  4
 OL,23, Getafe   A15F  1 W5G
 OL,26,@jDSfrgoDABrtpdO_rtrdHQrpuDHPrr
 FL,100,100,100,100,1FF,1FF
@@ -31,25 +31,22 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G27/dic/26
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
-OL,5, En  zonas  altas  de  la Sierra, cielos
-OL,6, nubosos  con nubes bajas acompanadas de
-OL,7, algunas  brumas  y nieblas dispersas al
-OL,8, principio y final del dia. En el resto,
-OL,9, cielos    nubosos   con   nubes   altas
-OL,10, aumentando  la  nubosidad baja al final
-OL,11, del   dia.   Temperaturas   minimas  en
-OL,12, descenso,  mas  acusado  en  la Sierra.
-OL,13, Temperaturas  maximas  en descenso, que
-OL,14, sera   notable   en  la  Sierra  Norte.
-OL,15, Heladas debiles y dispersas en el valle
-OL,16, del  Tajo, en zonas bajas de los valles
-OL,17, del  extremo  oriental  y  en la Sierra
-OL,18, Norte.  Vientos  flojos  variables  que
-OL,19, tenderan   a  flojos  y  moderados  del
+OL,6, Cielos   nubosos   con   nubes   altas.
+OL,7, Temperaturas    minimas    en    ligero
+OL,8, descenso, en descenso mas acusado en la
+OL,9, Sierra.  Temperaturas maximas en ligero
+OL,10, descenso,  en  descenso  notable  en la
+OL,11, Sierra. Heladas debiles, menos acusadas
+OL,12, en  la  mitad sur de la Sierra. Vientos
+OL,13, flojos  variables que tenderan a flojos
+OL,14, y  moderados  del norte, con intervalos
+OL,15, fuertes  y probables rachas muy fuertes
+OL,16, en  cotas  altas  de la Sierra al final
+OL,17, del dia.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aranjuez A15F -3 W5GMadrid     A13F  3
-OL,22, Buitrago A10F -1 W5GNavacerradaA11F  1
-OL,23, Getafe   A14F  1 W5G
-OL,26,@jDSfrgnDP`TwpDLXrtsDDHrt^rttdFMrpuDHPrp
-OL,26,AvDBDrpwDEJrr{dCGrp
+OL,21, Aranjuez A15F -2 W5GMadrid     A13F  1
+OL,22, Buitrago A10F -2 W5GNavacerradaA11F  2
+OL,23, Getafe   A14F  0 W5G
+OL,26,@jDSfrgoDIRrtpDLXrpqDLXrpsDIRrrudN]rpyDC
+OL,26,AFrt
 FL,100,100,100,100,1FF,1FF
