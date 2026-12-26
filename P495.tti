@@ -10,10 +10,8 @@ OL,5,A ]GSORTEO 1 \A]GSORTEO 2 \A]GSORTEO 3 \
 OL,6,B ]MD8 0 4   \B]MD2 7 7   \B]MD4 2 6   \
 OL,7,
 OL,8,
-OL,9,       A]GSORTEO 4 \A]G 21:15   \
-OL,10,      \B]MD4 2 5   \B] D- - -   \
-OL,11,
-OL,12,
+OL,9,       A]GSORTEO 4 \A]GSORTEO 5 \
+OL,10,      \B]MD4 2 5   \B] D9 0 2   \
 OL,13,D]G     CATEGORIA DE LOS PREMIOS
 OL,14, 1 Tres cifras y mismo orden....150,00 E
 OL,15,F2 Tres cifras y orden distinto..10,00 E

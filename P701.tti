@@ -3,6 +3,8 @@ PN,70100
 SC,0000
 PS,8240
 OL,1,D]MGELECCIONES GENERALES  ]A29 NOV 2026
+OL,2,
+OL,3,
 OL,4,C   Resultados Senado 2026......... 705
 OL,5,
 OL,6,C   Resultados Congreso 2026....... 706
@@ -23,7 +25,6 @@ OL,20,G     Teruel ...................... 718
 OL,21,G     Zaragoza ...................  719
 OL,22,
 OL,23,Q,,,,,,,,^,,,S,,,,,,,,,,,,Q,,,,,,,,,,,,,
-OL,24,
 OL,26,@pDABP~KrtqdEKrtrdCGrpsdCGrwvDDHrrwdCGrp
 OL,26,AzDABP~Hrw
 FL,100,100,100,100,1FF,1FF

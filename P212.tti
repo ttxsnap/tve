@@ -7,19 +7,19 @@ OL,1,D]     P5   ^ThPC]ALA QUINIELAD ]
 OL,2,T]Gtve P5       "##############!
 OL,3,D]     P5 D]G  Jornada 32B   26-12-2026
 OL,4,G 1CAston Villa -Leeds         F1 FFIN
-OL,5,G 2BEverton     -Sunderland    F- G-
-OL,6,G 3CFulham      -Brighton &    F- G-
-OL,7,G 4BIpswich     -Brentford     F- G-
-OL,8,G 5CTottenham   -Bournemouth   F- G-
-OL,9,G 6BHull        -Liverpool     F- G-
-OL,10,G 7CNewcastle   -Man. City     F- G-
+OL,5,G 2BEverton     -Sunderland    F2 FFIN
+OL,6,G 3CFulham      -Brighton &    F2 FFIN
+OL,7,G 4BIpswich     -Brentford     FX FFIN
+OL,8,G 5CTottenham   -Bournemouth   F1 FFIN
+OL,9,G 6BHull        -Liverpool     FX FFIN
+OL,10,G 7CNewcastle   -Man. City     F2 FFIN
 OL,11,G 8BCoventry Ci -Chelsea       F- G-
 OL,12,G 9CManch. Unit -Nottingham    F- G-
-OL,13,G10BCeltic      -Motherwell    F- G-
-OL,14,G11CDundee      -St. Mirren    F- G-
-OL,15,G12BFalkirk     -Dundee Unit   F- G-
-OL,16,G13CSt. Johnsto -Aberdeen      F- G-
-OL,17,G14BKilmarnock  -Rangers       F- G-
+OL,13,G10BCeltic      -Motherwell    FX FFIN
+OL,14,G11CDundee      -St. Mirren    F1 FFIN
+OL,15,G12BFalkirk     -Dundee Unit   F2 FFIN
+OL,16,G13CSt. Johnsto -Aberdeen      F2 FFIN
+OL,17,G14BKilmarnock  -Rangers       F2 FFIN
 OL,18,G15CCrystal Pal -Arsenal      F - G-
 OL,19,D]G15A0     F        BOTEG12F      0,00
 OL,20,D]G14A0     F        BOTEG11F      0,00

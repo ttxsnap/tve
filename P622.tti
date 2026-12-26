@@ -3,149 +3,105 @@ PN,62201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/6
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/4
 OL,2,C]T u%e5j  A]CCOMUNIDAD DE MADRID
-OL,3,S########### BActualizado:   26/12 17:40
+OL,3,S########### BActualizado:   26/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA1     MADRID           @C 12  17 INCI
 OL,8,FA1     MADRID           @F 12  17 INCI
-OL,9,CA1     ALCOBENDAS       @C 17  14 INCI
+OL,9,CA1     ALCOBENDAS       @C 12  12 INCI
 OL,10,FA1     ALCOBENDAS       @F 17  14 INCI
-OL,11,CA1     S.AGUSTIN GUADALI@C 32  32 INCI
-OL,12,FA1     CABANILLAS SIERRA@F 56  51 INCI
-OL,13,CA1     SOMOSIERRA       @C 92  92 INCI
-OL,14,FA1     SOMOSIERRA       @F 95  95 INCI
-OL,15,CA2     MADRID           @C 14  14 INCI
-OL,16,FA3     RIVAS-VACIAMADRID@F 15  15 INCI
-OL,17,CA3     ARGANDA REY      @C 22  22 INCI
-OL,18,FA3     PERALES TAJUNA   @F 35  35 INCI
-OL,19,CA4     MADRID           @C  9   9 INCI
-OL,20,FA4     PINTO            @F 19  19 INCI
-OL,21,CN6     GUADARRAMA       @C 53  53 INCI
+OL,11,CA1     ALCOBENDAS       @C 17  14 INCI
+OL,12,FA1     S.AGUSTIN GUADALI@F 36  50 INCI
+OL,13,CA1     CABANILLAS SIERRA@C 56  51 INCI
+OL,14,FA2     S.FERNANDO HENARE@F 17  17 INCI
+OL,15,CA3     MADRID           @C  3  70 INCI
+OL,16,FA4     MADRID           @F  5  67 INCI
+OL,17,CA5     MADRID           @C 10  36 INCI
+OL,18,FA5     MOSTOLES         @F 23  23 INCI
+OL,19,CA5     NAVALCARNERO     @C 35  35 INCI
+OL,20,FA6     MADRID           @F  7  10 INCI
+OL,21,CA6     MADRID           @C 13  13 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgsdGOrdzDJTTg
+OL,26,@idJUrg_rdmdISrgtdGOrdzdDIrg
 PN,62202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/6
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/4
 OL,2,C]T u%e5j  A]CCOMUNIDAD DE MADRID
-OL,3,S########### BActualizado:   26/12 17:40
+OL,3,S########### BActualizado:   26/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CR3     MADRID           @C  9   9 INCI
-OL,8,FA42    GETAFE           @F 10  10 INCI
-OL,9,CM12    MADRID           @C  0   2 INCI
-OL,10,FM12    MADRID           @F  3   0 INCI
-OL,11,CM21    S.FERNANDO HENARE@C  7   7 INCI
-OL,12,FM40    MADRID           @F 13  13 INCI
-OL,13,CM40    MADRID           @C 56  56 INCI
-OL,14,FM40    MADRID           @F 59  59 INCI
-OL,15,CM45    MADRID           @C  9   9 INCI
-OL,16,FM45    MADRID           @F  9   9 INCI
-OL,17,CM45    MADRID           @C 21  21 INCI
-OL,18,FM50    GETAFE           @F 46  46 INCI
-OL,19,CM50    BOADILLA MONTE   @C 73  73 INCI
-OL,20,FM50    BOADILLA MONTE   @F 73  73 INCI
-OL,21,CN3a    ARGANDA REY      @C 32  32 INCI
+OL,7,CA6     MADRID           @C 13  13 INCI
+OL,8,FA6     MADRID           @F 13  13 INCI
+OL,9,CA6     TORRELODONES     @C 30  39 INCI
+OL,10,FN6     GUADARRAMA       @F 56  56 INCI
+OL,11,CR3     MADRID           @C  6   6 INCI
+OL,12,FA1a    EL MOLAR         @F 42  42 INCI
+OL,13,CA1a    EL MOLAR         @C 42  42 INCI
+OL,14,FA42    MADRID           @F  4  30 INCI
+OL,15,CA42    TORREJON CALZADA @C 28  28 INCI
+OL,16,FA5R    ALCORCON         @F  2   2 INCI
+OL,17,CM11    MADRID           @C  0  10 INCI
+OL,18,FM12    MADRID           @F  0   2 INCI
+OL,19,CM12    MADRID           @C  0  10 INCI
+OL,20,FM12    MADRID           @F  3   0 INCI
+OL,21,CM13    MADRID           @C  0   2 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
+OL,26,@idJUrg_rdmdISrgwDGNrgxDGNrg
 PN,62203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/6
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/4
 OL,2,C]T u%e5j  A]CCOMUNIDAD DE MADRID
-OL,3,S########### BActualizado:   26/12 17:40
+OL,3,S########### BActualizado:   26/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM103   ALGETE           @C  7   7 INCI
-OL,8,FM103   VALDETORRES JARAM@F 20  20 INCI
-OL,9,CM108   TORREJON ARDOZ   @C  1   1 INCI
-OL,10,FM111   PARACUELLOS JARAM@F  3   3 INCI
-OL,11,CM111   MADRID           @C  3   3 INCI
-OL,12,FM220   TORRES ALAMEDA   @F 18  18 INCI
-OL,13,CM224   TORRES ALAMEDA   @C 19  19 INCI
-OL,14,FM404   CIEMPOZUELOS     @F 40  40 INCI
-OL,15,CM406   LEGANES          @C  6   6 INCI
-OL,16,FM406   LEGANES          @F  6   6 INCI
-OL,17,CM406   LEGANES          @C  6   6 INCI
-OL,18,EM406   LEGANES          EE  6   6 INCI
-OL,19,CM407   FUENLABRADA      @C  3   3 INCI
-OL,20,FM408   PINTO            @F  4   4 INCI
-OL,21,CM413   HUMANES MADRID   @C  2   2 INCI
+OL,7,CM14    MADRID           @C  0   4 INCI
+OL,8,FM21    MADRID           @F  0   7 INCI
+OL,9,CM21    MADRID           @C  1   1 INCI
+OL,10,FM21    MADRID           @F  1   1 INCI
+OL,11,CM40    MADRID           @C  0  61 INCI
+OL,12,FM40    MADRID           @F 22  22 INCI
+OL,13,CM45    LEGANES          @C  4   4 INCI
+OL,14,FM50    S.FERNANDO HENARE@F 23  23 INCI
+OL,15,CM50    GETAFE           @C 42  42 INCI
+OL,16,FM50    GETAFE           @F 46  46 INCI
+OL,17,CM111   PARACUELLOS JARAM@C  3   3 INCI
+OL,18,FM111   MADRID           @F  3   3 INCI
+OL,19,CM404   TORREJON VELASCO @C 26  26 INCI
+OL,20,FM406   LEGANES          @F  1   1 INCI
+OL,21,CM406   LEGANES          @C  1   1 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgqDGNrgwdFMrbxdFMrbydFMrb
-OL,26,AzdFMrb
+OL,26,@idJUrg_rdmdISrgudFMrb{DGNrg|dFMrb}dFMrb
+OL,26,A
 PN,62204
 SC,0004
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  4/6
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  4/4
 OL,2,C]T u%e5j  A]CCOMUNIDAD DE MADRID
-OL,3,S########### BActualizado:   26/12 17:40
+OL,3,S########### BActualizado:   26/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM421   MADRID           @C  0   0 INCI
-OL,8,FM421   LEGANES          @F  1   1 INCI
-OL,9,CM421   LEGANES          @C  1   1 INCI
-OL,10,FM425   LEGANES          @F  1   1 INCI
-OL,11,CM503   POZUELO ALARCON  @C  3   3 INCI
-OL,12,FM505   GALAPAGAR        @F 17  17 INCI
-OL,13,CM506   VILLAVICIOSA ODON@C  1   1 INCI
-OL,14,FM506   ALCORCON         @F  6   6 INCI
-OL,15,CM506   FUENLABRADA      @C 14  14 INCI
-OL,16,FM506   FUENLABRADA      @F 14  14 INCI
-OL,17,CM506   FUENLABRADA      @C 14  14 INCI
-OL,18,FM506   FUENLABRADA      @F 22  22 INCI
-OL,19,CM506   FUENLABRADA      @C 22  22 INCI
-OL,20,FM506   FUENLABRADA      @F 22  22 INCI
-OL,21,CM506   FUENLABRADA      @C 22  22 INCI
+OL,7,CM406   LEGANES          @C  5   5 INCI
+OL,8,FM406   LEGANES          @F  6   6 INCI
+OL,9,CM406   LEGANES          @C  6   6 INCI
+OL,10,FM406   LEGANES          @F  6   6 INCI
+OL,11,AM406   LEGANES          EA  6   6 INCI
+OL,12,FM413   HUMANES MADRID   @F  1   1 INCI
+OL,13,CM506   FUENLABRADA      @C 22  22 INCI
+OL,14,EM607   TRES CANTOS      EE 26  26 INCI
+OL,15,CM607   COLMENAR VIEJO   @C 32  32 INCI
+OL,16,EM610   VALDEMANCO       EE  5   6 INCI
+OL,17,CM619   ALPEDRETE        @C  1   1 INCI
+OL,18,FM841   PINTO            @F  1   1 INCI
+OL,19,CN320   VENTURADA        @C339 339 INCI
+OL,20,FVSA2C  MADRID           @F 14  14 INCI
+OL,21,CVSA3C  MADRID           @C  5   5 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpdFMrbqdFMrbrdFMrbsdJUrg
-OL,26,AudKWrgvDGNrg
-PN,62205
-SC,0005
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  5/6
-OL,2,C]T u%e5j  A]CCOMUNIDAD DE MADRID
-OL,3,S########### BActualizado:   26/12 17:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM507   VILLA PRADO      @C 32  32 INCI
-OL,8,EM607   TRES CANTOS      EE 26  26 INCI
-OL,9,CM607   BECERRIL SIERRA  @C 42  42 INCI
-OL,10,EM610   VALDEMANCO       EE  5   6 INCI
-OL,11,CM832   ARGANDA REY      @C  0   0 INCI
-OL,12,FM841   PINTO            @F  1   1 INCI
-OL,13,CM841   PINTO            @C  1   1 INCI
-OL,14,FN320   VENTURADA        @F339 339 INCI
-OL,15,CVSA3C  MADRID           @C  5   5 INCI
-OL,16,FVSM40C POZUELO ALARCON  @F 40  40 INCI
-OL,17,CVSM45D MADRID           @C 19  19 INCI
-OL,18,FVSM45D MADRID           @F 22  22 INCI
-OL,19,CVSM50C GETAFE           @C 46  46 INCI
-OL,20,FVSM501CALCORCON         @F  0   0 INCI
-OL,21,CVSM609CSOTO REAL        @C  3   3 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgxdJUrg|DGNrg
-PN,62206
-SC,0006
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  6/6
-OL,2,C]T u%e5j  A]CCOMUNIDAD DE MADRID
-OL,3,S########### BActualizado:   26/12 17:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA6 BUSVMADRID           @C 14  14 INCI
-OL,8,FA6 BUSVMADRID           @F 14  14 INCI
-OL,9,CA6 BUSVLAS ROZAS MADRID @C 17  17 INCI
-OL,10,FA6 BUSVLAS ROZAS MADRID @F 17  17 INCI
-OL,11,CA6 BUSVLAS ROZAS MADRID @C 19   3 INCI
-OL,12,FA6 BUSVLAS ROZAS MADRID @F 19   3 INCI
-OL,13,CAvda. AMADRID           @C  9   9 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
+OL,26,@idJUrg_rdmdISrgodFMrbpdFMrbqdFMrbrdFMrb
+OL,26,AsdFMrb

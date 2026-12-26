@@ -11,19 +11,19 @@ OL,5,C]DJornada: 26/27A 34  ]CDia 26/12/2026
 OL,7,F]A             GOLES            RESULT
 OL,8,Wppp^pppppppppppppppppppppppppppSppppppp
 OL,9, ]A1DAston VillaA2-0DLeeds      C]A2-0
-OL,10, ]A2DEverton    A - DSunderland C]A -
-OL,11, ]A3DFulham     A - DBrighton   C]A -
-OL,12, ]A4DIpswich T. A - DBrentford  C]A -
-OL,13, ]A5DTottenham  A - DBournemouthC]A -
-OL,14, ]A6DHull City  A - DLiverpool  C]A -
+OL,10, ]A2DEverton    A0-2DSunderland C]A0-2
+OL,11, ]A3DFulham     A0-4DBrighton   C]A0-M
+OL,12, ]A4DIpswich T. A0-0DBrentford  C]A0-0
+OL,13, ]A5DTottenham  A1-0DBournemouthC]A1-0
+OL,14, ]A6DHull City  A1-1DLiverpool  C]A1-1
 OL,15,W###########################^###S#######
 OL,16,D]G        REPARTO DE PREMIOS
-OL,17,B6 Aciertos ( )BOTE.....C      ,   Euros
-OL,18,B5    "     ( )..........C     ,     "
-OL,19,B4    "     (   )...........C  ,     "
-OL,20,B3    "     ( .   )..........C ,     "
-OL,21,B2    "     (  .   ).........C ,     "
-OL,23, ]ARECAUDACION  ]G  A104.771,00 euG 1/3
+OL,17,B6 Aciertos (0)BOTE.....C40.000,00 Euros
+OL,18,B5    "     (0)..........C    0,00   "
+OL,19,B4    "     (13).........C1.070,23   "
+OL,20,B3    "     (231)...........C28,34   "
+OL,21,B2    "     (2.954)..........C5,54   "
+OL,23, ]ARECAUDACION  ]   G 81.841,00 euG 1/3
 OL,24,ALiga de Campeones
 OL,26,@mDMZrtDFLrg
 FL,213,6FF,6FF,6FF,7FF,100

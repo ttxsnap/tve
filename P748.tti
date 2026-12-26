@@ -3,6 +3,7 @@ PN,74800
 SC,0000
 PS,8240
 OL,1,D]MGELECCIONES GENERALES  ]A29 NOV 2026
+OL,2,
 OL,3,MC        Alacant/Alicante  12 Diputados
 OL,4,
 OL,5,D]
@@ -24,5 +25,5 @@ OL,20,APCTE         0  0,16GRECORTES CE 0  0,1
 OL,21,APARTIDO AUT  0  0,14FCJ          0  0,1
 OL,22,
 OL,23,Q,,,,,,,,^,,,S,,,,,,,,,,,,Q,,,,,,,,,,,,,
-OL,24,
+OL,26,@
 FL,100,100,100,100,1FF,1FF
