@@ -5,34 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
-OL,3,F]T(4n5  j5 j5n5        A25/dic/26
-OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
-OL,5, Cielos  poco  nubosos  o despejados con
-OL,6, algun   intervalo   de   nubes   altas.
-OL,7, Posibilidad   de  brumas  y  bancos  de
-OL,8, niebla   durante  la  madrugada  en  el
-OL,9, centro de Lugo, donde pueden ser densas
-OL,10, y  persistentes,  y  sin descartarse en
-OL,11, las   costas  atlanticas  y  en  puntos
-OL,12, dispersos  del  interior  de  A Coruna.
-OL,13, Temperaturas  minimas  sin cambios o en
-OL,14, ligero  descenso,  y  maximas en ligero
-OL,15, ascenso  en  la mitad occidental, y sin
-OL,16, cambios en el resto. Vientos flojos con
-OL,17, predominio de la componente sur.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A18F  8 W5GOurense    A16F  4
-OL,22, Santiago A16F  3 W5GPontevedra A18F  5
-OL,23, Lugo     A13F  1 W5GVigo       A17F  6
-OL,26,@jDSfrgnDBDrzsDIRrptdReTwuDHPrtvDLXrp}dC
-OL,26,AGTw
-FL,100,100,100,100,1FF,1FF
-PN,31802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
 OL,3,F]T(4n5  j5 j5n5        A26/dic/26
 OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
 OL,5, Cielo  poco  nuboso  al  principio, que
@@ -56,4 +28,34 @@ OL,22, Santiago A15F  4 W5GPontevedra A16F  7
 OL,23, Lugo     A13F  1 W5GVigo       A16F  7
 OL,26,@jDSfrgndCGrpoDJTrtsDQbrrudCGrtvDIRrtzDA
 OL,26,ABrp}dCGTw
+FL,100,100,100,100,1FF,1FF
+PN,31802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
+OL,3,F]T(4n5  j5 j5n5        A27/dic/26
+OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
+OL,5, Cielos  nubosos  o  muy  nubosos, sobre
+OL,6, todo   en   el   norte,   donde  podran
+OL,7, producirse  algunas  lluvias  debiles y
+OL,8, dispersas, y algunas brumas en zonas de
+OL,9, montana   del   interior.  Temperaturas
+OL,10, minimas  en ligero ascenso, mas acusado
+OL,11, en   el   interior   de  la  Comunidad.
+OL,12, Temperaturas    maximas   en   descenso
+OL,13, generalizado, especialmente en la mitad
+OL,14, oriental,  y  notable en zonas altas de
+OL,15, las montanas de Lugo y Ourense. Heladas
+OL,16, debiles en zonas de montana de Ourense.
+OL,17, Vientos  flojos a moderados del norte y
+OL,18, nordeste,  mas intenso en los litorales
+OL,19, y zonas altas del interior.
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, A Coruna A15F 11 W5GOurense    A14F  7
+OL,22, Santiago A14F  8 W5GPontevedra A14F  9
+OL,23, Lugo     A10F  6 W5GVigo       A15F 11
+OL,26,@jDSfrgnDSfrpoDP`rrqDCFTwrDABrt^rptDIRrp
+OL,26,AwDEJTwxDABrrZTwzdFMrp}dCGTw
 FL,100,100,100,100,1FF,1FF

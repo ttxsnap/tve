@@ -5,29 +5,29 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]P|l4|l4|||h<|h4 h4|hvi4|l4 QPREDICCION
-OL,3,A]Pb1n5  j=j5 j5j?5n5 G25/dic/26
+OL,3,A]Pb1n5  j=j5 j5j?5n5 G26/dic/26
 OL,4,C]P/.%/*% / *%/*-,*-/*%*%/*% Q,,,,,,,,,
-OL,5, Cielo  poco  nuboso  con  intervalos de
-OL,6, nubes altas y, durante la primera mitad
-OL,7, del  dia,  de  nubosidad  media  en  el
-OL,8, Pirineo.  Brumas y nieblas matinales en
-OL,9, depresiones  del  interior,  que  seran
-OL,10, persistentes  en puntos de la depresion
-OL,11, Central  de  Lleida.  Temperaturas  con
-OL,12, pocos  cambios  en la depresion Central
-OL,13, de Lleida y la mitad sur de Tarragona y
-OL,14, en  ascenso  en  el resto, ligero en el
-OL,15, caso de las maximas. Heladas debiles en
-OL,16, puntos  del interior de la mitad norte.
-OL,17, Viento   del  noroeste  en  el  sur  de
-OL,18, Tarragona  y  el  norte  del  Ampurdan.
+OL,5, Cielo    poco   nuboso,   con   algunos
+OL,6, intervalos  de  nubes  altas, y algunas
+OL,7, brumas  y bancos de niebla matinales en
+OL,8, la  depresion  Central,  que pueden ser
+OL,9, persistentes    en    la   de   Lleida.
+OL,10, Temperaturas  minimas en descenso en la
+OL,11, divisoria  de  los  Pirineos y Valle de
+OL,12, Aran,  asi  como en el litoral central,
+OL,13, con   cambios   ligeros  en  el  resto;
+OL,14, maximas  en descenso en el tercio este,
+OL,15, en  ascenso  en  los Pirineos, Valle de
+OL,16, Aran  y  la  depresion  Central,  y con
+OL,17, pocos  cambios  en  el  resto.  Heladas
+OL,18, debiles  en el Pirineo. Viento moderado
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, BarcelonaA19F 11 W5GLleida     A10F  1
-OL,21, Sabadell A19F  6 W5GS.D'Urgel  A18F  2
-OL,22, Figueres A22F  9 W5GReus       A19F  6
-OL,23, Girona   A21F  6 W5GTarragona  A19F  7
-OL,26,@jDSfrgodCGrtqDSfrprDSfrwtDO^rwwDGNrp_rr
-OL,26,AzdRerp
+OL,20, BarcelonaA17F 10 W5GLleida     A12F  2
+OL,21, Sabadell A18F  6 W5GS.D'Urgel  A20F  0
+OL,22, Figueres A18F  8 W5GReus       A19F  6
+OL,23, Girona   A17F  7 W5GTarragona  A18F  8
+OL,26,@jDSfrgpDFLrwrDHPrttdACrpJrtvDABrpxdACrp
+OL,26,AUrwzDABrr
 FL,100,100,100,100,1FF,1FF
 PN,31202
 SC,0002
@@ -35,27 +35,27 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]P|l4|l4|||h<|h4 h4|hvi4|l4 QPREDICCION
-OL,3,A]Pb1n5  j=j5 j5j?5n5 G26/dic/26
+OL,3,A]Pb1n5  j=j5 j5j?5n5 G27/dic/26
 OL,4,C]P/.%/*% / *%/*-,*-/*%*%/*% Q,,,,,,,,,
-OL,5, Cielo    poco   nuboso,   con   algunos
-OL,6, intervalos  de  nubes  altas, y algunas
-OL,7, brumas  y bancos de niebla matinales en
-OL,8, la   depresion   Central.  Temperaturas
-OL,9, minimas  en descenso en la divisoria de
-OL,10, los  Pirineos y Valle de Aran, asi como
-OL,11, en  el  litoral  central,  con  cambios
-OL,12, ligeros   en   el   resto;  maximas  en
-OL,13, descenso  en el tercio este, en ascenso
-OL,14, en  los  Pirineos,  Valle  de Aran y la
-OL,15, depresion  Central, y con pocos cambios
-OL,16, en  el  resto.  Heladas  debiles  en el
-OL,17, Pirineo.  Viento  moderado del norte en
-OL,18, el   Ampurdan.
+OL,5, Intervalos   nubosos.   Precipitaciones
+OL,6, debiles  en la divisoria del Pirineo, y
+OL,7, ocasionalmente moderadas en el Valle de
+OL,8, Aran.   La  cota  de  nieve  descendera
+OL,9, rapidamente  desde  unos  1800-2000 m a
+OL,10, primeras horas hasta unos 900-1100 m al
+OL,11, final   de   la  jornada.  Temperaturas
+OL,12, minimas  en descenso; maximas en ligero
+OL,13, ascenso   en  el  extremo  suroeste  de
+OL,14, Lleida,  y  en  descenso  notable en el
+OL,15, resto,  puntualmente  extraordinario en
+OL,16, los  Pirineos  y  el Valle de Aran; las
+OL,17, minimas se produciran al final del dia.
+OL,18, Heladas debiles en los Pirineos. Viento
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, BarcelonaA17F 10 W5GLleida     A12F  2
-OL,21, Sabadell A18F  6 W5GS.D'Urgel  A20F  0
-OL,22, Figueres A18F  8 W5GReus       A19F  6
-OL,23, Girona   A17F  7 W5GTarragona  A19F  7
-OL,26,@jDSfrgpdFMrwqDABrtrDN\rpbrttDO^rpvdParp
-OL,26,AwDDHrwxdM[rrzDFLrp
+OL,20, BarcelonaA15F  8 W5GLleida     A13F  2
+OL,21, Sabadell A14F  4 W5GS.D'Urgel  A11F  0
+OL,22, Figueres A15F  7 W5GReus       A17F  6
+OL,23, Girona   A15F  5 W5GTarragona  A18F  8
+OL,26,@jDSfrgnDABrrpdACrpgrpqDABrptDABrtXrpxdP
+OL,26,AarpyDABrtTrpertzDEJrr
 FL,100,100,100,100,1FF,1FF

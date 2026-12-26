@@ -5,34 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
-OL,3,A]Sjo~5=njj5=nj,1=fj,5G25/dic/26
-OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,5, Cielos  poco  nubosos  o despejados con
-OL,6, algun   intervalo   de   nubes   altas.
-OL,7, Posibilidad  de brumas o algun banco de
-OL,8, niebla    matinal    en    la   Ribera.
-OL,9, Temperaturas  minimas en descenso en el
-OL,10, entorno  del  Ebro,  y sin cambios o en
-OL,11, ligero  ascenso en el resto. Maximas en
-OL,12, ascenso  ligero,  mas  acusado  en  las
-OL,13, comarcas   orientales,   donde  todavia
-OL,14, podrian  darse  heladas  debiles por la
-OL,15, manana.  Viento flojo con predominio de
-OL,16, la   componente   norte,  arreciando  a
-OL,17, moderado  del  noroeste en el valle del
-OL,18, Ebro por la tarde.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A15F  3 W5GPamplona   A17F  4
-OL,23, Lekaroz  A16F  6 W5GTudela     A15F  1
-OL,26,@jDSfrgnDBDrzodN]rzqDHPrtsdO_rptDJTrpuDS
-OL,26,AfrtvdBErt[rrwdACTw
-FL,100,100,100,100,1FF,1FF
-PN,31502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G26/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
 OL,5, Cielos   poco  nubosos,  aumentando  la
@@ -49,8 +21,38 @@ OL,15, que  arreciara  a  moderado en la mitad
 OL,16, sur   de   la  Comunidad  a  partir  de
 OL,17, mediodia.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A17F  2 W5GPamplona   A19F  4
-OL,23, Lekaroz  A20F  5 W5GTudela     A16F  5
+OL,22, Isaba    A17F  2 W5GPamplona   A18F  4
+OL,23, Lekaroz  A20F  5 W5GTudela     A15F  4
 OL,26,@jDSfrgpDIRrzqdN]rttdGOrpuDABrpwDGNrpydC
 OL,26,AGrt
+FL,100,100,100,100,1FF,1FF
+PN,31502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
+OL,3,A]Sjo~5=njj5=nj,1=fj,5G27/dic/26
+OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
+OL,5, Cielos   muy   nubosos   o   cubiertos.
+OL,6, Precipitaciones  debiles, mas probables
+OL,7, de  madrugada  y  por la tarde, y en la
+OL,8, mitad norte de la region. En el extremo
+OL,9, norte  y Pirineos, podran ser moderadas
+OL,10, y   persistentes.   La  cota  de  nieve
+OL,11, variara  entre  los 1600-1300 metros al
+OL,12, inicio    de   la   jornada,   pudiendo
+OL,13, puntualmente  bajar a los 1000 metros a
+OL,14, ultimas   horas   en   el  entorno  del
+OL,15, Pirineo. Temperaturas minimas en ligero
+OL,16, ascenso  salvo  en  el  Pirineo,  donde
+OL,17, podran      descender      ligeramente.
+OL,18, Temperaturas    maximas   en   descenso
+OL,19, generalizado,  que sera notable en toda
+OL,20, la   Comunidad   salvo  en  la  Ribera.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Isaba    A 9F  1 W5GPamplona   A10F  6
+OL,23, Lekaroz  A12F  7 W5GTudela     A12F  7
+OL,26,@jDSfrgndISrr\rppdKWrwqDLXrpsdCGrpvd@Arz
+OL,26,AwDLXrtydBErpzDIRrp{dKWrp
 FL,100,100,100,100,1FF,1FF

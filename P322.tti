@@ -5,32 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
-OL,3, ]P.j=5*m4 jj=5/|j5 j    D25/dic/26
-OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,5, Cielos  poco  nubosos  o despejados con
-OL,6, algun  intervalo  de nubes altas, y sin
-OL,7, descartar    posibles   intervalos   de
-OL,8, nubosidad  baja con alguna bruma en las
-OL,9, costas  durante  la tarde. Temperaturas
-OL,10, minimas  en ligero descenso salvo en el
-OL,11, extremo   sur   donde  pueden  ascender
-OL,12, ligeramente.  Temperaturas  maximas  en
-OL,13, ligero descenso en el tercio norte y en
-OL,14, ligero  ascenso  en  el  resto.  Viento
-OL,15, flojo  con  predominio de la componente
-OL,16, este  en el litoral por la tarde, y del
-OL,17, sur en el resto.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA14F  2 W5GS.SebastianA14F  7
-OL,23, Vitoria  A13F  1 W5GBilbao     A15F  1
-OL,26,@jDSfrgnDBDrzrDABrttDO^rp~DO^rp
-FL,100,100,100,100,1FF,1FF
-PN,32202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D26/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
 OL,6, Cielos   poco  nubosos,  aumentando  la
@@ -44,7 +18,35 @@ OL,13, suroeste.  Viento  flojo  variable, con
 OL,14, algun  intervalo  moderado del oeste en
 OL,15, el entorno del Ebro y litorales.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA16F  3 W5GS.SebastianA15F  7
-OL,23, Vitoria  A16F  3 W5GBilbao     A16F  3
+OL,22, LaguardiaA16F  3 W5GS.SebastianA16F  7
+OL,23, Vitoria  A15F  2 W5GBilbao     A16F  2
 OL,26,@jDSfrgqd@ArzvDBDrz~DO^rp
+FL,100,100,100,100,1FF,1FF
+PN,32202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
+OL,3, ]P.j=5*m4 jj=5/|j5 j    D27/dic/26
+OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
+OL,5, Cielos   muy   nubosos   o   cubiertos.
+OL,6, Precipitaciones  debiles, mas probables
+OL,7, de  madrugada  y  por la tarde, y en la
+OL,8, mitad  norte de la region. Temperaturas
+OL,9, minimas  en  ascenso  generalizado, que
+OL,10, puede   ser  notable  en  las  comarcas
+OL,11, costeras.   Temperaturas   maximas   en
+OL,12, descenso generalizado, que sera notable
+OL,13, en todo el interior y sur de la region.
+OL,14, Heladas  debiles  dispersas en la mitad
+OL,15, sur. Vientos flojos de componente norte
+OL,16, y   noroeste,   con   algun   intervalo
+OL,17, moderado  en  los  litorales y zonas de
+OL,18, montana.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, LaguardiaA 9F  3 W5GS.SebastianA14F 11
+OL,23, Vitoria  A 9F  4 W5GBilbao     A13F  8
+OL,26,@jDSfrgndISrr\rppDLXrwqDABrtsdN]rptdO_rp
+OL,26,AudRerwvdEKrrxDMZrzzDCFTw~DO^rp
 FL,100,100,100,100,1FF,1FF

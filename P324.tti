@@ -5,26 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
-OL,3,E]Pjmo55jj,15 jj,5S"22 G25/dic/26
-OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
-OL,6, Cielos   poco   nubosos  o  despejados.
-OL,7, Temperaturas  minimas  en ascenso o sin
-OL,8, cambios; maximas en ascenso, notable en
-OL,9, las  sierras.  Heladas  debiles  en  el
-OL,10, interior. Vientos flojos variables, con
-OL,11, intervalos moderados.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA19F  6 W5GYecla      A22F  1
-OL,23, Murcia   A23F  4 W5GLorca      A22F  2
-OL,24,ATEMPERATURAS EN LAS CC.AA.
-OL,26,@jDSfrgoDHPrtpdEKrpqDMZrr
-FL,325,100,100,100,1FF,1FF
-PN,32402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
 OL,3,E]Pjmo55jj,15 jj,5S"22 G26/dic/26
 OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
 OL,6, Cielos   poco   nubosos  o  despejados.
@@ -36,4 +16,22 @@ OL,22, CartagenaA23F 10 W5GYecla      A22F  4
 OL,23, Murcia   A24F 10 W5GLorca      A25F  7
 OL,24,ATEMPERATURAS EN LAS CC.AA.
 OL,26,@jDSfrgqdM[Tw
+FL,325,100,100,100,1FF,1FF
+PN,32402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
+OL,3,E]Pjmo55jj,15 jj,5S"22 G27/dic/26
+OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
+OL,6, Cielos  poco  nubosos,  con  intervalos
+OL,7, nubosos de nubes altas. Temperaturas en
+OL,8, descenso   generalizado,   minimas  sin
+OL,9, cambios. Vientos flojos variables.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, CartagenaA21F  7 W5GYecla      A18F  3
+OL,23, Murcia   A21F  8 W5GLorca      A22F  6
+OL,24,ATEMPERATURAS EN LAS CC.AA.
+OL,26,@jDSfrgpdN]rt
 FL,325,100,100,100,1FF,1FF

@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]Pppp`pp ppp`pp0  (%p0`0    PREDICCION
-OL,3,A]Pwjs5wjc1jk5?~5    G25/dic/26
-OL,4,C]P/'/*/#$/'/*/,%*/.%/%+%    Q,,,,,,,,,
-OL,5, Cielo  poco  nuboso  con  intervalos de
-OL,6, nubes altas y, durante la primera mitad
-OL,7, del  dia,  de  nubosidad  media  en  el
-OL,8, Pirineo.  Brumas y nieblas matinales en
-OL,9, el  tercio sur de Huesca, probablemente
-OL,10, persistentes    en    algunos   puntos.
-OL,11, Temperaturas  minimas en descenso en el
-OL,12, valle del Ebro, en ascenso en el tercio
-OL,13, norte  y con pocos cambios en el resto;
-OL,14, maximas  en ascenso, ligero en el valle
-OL,15, del Ebro. Heladas debiles en puntos del
-OL,16, Pirineo  y  del sistema Iberico. Viento
-OL,17, flojo   de   direccion   variable,  con
-OL,18, predominio de la componente oeste.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Huesca   A16F  4 W5GTeruel     A16F  0
-OL,21, Jaca     A18F  1 W5GCalatayud  A15F -2
-OL,22, Alcaniz  A16F  0 W5GDaroca     A16F -2
-OL,23, MontalbanA20F  1 W5GZaragoza   A15F  2
-OL,26,@jdRergodCGrtsDHPrtvDABrpwDJTrrxdM[rrydJ
-OL,26,AUrw~dBETwDDHrp
-FL,100,100,100,100,1FF,1FF
-PN,30702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]Pppp`pp ppp`pp0  (%p0`0    PREDICCION
 OL,3,A]Pwjs5wjc1jk5?~5    G26/dic/26
 OL,4,C]P/'/*/#$/'/*/,%*/.%/%+%    Q,,,,,,,,,
 OL,5, Cielo    poco   nuboso,   con   algunos
@@ -50,12 +20,42 @@ OL,14, ligero  descenso en el resto de Huesca.
 OL,15, Heladas debiles en el Pirineo y sistema
 OL,16, Iberico.   Viento  flojo  de  direccion
 OL,17, variable,   con  intervalos  de  viento
-OL,18, moderado  del  noroeste.
+OL,18, moderado  del  noroeste en la depresion
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Huesca   A14F  3 W5GTeruel     A18F  2
 OL,21, Jaca     A19F  1 W5GCalatayud  A17F  2
 OL,22, Alcaniz  A17F  4 W5GDaroca     A17F  1
 OL,23, MontalbanA20F  4 W5GZaragoza   A17F  4
-OL,26,@jdRergqDIRrtuDEJrpwDEJrrxdACrrfrw~dBETw
-OL,26,ADDHrp
+OL,26,@jdRergqDIRrtuDEJrpwDEJrrxdACrrfrwzDSfrw
+OL,26,A~dBETwDDHrp
+FL,100,100,100,100,1FF,1FF
+PN,30702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]Pppp`pp ppp`pp0  (%p0`0    PREDICCION
+OL,3,A]Pwjs5wjc1jk5?~5    G27/dic/26
+OL,4,C]P/'/*/#$/'/*/,%*/.%/%+%    Q,,,,,,,,,
+OL,5, Intervalos   nubosos.   Precipitaciones
+OL,6, debiles en la divisoria del Pirineo, no
+OL,7, descartables  en  el  sistema  Iberico,
+OL,8, donde seran muy debiles y dispersas. La
+OL,9, cota  de  nieve  en  el  Pirineo  y  el
+OL,10, sistema  Iberico descendera rapidamente
+OL,11, desde unos 1800-2000 m a primeras horas
+OL,12, hasta  unos  900-1100  m al final de la
+OL,13, jornada.    Temperaturas   minimas   en
+OL,14, ascenso  en la depresion del Ebro, y en
+OL,15, ligero  descenso  en  el resto; maximas
+OL,16, con  cambios  ligeros en el extremo sur
+OL,17, de  Huesca,  y  en  descenso notable en
+OL,18, resto,  puntualmente  extraordinario en
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Huesca   A11F  2 W5GTeruel     A 9F -2
+OL,21, Jaca     A 9F  0 W5GCalatayud  A10F  0
+OL,22, Alcaniz  A13F  7 W5GDaroca     A 9F  1
+OL,23, MontalbanA 9F  3 W5GZaragoza   A14F  8
+OL,26,@jdRergnDABrroDQbrrpDEJrpRrrrDFLrr[rp^rp
+OL,26,AudN]rtvdKWrwwDQbrp~dBETwDDHrp
 FL,100,100,100,100,1FF,1FF

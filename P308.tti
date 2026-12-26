@@ -5,35 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
-OL,3,D]Qb1n5oj=jn1j=*-|   G25/dic/26
-OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,5, Despejado  con  intervalos matinales en
-OL,6, el este de las islas mas occidentales y
-OL,7, con  calima  generalizada. Temperaturas
-OL,8, en  general  con  pocos  cambios  salvo
-OL,9, descensos en cumbres y ligeros ascensos
-OL,10, de  las  maximas en zonas orientadas al
-OL,11, norte  y  oeste. Viento del sureste con
-OL,12, intervalos  de  fuerte  en  el oeste de
-OL,13, Lanzarote  y  de Fuerteventura asi como
-OL,14, en  vertientes  noreste  y suroeste del
-OL,15, resto de islas. En especial en el oeste
-OL,16, de Lanzarote, a sotavento del macizo de
-OL,17, Anaga  y  en  la zona de El Golfo en El
-OL,18, Hierro, las  rachas, muy fuertes.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A21F 19 W5GLas Palmas A22F 19
-OL,21, P.RosarioA21F 18 W5GS.S.Gomera A23F 20
-OL,22, S.C.PalmaA22F 18 W5GTenerife   A22F 18
-OL,23, Valverde A16F 14 W5G
-OL,26,@jDSfrgndKWrprdEKrpuDQbrt
-FL,100,100,100,100,1FF,1FF
-PN,30802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
 OL,3,D]Qb1n5oj=jn1j=*-|   G26/dic/26
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
 OL,5, Despejado   con  calima,  remitiendo  a
@@ -49,7 +20,7 @@ OL,14, de  El Paso, que pueden alcanzar los 90
 OL,15, km/h.  En  el resto de islas montanosas
 OL,16, no  se descartan las rachas muy fuertes
 OL,17, en  zonas  altas  a partir de la tarde,
-OL,18, salvo  en  La  Gomera.
+OL,18, salvo  en  La  Gomera que se esperan de
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Arrecife A21F 18 W5GLas Palmas A21F 18
 OL,21, P.RosarioA20F 18 W5GS.S.Gomera A23F 18
@@ -57,4 +28,30 @@ OL,22, S.C.PalmaA22F 17 W5GTenerife   A22F 18
 OL,23, Valverde A16F 14 W5G
 OL,26,@jDSfrgnDKVrtqdEKrrtDLXrtuDHPrzwdQcTw
 OL,26,A
+FL,100,100,100,100,1FF,1FF
+PN,30802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
+OL,3,D]Qb1n5oj=jn1j=*-|   G27/dic/26
+OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
+OL,6, Poco  nuboso a despejado con intervalos
+OL,7, en el norte. Temperaturas sin cambios o
+OL,8, en   ligero   descenso,  salvo  ligeros
+OL,9, aumentos  en  las  maximas de las islas
+OL,10, mas  orientales. Viento del noreste con
+OL,11, intervalos   de  fuerte  en  vertientes
+OL,12, sureste   y   noroeste   de  las  islas
+OL,13, montanosas,   donde   no  se  descartan
+OL,14, rachas muy fuertes. Seran mas probables
+OL,15, al inicio de la madrugada en la zona de
+OL,16, El Paso.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Arrecife A22F 17 W5GLas Palmas A21F 17
+OL,21, P.RosarioA21F 18 W5GS.S.Gomera A22F 17
+OL,22, S.C.PalmaA21F 17 W5GTenerife   A22F 17
+OL,23, Valverde A16F 13 W5G
+OL,26,@jDSfrgqdJUrprDABrpuDCFTwvDLXrp\rp
 FL,100,100,100,100,1FF,1FF

@@ -5,33 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]P|l4|l4|0|h||4|l4|l4|l4|h<|QPREDICCION
-OL,3,A]Pb1n5o j5 n5n1n1j=G25/dic/26
-OL,4, ]P/.%/*%/ / *% /*%/.%/*%/*%/Q,,,,,,,,,
-OL,6, Cielos  poco  nubosos  o despejados con
-OL,7, algun  intervalo  de nubes altas, y sin
-OL,8, descartar    posibles   intervalos   de
-OL,9, nubosidad  baja con alguna bruma en las
-OL,10, costas  durante  la tarde. Temperaturas
-OL,11, minimas  en  ligero  ascenso, y maximas
-OL,12, sin  cambios o en ligero descenso en la
-OL,13, mitad  oriental.  Heladas debiles en el
-OL,14, extremo    sur.    Viento   flojo   con
-OL,15, predominio  de la componente este en el
-OL,16, litoral,  y  del  sur en el resto de la
-OL,17, Comunidad.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A16F  7 W5GTorrelavegaA15F  6
-OL,21, Potes    A19F  3 W5GReinosa    A17F  2
-OL,22, S.VicenteA14F  7 W5GSantander  A14F  7
-OL,23, Castro   A14F  6 W5G
-OL,26,@jDSfrgoDBDrzsDABrtbrpuDN\rr|DCFrw
-FL,100,100,100,100,1FF,1FF
-PN,30902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]P|l4|l4|0|h||4|l4|l4|l4|h<|QPREDICCION
 OL,3,A]Pb1n5o j5 n5n1n1j=G26/dic/26
 OL,4, ]P/.%/*%/ / *% /*%/.%/*%/*%/Q,,,,,,,,,
 OL,5, Cielo  poco  nuboso  al  principio, que
@@ -49,10 +22,40 @@ OL,16, variable  en  el  interior,  con  algun
 OL,17, intervalo  moderado  del  oeste  en  el
 OL,18, litoral.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A16F  6 W5GTorrelavegaA16F  6
-OL,21, Potes    A18F  2 W5GReinosa    A16F  0
-OL,22, S.VicenteA16F  7 W5GSantander  A15F  7
+OL,20, Cabezon  A16F  6 W5GTorrelavegaA16F  5
+OL,21, Potes    A18F  2 W5GReinosa    A15F  0
+OL,22, S.VicenteA16F  6 W5GSantander  A15F  7
 OL,23, Castro   A16F  6 W5G
 OL,26,@jDSfrgndCGrppDKVrpqDFLrwRrrrd@ArztDMZrt
 OL,26,AfrzudLYrpvDABrrxDSfrz|DCFrw
+FL,100,100,100,100,1FF,1FF
+PN,30902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]P|l4|l4|0|h||4|l4|l4|l4|h<|QPREDICCION
+OL,3,A]Pb1n5o j5 n5n1n1j=G27/dic/26
+OL,4, ]P/.%/*%/ / *% /*%/.%/*%/*%/Q,,,,,,,,,
+OL,5, Cielos    cubiertos,    con   abundante
+OL,6, nubosidad  baja que dara lugar a brumas
+OL,7, y bancos de niebla en zonas altas de la
+OL,8, Cordillera  durante  toda  la  jornada.
+OL,9, Precipitaciones  debiles, mas probables
+OL,10, de madrugada y por la tarde, y en zonas
+OL,11, altas   de  la  mitad  oriental  de  la
+OL,12, region.  La cota de nieve se situara en
+OL,13, torno    a    los   1400-1600   metros.
+OL,14, Temperaturas minimas en ligero ascenso,
+OL,15, mas  acusado  en  torno a la zona de la
+OL,16, capital.    Temperaturas   maximas   en
+OL,17, descenso  generalizado que sera notable
+OL,18, en   la  mitad  sur  de  la  Comunidad.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Cabezon  A13F  8 W5GTorrelavegaA14F  9
+OL,21, Potes    A10F  3 W5GReinosa    A 8F  1
+OL,22, S.VicenteA14F  9 W5GSantander  A14F 12
+OL,23, Castro   A14F 11 W5G
+OL,26,@jDSfrgnDLXrpqdISrr\rptdBErwdrpvdGOrtwDA
+OL,26,ABrpxdN]rpydO_rp|DCFrw
 FL,100,100,100,100,1FF,1FF

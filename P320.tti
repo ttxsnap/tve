@@ -5,27 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
-OL,3,B]Q5 jn5 jn155h<j5=  A25/dic/26
-OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
-OL,6, Intervalos de nubes altas. Temperaturas
-OL,7, minimas  en  ascenso  en la sierra y en
-OL,8, ligero  descenso  o  sin  cambios en el
-OL,9, valle; maximas en ligero ascenso. No se
-OL,10, descarta    alguna   helada   debil   y
-OL,11, dispersa.  Viento  flojo  variable, con
-OL,12, algun   intervalo  de  moderado  y  del
-OL,13, noroeste en el valle.
-OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, CalahorraA17F  3 W5GLogrono    A16F  3
-OL,26,@jDSfrgoDABrtqdDIrprDP`rrtDBDrzDMZTw
-OL,26,A
-FL,100,100,100,100,1FF,1FF
-PN,32002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
 OL,3,B]Q5 jn5 jn155h<j5=  A26/dic/26
 OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
 OL,6, Poco  nuboso,  con algunas nubes altas.
@@ -38,4 +17,28 @@ OL,12, con intervalos de moderado.
 OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,23, CalahorraA18F  6 W5GLogrono    A17F  4
 OL,26,@jDSfrgpdCGrtqdO_rrrDDHrrDMZTw
+FL,100,100,100,100,1FF,1FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
+OL,3,B]Q5 jn5 jn155h<j5=  A27/dic/26
+OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
+OL,6, Nuboso,  con  probabilidad  de brumas y
+OL,7, bancos  de niebla en cotas altas, y con
+OL,8, precipitaciones debiles, mas frecuentes
+OL,9, y  probables  en  la  Iberica.  Cota de
+OL,10, nieve  por  encima de 1300-1400 metros.
+OL,11, Temperaturas  minimas  sin  cambios,  y
+OL,12, maximas  en  notable  o  extraordinario
+OL,13, descenso. Heladas debiles en la sierra.
+OL,14, Viento  del noroeste, flojo o moderado,
+OL,15, sin  descartar  alguna  racha fuerte en
+OL,16, zonas de montana.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, CalahorraA12F  7 W5GLogrono    A11F  4
+OL,26,@jDSfrgpDIRrr[rpqdLYrrsDHPrttDABrpuDJTrr
+OL,26,AxdGOTwDMZTw
 FL,100,100,100,100,1FF,1FF
