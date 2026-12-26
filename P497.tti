@@ -4,13 +4,13 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]P5 R`|,|0|0|h<,$|,, G
-OL,2,T]Gtve P5 R*}p~%+jup0sp G25/12/2026
+OL,2,T]Gtve P5 R*}p~%+jup0sp G26/12/2026
 OL,3,T///////*///////////////////////////////
-OL,4,C]E      SORTEO DUPLA (VIERNES)
-OL,5,E ]GSORTEO 1 \E]GSORTEO 2 \E]GSORTEO 3 \
-OL,6,B ]MD 1 2    \B]MD 0 1    \B]MD 0 2    \
-OL,9,       E]GSORTEO 4 \E]GSORTEO 5 \
-OL,10,      \B]MD 0 4    \B] D 1 2    \
+OL,4,C]E      SORTEO DUPLA (SABADO)
+OL,5,E ]GSORTEO 1 \E]G12:00 h  \E]G14:00 h  \
+OL,6,B ]MD 1 0    \B]MD - -    \B]MD - -    \
+OL,9,       E]G17:00 h  \E]G21:15 h  \
+OL,10,      \B]MD - -    \B] D - -    \
 OL,12,E]G              PREMIOS
 OL,13, 1a categoria por combinacion de...500 E
 OL,14,F2a categoria por combinacion de...100 E
@@ -23,9 +23,10 @@ OL,20,F8a categoria por combinacion de.....7 E
 OL,21, 9a categoria por combinacion de.....5 E
 OL,22,FReintegro...........................1 E
 OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@uDABoqKrt[rwvDABoqKrt[rwwDABoqKrt[rwxDA
-OL,26,ABoqKrt[rwyDABoqKrt[rwzDABoqKrt[rw{DABoq
-OL,26,BKrt[rw|DABoqKrt[rw}DABoqKrt[rw
+OL,26,@lDLXr`uDABoqKrt[rwvDABoqKrt[rwwDABoqKrt
+OL,26,A[rwxDABoqKrt[rwyDABoqKrt[rwzDABoqKrt[rw
+OL,26,B{DABoqKrt[rw|DABoqKrt[rw}DABoqKrt[rw
+OL,26,C
 PN,49702
 SC,0002
 PS,8240
@@ -36,21 +37,21 @@ OL,3,T///////*///////////////////////////////
 OL,4,C]E           SORTEO DUPLA
 OL,5,E]GFECHA    10h   12h   14h   17h   21h
 OL,6,W,,,,,,,,,,,,,,,(,,,,,$,,,,,$,,,,,$,,,,,
-OL,7,B24/12 JUE  G06    07    14    04    05J
-OL,8,B23/12 MIE  F06    14    01    09    10J
-OL,9,B22/12 MAR  G03    14    06    04    08J
-OL,10,B21/12 LUN  F02    05    15    10    06J
-OL,11,B20/12 DOM  G09    10    09    03    04J
-OL,12,B19/12 SAB  F08    14    05    13    12J
-OL,13,B18/12 VIE  G09    09    03    03    03J
-OL,14,B17/12 JUE  F03    06    13    12    05J
-OL,15,B16/12 MIE  G02    08    13    01    13J
-OL,16,B15/12 MAR  F12    03    09    03    05J
-OL,17,B14/12 LUN  G11    13    06    08    10J
-OL,18,B13/12 DOM  F07    04    13    02    13J
-OL,19,B12/12 SAB  G10    11    03    12    14J
-OL,20,B11/12 VIE  F09    15    04    09    01J
-OL,21,B10/12 JUE  G01    09    12    15    01J
-OL,22,B09/12 MIE  F09    08    07    06    11J
+OL,7,B25/12 VIE  G12    01    02    04    12J
+OL,8,B24/12 JUE  F06    07    14    04    05J
+OL,9,B23/12 MIE  G06    14    01    09    10J
+OL,10,B22/12 MAR  F03    14    06    04    08J
+OL,11,B21/12 LUN  G02    05    15    10    06J
+OL,12,B20/12 DOM  F09    10    09    03    04J
+OL,13,B19/12 SAB  G08    14    05    13    12J
+OL,14,B18/12 VIE  F09    09    03    03    03J
+OL,15,B17/12 JUE  G03    06    13    12    05J
+OL,16,B16/12 MIE  F02    08    13    01    13J
+OL,17,B15/12 MAR  G12    03    09    03    05J
+OL,18,B14/12 LUN  F11    13    06    08    10J
+OL,19,B13/12 DOM  G07    04    13    02    13J
+OL,20,B12/12 SAB  F10    11    03    12    14J
+OL,21,B11/12 VIE  G09    15    04    09    01J
+OL,22,B10/12 JUE  F01    09    12    15    01J
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@pdDIrbtDDHr`wdDIrb{DDHr`~dDIrb
+OL,26,@qdDIrbuDDHr`xdDIrb|DDHr`

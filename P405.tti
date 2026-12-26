@@ -3,27 +3,28 @@ PN,40500
 SC,0000
 PS,8240
 OL,1,D]     G]  A]G  LA 1    ]      T?905
-OL,2,T]Gtve  ]D   Sabado, 26        T7 j55
+OL,2,T]Gtve  ]D   Domingo, 27       T7 j55
 OL,3,D]G     ]  Q,,,,,,,,,,,,       T *y5
-OL,5,C15.55GSesion de Navidad.BTP.CSUB.AAD.
-OL,6,     FFSolo en casa (p.437)
+OL,4,
+OL,5,C15.55GSesion de navidad.BNR-7.CSUB.
+OL,6,      FIntocable (p.436)
 OL,7,
-OL,8,C17.30GSesion de Navidad.BTP.CSUB.AAD
-OL,9,G     FSolo en casa 2: perdido en Nueva
-OL,10,F      York (p.438)
-OL,11,
-OL,12,C19.15GCosas nuestras.BNR-7.CSUB.
+OL,8,C17.40GSesion de navidad.BTP.CSUB.
+OL,9,      FLas ultimas vacaciones (p.437)
+OL,10,
+OL,11,C19.25GCosas nuestras.BNR-7.CSUB.
+OL,12,C20.35GAqui la tierra.BTP.CSUB.
 OL,13,
 OL,14,C20.55GTelediario 2.CSUB.ELSE.
-OL,15,C21.25GTeledeporte 2.CSUB.ELSE.
+OL,15,C21.50GTeledeporte 2.CSUB.ELSE.
 OL,16,
-OL,17,C21.30GInforme Semanal.BNR-7.CSUB.ELSE.
-OL,18,      FEspecial resumen del ano.
-OL,19,
-OL,20,C22.00GPueblo salvaje.BTP.CSUB.
-OL,21,      FEspecial Manuel Carrasco.
-OL,22,
+OL,17,C22.00GLa pelicula de la semana: Desafia
+OL,18,       la gravedad.BTP.CSUB.AAD.
+OL,19,      FWicked, parte I (p.438)
+OL,20,
+OL,21,C00.35GCine.CNR-12. SUB.
+OL,22,     FFBitelchus Bitelchus (p.439)
 OL,23,A]    GMas informacion en RTVE.es
-OL,24,
-OL,26,@jDGNrpmdEKrwpdEKrwzdN]TwDDHrpTrw
+OL,26,@mdEKrwpdEKrwtDEJrtydFMrtfrtDDHrpTrw
+OL,26,A
 FL,3FF,3FF,3FF,3FF,3FF,3FF

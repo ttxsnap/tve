@@ -5,26 +5,26 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CPRINCIPADO DE ASTURIAS
-OL,3,S########### BActualizado:   26/12 05:40
+OL,3,S########### BActualizado:   26/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA8     VILLAVICIOSA     @C362 365 INCI
-OL,8,FA8     VILLAVICIOSA     @F365 366 INCI
-OL,9,CA8     VILLAVICIOSA     @C365 362 INCI
+OL,8,FA8     VILLAVICIOSA     @F365 362 INCI
+OL,9,CA8     VILLAVICIOSA     @C365 366 INCI
 OL,10,FA8     VILLAVICIOSA     @F366 365 INCI
 OL,11,CA8     GIJON            @C374 375 INCI
 OL,12,FA8     GIJON            @F375 374 INCI
 OL,13,CA8     GIJON            @C389 389 INCI
-OL,14,FA64    SARIEGO          @F  8   6 INCI
-OL,15,CMI2    MIERES           @C  0   0 INCI
-OL,16,FAP66   LENA             @F 82  83 INCI
-OL,17,CAP66   LENA             @C 83  86 INCI
-OL,18,FAS12   PESOZ            @F 54  54 INCI
-OL,19,CAS15   TINEU            BC 24  28 INCI
-OL,20,EN632   RIBADESELLA      EE  3   3 INCI
-OL,21,AN632   RIBADESELLA      EA  3   3 INCI
+OL,14,FA63    GRADO            @F 13  13 INCI
+OL,15,CA64    SARIEGO          @C  8   6 INCI
+OL,16,FA66    OVIEDO           @F 28  28 INCI
+OL,17,CA66    MIERES           @C 49  49 INCI
+OL,18,FA66    MIERES           @F 49  49 INCI
+OL,19,CA66    MIERES           @C 49  49 INCI
+OL,20,FPI3    PILONA           @F  1   1 INCI
+OL,21,CAI81   CORVERA ASTURIAS @C  4   4 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgsdEKrgtdEKrgudEKrg{dEKrb
+OL,26,@idJUrg_rdmdISrgsdEKrgtdEKrgudEKrg|DFLTg
 OL,26,A
 PN,61202
 SC,0002
@@ -32,9 +32,21 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CPRINCIPADO DE ASTURIAS
-OL,3,S########### BActualizado:   26/12 05:40
+OL,3,S########### BActualizado:   26/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN634   OVIEDO           @C402 402 INCI
+OL,7,CAP66   LENA             @C 82  83 INCI
+OL,8,FAP66   LENA             @F 83  86 INCI
+OL,9,CAS12   PESOZ            @C 54  54 INCI
+OL,10,FAS15   TINEU            BF 24  28 INCI
+OL,11,CAS15   CANGAS NARCEA    @C 46  46 INCI
+OL,12,FAS17   AVILES           @F  1   1 INCI
+OL,13,CAS17   CORVERA ASTURIAS @C  4   4 INCI
+OL,14,EN632   RIBADESELLA      EE  3   3 INCI
+OL,15,AN632   RIBADESELLA      EA  3   3 INCI
+OL,16,FN632   CUDILLERO        @F123 123 INCI
+OL,17,CN634   LLANES           @C291 291 INCI
+OL,18,FN634   OVIEDO           @F404 404 INCI
+OL,19,CAS396  OVIEDO           @C  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
+OL,26,@idJUrg_rdmdISrgrdEKrbtDFLrb

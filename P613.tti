@@ -1,11 +1,11 @@
 DE,TVE Internacional HD
-PN,61300
-SC,0000
+PN,61301
+SC,0001
 PS,8240
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CILLES BALEARS
-OL,3,S########### BActualizado:   26/12 05:40
-OL,4,
+OL,3,S########### BActualizado:   26/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CRM     MAO              @C  0   0 INCI
@@ -14,13 +14,32 @@ OL,9,CMa11   PALMA            @C  4   4 INCI
 OL,10,EMa11   BUNYOLA          EE 16  29 INCI
 OL,11,AMa11   BUNYOLA          EA 16  29 INCI
 OL,12,EMa11   BUNYOLA          EE 16  29 INCI
-OL,13,CMa13   S.MARIA CAMI     @C 13  13 INCI
-OL,14,FMa15   S.LLORENC DES CAR@F 56  57 INCI
-OL,15,CMa15   S.LLORENC DES CAR@C 57  56 INCI
-OL,16,FMa1032 PUIGPUNYENT      @F  7   7 INCI
-OL,17,CMa5018 ALGAIDA          @C  0   0 INCI
-OL,18,FMa5018 ALGAIDA          @F  0   0 INCI
+OL,13,CMa13   PALMA            @C  2   2 INCI
+OL,14,FMa15   S.LLORENC DES CAR@F 55  55 INCI
+OL,15,CMa15   S.LLORENC DES CAR@C 56  57 INCI
+OL,16,FMa15   S.LLORENC DES CAR@F 57  56 INCI
+OL,17,CEI600  S.ANTONI PORTMANY@C  6   6 INCI
+OL,18,FEI600  S.ANTONI PORTMANY@F  8   8 INCI
+OL,19,CEI600  S.ANTONI PORTMANY@C  9   9 INCI
+OL,20,FMa1032 PUIGPUNYENT      @F  7   7 INCI
+OL,21,CMa2110 LLOSETA          @C  4   4 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDEJrgudFMrdSrdvDHP{awDH
-OL,26,AP{a
-FL,1FF,1FF,1FF,1FF,1FF,1FF
+OL,26,@idJUrg_rdmdISrgoDEJrgvDHP{awDHP{axDHP{a
+OL,26,A
+PN,61302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
+OL,2,C]T u%e5j  A]CILLES BALEARS
+OL,3,S########### BActualizado:   26/12 11:40
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CMa2130 INCA             @C  0   0 INCI
+OL,8,FMa3011 S.EUGENIA        @F 16  16 INCI
+OL,9,CMa3110 ALGAIDA          @C  0   0 INCI
+OL,10,FMa4042 ARTA             @F  3   3 INCI
+OL,11,CMa5018 ALGAIDA          @C  0   0 INCI
+OL,12,FMa5018 ALGAIDA          @F  0   0 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgpdFMqbrdEKq`

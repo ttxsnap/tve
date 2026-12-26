@@ -1,22 +1,49 @@
 DE,TVE Internacional HD
-PN,61500
-SC,0000
+PN,61501
+SC,0001
 PS,8240
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CCANARIAS
-OL,3,S########### BActualizado:   26/12 05:20
-OL,4,
+OL,3,S########### BActualizado:   26/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CLP3    BRENA ALTA       @C 15  15 INCI
-OL,8,FTF5    GARACHICO        @F 61  62 INCI
-OL,9,CTF5    EL TANQUE        @C 62  61 INCI
-OL,10,FTF5    EL TANQUE        @F 62  61 INCI
-OL,11,CLZ10   HARIA            @C 16  21 INCI
-OL,12,FLZ10   HARIA            @F 16  21 INCI
-OL,13,CTF82   EL TANQUE        @C  9   9 INCI
-OL,14,FTF82   EL TANQUE        @F  9   9 INCI
-OL,15,AGC605  TEJEDA           EA  0   5 INCI
+OL,7,CFV1    LA OLIVA         @C 24  24 INCI
+OL,8,FGC1    TELDE            @F 11  11 INCI
+OL,9,CGC1    S.BARTOLOME TIRAJ@C 41  41 INCI
+OL,10,FGC3    LAS PALMAS GRAN C@F  8   8 INCI
+OL,11,CLP3    BRENA ALTA       @C 15  15 INCI
+OL,12,FLZ3    ARRECIFE         @F  3   3 INCI
+OL,13,CTF1    S.MIGUEL ABONA   @C 62  62 INCI
+OL,14,FTF1    ARONA            @F 70  70 INCI
+OL,15,CTF5    TACORONTE        @C 15  15 INCI
+OL,16,FTF5    GARACHICO        @F 61  62 INCI
+OL,17,CTF5    EL TANQUE        @C 62  61 INCI
+OL,18,FTF5    EL TANQUE        @F 62  61 INCI
+OL,19,CLZ10   HARIA            @C 16  21 INCI
+OL,20,FLZ10   HARIA            @F 16  21 INCI
+OL,21,CTF24   EL ROSARIO       @C  6   6 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgqDIRrbsdEKTg{dEKrd|dEKrd
+OL,26,A
+PN,61502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
+OL,2,C]T u%e5j  A]CCANARIAS
+OL,3,S########### BActualizado:   26/12 11:40
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CTF82   EL TANQUE        @C  9   9 INCI
+OL,8,FTF82   EL TANQUE        @F  9   9 INCI
+OL,9,CGC309  LAS PALMAS GRAN C@C  2   2 INCI
+OL,10,FGC320  S.BRIGIDA        @F  6   6 INCI
+OL,11,AGC605  TEJEDA           EA  0   5 INCI
+OL,12,FTF152  S.CRISTOBAL LAGUN@F  3   3 INCI
+OL,13,CTF152  TACORONTE        @C  7   7 INCI
+OL,14,FTF194  S.CRISTOBAL LAGUN@F  1   1 INCI
+OL,15,CTF283  CANDELARIA       @C  0   0 INCI
 OL,16,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
 OL,17,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
 OL,18,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
@@ -24,5 +51,4 @@ OL,19,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
 OL,20,FTF436  BUENAVISTA NORTE @F 10  20 INCI
 OL,21,ATF445  BUENAVISTA NORTE EA  4   4 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgodEKTgsdEKrdtdEKrd
-FL,1FF,1FF,1FF,1FF,1FF,1FF
+OL,26,@idJUrg_rdmdISrgrDFLrdtdGOrgvdGOrg

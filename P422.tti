@@ -4,42 +4,45 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D Viernes,25   INTERNACIONAL
+OL,2,T]Gtve C]  D Sabado,26    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
 OL,5,C06.00GNoticias 24H.CSUB.
 OL,6,C07.00GNoticias 24H.CSUB.
-OL,7,C10.15GDe Tapas Por Espana.BTP.CSUB.
-OL,8,C11.08GDe Tapas Por Espana.BTP.CSUB.
-OL,9,C11.53GDe Tapas Por Espana.BTP.CSUB.
-OL,10,C12.40GViaje Al Centro De La Tele.
-OL,11,      BTP.CSUB.
-OL,12,      Fc117.70 Superestrellas (Karaoke).
-OL,13,C14.55GTelediario 1.CSUB.
-OL,14,C15.45GReyes Contra Santa.BNR-7CSUB.
-OL,15,      Fc01.Reyes Contra Santa.
-OL,16,C17.20GLa Pequena Suiza.BNR-7CSUB.
-OL,17,      Fc01.La Pequena Suiza.
-OL,18,C18.45GRosario.De Ley.BTP.CSUB.
-OL,19,C20.00GViaje Al Centro De La Tele.
-OL,20,      BTP.CSUB.
-OL,21,      Fc82.El Ultimo Guateque.
+OL,7,C10.00GAudiencia Abierta.BTP.
+OL,8,C10.30GViaje Al Centro De La Tele.
+OL,9,      BTP.CSUB.
+OL,10,      Fc46.Todo Al Ganador.
+OL,11,C10.55GViaje Al Centro De La Tele.
+OL,12,C10.55Fc57.Bailad, Bailad Benditos..
+OL,13,C11.22GViaje Al Centro De La Tele.
+OL,14,C11.22Fc67.Tocando El Cielo..
+OL,15,C13.05GD Corazon.BNR-7CSUB.
+OL,16,C14.55GTelediario 1.CSUB.
+OL,17,C15.49GLa Suerte En Tus Manos.BTP.
+OL,18,C15.55GSaber Y Ganar Fin De Semana.
+OL,19,      BTP.CSUB.
+OL,20,C16.45GEl Escondite.BTP.CSUB.
+OL,21,C18.10GSukha.BTP.
 OL,23,A]GComo ver TVE Internacional ]A  D 1/2
-OL,26,@idISr`oDLXTwpDLXTwqDLXTwxdGOTwydISTw}DG
-OL,26,ANrjDBDrw
+OL,26,@idISr`jDGNrpwDGNrwDBDrw
 PN,42202
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D Viernes,25   INTERNACIONAL
+OL,2,T]Gtve C]  D Sabado,26    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C20.55GTelediario 2.CSUB.
-OL,6,C21.50GTDP 2.CSUB.
-OL,7,C22.00GCifras Y Letras Especiales.
-OL,8,      BTP.CSUB.
-OL,9,C22.50GExplota, Explota.BTP.CSUB.
-OL,10,      Fc01.Explota, Explota.
-OL,11,C00.35G25 Anos Dando Estopa.BTP.
-OL,12,C01.55GNoticias 24H.CSUB.
+OL,5,C18.45GTurismo Rural En El Mundo.BTP.CSU
+OL,6,      Fc17.Chipre.
+OL,7,C19.25GCosas Nuestras.CNR-12CSUB.
+OL,8,C20.55GTelediario 2.CSUB.
+OL,9,C21.30GInforme Semanal.BNR-7CSUB.
+OL,10,C22.00GEspecial Manuel Carrasco Pueblo S
+OL,11,      BTP.
+OL,12,C23.25GConcierto Sinfonico Efecto Pasill
+OL,13,      BTP.
+OL,14,C00.45GDias De Cine.BNR-7
+OL,15,      Fc488.Dias De Cine.
+OL,16,C01.50GNoticias 24H.
 OL,23,A]GComo ver TVE Internacional ]A  D 2/2
-OL,26,@idISr`sdEKTwDBDrw
+OL,26,@idISr`jDGNrpvDDHrtwdFMrtDBDrw

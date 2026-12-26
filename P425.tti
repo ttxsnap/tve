@@ -4,49 +4,64 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GAMERICA  C]Dtve
-OL,2,T]Gtve C]  D Sabado,26    INTERNACIONAL
+OL,2,T]Gtve C]  D Domingo,27   INTERNACIONAL
 OL,3,D]G    C]Q  ,,,,,,,,,,,,
-OL,5,C06.30GRosario.De Ley.BTP.CSUB.
-OL,6,C07.45GViaje Al Centro De La Tele.BTP.
-OL,7,      Fc57.Bailad, Bailad Benditos.
-OL,8,C08.30GNoticias 24H.CSUB.
-OL,9,C12.30GFlash Moda.BTP.CSUB.
-OL,10,C13.00GSenderos Del Mundo.BTP.CSUB.
-OL,11,      Fc06.Senderos Del Mundo.
-OL,12,C13.55GTenderete Especiales Navidad.
-OL,13,      BTP.CSUB.
-OL,14,C14.55GTelediario 1.CSUB.
-OL,15,C15.50GPagina Dos.BTP.CSUB.
-OL,16,C16.20GEl Escarabajo Verde.BTP.CSUB.
-OL,17,C16.50GDe Tapas Por Espana.BTP.CSUB.
-OL,18,C17.40GAudiencia Abierta  (Ultimo Capitu
-OL,19,      BTP.CSUB.
-OL,20,C18.10GD Corazon.CNR-12CSUB.
-OL,23,A]GComo ver TVE Internacional ]A  D 1/2
-OL,26,@iDHPrbjDGNrpwDDHrpyDLXTwzdM[rjert|DGNrw
+OL,5,C07.35GDias De Cine.BNR-7
+OL,6,      Fc488.Dias De Cine.
+OL,7,C08.40GEsto Es Espana Albufera.BTP.
+OL,8,C08.47GEsto Es Espana Villaviciosa.BTP.
+OL,9,C08.55GNoticias 24H.
+OL,10,C11.30GShalom.BTP.CSUB.
+OL,11,C11.45GMedina En Tve.BTP.CSUB.
+OL,12,C12.00GBuenas Noticias Tv.BTP.CSUB.
+OL,13,C12.15GUltimas Preguntas.BTP.CSUB.
+OL,14,C12.50GPueblo De Dios.BTP.CSUB.
+OL,15,C13.20GImprescindibles.BTP.
+OL,16,C14.20GConversatorios En Casa De America
+OL,17,      BTP.
+OL,18,C14.55GTelediario 1.CSUB.
+OL,19,C15.50GDe Seda Y Hierro (Ultimo Capitulo
+OL,20,      BTP.CSUB.
+OL,21,C16.20GRTVE Responde.BTP.CSUB.
+OL,23,A]GComo ver TVE Internacional ]A  D 1/3
+OL,26,@iDHPrbmDDHrtndFMrtudCGrjxdQcrr{dLYrjcrt
 OL,26,ADBDrw
 PN,42502
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GAMERICA  C]Dtve
-OL,2,T]Gtve C]  D Sabado,26    INTERNACIONAL
+OL,2,T]Gtve C]  D Domingo,27   INTERNACIONAL
 OL,3,D]G    C]Q  ,,,,,,,,,,,,
-OL,5,C20.00GSaber Y Ganar Fin De Semana.
+OL,5,C16.50GBaserri Gourmet.BTP.CSUB.
+OL,6,      Fc05.Remenetxe - Torre Zumeltzegi.
+OL,7,C17.50GFlash Moda.BTP.CSUB.
+OL,8,C18.15GD Corazon.CNR-12CSUB.
+OL,9,C20.10GSaber Y Ganar Fin De Semana.BTP.
+OL,10,C20.55GTelediario 2.CSUB.
+OL,11,C22.00GCine De Barrio.BTP.
+OL,12,      F Se Armo El Belen!
+OL,13,C23.50GViaje Al Centro De La Tele.BTP.
+OL,14,      Fc98.Musica En La Tribu.
+OL,15,C00.25GCosas Nuestras.CNR-12CSUB.
+OL,16,C01.35GAqui La Tierra.BTP.CSUB.
+OL,17,C02.00GTD Internacional 24Horas.CSUB.
+OL,18,C02.35GImprescindibles.CSUB.
+OL,19,C03.35GCachitos De Hierro Y Cromo.
+OL,20,      BTP.CSUB.
+OL,23,A]GComo ver TVE Internacional ]A  D 2/3
+OL,26,@iDHPrbpDGNrwtdCGoPvDFLrzxDEJrtDBDrw
+OL,26,A
+PN,42503
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]     C]  A]GAMERICA  C]Dtve
+OL,2,T]Gtve C]  D Domingo,27   INTERNACIONAL
+OL,3,D]G    C]Q  ,,,,,,,,,,,,
+OL,5,C04.35GCachitos De Hierro Y Cromo.
 OL,6,      BTP.CSUB.
-OL,7,C20.55GTelediario 2.CSUB.
-OL,8,C21.30GInforme Semanal.BNR-7CSUB.
-OL,9,C22.00GHitster: El Juego De Los Grandes
-OL,10,      BTP.CSUB.
-OL,11,C23.30GViaje Al Centro De La Tele.
-OL,12,      BTP.CSUB.
-OL,13,      Fc34.Que Te Vaya Bonito.
-OL,14,C00.25GCosas Nuestras.CNR-12
-OL,15,C02.00GTD Internacional 24H.CSUB.
-OL,16,C02.35GPueblo Salvaje.BTP.CSUB.
-OL,17,C04.05GConcierto Sinfonico Efecto Pasill
-OL,18,      BTP.CSUB.
-OL,19,C05.30GHombres G 40 Anos Y Seguimos Empe
-OL,20,      BTP.
-OL,23,A]GComo ver TVE Internacional ]A  D 2/2
-OL,26,@iDHPrbjDGNrp{dJUTwDBDrw
+OL,7,C05.33GCachitos De Hierro Y Cromo.
+OL,8,      BTP.CSUB.
+OL,23,A]GComo ver TVE Internacional ]A  D 3/3
+OL,26,@iDHPrbDBDrw
