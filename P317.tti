@@ -5,26 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
-OL,3,G]Q= zu  =1= ?>5=55555=1=5A  26/dic/26
-OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
-OL,6, Poco  nuboso, con algunos intervalos de
-OL,7, nubes  altas,  y sin descartar brumas y
-OL,8, nieblas    matinales   dispersas,   mas
-OL,9, probables  en los valles del Tajo y del
-OL,10, Guadiana.   Temperaturas   con  ligeros
-OL,11, cambios.    Alguna   helada   debil   y
-OL,12, dispersa. Viento flojo variable.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Badajoz  A17F  1 W5GCaceres    A16F  3
-OL,23, Merida   A15F  1 W5GPlasencia  A15F  5
-OL,26,@jDSfrgpDSfrpsDP`rr~DKVrpDABrr
-FL,100,100,100,100,1FF,1FF
-PN,31702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
 OL,3,G]Q= zu  =1= ?>5=55555=1=5A  27/dic/26
 OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
 OL,6, Predominara  la nubosidad de tipo alta,
@@ -40,4 +20,23 @@ OL,22, Badajoz  A17F -1 W5GCaceres    A13F  3
 OL,23, Merida   A12F  0 W5GPlasencia  A14F  3
 OL,26,@jDSfrgndEKrpqdKWrtsDABrrcrp~DKVrpDABrr
 OL,26,A
+FL,100,100,100,100,1FF,1FF
+PN,31702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
+OL,3,G]Q= zu  =1= ?>5=55555=1=5A  28/dic/26
+OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
+OL,6, Cielos con nubes altas. Temperaturas en
+OL,7, ascenso,  menos las minimas en la mitad
+OL,8, norte,  que  variaran poco. Predominara
+OL,9, el  viento del noreste y norte, flojo o
+OL,10, moderado,  sin descartar algunas rachas
+OL,11, fuertes en zonas expuestas.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Badajoz  A17F  4 W5GCaceres    A14F  5
+OL,23, Merida   A17F  5 W5GPlasencia  A15F  4
+OL,26,@jDSfrgoDKVrtpDJTrpgrp~DKVrpDABrr
 FL,100,100,100,100,1FF,1FF

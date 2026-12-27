@@ -4,27 +4,15 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA5: Madrid - Badajoz
-OL,3,S########### BActualizado:   26/12 23:40
+OL,3,S########### BActualizado:   27/12 05:40
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  MADRID               @C 10  36 INCI
-OL,8,FM  MOSTOLES             @F 23  23 INCI
-OL,9,CM  NAVALCARNERO         @C 35  35 INCI
-OL,10,FTO CASARRUBIOS MONTE    @F 36  36 INCI
-OL,11,CTO CAZALEGAS            @C107 107 INCI
-OL,12,FCC NAVALMORAL MATA      @F178 210 NIEB
-OL,13,CCC MILLANES             @C184 200 NIEB
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,7,CTO CAZALEGAS            @C107 107 INCI
+OL,8,FCC MILLANES             @F184 200 NIEB
+OL,9,
+OL,10,
+OL,11,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,
-OL,26,@idJUrg]rdmdHQrgpdBErg
+OL,26,@idJUrg]rdmdHQrg
 FL,1FF,1FF,1FF,1FF,1FF,1FF

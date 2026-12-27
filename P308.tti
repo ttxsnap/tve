@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
-OL,3,D]Qb1n5oj=jn1j=*-|   G26/dic/26
-OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,5, Despejado   con  calima,  remitiendo  a
-OL,6, partir   del   mediodia   o  la  tarde.
-OL,7, Temperaturas  con  pocos  cambios  o en
-OL,8, ligero  descenso.  Baja probabilidad de
-OL,9, heladas  debiles  en  El  Teide. Viento
-OL,10, moderado  del sureste con intervalos de
-OL,11, fuerte.  Se  esperan rachas muy fuertes
-OL,12, en zonas bajas y medianias del norte de
-OL,13, El  Hierro y a ultimas horas en la zona
-OL,14, de  El Paso, que pueden alcanzar los 90
-OL,15, km/h.  En  el resto de islas montanosas
-OL,16, no  se descartan las rachas muy fuertes
-OL,17, en  zonas  altas  a partir de la tarde,
-OL,18, salvo  en  La  Gomera que se esperan de
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A21F 16 W5GLas Palmas A22F 17
-OL,21, P.RosarioA21F 17 W5GS.S.Gomera A23F 19
-OL,22, S.C.PalmaA22F 14 W5GTenerife   A22F 17
-OL,23, Valverde A18F 13 W5G
-OL,26,@jDSfrgnDKVrtqdEKrrtDLXrtuDHPrzwdQcTw
-OL,26,A
-FL,100,100,100,100,1FF,1FF
-PN,30802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
 OL,3,D]Qb1n5oj=jn1j=*-|   G27/dic/26
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
 OL,6, Poco  nuboso a despejado con intervalos
@@ -54,4 +24,27 @@ OL,21, P.RosarioA21F 17 W5GS.S.Gomera A22F 18
 OL,22, S.C.PalmaA21F 14 W5GTenerife   A22F 17
 OL,23, Valverde A18F 13 W5G
 OL,26,@jDSfrgqdJUrprDABrpuDCFTwvDLXrp\rp
+FL,100,100,100,100,1FF,1FF
+PN,30802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
+OL,3,D]Qb1n5oj=jn1j=*-|   G28/dic/26
+OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
+OL,6, Intervalos  nubosos  en el norte de las
+OL,7, islas   de   mas   relieve,   con  baja
+OL,8, probabilidad de precipitaciones debiles
+OL,9, y ocasionales en medianias del nordeste
+OL,10, de  La  Palma  al  final  del dia. Poco
+OL,11, nuboso  o  despejado  en  el  resto  de
+OL,12, zonas.  Temperaturas con pocos cambios.
+OL,13, Viento moderado del nordeste.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Arrecife A22F 16 W5GLas Palmas A21F 17
+OL,21, P.RosarioA21F 17 W5GS.S.Gomera A22F 18
+OL,22, S.C.PalmaA21F 14 W5GTenerife   A22F 17
+OL,23, Valverde A18F 13 W5G
+OL,26,@jDSfrgodGOrppDQbrrqDLXrtrDP`rt
 FL,100,100,100,100,1FF,1FF

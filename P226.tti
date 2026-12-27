@@ -7,11 +7,11 @@ OL,1,Vuppp0 W BBaloncesto  Masculino   V`pppz
 OL,2,SZo?YW j3!5jjs%7kj#!5jj#5 SZo?
 OL,3,SZ*%YW */,$/-.*/ %/-.*/,$/-.*/#! SZ*%
 OL,4,A]GGrupo A PA]C             GRESULTADO
-OL,5,BJornada 11F22/12/2026
-OL,6, GA.Salonica   - Rostock SeawoC 95-93 AF
-OL,7, GRecoletas Sal- Derthona BaskC 81-79 AF
-OL,8, GRigas Zelli  - Hapoel Bank  C 58-75 AF
-OL,9, GLe Mans      - Cedevita     C 83-60 AF
+OL,5,BJornada 12F29/12/2026
+OL,6, GRostock Seawo- Derthona BaskC   -   A
+OL,7, GRigas Zelli  - Recoletas SalC   -   A
+OL,8, GCedevita     - A.Salonica   C   -   A
+OL,9, GHapoel Bank  - Le Mans      C   -   A
 OL,11,D]CClasificacionF J. G. P.  F.   C.  Pt.
 OL,12,GHapoel Bank     11 11  0  966  794   11
 OL,13,GA.Salonica      11  9  2  1002 904    9
@@ -24,7 +24,7 @@ OL,19,FRecoletas Salu  11  3  8  860  925    3
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/4
 OL,24,ALiga EndesaB EuroligaC NBAF Euroliga F
-OL,26,@ndCGrwsDGNrwuDCFrw
+OL,26,@pDKVrwsDGNrwuDCFrw
 FL,221,225,228,227,1FF,1FF
 PN,22602
 SC,0002
@@ -34,11 +34,11 @@ OL,1,Vuppp0 W BBaloncesto  Masculino   V`pppz
 OL,2,SZo?YW j3!5jjs%7kj#!5jj#5 SZo?
 OL,3,SZ*%YW */,$/-.*/ %/-.*/,$/-.*/#! SZ*%
 OL,4,A]GGrupo B PA]C             GRESULTADO
-OL,5,BJornada 11F23/12/2026
-OL,6, GBC Siauliai  - Turk Telekom C 87-84 AF
-OL,7, GR.Venezia    - Roma Maxima  C 86-79 AF
-OL,8, GLondon Lions - Cluj Napoca  C 81-79 AF
-OL,9, GLa Laguna Ten- Fraport Bank C 89-76 AF
+OL,5,BJornada 12F29/12/2026
+OL,6, GTurk Telekom - London Lions C   -   A
+OL,7, GR.Venezia    - La Laguna TenC   -   A
+OL,8, GRoma Maxima  - BC Siauliai  C   -   A
+OL,9, GCluj Napoca  - Fraport Bank C   -   A
 OL,11,D]CClasificacionF J. G. P.  F.   C.  Pt.
 OL,12,FLa Laguna Tene  11 10  1  995  866   10
 OL,13,GR.Venezia       11  7  4  997  911    7
@@ -61,11 +61,11 @@ OL,1,Vuppp0 W BBaloncesto  Masculino   V`pppz
 OL,2,SZo?YW j3!5jjs%7kj#!5jj#5 SZo?
 OL,3,SZ*%YW */,$/-.*/ %/-.*/,$/-.*/#! SZ*%
 OL,4,A]GGrupo C PA]C             GRESULTADO
-OL,5,BJornada 11F22/12/2026
-OL,7, GNeptunas Klai-Buducnost     C 75-96 AF
-OL,8, GSlask Wroclaw-Niners Chemni C 81-90 AF
-OL,9, GD.Trento     -Mincidelice   C100-87 AF
-OL,10, GTofas SC Burs-Napoli Basket C 92-87 AF
+OL,5,BJornada 12F29/12/2026
+OL,7, GBuducnost    -D.Trento      C   -   A
+OL,8, GMincidelice  -Niners Chemni C   -   A
+OL,9, GTofas SC Burs-Slask Wroclaw C   -   A
+OL,10, GNapoli Basket-Neptunas Klai C   -   A
 OL,14,D]CClasificacionF J. G. P.  F.   C.  Pt.
 OL,15,GNapoli Basket   11  9  2  998  923   9
 OL,16,GTofas SC Bursa  11  8  3  982  920   8
@@ -86,11 +86,11 @@ OL,1,Vuppp0 W BBaloncesto  Masculino   V`pppz
 OL,2,SZo?YW j3!5jjs%7kj#!5jj#5 SZo?
 OL,3,SZ*%YW */,$/-.*/ %/-.*/,$/-.*/#! SZ*%
 OL,4,A]GGrupo D PA]C             GRESULTADO
-OL,5,BJornada 11F22/12/2026
-OL,7, GBahcesehir   -KK Bosna Roya C 93-95 AF
-OL,8, GLietkabelis  -Balkan Botevg C 92-90 AF
-OL,9, GBC Roma      -BAXI Manresa  C 85-68 AF
-OL,10, GRatiopharm   -PAOK mateco   C 77-81 AF
+OL,5,BJornada 12F29/12/2026
+OL,7, GPAOK mateco  -Bahcesehir    C   -   A
+OL,8, GBAXI Manresa -Balkan Botevg C   -   A
+OL,9, GRatiopharm   -Lietkabelis   C   -   A
+OL,10, GKK Bosna Roya-BC Roma       C   -   A
 OL,14,D]CClasificacionF J. G. P.  F.   C.  Pt.
 OL,15,GBahcesehir      11  9  2  1017  835   9
 OL,16,GPAOK mateco     11  9  2  963  880   9

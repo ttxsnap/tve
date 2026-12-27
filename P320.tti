@@ -5,25 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
-OL,3,B]Q5 jn5 jn155h<j5=  A26/dic/26
-OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
-OL,6, Poco  nuboso,  con algunas nubes altas.
-OL,7, Temperaturas  en  ligero ascenso, salvo
-OL,8, las  minimas en la sierra sin cambios o
-OL,9, en  ligero descenso. Heladas debiles en
-OL,10, la   Iberica.   Viento   variable,  con
-OL,11, predominio  de  componente oeste, flojo
-OL,12, con intervalos de moderado.
-OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, CalahorraA18F  6 W5GLogrono    A17F  4
-OL,26,@jDSfrgpdCGrtqdO_rrrDDHrrDMZTw
-FL,100,100,100,100,1FF,1FF
-PN,32002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
 OL,3,B]Q5 jn5 jn155h<j5=  A27/dic/26
 OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
 OL,5, Intervalos     nubosos     o    nuboso.
@@ -45,4 +26,27 @@ OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,23, CalahorraA12F  7 W5GLogrono    A11F  4
 OL,26,@jDSfrgoDABrr^rrtDHPrtuDCFrpvDJTrpwdEKrr
 OL,26,A\rrxDIRrpDMZTw
+FL,100,100,100,100,1FF,1FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
+OL,3,B]Q5 jn5 jn155h<j5=  A28/dic/26
+OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
+OL,6, Nuboso  tendiendo a intervalos de nubes
+OL,7, bajas,   con   algunas  precipitaciones
+OL,8, debiles  en  la Iberica, que podran ser
+OL,9, de  nieve  en  las  cotas mas elevadas.
+OL,10, Temperaturas   en   ligero  o  moderado
+OL,11, ascenso,  con  alguna  helada  debil  y
+OL,12, dispersa  en la sierra. Soplara cierzo,
+OL,13, mas  intenso  en  la  sierra y La Rioja
+OL,14, Oriental, donde no se descartan algunas
+OL,15, rachas fuertes.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, CalahorraA14F  9 W5GLogrono    A13F  8
+OL,26,@jDSfrgpDABrrSrrbrpqDN\rpsdParrtdO_rpuDA
+OL,26,ABrpDMZTw
 FL,100,100,100,100,1FF,1FF

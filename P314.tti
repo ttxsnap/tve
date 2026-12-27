@@ -5,30 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
-OL,3,A]Wjmo5=nj 5=fjj 5 !!! G26/dic/26
-OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
-OL,6, Intervalos de nubes altas. Temperaturas
-OL,7, minimas en descenso en la Sierra, donde
-OL,8, se  esperan  al  final  del  dia,  y en
-OL,9, aumento    ligero    en    el    resto.
-OL,10, Temperaturas   maximas  en  aumento  en
-OL,11, zonas  bajas de la Sierra y con cambios
-OL,12, ligeros  en  el  resto.  Posibilidad de
-OL,13, alguna helada debil y dispersa en zonas
-OL,14, bajas  del  valle  del  Tajo  y  de sus
-OL,15, tributarios. Vientos flojos variables.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aranjuez A16F -2 W5GMadrid     A15F  3
-OL,22, Buitrago A19F  0 W5GNavacerradaA19F  4
-OL,23, Getafe   A15F  1 W5G
-OL,26,@jDSfrgoDABrtpdO_rtrdHQrpuDHPrr
-FL,100,100,100,100,1FF,1FF
-PN,31402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G27/dic/26
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
 OL,6, Cielos   nubosos   con   nubes   altas.
@@ -49,4 +25,32 @@ OL,22, Buitrago A10F -2 W5GNavacerradaA11F  2
 OL,23, Getafe   A14F  0 W5G
 OL,26,@jDSfrgoDIRrtpDLXrpqDLXrpsDIRrrudN]rpyDC
 OL,26,AFrt
+FL,100,100,100,100,1FF,1FF
+PN,31402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
+OL,3,A]Wjmo5=nj 5=fjj 5 !!! G28/dic/26
+OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
+OL,5, Cielos    nubosos   con   nubes   altas
+OL,6, disminuyendo a poco nuboso o despejado.
+OL,7, En   la  Sierra  posibles  nubes  bajas
+OL,8, acompanadas   de   brumas   y   nieblas
+OL,9, matinales.   Temperaturas   minimas  en
+OL,10, aumento,  notable  en  zonas del tercio
+OL,11, este.  Temperaturas  maximas  en ligero
+OL,12, aumento, mas significativo en la Sierra
+OL,13, norte.  Heladas  debiles y dispersas en
+OL,14, la  Sierra. Vientos flojos del nordeste
+OL,15, con  intervalos  de  moderado. Posibles
+OL,16, rachas muy fuertes en zonas elevadas de
+OL,17, la Sierra al principio del dia.
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, Aranjuez A16F  2 W5GMadrid     A14F  4
+OL,22, Buitrago A13F  2 W5GNavacerradaA13F  2
+OL,23, Getafe   A15F  3 W5G
+OL,26,@jDSfrgpdCGTwqDO^rtsdKWrptdEKrpudISrrydN
+OL,26,A]rt
 FL,100,100,100,100,1FF,1FF

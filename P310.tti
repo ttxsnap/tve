@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
-OL,3,E]Pb j5 n moj=5o5bj=5n G26/dic/26
-OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
-OL,5, Intervalos   de   nubes  altas.  No  se
-OL,6, descarta alguna niebla matinal dispersa
-OL,7, en  los  valles del Tajo del Guadiana y
-OL,8, en  la  Mancha. Temperaturas minimas en
-OL,9, aumento,  mas  acusado  en las zonas de
-OL,10, montana  y  que se esperan al final del
-OL,11, dia  en  las  sierras  de  los sistemas
-OL,12, Central e Iberico. Temperaturas maximas
-OL,13, en  aumento  en  las zonas de montana y
-OL,14, con   cambios   ligeros  en  el  resto.
-OL,15, Posibilidad  de  alguna  helada debil y
-OL,16, dispersa  en  los valles del Tajo y del
-OL,17, Guadiana y en la Mancha. Vientos flojos
-OL,18, variables    con   predominio   de   la
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Albacete A18F  1 W5GTarancon   A15F  4
-OL,21, C.Real   A17F -1 W5GGuadalajaraA18F  0
-OL,22, Cuenca   A21F  2 W5GToledo     A16F  1
-OL,23, PuertollaA18F  1 W5GTalavera R.A16F  2
-OL,26,@jDSfrgpdO_rtqDFLrprDCFTwsDABrttdFMrrbrp
-OL,26,AuDRdTwwDQbrr|dM[rw
-FL,100,100,100,100,1FF,1FF
-PN,31002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
 OL,3,E]Pb j5 n moj=5o5bj=5n G27/dic/26
 OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
 OL,5, Cielos  nubosos  con  nubes  altas;  en
@@ -58,4 +28,34 @@ OL,22, Cuenca   A13F  2 W5GToledo     A13F -1
 OL,23, PuertollaA15F  2 W5GTalavera R.A14F -1
 OL,26,@jDSfrgnDN\TwoDP`TwqDLXrtsDCFTw]rptDLXrp
 OL,26,AwDIRrrzdEKTw|dM[rw
+FL,100,100,100,100,1FF,1FF
+PN,31002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
+OL,3,E]Pb j5 n moj=5o5bj=5n G28/dic/26
+OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
+OL,5, En  los  sistemas  Central  e  Iberico,
+OL,6, cielos   nubosos   con   nubes   bajas,
+OL,7, acompanado    de   brumas   y   nieblas
+OL,8, matinales  en  zonas  altas, abriendose
+OL,9, claros  durante  la tarde. En el resto,
+OL,10, cielos   nubosos   con   nubes   altas.
+OL,11, Temperaturas    minimas   en   aumento,
+OL,12, notable  en el norte de Ciudad Real; en
+OL,13, descenso   en   el   sur  de  Albacete.
+OL,14, Temperaturas  maximas ligero aumento en
+OL,15, la   mitad   norte,   en   aumento   en
+OL,16, Guadalajara;  en  ligero descenso en el
+OL,17, Valle  del Tajo y en descenso en el sur
+OL,18, de   Albacete.   Heladas   debiles   en
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Albacete A13F  1 W5GTarancon   A14F  5
+OL,21, C.Real   A13F  5 W5GGuadalajaraA16F  4
+OL,22, Cuenca   A15F  2 W5GToledo     A15F  3
+OL,23, PuertollaA14F  4 W5GTalavera R.A15F  3
+OL,26,@jDSfrgmDQbrrodCGTwpDQbrrsDIRrtvDHPrpzdN
+OL,26,A]rr|dM[rw
 FL,100,100,100,100,1FF,1FF

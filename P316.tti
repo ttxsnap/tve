@@ -5,28 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
-OL,3,A]Tjj5,5  , o~5  j=n  G26/dic/26
-OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
-OL,6, Cielo    poco   nuboso,   con   algunos
-OL,7, intervalos de nubes altas. Temperaturas
-OL,8, minimas  en  ligero ascenso; maximas en
-OL,9, descenso en el litoral, y sin cambios o
-OL,10, en  ligero  ascenso en el resto. Viento
-OL,11, flojo de direccion variable.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Alicante A21F 11 W5GDenia      A19F 11
-OL,21, CastellonA19F  7 W5GValencia   A19F  8
-OL,22, Elche    A23F  9 W5GVinaros    A18F 11
-OL,23, Gandia   A19F 11 W5GAlcoy      A23F 12
-OL,26,@jDSfrgpDABrt_rpsdHQrw|DKVrr}DDHrwdBErt
-OL,26,A
-FL,100,100,100,100,1FF,1FF
-PN,31602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
 OL,3,A]Tjj5,5  , o~5  j=n  G27/dic/26
 OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
 OL,6, Cielo  poco  nuboso  con  nubes  altas,
@@ -48,4 +26,29 @@ OL,22, Elche    A19F  7 W5GVinaros    A18F 10
 OL,23, Gandia   A18F 10 W5GAlcoy      A18F  6
 OL,26,@jDSfrgpDDHrwsdEKrptDKVrwwdJUrw|DKVrr}DD
 OL,26,AHrwdBErt
+FL,100,100,100,100,1FF,1FF
+PN,31602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
+OL,3,A]Tjj5,5  , o~5  j=n  G28/dic/26
+OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
+OL,6, Cielo  poco  nuboso  con  intervalos de
+OL,7, nubes  altas y, por la manana, de nubes
+OL,8, bajas  en  Castellon.  Temperaturas con
+OL,9, pocos   cambios.  Viento  moderado  del
+OL,10, noroeste  en  el  norte  de Castellon y
+OL,11, flojo   de  direccion  variable  en  el
+OL,12, resto,  con predominio de la componente
+OL,13, oeste  en  el  resto  de Castellon y en
+OL,14, Valencia.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Alicante A19F  8 W5GDenia      A19F  8
+OL,21, CastellonA18F 10 W5GValencia   A19F  8
+OL,22, Elche    A19F  7 W5GVinaros    A19F 12
+OL,23, Gandia   A18F  8 W5GAlcoy      A17F  6
+OL,26,@jDSfrgoDMZTwpdISrwrDRdrwsDJTrwudParw|DK
+OL,26,AVrr}DDHrwdBErt
 FL,100,100,100,100,1FF,1FF
