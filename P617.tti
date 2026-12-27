@@ -5,116 +5,93 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/4
 OL,2,C]T u%e5j  A]CCASTILLA Y LEON
-OL,3,S########### BActualizado:   27/12 17:40
+OL,3,S########### BActualizado:   27/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA1     CARABIAS         @C130 130 INCI
-OL,8,FA6     RUEDA            BF168 190 NIEB
-OL,9,CN1     PANCORBO         @C302 302 INCI
-OL,10,FN6     VILLARDEFRADES   @F216 216 INCI
-OL,11,CN6     ASTORGA          @C327 327 INCI
-OL,12,FN6     PONFERRADA       @F383 407 NIEB
-OL,13,CA52    QUIRUELAS VIDRIAL@C 13  14 INCI
-OL,14,FA52    ASTURIANOS       @F 67  69 INCI
-OL,15,CA62    ZARATAN          BC126 164 NIEB
-OL,16,FA66    ZAMORA           @F275 277 INCI
-OL,17,CA66    MOZARBEZ         @C356 356 INCI
-OL,18,FAP1    QUINTANAPALLA    @F 12  12 INCI
-OL,19,CAP1    BRIVIESCA        @C 36  36 INCI
+OL,7,CA6     MEDINA CAMPO     BC154 181 NIEB
+OL,8,FA6     VILLANUEVA CABALLBF222 257 NIEB
+OL,9,CA6     ROPERUELOS PARAMOBC288 300 NIEB
+OL,10,FN6     PONFERRADA       @F383 407 NIEB
+OL,11,CA52    QUIRUELAS VIDRIAL@C 13  14 INCI
+OL,12,FA52    ASTURIANOS       @F 67  69 INCI
+OL,13,CA62    CABEZON PISUERGA BC114 226 NIEB
+OL,14,FA62    ARROYO ENCOMIENDA@F130 193 INCI
+OL,15,CA66    ZAMORA           @C275 277 INCI
+OL,16,FA66    MOZARBEZ         @F356 356 INCI
+OL,17,CAP1    QUINTANAPALLA    @C 12  12 INCI
+OL,18,FAP1    BRIVIESCA        @F 36  36 INCI
+OL,19,CAP1    PANCORBO         @C 57  59 INCI
 OL,20,FAP1    PANCORBO         @F 57  59 INCI
-OL,21,CAP1    PANCORBO         @C 57  59 INCI
+OL,21,CAP6    NAVAS S.ANTONIO  @C 74  74 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdM[rgmdISrgwdFMr`ydEKr`
+OL,26,@idJUrg_rdjdM[rgmdISrgqDJTr`udFMrgxdEKr`
+OL,26,A
 PN,61702
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/4
 OL,2,C]T u%e5j  A]CCASTILLA Y LEON
-OL,3,S########### BActualizado:   27/12 17:40
+OL,3,S########### BActualizado:   27/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CAP6    EL ESPINAR       @C 58  58 INCI
+OL,7,CAP6    NAVAS S.ANTONIO  @C 74  74 INCI
 OL,8,FAP61   LA LOSA          @F 76  74 INCI
-OL,9,CAP66   LOS BARRIOS LUNA @C 97  97 INCI
-OL,10,FAV20   AVILA            @F  0   0 INCI
+OL,9,CN110   AVILA            @C248 248 INCI
+OL,10,FN120   OSORNO LA MAYOR  @F178 178 INCI
 OL,11,CN120   OSORNO LA MAYOR  @C178 178 INCI
-OL,12,FN120   OSORNO LA MAYOR  @F178 178 INCI
-OL,13,CN122   GOLMAYO          @C162 162 INCI
-OL,14,FN601   LA PEDRAJA PORTILBF168 172 NIEB
-OL,15,CN601   MEDINA RIOSECO   @C214 214 INCI
-OL,16,EN611   AGUILAR CAMPOO   EE104 106 INCI
-OL,17,AN611   AGUILAR CAMPOO   EA106 104 INCI
-OL,18,FN620   ALAEJOS          @F181 181 INCI
-OL,19,CN621   CREMENES         @C 74  74 INCI
-OL,20,FN623   MERINDAD RIO UBIE@F 17  17 INCI
-OL,21,CN630   LA POLA GORDON   @C102 101 INCI
+OL,12,FN601   LA PEDRAJA PORTILBF168 196 NIEB
+OL,13,CN601   LAGUNA DUERO     @C183 183 INCI
+OL,14,EN611   AGUILAR CAMPOO   EE104 106 INCI
+OL,15,AN611   AGUILAR CAMPOO   EA106 104 INCI
+OL,16,FN621   CREMENES         @F 74  74 INCI
+OL,17,CN623   MERINDAD RIO UBIE@C 17  17 INCI
+OL,18,FN630   VILLAMANIN       @F 99  99 INCI
+OL,19,CN630   LA POLA GORDON   @C102 101 INCI
+OL,20,FBU550  VALLE LOSA       @F 33  34 INCI
+OL,21,ACA893  BOCA HUERGANO    EA  0   1 NEVA
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdM[rgmdISrgrDDHr`{DEJrb|DIRrd
-OL,26,A}DJTrg
+OL,26,@idJUrg_rdjdM[rgmdISrgqDDHr`xDEJrbyDIRrd
+OL,26,AzDHPrd{DJTrg}dGOrb
 PN,61703
 SC,0003
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/4
 OL,2,C]T u%e5j  A]CCASTILLA Y LEON
-OL,3,S########### BActualizado:   27/12 17:40
+OL,3,S########### BActualizado:   27/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CBU550  VALLE LOSA       @C 33  34 INCI
-OL,8,ECA893  BOCA HUERGANO    EE  0   1 NEVA
-OL,9,CCL101  GOMARA           @C 45  45 INCI
-OL,10,FCL101  ALMAZAN          @F 74  74 INCI
-OL,11,CCL601  REAL SITIO S.ILDE@C 11  24 NIEB
-OL,12,ECVBE2  CANDELARIO       EE  1   1 INCI
-OL,13,CLE164  PUENTE DOMINGO FL@C  0  42 INCI
-OL,14,FLE164  BENUZA           @F 18  19 INCI
-OL,15,CLE443  TURCIA           @C 10  10 INCI
-OL,16,FLE473  LA POLA GORDON   @F 13  17 HIEL
-OL,17,CLE711  CABANAS RARAS    @C  5   5 INCI
-OL,18,FLE723  BALBOA           @F  3   3 INUN
-OL,19,CSA100  VALLEJERA RIOFRIO@C  0   5 HIEL
-OL,20,FSA203  EL CABACO        @F  0   8 HIEL
-OL,21,CSA203  MONSAGRO         @C  8  12 HIEL
+OL,7,ACVBE2  CANDELARIO       EA  1   1 INCI
+OL,8,FLE164  PUENTE DOMINGO FL@F  0  42 INCI
+OL,9,CLE164  BENUZA           @C 18  19 INCI
+OL,10,FLE420  BENAVIDES        @F 24  24 INCI
+OL,11,CLE463  BEMBIBRE         @C  5   5 INCI
+OL,12,FLE473  LA POLA GORDON   @F 13  17 HIEL
+OL,13,CLE723  BALBOA           @C  3   3 INUN
+OL,14,FSA100  VALLEJERA RIOFRIO@F  0   5 HIEL
+OL,15,CSA203  EL CABACO        @C  0   8 HIEL
+OL,16,FSA203  MONSAGRO         @F  8  12 HIEL
+OL,17,CZA902  TABARA           @C  1   1 INCI
+OL,18,EDSA191 CANDELARIO       EE  7  10 INCI
+OL,19,ADSA291 EL CERRO         EA  0   9 INCI
+OL,20,ELE5238 PONFERRADA       EE  7  13 INCI
+OL,21,CLE5516 LEON             @C  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdM[rgmdISrgpdGOrbqdDIrgrdFMr`
-OL,26,AxDJTrgyDFLTg{dKWrd
+OL,26,@idJUrg_rdjdM[rgmdISrgtDJTrgvdKWrdydDIr`
+OL,26,A}DEJrg
 PN,61704
 SC,0004
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  4/4
 OL,2,C]T u%e5j  A]CCASTILLA Y LEON
-OL,3,S########### BActualizado:   27/12 17:40
+OL,3,S########### BActualizado:   27/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CSO382  AGREDA           @C  0   0 INCI
-OL,8,EDSA191 CANDELARIO       EE  7  10 INCI
-OL,9,ADSA291 EL CERRO         EA  0   9 INCI
-OL,10,ELE5238 PONFERRADA       EE  7  13 INCI
-OL,11,ALE7407 VILLAMONTAN VALDUEA  0   0 INCI
-OL,12,FPP9001 PALENCIA         @F  3   3 INCI
-OL,13,CVP9903 LA SECA          @C 11  11 INCI
-OL,14,FBUP1001BURGOS           @F  0   0 INCI
-OL,15,CBUP1001BURGOS           @C  0   0 INCI
-OL,16,FSGP9112BOCEGUILLAS      @F  0   4 INCI
-OL,17,CSGV2317MUNOVEROS        @C  4   4 INCI
-OL,18,FSOP4236BERLANGA DUERO   @F  0   0 INCI
-OL,19,AZAP2102TORO             EA  1   1 INCI
+OL,7,ALE7407 VILLAMONTAN VALDUEA  0   0 INCI
+OL,8,FSGP9112BOCEGUILLAS      @F  0   4 INCI
+OL,9,CSOP4065ADRADAS          @C  0   0 INCI
+OL,10,EZAP2102TORO             EE  1   1 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdM[rgmdISrgoDDHr`sdHQr`yDEJTg
-OL,26,A
-PN,61705
-SC,0005
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  5/5
-OL,2,C]T u%e5j  A]CCASTILLA Y LEON
-OL,3,S########### BActualizado:   27/12 17:30
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CSGV2317MUNOVEROS        @C  4   4 INCI
-OL,8,FSOP4236BERLANGA DUERO   @F  0   0 INCI
-OL,9,AZAP2102TORO             EA  1   1 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdM[rgmdISrgoDEJTg
+OL,26,@idJUrg_rdjdM[rgmdISrgodHQr`

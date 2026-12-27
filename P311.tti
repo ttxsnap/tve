@@ -19,7 +19,7 @@ OL,13, Temperaturas   minimas   en   ligero  o
 OL,14, moderado    ascenso   en   el   extremo
 OL,15, nororiental,  en descenso en el Sistema
 OL,16, Central  y  sin  cambios en el resto, y
-OL,17, maximas en notable descenso en zonas de
+OL,17, maximas en notable descenso.
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,19, Avila    A 9F -2 W5GSegovia    A 9F -1
 OL,20, Burgos   A 7F  2 W5GSoria      A 8F -3
@@ -49,7 +49,7 @@ OL,13, en   ligero  o  moderado  ascenso,  mas
 OL,14, acusado en zonas de meseta, donde podra
 OL,15, ser  notable.  Algunas heladas debiles.
 OL,16, Predominara  el  viento  del  noreste y
-OL,17, norte, flojo o moderado, mas intenso en
+OL,17, norte, flojo o moderado.
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,19, Avila    A10F  0 W5GSegovia    A11F  1
 OL,20, Burgos   A10F  5 W5GSoria      A14F  1
@@ -57,6 +57,5 @@ OL,21, Leon     A14F  0 W5GValladolid A11F  1
 OL,22, Palencia A12F  1 W5GZamora     A 8F  0
 OL,23, SalamancaA10F  1 W5G
 OL,26,@jDSfrgoDJTrwYrrpDFLrpZrrqDGNrpsDQbrpuDS
-OL,26,AfrpvdSgrpwdParrxdEKrpydM[rp{d@Ar`}dACrw
-OL,26,B
+OL,26,AfrpvdSgrpwdParrxdEKrp{d@Ar`}dACrw
 FL,100,100,100,100,1FF,1FF

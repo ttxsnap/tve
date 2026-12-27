@@ -3,28 +3,30 @@ PN,49000
 SC,0000
 PS,8240
 OL,1,D]P5 R`|,|0|0|h<,$|,, G
-OL,2,T]Gtve P5 R*}p~%+jup0sp G26/12/2026
+OL,2,T]Gtve P5 R*}p~%+jup0sp G27/12/2026
 OL,3,T///////*///////////////////////////////
-OL,4,C]A         SORTEO MI DIA A(SABADO)
+OL,4,C]A         SORTEO MI DIA A(DOMINGO)
 OL,5,
-OL,6,B]MDFecha G]A05 NOV 2012 C]DSuerteG]A05
+OL,6,B]MDFecha G]A19 ABR 1972 C]DSuerteG]A09
 OL,7,
+OL,8,
 OL,9,D]GCATEGORIA  ]AACERTANTES D]GPREMIOS
-OL,11, 1a (Dia+Mes+Ano)........0.......CBOTE
-OL,12,F2a (Dia+Ano)...........33.......65,00 E
-OL,13, 3a (Mes+Ano)...........71.......32,00 E
-OL,14,F4a (Dia+Mes)..........260.......16,00 E
+OL,10,
+OL,11, 1a (Dia+Mes+Ano)........3....3.000,00 E
+OL,12,F2a (Dia+Ano)...........35.......65,00 E
+OL,13, 3a (Mes+Ano)...........84.......32,00 E
+OL,14,F4a (Dia+Mes)..........217.......16,00 E
 OL,15,
-OL,16, 5a (Ano)..............702........8,00 E
-OL,17,F6a (Dia)............2.702........4,00 E
-OL,18,G7a (Mes)............6.832........2,00 E
-OL,19,F8a (No Suerte)......7.268........1,00 E
+OL,16, 5a (Ano)..............999........8,00 E
+OL,17,F6a (Dia)............2.531........4,00 E
+OL,18,G7a (Mes)............5.889........2,00 E
+OL,19,F8a (No Suerte)......6.064........1,00 E
 OL,20,
-OL,21,C     RECAUDACION: 90.556,00 Euros
+OL,21,C     RECAUDACION: 77.388,00 Euros
 OL,22,
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,ASORTEO MI DIA JUEVESBNUEVOS SORTEOS
-OL,26,@ldKWrd]r`qDEJrdsDABoqFrtNTwtDABoqFrtJTw
-OL,26,AuDABoqJTwvDABoqFrtxDABoqFTwyDABoqFrtzDA
-OL,26,BBoq{DABoqFou}dGOrghDFLrd
+OL,26,@ldKWrdqDEJrdsDABoqFrtNTwtDABoqFrtJTwuDA
+OL,26,ABoqJTwvDABoqFrtxDABoqFTwyDABoqFrtzDABoq
+OL,26,B{DABoqFou}dGOrghDFLrd
 FL,491,460,6FF,6FF,7FF,100
