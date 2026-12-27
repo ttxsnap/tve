@@ -24,9 +24,10 @@ OL,3,F]T?>j, j  jj  j  j,A28/dic/26
 OL,4,F]T/% /*/,,*/,,*/*/,,*/,,*/ / ,,,,,,,,,$
 OL,6, Cielos   nubosos   con   nubes   bajas.
 OL,7, Temperaturas   minimas   sin   cambios;
-OL,8, maximas  en descenso. Vientos moderados
-OL,9, de componente este.
+OL,8, maximas  en descenso. Vientos flojos de
+OL,9, componente     este,     ocasionalmente
+OL,10, moderados.
 OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, Melilla  A18F 11 W5G
+OL,23, Melilla  A18F 12 W5G
 OL,26,@jDSfrgodHQrtpDABrp
 FL,100,100,100,100,1FF,1FF

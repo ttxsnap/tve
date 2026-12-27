@@ -24,8 +24,8 @@ OL,18, cambios.    Temperaturas   maximas   en
 OL,19, descenso,  notable en buena parte de la
 OL,20, comunidad  salvo  en la Ribera. Heladas
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 8F  1 W5GPamplona   A 9F  5
-OL,23, Lekaroz  A12F  6 W5GTudela     A11F  6
+OL,22, Isaba    A 7F  1 W5GPamplona   A 9F  5
+OL,23, Lekaroz  A10F  4 W5GTudela     A12F  7
 OL,26,@jDSfrgodDIrppdRertqdISrr\rprDQbrwvDABrt
 OL,26,AwdO_rtydO_rpzdN]rp
 FL,100,100,100,100,1FF,1FF
@@ -37,22 +37,20 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G28/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,5, Cielos   nubosos  o  muy  nubosos,  con
-OL,6, abundante   nubosidad   baja  que  dara
-OL,7, brumas  y  bancos de niebla en la mitad
-OL,8, norte  durante  toda  la  jornada. Baja
-OL,9, probabilidad   de   lluvias  debiles  y
-OL,10, dispersas  de  madrugada.  Temperaturas
-OL,11, minimas  en  ascenso, ligero en amplias
-OL,12, zonas  de  la  comunidad.  Temperaturas
-OL,13, maximas  en ligero ascenso, mas acusado
-OL,14, en  el  interior.  Heladas  debiles  en
-OL,15, zonas altas del Pirineo. Viento flojo a
-OL,16, moderado  con  predominio del noroeste,
-OL,17, mas acusado en la Ribera.
+OL,6, Nuboso  o cubierto, con brumas y bancos
+OL,7, de  niebla  matinales  en  el cuadrante
+OL,8, noroccidental.    Lluvias   debiles   y
+OL,9, dispersas  que seran mas intensas en el
+OL,10, tercio  norte  y menos probables cuanto
+OL,11, mas  al  sur, sin llegarse a esperar en
+OL,12, la  Ribera  del  Ebro.  Temperaturas en
+OL,13, ascenso,  mas  acusado  en las minimas.
+OL,14, Heladas debiles en cumbres del Pirineo.
+OL,15, Viento  flojo a moderado con predominio
+OL,16, del norte y noroeste.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 9F  1 W5GPamplona   A12F  7
-OL,23, Lekaroz  A13F  8 W5GTudela     A14F 10
-OL,26,@jDSfrgndSgrpqdO_rrsDABrtuDABrp^rpvDO^rr
-OL,26,AyDABrp
+OL,22, Isaba    A 9F  1 W5GPamplona   A11F  7
+OL,23, Lekaroz  A12F  7 W5GTudela     A14F 10
+OL,26,@jDSfrgpDO^rrqdISrpWrpsDABrpuDFLrpartvDE
+OL,26,AJrr
 FL,100,100,100,100,1FF,1FF

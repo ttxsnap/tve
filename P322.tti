@@ -22,8 +22,8 @@ OL,16, mitad  sur.  Viento  flojo  del norte y
 OL,17, noroeste,  con  intervalos moderados en
 OL,18, los litorales y zonas de montana.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA 9F  2 W5GS.SebastianA14F 10
-OL,23, Vitoria  A 8F  3 W5GBilbao     A13F  7
+OL,22, LaguardiaA10F  2 W5GS.SebastianA13F 10
+OL,23, Vitoria  A 8F  2 W5GBilbao     A13F  6
 OL,26,@jDSfrgndSgrpqdISrrrDIRrtsDIRrtudHQrpwDE
 OL,26,AJrrzdO_Tw~DO^rp
 FL,100,100,100,100,1FF,1FF
@@ -35,22 +35,17 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D28/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,5, Cielos   nubosos  o  muy  nubosos,  con
-OL,6, abundante nubosidad baja que dara lugar
-OL,7, a  brumas generalizadas durante toda la
-OL,8, jornada.  Baja  probabilidad de lluvias
-OL,9, debiles   y  dispersas,  mas  probables
-OL,10, durante   la   madrugada.  Temperaturas
-OL,11, minimas con pocos cambios en el litoral
-OL,12, y   en  ascenso  en  el  interior,  mas
-OL,13, acusado.   Temperaturas   maximas   con
-OL,14, cambios   ligeros  en  el  norte  y  en
-OL,15, ascenso  en  zonas  de  la  mitad  sur.
-OL,16, Viento   flojo   con   predominio   del
-OL,17, noroeste.
+OL,6, Nuboso  o cubierto, con brumas y bancos
+OL,7, de  niebla  matinales  en  el interior.
+OL,8, Lluvias  debiles  y dispersas que seran
+OL,9, mas  intensas  en  la mitad norte y que
+OL,10, tenderan  a  remitir  al final del dia.
+OL,11, Temperaturas en ascenso, mas acusado en
+OL,12, las  minimas.  Viento  flojo a moderado
+OL,13, del oeste y noroeste.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA11F  7 W5GS.SebastianA15F 12
-OL,23, Vitoria  A10F  7 W5GBilbao     A14F 10
-OL,26,@jDSfrgndParpqDABrr[rpsDABrttDSfrpuDN\rp
-OL,26,A~DO^rp
+OL,22, LaguardiaA11F  7 W5GS.SebastianA14F 11
+OL,23, Vitoria  A11F  7 W5GBilbao     A14F 10
+OL,26,@jDSfrgpdEKrrfrpqDABrprdCGrpertsdM[rptdC
+OL,26,AGrt~DO^rp
 FL,100,100,100,100,1FF,1FF

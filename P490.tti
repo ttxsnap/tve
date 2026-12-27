@@ -9,9 +9,7 @@ OL,4,C]A         SORTEO MI DIA A(SABADO)
 OL,5,
 OL,6,B]MDFecha G]A05 NOV 2012 C]DSuerteG]A05
 OL,7,
-OL,8,
 OL,9,D]GCATEGORIA  ]AACERTANTES D]GPREMIOS
-OL,10,
 OL,11, 1a (Dia+Mes+Ano)........0.......CBOTE
 OL,12,F2a (Dia+Ano)...........33.......65,00 E
 OL,13, 3a (Mes+Ano)...........71.......32,00 E

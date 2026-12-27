@@ -21,7 +21,7 @@ OL,16, en  cotas  altas  de la Sierra al final
 OL,17, del dia.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A15F -2 W5GMadrid     A13F  1
-OL,22, Buitrago A10F -2 W5GNavacerradaA11F  2
+OL,22, Buitrago A11F -2 W5GNavacerradaA12F  2
 OL,23, Getafe   A14F  0 W5G
 OL,26,@jDSfrgoDIRrtpDLXrpqDLXrpsDIRrrudN]rpyDC
 OL,26,AFrt
@@ -34,23 +34,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G28/dic/26
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
-OL,5, Cielos    nubosos   con   nubes   altas
-OL,6, disminuyendo a poco nuboso o despejado.
-OL,7, En   la  Sierra  posibles  nubes  bajas
-OL,8, acompanadas   de   brumas   y   nieblas
-OL,9, matinales.   Temperaturas   minimas  en
-OL,10, aumento,  notable  en  zonas del tercio
-OL,11, este.  Temperaturas  maximas  en ligero
-OL,12, aumento, mas significativo en la Sierra
-OL,13, norte.  Heladas  debiles y dispersas en
-OL,14, la  Sierra. Vientos flojos del nordeste
-OL,15, con  intervalos  de  moderado. Posibles
-OL,16, rachas muy fuertes en zonas elevadas de
-OL,17, la Sierra al principio del dia.
+OL,5, Cielos    velados   de   nubes   altas,
+OL,6, acompanadas   de  intervalos  de  nubes
+OL,7, bajas en la Sierra y, por la manana, en
+OL,8, la  mitad sureste. Brumas y nieblas, en
+OL,9, zonas  altas del Sistema Central, sobre
+OL,10, todo     matinales    y    vespertinas.
+OL,11, Temperaturas  en  aumento,  que sera en
+OL,12, general  ligero en las maximas. Heladas
+OL,13, debiles    y   dispersas   en   cumbres
+OL,14, montanosas.     Vientos    flojos    de
+OL,15, componente   norte  con  intervalos  de
+OL,16, moderado  en  el  extremo  sureste y en
+OL,17, zonas  cotas  muy  altas  de la Sierra.
+OL,18, Rachas   muy  fuertes  en  cumbres,  al
+OL,19, principio del dia.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aranjuez A16F  2 W5GMadrid     A14F  4
-OL,22, Buitrago A13F  2 W5GNavacerradaA13F  2
+OL,21, Aranjuez A15F  2 W5GMadrid     A15F  8
+OL,22, Buitrago A13F  1 W5GNavacerradaA13F  4
 OL,23, Getafe   A15F  3 W5G
-OL,26,@jDSfrgpdCGTwqDO^rtsdKWrptdEKrpudISrrydN
-OL,26,A]rt
+OL,26,@jDSfrgndCGTwoDP`TwsDRdrptdLYrpuDABrrvDC
+OL,26,AFTw{DHPrt
 FL,100,100,100,100,1FF,1FF

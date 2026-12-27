@@ -12,7 +12,6 @@ OL,7, Sale:C08:20h.S,j($ GSale:C21:17h.W {5
 OL,8, Pone:C17:42h.S8 c!(0 GPone:C10:19h.Wx?!
 OL,9,T,,,,,,,,,,,,,,,,,,,,,,,,,,,CG.Menguante
 OL,10,D]GSANTORAL:\
-OL,11,
 OL,12, San Juan Evangelista
 OL,13, Santa Fabiola
 OL,14,
