@@ -3,28 +3,28 @@ PN,40600
 SC,0000
 PS,8240
 OL,1,D]     G]  A]G  LA 1    ]      T?905
-OL,2,T]Gtve  ]D   Domingo, 27       T7 j55
+OL,2,T]Gtve  ]D    Lunes, 28        T7 j55
 OL,3,D]G     ]  Q,,,,,,,,,,,,       T *y5
 OL,4,
-OL,5,
-OL,6,C02.10GNoticias 24h. CSUB.
+OL,5,C02.30GNoticias 24h.CSUB.
+OL,6,
 OL,7,
-OL,8,
-OL,9,C]DCATALUNYA
-OL,10,
-OL,11,C10.10GPla seq}encia:FAngels Gonyalons.
-OL,12,
-OL,13,C13.55GL'Informatiu.GEl temps.
+OL,8,C]DCATALUNYA
+OL,9,
+OL,10,C13.55GL'Informatiu.
+OL,11,
+OL,12,C15.40GL'Informatiu 2.
+OL,13,
 OL,14,
-OL,15,
-OL,16,C]DCANARIAS        Pj DHorario insular
-OL,17,
-OL,18,C12.55GTelecanarias-1.C
-OL,19,
-OL,20,C13.15GSomos 8.
+OL,15,C]DCANARIAS        Pj DHorario insular
+OL,16,
+OL,17,C13.35GTelecanarias.
+OL,18,
+OL,19,C14.35GTelecanarias.
+OL,20,
 OL,21,
 OL,22,
 OL,23,A]    GMas informacion en RTVE.es
 OL,24,
-OL,26,@sdGOqrDDHrpTrw
+OL,26,@DDHrpTrw
 FL,3FF,3FF,3FF,3FF,3FF,3FF
