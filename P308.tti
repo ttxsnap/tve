@@ -5,32 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
-OL,3,D]Qb1n5oj=jn1j=*-|   G27/dic/26
-OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,6, Poco  nuboso a despejado con intervalos
-OL,7, en el norte. Temperaturas sin cambios o
-OL,8, en   ligero   descenso,  salvo  ligeros
-OL,9, aumentos  en  las  maximas de las islas
-OL,10, mas  orientales.  Viento  moderado  del
-OL,11, nordeste  con  intervalos  de fuerte en
-OL,12, vertientes  sureste  y  noroeste de las
-OL,13, islas montanosas, donde no se descartan
-OL,14, rachas muy fuertes. Seran mas probables
-OL,15, al inicio de la madrugada en la zona de
-OL,16, El Paso.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A22F 16 W5GLas Palmas A21F 18
-OL,21, P.RosarioA21F 17 W5GS.S.Gomera A22F 17
-OL,22, S.C.PalmaA20F 18 W5GTenerife   A22F 19
-OL,23, Valverde A17F 13 W5G
-OL,26,@jDSfrgqdJUrprDABrpuDFLTwvDLXrp\rp
-FL,100,100,100,100,1FF,1FF
-PN,30802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
 OL,3,D]Qb1n5oj=jn1j=*-|   G28/dic/26
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
 OL,6, Intervalos  nubosos o cielos nubosos en
@@ -47,4 +21,32 @@ OL,21, P.RosarioA21F 17 W5GS.S.Gomera A22F 18
 OL,22, S.C.PalmaA20F 15 W5GTenerife   A22F 18
 OL,23, Valverde A17F 14 W5G
 OL,26,@jDSfrgtDCFTw
+FL,100,100,100,100,1FF,1FF
+PN,30802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
+OL,3,D]Qb1n5oj=jn1j=*-|   G29/dic/26
+OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
+OL,5, En las islas mas orientales, intervalos
+OL,6, nubosos  que  tienden  a nuboso durante
+OL,7, las  horas  centrales y la tarde. En el
+OL,8, resto  de islas, nuboso en el norte. En
+OL,9, el  resto  de  zonas,  poco  nuboso que
+OL,10, tiende  a  nuboso durante el mediodia y
+OL,11, la     tarde.     No    se    descartan
+OL,12, precipitaciones  debiles  y ocasionales
+OL,13, en  el  norte durante la madrugada y en
+OL,14, zonas   de  interior  durante  el  dia.
+OL,15, Temperaturas  con  pocos  cambios  o en
+OL,16, ligero   descenso.   Viento   flojo   o
+OL,17, moderado del nordeste.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Arrecife A21F 15 W5GLas Palmas A21F 19
+OL,21, P.RosarioA21F 16 W5GS.S.Gomera A22F 17
+OL,22, S.C.PalmaA20F 16 W5GTenerife   A22F 19
+OL,23, Valverde A17F 13 W5G
+OL,26,@jDSfrgmdGOrprDRdrttdISrrvdRert
 FL,100,100,100,100,1FF,1FF

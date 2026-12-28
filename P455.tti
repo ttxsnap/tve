@@ -3,34 +3,40 @@ PN,45501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO CLASICA  Pj GDomingo
-OL,4,G00.00FLa riproposta.
-OL,6,G01.00FPedro y el lobo.
-OL,7,G02.00FClasica en danza.
-OL,9,G03.00FReflejos en el agua.
-OL,10,G07.00FSala de camara.
-OL,12,G08.00FTemas de musica.
-OL,13,G09.00FEn blanco y negro.
-OL,15,G10.00FAmerica magica.
-OL,16,G11.00FEl rumor de los pinceles.
-OL,18,G12.00FAgenda de verano.
-OL,19,G14.00FEl aperitivo.
-OL,21,G15.00FPedro y el lobo.
+OL,1,A]MGRNE/RADIO CLASICA  Pj GLunes
+OL,4,G00.00FSolo jazz.
+OL,5, 01.00FMil mundos.
+OL,6,G02.00FClasicos populares.
+OL,8,G03.00FMusica antigua 2.0.
+OL,9,G04.00FRubato.
+OL,11,G05.00FEl pliegue del tiempo.
+OL,12,G06.00FLa hora azul.
+OL,14,G07.00FAl amanecer.
+OL,15,G08.00FSinfonia de la manana.
+OL,17,G09.30FMusica a la carta.
+OL,18,G10.00FVistas al mar.
+OL,20,G11.00FRubato.
+OL,21,G12.00FRadar clasico
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@iDHPr`odDIrprDHPrptdHQrzwdDIrrPrp
+OL,26,@iDHPr`lDDHrwndDIrppDDHrzwdFMrtXTwyDDHrz
+OL,26,A}dGOrp
 PN,45502
 SC,0002
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO CLASICA  Pj GDomingo
-OL,4,G16.00FViaje al centro de la opera.
-OL,6,G17.00FClasica en danza.
-OL,7,G18.00FSala de camara.
-OL,9,G19.00FVamos al cine.
-OL,10,G16.00FLa musica que habitamos.
-OL,12,G17.00FViaje a Itaca.
-OL,13,G20.00FFila cero.
-OL,15,G23.00FLos lieder de Brahms.
+OL,1,A]MGRNE/RADIO CLASICA  Pj GLunes
+OL,4,G13.00FEl pliegue del tiempo.
+OL,5,G14.00FLa hora azul.
+OL,7,G15.00FClasicos populares.
+OL,8,G16.00FMusica antigua 2.0.
+OL,10,G17.00FPrograma de mano - Radio Clasica.
+OL,11,G15.00FEl cafe de Mimi.
+OL,13,G14.00FPreludio a la tarde
+OL,14,G17.00FFila cero.
+OL,16,G19.00FGrandes ciclos.
+OL,17,G20.00FTemporada de Euroradio.
+OL,19,G22.00FMusica con alma.
+OL,20,G23.00FMiramondo multiplo.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@iDHPr`ldN]rwndDIrpoDHPrprdEKrztdGOrd
+OL,26,@iDHPr`odDIrppDDHrzrDQbrpsdFMrrUrt{DDHrz
 OL,26,A

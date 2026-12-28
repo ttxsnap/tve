@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
-OL,3,A]Sjo~5=njj5=nj,1=fj,5G27/dic/26
-OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,5, Cielos  muy  nubosos  o  cubiertos, con
-OL,6, abundante  nubosidad  baja en el norte,
-OL,7, que  dara  lugar  a  brumas y bancos de
-OL,8, niebla    durante    todo    el    dia.
-OL,9, Precipitaciones  debiles, mas probables
-OL,10, en  la  mitad  norte  de  la region, de
-OL,11, manera  intermitente  durante  toda  la
-OL,12, jornada.  Cota  de  nieve  entre 1300 y
-OL,13, 1600  metros en las horas centrales del
-OL,14, dia y superiores a 1800 metros el resto
-OL,15, de  la jornada. Temperaturas minimas en
-OL,16, ligero  ascenso,  salvo  en  zonas  del
-OL,17, Pirineo,   donde  experimentaran  pocos
-OL,18, cambios.    Temperaturas   maximas   en
-OL,19, descenso,  notable en buena parte de la
-OL,20, comunidad  salvo  en la Ribera.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 7F  1 W5GPamplona   A 9F  5
-OL,23, Lekaroz  A10F  4 W5GTudela     A12F  7
-OL,26,@jDSfrgodDIrppdRertqdISrr\rprDQbrwvDABrt
-OL,26,AwdO_rtydO_rpzdN]rp
-FL,100,100,100,100,1FF,1FF
-PN,31502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G28/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
 OL,6, Nuboso  o cubierto, con brumas y bancos
@@ -49,8 +19,36 @@ OL,14, Heladas debiles en cumbres del Pirineo.
 OL,15, Viento  flojo a moderado con predominio
 OL,16, del norte y noroeste.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 9F  1 W5GPamplona   A11F  7
+OL,22, Isaba    A 9F  3 W5GPamplona   A11F  7
 OL,23, Lekaroz  A12F  7 W5GTudela     A14F 10
 OL,26,@jDSfrgpDO^rrqdISrpWrpsDABrpuDFLrpartvDE
 OL,26,AJrr
+FL,100,100,100,100,1FF,1FF
+PN,31502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
+OL,3,A]Sjo~5=njj5=nj,1=fj,5G29/dic/26
+OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
+OL,5, Nuboso   o   intervalos   nubosos,  con
+OL,6, predominio  de  nubes bajas en el norte
+OL,7, durante  la  primera  mitad  del  dia y
+OL,8, aumento  de  las  nubes  altas  por  la
+OL,9, tarde.  Probables  brumas y algun banco
+OL,10, de  niebla  matinales  en  el  norte  y
+OL,11, noroeste.   No   se  descartan  lluvias
+OL,12, debiles  y dispersas en la mitad norte.
+OL,13, Temperaturas  minimas  en descenso, que
+OL,14, podra ser notable en la Ribera; maximas
+OL,15, con  pocos  cambios. Heladas debiles en
+OL,16, zonas altas del Pirineo. Viento flojo a
+OL,17, moderado   del   noroeste  tendiendo  a
+OL,18, variable por la tarde.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Isaba    A10F  0 W5GPamplona   A11F  2
+OL,23, Lekaroz  A12F  3 W5GTudela     A13F  4
+OL,26,@jDSfrgoDRdrtqDP`rztDABrruDHPrtvdBErpbrp
+OL,26,AwdO_rr
 FL,100,100,100,100,1FF,1FF

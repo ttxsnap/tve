@@ -5,21 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,F]T|t`|h|,,h|  h|h|  h|  h|,| PREDICCION
-OL,3,F]T?>j, j  jj  j  j,A27/dic/26
-OL,4,F]T/% /*/,,*/,,*/*/,,*/,,*/ / ,,,,,,,,,$
-OL,6, Cielos   poco   nubosos  o  despejados.
-OL,7, Temperaturas en ligero ascenso. Vientos
-OL,8, flojos variables.
-OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, Melilla  A21F 12 W5G
-OL,26,@jDSfrg
-FL,100,100,100,100,1FF,1FF
-PN,32102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,F]T|t`|h|,,h|  h|h|  h|  h|,| PREDICCION
 OL,3,F]T?>j, j  jj  j  j,A28/dic/26
 OL,4,F]T/% /*/,,*/,,*/*/,,*/,,*/ / ,,,,,,,,,$
 OL,6, Cielos   nubosos   con   nubes   bajas.
@@ -30,4 +15,19 @@ OL,10, moderados.
 OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,23, Melilla  A18F 12 W5G
 OL,26,@jDSfrgodHQrtpDABrp
+FL,100,100,100,100,1FF,1FF
+PN,32102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,F]T|t`|h|,,h|  h|h|  h|  h|,| PREDICCION
+OL,3,F]T?>j, j  jj  j  j,A29/dic/26
+OL,4,F]T/% /*/,,*/,,*/*/,,*/,,*/ / ,,,,,,,,,$
+OL,6, Cielos  nubosos  de  nubes altas. Nubes
+OL,7, bajas matinales. Temperaturas con pocos
+OL,8, cambios. Vientos flojos variables.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, Melilla  A18F 10 W5G
+OL,26,@jDSfrg
 FL,100,100,100,100,1FF,1FF

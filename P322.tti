@@ -5,34 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
-OL,3, ]P.j=5*m4 jj=5/|j5 j    D27/dic/26
-OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,5, Cielos  muy  nubosos  o  cubiertos, con
-OL,6, abundancia  de  nubes  bajas  que  dara
-OL,7, lugar  a  brumas  y  bancos  de  niebla
-OL,8, generalizados  durante toda la jornada.
-OL,9, Precipitaciones  debiles  generalizadas
-OL,10, hasta  el  mediodia  y  por  la  tarde.
-OL,11, Temperaturas    minimas   en   ascenso,
-OL,12, notable   en   las  comarcas  costeras.
-OL,13, Temperaturas   maximas   en   descenso,
-OL,14, notable  en  buena  parte del interior.
-OL,15, Heladas debiles en algunos puntos de la
-OL,16, mitad  sur.  Viento  flojo  del norte y
-OL,17, noroeste,  con  intervalos moderados en
-OL,18, los litorales y zonas de montana.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA10F  2 W5GS.SebastianA13F 10
-OL,23, Vitoria  A 8F  2 W5GBilbao     A13F  6
-OL,26,@jDSfrgndSgrpqdISrrrDIRrtsDIRrtudHQrpwDE
-OL,26,AJrrzdO_Tw~DO^rp
-FL,100,100,100,100,1FF,1FF
-PN,32202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D28/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
 OL,6, Nuboso  o cubierto, con brumas y bancos
@@ -44,8 +16,33 @@ OL,11, Temperaturas en ascenso, mas acusado en
 OL,12, las  minimas.  Viento  flojo a moderado
 OL,13, del oeste y noroeste.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA11F  7 W5GS.SebastianA14F 11
-OL,23, Vitoria  A11F  7 W5GBilbao     A14F 10
+OL,22, LaguardiaA12F  7 W5GS.SebastianA14F 11
+OL,23, Vitoria  A11F  7 W5GBilbao     A14F 11
 OL,26,@jDSfrgpdEKrrfrpqDABrprdCGrpertsdM[rptdC
 OL,26,AGrt~DO^rp
+FL,100,100,100,100,1FF,1FF
+PN,32202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
+OL,3, ]P.j=5*m4 jj=5/|j5 j    D29/dic/26
+OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
+OL,6, Nuboso   o   intervalos   nubosos,  con
+OL,7, predominio  de  nubes  bajas durante la
+OL,8, primera mitad del dia. Probables brumas
+OL,9, y algun banco de niebla matinales en el
+OL,10, interior.   No   se  descartan  lluvias
+OL,11, debiles  y dispersas en la mitad norte.
+OL,12, Temperaturas  minimas  en descenso, que
+OL,13, podra  ser notable en el interior de la
+OL,14, mitad norte; maximas con pocos cambios.
+OL,15, Viento  flojo variable tendiente a este
+OL,16, en el litoral por la tarde.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, LaguardiaA11F  2 W5GS.SebastianA14F  7
+OL,23, Vitoria  A10F  2 W5GBilbao     A14F  5
+OL,26,@jDSfrgpDJTrtqDCFrzsDABrrtDHPrtudBErpvdG
+OL,26,AOrp~DO^rp
 FL,100,100,100,100,1FF,1FF

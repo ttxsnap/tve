@@ -5,21 +5,20 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
-OL,3,G]Q= zu  =1= ?>5=55555=1=5A  27/dic/26
+OL,3,G]Q= zu  =1= ?>5=55555=1=5A  28/dic/26
 OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
-OL,6, Predominara  la nubosidad de tipo alta,
-OL,7, con  probabilidad  de  algunas brumas o
-OL,8, bancos  nieblas matinales en los valles
-OL,9, de  los  principales rios. Temperaturas
-OL,10, sin  cambios  o  en  descenso.  Heladas
-OL,11, debiles  y  dispersas.  Predominara  el
-OL,12, viento  de  componentes  norte  y este,
-OL,13, flojo con algunos intervalos moderados.
+OL,6, Predominaran   los   cielos  con  nubes
+OL,7, altas. No se descartan algunas brumas o
+OL,8, bancos     de     niebla     matinales.
+OL,9, Temperaturas   en   ligero  o  moderado
+OL,10, ascenso.   Predominara  el  viento  del
+OL,11, noreste  y norte, flojo o moderado, sin
+OL,12, descartar  algunas  rachas  fuertes  en
+OL,13, zonas expuestas.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Badajoz  A17F -1 W5GCaceres    A13F  3
-OL,23, Merida   A12F  0 W5GPlasencia  A14F  3
-OL,26,@jDSfrgndEKrpqdKWrtsDABrrcrp~DKVrpDABrr
-OL,26,A
+OL,22, Badajoz  A17F  4 W5GCaceres    A14F  5
+OL,23, Merida   A17F  5 W5GPlasencia  A15F  4
+OL,26,@jDSfrgndEKrprDKVrp~DKVrpDABrr
 FL,100,100,100,100,1FF,1FF
 PN,31702
 SC,0002
@@ -27,16 +26,19 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,B]Q<$4h(|$<0<$t`4<4<044<0<4  PPREDICCION
-OL,3,G]Q= zu  =1= ?>5=55555=1=5A  28/dic/26
+OL,3,G]Q= zu  =1= ?>5=55555=1=5A  29/dic/26
 OL,4,@]Q-$%* / %%-$%!%%%-!-%%%%%  R,,,,,,,,,$
-OL,6, Predominaran   los   cielos  con  nubes
-OL,7, altas.   Temperaturas   en   ligero   o
-OL,8, moderado ascenso. Predominara el viento
-OL,9, del  noreste y norte, flojo o moderado,
-OL,10, sin descartar algunas rachas fuertes en
-OL,11, zonas expuestas.
+OL,6, Cielos  con nubes altas o poco nubosos,
+OL,7, sin  descartar  algunas brumas o bancos
+OL,8, de  niebla  durante  la  manana  en los
+OL,9, valles   de   los   principales   rios.
+OL,10, Temperaturas  sin  cambios  o en ligero
+OL,11, descenso,  con  alguna  helada  debil y
+OL,12, dispersa. Predominara el viento flojo y
+OL,13, variable.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Badajoz  A17F  4 W5GCaceres    A14F  5
-OL,23, Merida   A17F  5 W5GPlasencia  A15F  4
-OL,26,@jDSfrgndEKrppdN]rp~DKVrpDABrr
+OL,22, Badajoz  A17F  4 W5GCaceres    A15F  5
+OL,23, Merida   A16F  4 W5GPlasencia  A15F  5
+OL,26,@jDSfrgpDN\TwqDRdrtsDQbrrtdJUrp~DKVrpDA
+OL,26,ABrr
 FL,100,100,100,100,1FF,1FF
