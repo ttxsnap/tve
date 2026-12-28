@@ -10,15 +10,15 @@ OL,5,C06.00GEl bosque protector.BTPCSUBELSE
 OL,6,   F   Alcornocales, la ultima selva
 OL,7,C06.25GRaices de la tumba a la cuna.
 OL,8,G     BTP.CSUB.
-OL,9,C07.05GPueblo de dios.BTP.CSUB.
-OL,10,C F    Las caobas, libres para jugar.
-OL,11,C07.30GRuralitas.BTP.CSUB.
-OL,12,      FQuesero y guarde civil.
-OL,13,C08.25GDe parque en parque.BTP.CSUB.
-OL,14,G     FParque Nac. Las Tablas de Daimel.
-OL,15,C09.15GAgrosfera.BTP.CSUB.
-OL,16,
-OL,17,C09.50GRescate.BTP.CSUB.
+OL,9,      FCamunas. Sangre de valientes.
+OL,10,C07.05GPueblo de dios.BTP.CSUB.
+OL,11,C F    Las caobas, libres para jugar.
+OL,12,C07.30GRuralitas.BTP.CSUB.AAD.
+OL,13,      FDirectora de teatro y manitas.
+OL,14,C08.25GDe parque en parque.BTP.CSUB.AAD.
+OL,15,G     FParque Nac. Las Tablas de Daimel.
+OL,16,C09.15GAgrosfera.BTP.CSUB.
+OL,17,C09.50GRescate.BTP.CSUB.AAD.
 OL,18,      FLa ladera del Valverde.
 OL,19,C10.20GCaminos de Sefarad: Diario de una
 OL,20,      Gciclista.BTP.CSUB.

@@ -17,9 +17,9 @@ OL,12, montanosas.  Brisas en costas del oeste
 OL,13, y suroeste de estas islas.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Arrecife A22F 16 W5GLas Palmas A22F 19
-OL,21, P.RosarioA21F 17 W5GS.S.Gomera A22F 18
-OL,22, S.C.PalmaA20F 15 W5GTenerife   A22F 18
-OL,23, Valverde A17F 14 W5G
+OL,21, P.RosarioA21F 18 W5GS.S.Gomera A22F 19
+OL,22, S.C.PalmaA20F 18 W5GTenerife   A22F 17
+OL,23, Valverde A17F 13 W5G
 OL,26,@jDSfrgtDCFTw
 FL,100,100,100,100,1FF,1FF
 PN,30802
@@ -31,15 +31,15 @@ OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
 OL,3,D]Qb1n5oj=jn1j=*-|   G29/dic/26
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
 OL,5, En las islas mas orientales, intervalos
-OL,6, nubosos  que  tienden  a nuboso durante
-OL,7, las  horas  centrales y la tarde. En el
-OL,8, resto  de islas, nuboso en el norte. En
-OL,9, el  resto  de  zonas,  poco  nuboso que
-OL,10, tiende  a  nuboso durante el mediodia y
-OL,11, la     tarde.     No    se    descartan
-OL,12, precipitaciones  debiles  y ocasionales
-OL,13, en  el  norte durante la madrugada y en
-OL,14, zonas   de  interior  durante  el  dia.
+OL,6, nubosos   mas  compactos  en  el  norte
+OL,7, durante  la  primera mitad del dia y en
+OL,8, el    interior    durante   las   horas
+OL,9, centrales. En el resto de islas, nuboso
+OL,10, en el norte. En el resto de zonas, poco
+OL,11, nuboso  que  tiende a nuboso durante el
+OL,12, mediodia  y  la  tarde. No se descartan
+OL,13, precipitaciones  debiles  y ocasionales
+OL,14, en   el   norte   en  horas  nocturnas.
 OL,15, Temperaturas  con  pocos  cambios  o en
 OL,16, ligero   descenso.   Viento   flojo   o
 OL,17, moderado del nordeste.
@@ -48,5 +48,6 @@ OL,20, Arrecife A21F 15 W5GLas Palmas A21F 19
 OL,21, P.RosarioA21F 16 W5GS.S.Gomera A22F 17
 OL,22, S.C.PalmaA20F 16 W5GTenerife   A22F 19
 OL,23, Valverde A17F 13 W5G
-OL,26,@jDSfrgmdGOrprDRdrttdISrrvdRert
+OL,26,@jDSfrgmdGOrpnDFLrpodParttdCGrtudISrr
+OL,26,A
 FL,100,100,100,100,1FF,1FF

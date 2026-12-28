@@ -24,10 +24,13 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,F]T|t`|h|,,h|  h|h|  h|  h|,| PREDICCION
 OL,3,F]T?>j, j  jj  j  j,A29/dic/26
 OL,4,F]T/% /*/,,*/,,*/*/,,*/,,*/ / ,,,,,,,,,$
-OL,6, Cielos  nubosos  de  nubes altas. Nubes
-OL,7, bajas matinales. Temperaturas con pocos
-OL,8, cambios. Vientos flojos variables.
+OL,6, Cielos   nubosos   de   nubes  altas  e
+OL,7, intervalos de nubes bajas. Temperaturas
+OL,8, minimas en ligero descenso; maximas con
+OL,9, pocos     cambios.    Vientos    flojos
+OL,10, variables,   con   predominio   de   la
+OL,11, componente este.
 OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, Melilla  A18F 10 W5G
-OL,26,@jDSfrg
+OL,23, Melilla  A18F 11 W5G
+OL,26,@jDSfrgpDABrt^rp
 FL,100,100,100,100,1FF,1FF
