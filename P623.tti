@@ -5,60 +5,42 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   28/12 18:00
+OL,3,S########### BActualizado:   28/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA30    BLANCA           @C112 112 INCI
-OL,8,FA91    LORCA            @F 11  11 INCI
-OL,9,CMU30   MURCIA           @C  3   3 INCI
+OL,7,CA7     SANTOMERA        @C557 557 INCI
+OL,8,FA7     MURCIA           @F582 583 INCI
+OL,9,CAP7    LOS ALCAZARES    @C790 790 INCI
 OL,10,FMU33   MURCIA           @F  7   9 INCI
-OL,11,CN344   YECLA            @C 99  99 INCI
-OL,12,FN344   YECLA            @F102 102 INCI
-OL,13,CRMB3   MURCIA           @C  5   5 INCI
+OL,11,CRM11   AGUILAS          @C 32  32 INCI
+OL,12,FT711   LORCA            @F  2   2 INCI
+OL,13,CN340a  LORCA            @C589 589 INCI
 OL,14,FN340a  LORCA            @F595 595 INCI
-OL,15,CN340a  LORCA            @C602 602 INCI
-OL,16,FN344a  YECLA            @F 94  94 INCI
-OL,17,CRM300  MURCIA           @C  0   0 INCI
+OL,15,CN340a  LORCA            @C600 600 INCI
+OL,16,FN340a  TOTANA           @F617 617 INCI
+OL,17,CRM424  YECLA            @C  5   5 INCI
 OL,18,FRM517  CARAVACA CRUZ    @F  4   5 INCI
 OL,19,CRM517  CARAVACA CRUZ    @C  5   4 INCI
-OL,20,FRM560  ALCANTARILLA     @F  9   9 INCI
-OL,21,CRM560  ALCANTARILLA     @C  9   9 INCI
+OL,20,FRM530  OJOS             @F  8   8 INCI
+OL,21,CRM533  ARCHENA          @C  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
+OL,26,@idJUrg_rdmdISrgqdGOr`sDDHr`|DEJrg
 PN,62302
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   28/12 18:00
+OL,3,S########### BActualizado:   28/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CRM560  ALCANTARILLA     @C  9   9 INCI
 OL,8,FRM560  ALCANTARILLA     @F  9   9 INCI
-OL,9,CRMB18  BULLAS           @C  1   1 INCI
-OL,10,FRMF32  S.PEDRO PINATAR  @F  1   1 INCI
+OL,9,CRM560  ALCANTARILLA     @C  9   9 INCI
+OL,10,FRM560  ALCANTARILLA     @F  9   9 INCI
 OL,11,CRMF35  CARTAGENA        @C 22  22 INCI
 OL,12,FRMF35  CARTAGENA        @F 22  22 INCI
-OL,13,CRMF42  CARTAGENA        @C  7   7 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
-PN,62303
-SC,0003
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
-OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   28/12 17:50
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CRM730  CARAVACA CRUZ    @C  0   0 INCI
-OL,8,FRMB18  BULLAS           @F  1   1 INCI
-OL,9,CRMF25  S.PEDRO PINATAR  @C  0   0 INCI
-OL,10,FRMF25  S.PEDRO PINATAR  @F  0   0 INCI
-OL,11,CRMF32  S.PEDRO PINATAR  @C  1   1 INCI
-OL,12,FRMF35  CARTAGENA        @F 22  22 INCI
-OL,13,CRMF35  CARTAGENA        @C 22  22 INCI
-OL,14,FRMF42  CARTAGENA        @F  7   7 INCI
+OL,13,CT340a  PUERTO LUMBRERAS @C  0   0 INCI
+OL,14,FT340a  PUERTO LUMBRERAS @F  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg

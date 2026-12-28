@@ -4,18 +4,14 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA5: Madrid - Badajoz
-OL,3,S########### BActualizado:   28/12 18:00
+OL,3,S########### BActualizado:   28/12 23:40
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  MADRID               @C  6   6 INCI
-OL,8,FM  NAVALCARNERO         @F 26  26 INCI
-OL,9,CM  NAVALCARNERO         @C 31  31 INCI
-OL,10,FTO EL CASAR ESCALONA    @F 90  90 INCI
-OL,11,CTO CAZALEGAS            @C107 107 INCI
-OL,12,FTO TALAVERA REINA       @F122 122 INCI
-OL,13,CBA BADAJOZ              @C386 386 INCI
-OL,14,FBA BADAJOZ              @F393 393 INCI
+OL,7,CTO CAZALEGAS            @C107 107 INCI
+OL,8,FTO TALAVERA REINA       @F122 122 INCI
+OL,9,
+OL,10,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg]rdmdHQrg
 FL,1FF,1FF,1FF,1FF,1FF,1FF

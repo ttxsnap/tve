@@ -1,49 +1,29 @@
 DE,TVE Internacional HD
-PN,60501
-SC,0001
+PN,60500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA4: Madrid - Cadiz
-OL,3,S########### BActualizado:   28/12 18:00
+OL,3,S########### BActualizado:   28/12 23:40
+OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  VALDEMORO            @C 26  26 INCI
-OL,8,FTO SESENA               @F 35  35 INCI
-OL,9,CTO SESENA               @C 38  38 INCI
-OL,10,FTO SESENA               @F 39  39 INCI
-OL,11,CTO SESENA               @C 41  41 INCI
-OL,12,FJ  LA CAROLINA          @F264 264 INCI
-OL,13,CCO MONTORO              @C365 365 INCI
-OL,14,FCO CORDOBA              @F384 384 INCI
-OL,15,CCO LA CARLOTA           @C427 427 INCI
-OL,16,FSE ECIJA                @F449 449 INCI
-OL,17,CSE ECIJA                @C456 456 INCI
-OL,18,FSE ECIJA                @F459 459 INCI
-OL,19,CSE LA LUISIANA          @C464 464 INCI
-OL,20,FSE LA CAMPANA           @F485 485 INCI
-OL,21,CSE SEVILLA              @C531 534 INCI
+OL,7,CM  MADRID               @C  6   6 INCI
+OL,8,FM  PINTO                @F 21  21 INCI
+OL,9,CM  VALDEMORO            @C 24  24 INCI
+OL,10,FTO SESENA               @F 38  38 INCI
+OL,11,CCO CORDOBA              @C401 402 INCI
+OL,12,FCO CORDOBA              @F403 402 INCI
+OL,13,CSE SEVILLA              @C531 534 INCI
+OL,14,FSE SEVILLA              @F531 534 INCI
+OL,15,CSE SEVILLA              @C531 534 INCI
+OL,16,FSE SEVILLA              @F534 534 INCI
+OL,17,CSE SEVILLA              @C535 534 INCI
+OL,18,FSE SEVILLA              @F535 534 INCI
+OL,19,CSE SEVILLA              @C535 534 INCI
+OL,20,FSE SEVILLA              @F535 534 INCI
+OL,21,CCA PUERTO REAL          @C668 669 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdjDN\rpmdHQrgpDDHTgqDDHTgrDDHTg
-OL,26,AsDDHTgvdBErgxDBDrbyDBDrbzDBDrb
-PN,60502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
-OL,2,C]T u%e5j  A]CA4: Madrid - Cadiz
-OL,3,S########### BActualizado:   28/12 18:00
-OL,5, PR       POBLACION       N KMI KMF  C
-OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CSE SEVILLA              @C531 534 INCI
-OL,8,FSE SEVILLA              @F531 534 INCI
-OL,9,CSE SEVILLA              @C534 534 INCI
-OL,10,FSE SEVILLA              @F535 534 INCI
-OL,11,CSE SEVILLA              @C535 534 INCI
-OL,12,FSE SEVILLA              @F535 534 INCI
-OL,13,CSE SEVILLA              @C535 534 INCI
-OL,14,FCA EL PUERTO S.MARIA    @F650 650 INCI
-OL,15,CCA EL PUERTO S.MARIA    @C654 654 INCI
-OL,16,FCA PUERTO REAL          @F668 669 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdjDN\rpmdHQrgvdISrdwdISrd
+OL,26,@idJUrg]rdjDN\rpmdHQrgrDDHTgsdBErgtdBErg
+OL,26,A
+FL,1FF,1FF,1FF,1FF,1FF,1FF

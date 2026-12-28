@@ -13,7 +13,7 @@ OL,8,G     BTP.CSUB.
 OL,9,      FCamunas. Sangre de valientes.
 OL,10,C07.05GPueblo de dios.BTP.CSUB.
 OL,11,C F    Las caobas, libres para jugar.
-OL,12,C07.30GRuralitas.BTP.CSUB.AAD.
+OL,12,C07.30GRuralitas.BTP.CSUB.AAD.ELSE.
 OL,13,      FDirectora de teatro y manitas.
 OL,14,C08.25GDe parque en parque.BTP.CSUB.AAD.
 OL,15,G     FParque Nac. Las Tablas de Daimel.

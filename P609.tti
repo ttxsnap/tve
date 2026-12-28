@@ -1,72 +1,27 @@
 DE,TVE Internacional HD
-PN,60901
+PN,60900
 SC,0000
 PS,8240
-CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA8: Bilbao - Lugo
-OL,3,S########### BActualizado:   28/12 17:50
+OL,3,S########### BActualizado:   28/12 23:40
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CBI GALDAKAO             CC110 110 SEGU
-OL,8,FO  VILLAVICIOSA         @F362 365 INCI
-OL,9,CO  VILLAVICIOSA         @C365 362 INCI
-OL,10,FO  VILLAVICIOSA         @F365 366 INCI
-OL,11,CO  VILLAVICIOSA         @C366 365 INCI
-OL,12,FO  GIJON                @F374 375 INCI
-OL,13,CO  GIJON                @C375 374 INCI
-OL,14,FO  GIJON                @F389 389 INCI
-OL,15,CO  CASTRILLON           @C409 409 INCI
-OL,16,FO  CUDILLERO            @F436 436 INCI
-OL,17,CO  TAPIA                @C496 496 INCI
-OL,18,FLU LOURENZA             AF536 552 NIEB
-OL,19,CLU LOURENZA             AC536 552 NIEB
-OL,20,FLU LOURENZA             AF536 552 NIEB
-OL,21,
-OL,22,
+OL,7,CBI MUSKIZ               BC135 135 OTRA
+OL,8,FO  RIBADESELLA          @F324 324 INCI
+OL,9,CO  VILLAVICIOSA         @C362 365 INCI
+OL,10,FO  VILLAVICIOSA         @F365 362 INCI
+OL,11,CO  VILLAVICIOSA         @C365 366 INCI
+OL,12,FO  VILLAVICIOSA         @F366 365 INCI
+OL,13,CO  GIJON                @C374 375 INCI
+OL,14,FO  GIJON                @F375 374 INCI
+OL,15,CO  GIJON                @C389 389 INCI
+OL,16,FO  SOTU'L BARCU         @F417 417 INCI
+OL,17,CLU LOURENZA             CC536 552 NIEB
+OL,18,FLU LOURENZA             CF536 552 NIEB
+OL,19,CLU LOURENZA             CC536 552 NIEB
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,
-OL,26,@idJUrg]rdmdHQrgtdCGrgudCGrgvdCGrgwDFLrg
-OL,26,AzdEKr`{dEKr`|dEKr`
+OL,26,@idJUrg]rdmdHQrgudCGrgvdCGrgwdCGrgydEKr`
+OL,26,AzdEKr`{dEKr`
 FL,1FF,1FF,1FF,1FF,1FF,1FF
-PN,60902
-SC,0001
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
-OL,2,C]T u%e5j  A]CA8: Bilbao - Lugo
-OL,3,S########### BActualizado:   28/12 18:00
-OL,5, PR       POBLACION       N KMI KMF  C
-OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CBI GALDAKAO             CC107 107 OTRA
-OL,8,FBI GALDAKAO             CF110 110 SEGU
-OL,9,CS  CASTRO-URDIALES      @C156 156 INCI
-OL,10,FS  ENTRAMBASAGUAS       @F198 198 INCI
-OL,11,CO  VILLAVICIOSA         @C362 365 INCI
-OL,12,FO  VILLAVICIOSA         @F365 362 INCI
-OL,13,CO  VILLAVICIOSA         @C365 366 INCI
-OL,14,FO  VILLAVICIOSA         @F366 365 INCI
-OL,15,CO  GIJON                @C374 375 INCI
-OL,16,FO  GIJON                @F375 374 INCI
-OL,17,CO  GIJON                @C389 389 INCI
-OL,18,FO  CASTRILLON           @F409 409 INCI
-OL,19,CO  CUDILLERO            @C436 436 INCI
-OL,20,FO  NAVIA                @F473 473 INCI
-OL,21,CLU LOURENZA             AC536 552 NIEB
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdmdHQrgwdCGrgxdCGrgydCGrgzDFLrg
-OL,26,A}dEKr`
-PN,60903
-SC,0002
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
-OL,2,C]T u%e5j  A]CA8: Bilbao - Lugo
-OL,3,S########### BActualizado:   28/12 18:00
-OL,5, PR       POBLACION       N KMI KMF  C
-OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CLU LOURENZA             AC536 552 NIEB
-OL,8,FLU LOURENZA             AF536 552 NIEB
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdmdHQrgodEKr`pdEKr`
