@@ -1,69 +1,93 @@
 DE,TVE Internacional HD
 PN,61501
-SC,0000
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
-OL,2,C]T u%e5j  A]CCANARIAS
-OL,3,S########### BActualizado:   28/12 05:40
-OL,4,
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CLP3    BRENA ALTA       @C 15  15 INCI
-OL,8,FTF5    GARACHICO        @F 61  62 INCI
-OL,9,CTF5    EL TANQUE        @C 62  61 INCI
-OL,10,FTF5    EL TANQUE        @F 62  61 INCI
-OL,11,CLZ10   HARIA            @C 16  21 INCI
-OL,12,FLZ10   HARIA            @F 16  21 INCI
-OL,13,CTF82   EL TANQUE        @C  9   9 INCI
-OL,14,FTF82   EL TANQUE        @F  9   9 INCI
-OL,15,AGC605  TEJEDA           EA  0   5 INCI
-OL,16,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
-OL,17,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
-OL,18,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
-OL,19,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
-OL,20,FTF436  BUENAVISTA NORTE @F 10  20 INCI
-OL,21,ATF445  BUENAVISTA NORTE EA  4   4 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgodEKTgsdEKrdtdEKrd
-FL,1FF,1FF,1FF,1FF,1FF,1FF
-PN,61502
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/4
 OL,2,C]T u%e5j  A]CCANARIAS
-OL,3,S########### BActualizado:   28/12 05:30
+OL,3,S########### BActualizado:   28/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CLP3    BRENA ALTA       @C 15  15 INCI
-OL,8,FTF1    EL ROSARIO       @F  7   7 INCI
-OL,9,CTF1    EL ROSARIO       @C  8   8 INCI
-OL,10,FTF1    CANDELARIA       @F 16  16 INCI
-OL,11,CTF5    GARACHICO        @C 61  62 INCI
-OL,12,FTF5    EL TANQUE        @F 62  61 INCI
-OL,13,CTF5    EL TANQUE        @C 62  61 INCI
-OL,14,FLZ10   HARIA            @F 16  21 INCI
-OL,15,CLZ10   HARIA            @C 16  21 INCI
-OL,16,FTF82   EL TANQUE        @F  9   9 INCI
-OL,17,CTF82   EL TANQUE        @C  9   9 INCI
-OL,18,EGC605  TEJEDA           EE  0   5 INCI
-OL,19,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
-OL,20,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
-OL,21,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
+OL,7,CFV1    LA OLIVA         @C 20  20 INCI
+OL,8,FGC1    TELDE            @F 11  11 INCI
+OL,9,CGC1    S.BARTOLOME TIRAJ@C 36  36 INCI
+OL,10,FGC2    ARUCAS           @F 11  11 INCI
+OL,11,CLP3    BRENA ALTA       @C 15  15 INCI
+OL,12,FLP4    S.CRUZ PALMA     @F  0   0 INCI
+OL,13,CLZ2    YAIZA            @C 26  26 INCI
+OL,14,FLZ3    ARRECIFE         @F  3   3 INCI
+OL,15,CTF1    G]IMAR           @C 22  22 INCI
+OL,16,FTF1    ARICO            @F 39  39 INCI
+OL,17,CTF1    ARONA            @C 69  69 INCI
+OL,18,FTF1    ADEJE            @F 75  75 INCI
+OL,19,CTF1    ADEJE            @C 79  79 INCI
+OL,20,FTF2    S.CRISTOBAL LAGUN@F  3   3 INCI
+OL,21,CTF5    S.CRISTOBAL LAGUN@C  9   9 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgodEKTgvdEKrdwdEKrd
-PN,61503
+OL,26,@idJUrg_rdmdISrgqDIRrbsdEKTgwDEJrd|dGOrg
+OL,26,A}dGOrg
+PN,61502
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/4
 OL,2,C]T u%e5j  A]CCANARIAS
-OL,3,S########### BActualizado:   28/12 05:30
+OL,3,S########### BActualizado:   28/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
-OL,8,FTF436  BUENAVISTA NORTE @F 10  20 INCI
-OL,9,ATF445  BUENAVISTA NORTE EA  4   4 INCI
+OL,7,CTF5    S.URSULA         @C 28  28 INCI
+OL,8,FTF5    GARACHICO        @F 61  62 INCI
+OL,9,CTF5    EL TANQUE        @C 62  61 INCI
+OL,10,FTF5    EL TANQUE        @F 62  61 INCI
+OL,11,CCV13   ALAJERO          @C  3   3 INCI
+OL,12,FGC23   LAS PALMAS GRAN C@F  2   2 INCI
+OL,13,CLZ10   HARIA            @C 16  21 INCI
+OL,14,FLZ10   HARIA            @F 16  21 INCI
+OL,15,CTF47   GUIA ISORA       @C 14  14 INCI
+OL,16,FTF47   GUIA ISORA       @F 14  14 INCI
+OL,17,CTF61   G]IMAR           @C  2   2 INCI
+OL,18,FTF82   EL TANQUE        @F  9   9 INCI
+OL,19,CTF82   EL TANQUE        @C  9   9 INCI
+OL,20,FGC202  GALDAR           @F  0   0 INCI
+OL,21,CGC300  ARUCAS           @C 11  11 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgoDEJrjsDGNrgudEKrdvdEKrd
+OL,26,AwDEJrdxDEJrdyDEJrd|dDIr`
+PN,61503
+SC,0003
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/4
+OL,2,C]T u%e5j  A]CCANARIAS
+OL,3,S########### BActualizado:   28/12 11:40
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,AGC605  TEJEDA           EA  0   5 INCI
+OL,8,FTF194  S.CRISTOBAL LAGUN@F  1   1 INCI
+OL,9,CTF217  LA MATANZA ACENTE@C  0   0 INCI
+OL,10,FTF217  LA MATANZA ACENTE@F  1   1 INCI
+OL,11,CTF228  TACORONTE        @C  1   1 INCI
+OL,12,FTF265  S.CRISTOBAL LAGUN@F  0   0 INCI
+OL,13,CTF324  LA OROTAVA       @C  2   2 INCI
+OL,14,FTF326  LOS REALEJOS     @F  3   3 INCI
+OL,15,CTF326  LOS REALEJOS     @C  3   3 INCI
+OL,16,FTF326  LOS REALEJOS     @F  5   5 INCI
+OL,17,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
+OL,18,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
+OL,19,CTF375  SANTIAGO TEIDE   @C  0   0 INCI
+OL,20,FTF375  SANTIAGO TEIDE   @F  0   0 INCI
+OL,21,CTF436  BUENAVISTA NORTE @C 10  20 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrgpdGOrgtdGOrg
+PN,61504
+SC,0004
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  4/4
+OL,2,C]T u%e5j  A]CCANARIAS
+OL,3,S########### BActualizado:   28/12 11:40
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,ATF445  BUENAVISTA NORTE EA  4   4 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdmdISrg

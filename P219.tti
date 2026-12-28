@@ -11,7 +11,7 @@ OL,7,T]C       Encuentros         Resultados
 OL,9,GBarcelona      Inter JP        C 5-2 AF
 OL,10,FCordoba P.H.   Catgas Energia  C 5-1 AF
 OL,12,GMagna Xota     Jimbee Cartag.  C 1-4 AF
-OL,13,FJaen Paraiso   ElPozo Murcia   C 3-5 AF
+OL,13,FJaen Paraiso   ElPozo Murcia   C 3-3 AF
 OL,15,GParrulo Ferrol Noia Portus     C 2-2 AF
 OL,16,FPeniscola      Manzanares FS   C 3-5 AF
 OL,18,GValdepenas FS  El Ejido FS     C 2-4 AF
@@ -31,12 +31,12 @@ OL,3,GFechaC27-12-2026
 OL,4,D]CEquipo        JU GA EM PE FAV CON PUN
 OL,6,FPalma Futsal   14 14  0  0  77  30  42
 OL,7,GBarcelona      14 11  2  1  69  25  35
-OL,8,FInter JP       14  9  1  4  57  31  28
-OL,9,GEl Ejido FS    14  9  1  4  56  38  28
-OL,10,FJaen Paraiso   14  9  1  4  51  35  28
+OL,8,FJaen Paraiso   14  9  2  3  51  33  29
+OL,9,GInter JP       14  9  1  4  57  31  28
+OL,10,FEl Ejido FS    14  9  1  4  56  38  28
 OL,11,GParrulo Ferrol 14  7  3  4  42  44  24
-OL,12,FElPozo Murcia  14  6  4  4  57  48  22
-OL,13,GManzanares FS  14  6  3  5  55  55  21
+OL,12,FManzanares FS  14  6  3  5  55  55  21
+OL,13,GElPozo Murcia  14  5  5  4  55  48  20
 OL,14,FValdepenas FS  14  4  5  5  37  43  17
 OL,15,GJimbee Cartag. 14  5  2  7  36  46  17
 OL,16,FPeniscola      14  4  3  7  40  49  15
@@ -47,6 +47,6 @@ OL,20,FMagna Xota     14  2  1 11  28  71   7
 OL,21,GW.Zaragoza     14  0  1 13  30  66   1
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
 OL,24,A Liga FB BaloncestoC MotorF Balonmano
-OL,26,@idGOrgSrj_oqrdACrrJrtvDDHTwxdACTwDrtyDA
+OL,26,@idGOrgSrj_oqpdACrrJrtvDDHTwxdACTwDrtyDA
 OL,26,ABrw{dFMrt
 FL,210,220,230,236,7FF,100

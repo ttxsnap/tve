@@ -1,30 +1,68 @@
 DE,TVE Internacional HD
-PN,60400
+PN,60401
 SC,0000
 PS,8240
+CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA3: Madrid - Valencia
-OL,3,S########### BActualizado:   28/12 05:20
-OL,4,
+OL,3,S########### BActualizado:   28/12 11:30
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CV  VILLARGORDO CABRIEL  @C248 247 INCI
-OL,8,FV  VILLARGORDO CABRIEL  @F249 249 INCI
-OL,9,CV  REQUENA              @C291 319 INCI
-OL,10,FV  BUNOL                @F314 317 INCI
-OL,11,CV  BUNOL                @C318 315 INCI
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,7,CM  MADRID               @C  9   9 INCI
+OL,8,FM  MADRID               @F 11  11 INCI
+OL,9,CM  PERALES TAJUNA       @C 43  44 INCI
+OL,10,FM  VILLAREJO SALVANES   @F 50  50 INCI
+OL,11,CM  FUENTIDUENA TAJO     @C 65  65 INCI
+OL,12,FCU HUETE                @F107 107 INCI
+OL,13,CCU GRAJA INIESTA        @C232 232 INCI
+OL,14,FCU MINGLANILLA          @F237 237 INCI
+OL,15,CV  VILLARGORDO CABRIEL  @C248 247 INCI
+OL,16,FV  VILLARGORDO CABRIEL  @F249 249 INCI
+OL,17,CV  BUNOL                @C314 317 INCI
+OL,18,FV  BUNOL                @F318 315 INCI
+OL,19,CV  BUNOL                @C321 322 INCI
+OL,20,FV  BUNOL                @F321 322 INCI
+OL,21,CV  CHIVA                @C336 336 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,
-OL,26,@idJUrg]rdmdHQrgrDCFTgsDCFTg
-FL,1FF,1FF,1FF,1FF,1FF,1FF
+OL,26,@idJUrg]rdmdHQrgqDHPTgrDJTrbsdFMTgyDCFTg
+OL,26,AzDCFTg{DCFTg|DCFTg
+PN,60402
+SC,0001
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
+OL,2,C]T u%e5j  A]CA3: Madrid - Valencia
+OL,3,S########### BActualizado:   28/12 11:40
+OL,5, PR       POBLACION       N KMI KMF  C
+OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CM  MADRID               @C  5   5 INCI
+OL,8,FM  MADRID               @F  7   7 INCI
+OL,9,CM  RIVAS-VACIAMADRID    @C 16  16 INCI
+OL,10,FM  PERALES TAJUNA       @F 43  44 INCI
+OL,11,CM  VILLAREJO SALVANES   @C 50  50 INCI
+OL,12,FCU VILLARRUBIO          @F 88  88 INCI
+OL,13,CCU HUETE                @C107 107 INCI
+OL,14,FCU GRAJA INIESTA        @F232 232 INCI
+OL,15,CCU MINGLANILLA          @C237 237 INCI
+OL,16,FV  VILLARGORDO CABRIEL  @F248 247 INCI
+OL,17,CV  VILLARGORDO CABRIEL  @C249 249 INCI
+OL,18,FV  SIETE AGUAS          @F301 301 INCI
+OL,19,CV  BUNOL                @C314 317 INCI
+OL,20,FV  BUNOL                @F318 315 INCI
+OL,21,CV  BUNOL                @C321 322 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg]rdmdHQrgrDHPTgsDJTrb{DCFTg|DCFTg
+OL,26,A}DCFTg
+PN,60403
+SC,0002
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
+OL,2,C]T u%e5j  A]CA3: Madrid - Valencia
+OL,3,S########### BActualizado:   28/12 11:40
+OL,5, PR       POBLACION       N KMI KMF  C
+OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CV  BUNOL                @C321 322 INCI
+OL,8,FV  CHIVA                @F336 336 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg]rdmdHQrgoDCFTg
