@@ -30,12 +30,14 @@ OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
 OL,6, Cielos  nubosos  de  nubes  altas,  con
 OL,7, intervalos   de   nubes   bajas  en  el
 OL,8, litoral.    Temperaturas    con   pocos
-OL,9, cambios.  Vientos  flojos de componente
-OL,10, oeste,  ocasionalmente  moderados en el
-OL,11, litoral y en las sierras.
+OL,9, cambios,  en  descenso. Heladas debiles
+OL,10, en   las  sierras.  Vientos  flojos  de
+OL,11, componente     oeste,    ocasionalmente
+OL,12, moderados   en  el  litoral  y  en  las
+OL,13, sierras.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA17F  6 W5GYecla      A18F  3
-OL,23, Murcia   A19F  5 W5GLorca      A17F  4
+OL,22, CartagenaA18F  6 W5GYecla      A18F  3
+OL,23, Murcia   A19F  5 W5GLorca      A17F  5
 OL,24,ATEMPERATURAS EN LAS CC.AA.
-OL,26,@jDSfrg
+OL,26,@jDSfrgqDQbrr
 FL,325,100,100,100,1FF,1FF

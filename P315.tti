@@ -24,8 +24,8 @@ OL,18, Heladas  debiles  en  zonas  altas  del
 OL,19, Pirineo.  Viento  flojo  a moderado del
 OL,20, noroeste,  mas  intenso en la Ribera, y
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A10F  1 W5GPamplona   A11F  3
-OL,23, Lekaroz  A12F  4 W5GTudela     A13F  5
+OL,22, Isaba    A11F  1 W5GPamplona   A12F  3
+OL,23, Lekaroz  A12F  3 W5GTudela     A14F  5
 OL,26,@jDSfrgpDGNrtrDBDrztDEJrruDN\rtvdJUrpxDH
 OL,26,APrpzdEKrr|dFMrp
 FL,100,100,100,100,1FF,1FF
@@ -37,19 +37,24 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G30/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,6, Intervalos  nubosos  o  nuboso. Lluvias
-OL,7, debiles y chubascos al final del dia en
-OL,8, el   norte.   Temperaturas  minimas  en
-OL,9, ligero  descenso.  Temperaturas maximas
-OL,10, en  ligero  ascenso  en  el  norte,  en
-OL,11, descenso  en  la mitad sur, en descenso
-OL,12, notable  en  zonas  de la Ribera, y con
-OL,13, pocos  cambios  en  el  resto.  Heladas
-OL,14, debiles  en  zonas  altas  del Pirineo.
-OL,15, Viento   flojo  con  predominio  de  la
-OL,16, componente sur.
+OL,5, Cielos  nubosos  y  cubiertos. Brumas y
+OL,6, nieblas matinales en el centro y sur de
+OL,7, la  Comunidad.  Precipitaciones debiles
+OL,8, en  el  tercio  norte al final del dia,
+OL,9, mas    frecuentes   en   la   vertiente
+OL,10, cantabrica.  Temperaturas  minimas  con
+OL,11, cambios  ligeros.  Temperaturas maximas
+OL,12, en  descenso  en las zonas con nieblas,
+OL,13, en aumento en cotas altas del Pirineo y
+OL,14, con   cambios   ligeros  en  el  resto.
+OL,15, Heladas  debiles  en  cotas  altas  del
+OL,16, Pirineo  y,  dispersas, en las de otras
+OL,17, sierras  del  norte y noroeste. Vientos
+OL,18, flojos  del sur que giraran a oeste por
+OL,19, la tarde.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, Isaba    A12F  1 W5GPamplona   A 9F  2
-OL,23, Lekaroz  A14F  4 W5GTudela     A 8F  3
-OL,26,@jDSfrgoDABrrcrtpDO^rtqDQbrpvDABrr
+OL,23, Lekaroz  A13F  3 W5GTudela     A 9F  3
+OL,26,@jDSfrgoDQbrrpdRertqDABrprdBErp]rtsDQbrp
+OL,26,AwdEKrrzDMZrp
 FL,100,100,100,100,1FF,1FF

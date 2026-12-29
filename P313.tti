@@ -26,12 +26,11 @@ OL,4, ]Q/.%/,$/.% *% /*%          P,,,,,,,,,
 OL,6, Cielos  muy  nubosos  con nubes bajas y
 OL,7, medias,    acompanados   de   probables
 OL,8, precipitaciones   debiles  ocasionales.
-OL,9, Temperaturas    minimas    en    ligero
-OL,10, descenso;  maximas  en  ligero ascenso.
-OL,11, Vientos     flojos    variables,    con
-OL,12, intervalos   moderados   de  componente
-OL,13, oeste por la tarde.
+OL,9, Temperaturas   en   descenso.   Vientos
+OL,10, flojos    variables,   con   intervalos
+OL,11, moderados  de  componente  oeste por la
+OL,12, tarde.
 OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,23, Ceuta    A19F 12 W5G
-OL,26,@jDSfrgoDIRTwpDJTrrqDIRrtrdFMrp
+OL,26,@jDSfrgoDIRTwpDJTrr
 FL,100,100,100,100,1FF,1FF

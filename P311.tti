@@ -36,25 +36,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
 OL,3, ]Pb1  /|/    , j5j?~5   D30/dic/26
 OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
-OL,5, Intervalos  nubosos,  con nubosidad mas
-OL,6, abundante  por la tarde, y con brumas y
-OL,7, bancos   de   niebla,  que  podran  ser
-OL,8, persistentes  y  engelantes en zonas de
-OL,9, meseta. Probabilidad de precipitaciones
-OL,10, debiles  en zonas de montana del tercio
-OL,11, norte.  La  cota  de nieve bajara hasta
-OL,12, alcanzar   los   1200   metros   en  la
-OL,13, Cantabria  y  unos  1500  metros  en la
-OL,14, Iberica.   Temperaturas   minimas   con
-OL,15, ligeros  cambios, y maximas en ligero o
-OL,16, moderado  descenso,  salvo en zonas del
-OL,17, centro  y  este sin cambios o en ligero
+OL,5, Intervalos   nubosos,   con   brumas  y
+OL,6, nieblas   matinales   que   pueden  ser
+OL,7, persistentes  y  engelantes en zonas de
+OL,8, meseta.   Precipitaciones   debiles   y
+OL,9, ocasionales   desde   la  tarde  en  el
+OL,10, noroeste. La cota de nieve bajara hasta
+OL,11, alcanzar  los  1000 y 1200 metros en la
+OL,12, Cantabrica  y los 1400 y 1500 metros en
+OL,13, la    Iberica   al   final   del   dia.
+OL,14, Temperaturas    minimas   con   ligeros
+OL,15, cambios  o  sin  cambios;  y maximas en
+OL,16, ligero  o  moderado  descenso, salvo en
+OL,17, zonas  de  meseta  del  oeste y sur sin
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,19, Avila    A13F  1 W5GSegovia    A11F  3
-OL,20, Burgos   A 7F  1 W5GSoria      A11F  0
-OL,21, Leon     A10F -1 W5GValladolid A 8F  1
-OL,22, Palencia A 7F  0 W5GZamora     A 9F  1
-OL,23, SalamancaA11F -1 W5G
-OL,26,@jDSfrgmDSfrpodParprDABrr[TwsdParpudBErp
-OL,26,AvdACrr\rtwDKVrp{d@Ar`}dACrw
+OL,19, Avila    A13F  2 W5GSegovia    A12F  3
+OL,20, Burgos   A 8F  1 W5GSoria      A11F  0
+OL,21, Leon     A 9F -1 W5GValladolid A 8F  1
+OL,22, Palencia A 8F  0 W5GZamora     A 9F  2
+OL,23, SalamancaA11F  0 W5G
+OL,26,@jDSfrgpDO^rrrdParptdBErpudDIrrertvDIRrt
+OL,26,AwdO_rp{d@Ar`}dACrw
 FL,100,100,100,100,1FF,1FF

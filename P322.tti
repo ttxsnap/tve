@@ -22,8 +22,8 @@ OL,16, Viento  flojo  variable, con intervalos
 OL,17, de  moderado  del este en el litoral en
 OL,18, horas centrales del dia..
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA11F  3 W5GS.SebastianA14F  7
-OL,23, Vitoria  A11F  2 W5GBilbao     A15F  5
+OL,22, LaguardiaA12F  3 W5GS.SebastianA14F  7
+OL,23, Vitoria  A11F  3 W5GBilbao     A14F  5
 OL,26,@jDSfrgodKWrtpdEKrpqDGNrzsDKVrrtDQbrtuDL
 OL,26,AXrpwdGOrpzDKVrt~DO^rp
 FL,100,100,100,100,1FF,1FF
@@ -35,21 +35,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D30/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,6, Cielos  nubosos  o  cubiertos.  Lluvias
-OL,7, debiles  y chubascos por la tarde en la
-OL,8, mitad  norte.  Temperaturas  minimas en
-OL,9, ligero  descenso.  Temperaturas maximas
-OL,10, en   ligero  aumento  en  Gipuzkoa,  en
-OL,11, ligero descenso en el extremo sur y con
-OL,12, pocos  cambios  en  el  resto.  Heladas
-OL,13, debiles  y  dispersas  en  el interior.
-OL,14, Viento  flojo  de  componente  sur, con
-OL,15, intervalos  de moderado en Araba, en el
-OL,16, litoral  predominara el viento moderado
-OL,17, de componente oeste.
+OL,5, Cielos  nubosos  y cubiertos. Probables
+OL,6, brumas y nieblas dispersas matinales en
+OL,7, el  interior.  Precipitaciones  debiles
+OL,8, durante la tarde, menos probables en la
+OL,9, mitad  sur.  Temperaturas  con  cambios
+OL,10, ligeros  predominando  los descensos de
+OL,11, las  maximas en el extremo sur. Heladas
+OL,12, debiles  y dispersas en cotas altas del
+OL,13, interior.   En   el  interior,  vientos
+OL,14, flojos  del sur que giraran a oeste por
+OL,15, la tarde. En el litoral, vientos flojos
+OL,16, de oeste y suroeste que giraran a oeste
+OL,17, aumentando  a  moderados  por la tarde,
+OL,18, cuando  se  pueden registrar intervalos
+OL,19, fuertes  y  rachas muy fuertes en zonas
+OL,20, expuestas del litoral de Vizcaya.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA 8F  2 W5GS.SebastianA15F  7
-OL,23, Vitoria  A 9F  2 W5GBilbao     A14F  4
-OL,26,@jDSfrgoDABrrpdO_rtqDQbrpuDABrrxDJTrp~DO
+OL,22, LaguardiaA 8F  2 W5GS.SebastianA15F  6
+OL,23, Vitoria  A10F  2 W5GBilbao     A13F  4
+OL,26,@jDSfrgoDQbrrsdCGrptDABrrvDMZrpxDO^rp~DO
 OL,26,A^rp
 FL,100,100,100,100,1FF,1FF

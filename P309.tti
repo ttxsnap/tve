@@ -22,9 +22,9 @@ OL,16, Heladas  debiles  en  zonas altas de la
 OL,17, Cordillera.  Viento  flojo variable que
 OL,18, tendera  a  este en el litoral en horas
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A15F  7 W5GTorrelavegaA15F  8
-OL,21, Potes    A14F  1 W5GReinosa    A11F  0
-OL,22, S.VicenteA14F  8 W5GSantander  A14F  8
+OL,20, Cabezon  A15F  8 W5GTorrelavegaA15F  8
+OL,21, Potes    A14F  1 W5GReinosa    A12F  0
+OL,22, S.VicenteA14F  8 W5GSantander  A15F  8
 OL,23, Castro   A14F  7 W5G
 OL,26,@jDSfrgodKWrtpdEKrpqdHQrzsDKVrrtdQcTwudH
 OL,26,AQrtvdGOrpwDABrpxdEKrrzdCGrp|DCFrw
@@ -37,22 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]P|l4|l4|0|h||4|l4|l4|l4|h<|QPREDICCION
 OL,3,A]Pb1n5o j5 n5n1n1j=G30/dic/26
 OL,4, ]P/.%/*%/ / *% /*%/.%/*%/*%/Q,,,,,,,,,
-OL,6, Cielos  nubosos  o  cubiertos.  Lluvias
-OL,7, debiles  y  chubascos  por la tarde que
-OL,8, seran  menos  probables  cuanto  mas al
-OL,9, sur.  Temperaturas  minimas  con  pocos
-OL,10, cambios    o    en   ligero   descenso.
-OL,11, Temperaturas  maximas  en  descenso  en
-OL,12, ligero  descenso.  Heladas  debiles  en
-OL,13, zonas  altas  de  la Cordillera. Viento
-OL,14, flojo  de componente sur, en el litoral
-OL,15, predominara   el   viento  moderado  de
-OL,16, componente oeste.
+OL,5, Cielos  nubosos  y  cubiertos. Brumas y
+OL,6, nieblas   en   zonas   elevadas  de  la
+OL,7, Cordillera    al    final    del   dia.
+OL,8, Precipitaciones   debiles   durante  la
+OL,9, tarde, poco probables en los valles del
+OL,10, sur.  Temperaturas  minimas con cambios
+OL,11, ligeros.    Temperaturas   maximas   en
+OL,12, descenso  en  el interior y con cambios
+OL,13, ligeros  en el litoral. Heladas debiles
+OL,14, en  cotas altas de la Cordillera. En el
+OL,15, interior,  vientos flojos variables que
+OL,16, tenderan  a  oeste  por la tarde. En el
+OL,17, litoral,  vientos  flojos  de  oeste  y
+OL,18, suroeste que giraran a oeste aumentando
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A14F  7 W5GTorrelavegaA15F  7
-OL,21, Potes    A13F  1 W5GReinosa    A10F -1
-OL,22, S.VicenteA14F  7 W5GSantander  A15F  8
-OL,23, Castro   A14F  7 W5G
-OL,26,@jDSfrgoDABrrpDBDrpcrpqDKVrtsDHPrptDO^rr
-OL,26,AwdEKrp|DCFrw
+OL,20, Cabezon  A13F  7 W5GTorrelavegaA14F  8
+OL,21, Potes    A13F  1 W5GReinosa    A 9F -1
+OL,22, S.VicenteA14F  7 W5GSantander  A14F  8
+OL,23, Castro   A13F  7 W5G
+OL,26,@jDSfrgodRertpDJTrrrDKVrtsdN]rpuDQbrrxdC
+OL,26,AGrpzdISrp|DCFrw
 FL,100,100,100,100,1FF,1FF
