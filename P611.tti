@@ -3,120 +3,71 @@ PN,61101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/4
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   29/12 17:40
+OL,3,S########### BActualizado:   29/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA2     CALATAYUD        @C235 232 INCI
-OL,8,FA2     FRAGA            @F438 436 INCI
-OL,9,CA22    PERALTILLA       @C 70  19 NIEB
-OL,10,FA23    VILLARREAL HUERVA@F221 221 INCI
-OL,11,CA23    ZARAGOZA         @C276 276 INCI
-OL,12,FA23    VILLANUEVA GALLEG@F302 302 INCI
-OL,13,CA23    ZUERA            @C325 325 INCI
-OL,14,FA23    HUESCA           @F350 350 INCI
-OL,15,CA23    SABINANIGO       @C413 416 INCI
-OL,16,FA68    EL BURGO EBRO    @F224 225 INCI
-OL,17,CA68    EL BURGO EBRO    @C225 224 INCI
-OL,18,FA68    UTEBO            @F252 252 INCI
-OL,19,CA68    ZARAGOZA         @C260 260 INCI
-OL,20,FA68    ALAGON           @F263 263 INCI
-OL,21,CA68    PEDROLA          @C271 271 INCI
+OL,7,CA2     CASTEJON LAS ARMA@C216 216 INCI
+OL,8,FA2     CALATAYUD        @F243 243 INCI
+OL,9,CA2     ZARAGOZA         @C308 308 INCI
+OL,10,FA2     ZARAGOZA         @F322 322 INCI
+OL,11,CA2     FRAGA            @C438 436 INCI
+OL,12,FA22    PERALTILLA       @F 70  19 NIEB
+OL,13,CA23    SABINANIGO       @C413 416 INCI
+OL,14,FA68    EL BURGO EBRO    @F224 225 INCI
+OL,15,CA68    EL BURGO EBRO    @C225 224 INCI
+OL,16,FA138   BIELSA           @F 81  81 INCI
+OL,17,CA138   BIELSA           @C 91  92 INCI
+OL,18,FA223   ALBALATE ARZOBISP@F 26  12 INCI
+OL,19,CN232   FUENTES EBRO     @C213 220 INCI
+OL,20,EN330   ZUERA            EE532 534 INCI
+OL,21,AN330   ZUERA            EA534 532 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgtDJTr`wDFLTgMr`|DF
-OL,26,ALrg
+OL,26,@idJUrg_rdjDIRrgmdISrgoDGNrguDFLTgMr`
+OL,26,A
 PN,61102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/4
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   29/12 17:40
+OL,3,S########### BActualizado:   29/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CAP2    LA ALMOLDA       @C 60  60 INCI
-OL,8,FAP2    LA ALMOLDA       @F 60  60 INCI
-OL,9,CZ40    ZARAGOZA         BC 24  23 INCI
-OL,10,FZ40    ZARAGOZA         BF 25  24 INCI
-OL,11,CZ40    ZARAGOZA         @C 31  31 INCI
-OL,12,FA122   LA ALMUNIA DONA G@F 41  41 INCI
-OL,13,CA136   SALLENT GALLEGO  BC 21  16 INCI
-OL,14,FA138   BIELSA           @F 81  81 INCI
-OL,15,CA223   ALBALATE ARZOBISP@C 26  12 INCI
-OL,16,FN125   ZARAGOZA         @F 10  10 INCI
-OL,17,CN232   FUENTES EBRO     @C213 220 INCI
-OL,18,FN232   UTEBO            @F251 251 INCI
-OL,19,CN232   UTEBO            @C253 253 INCI
-OL,20,FN330   CUARTE HUERVA    @F489 489 INCI
-OL,21,CN330   CUARTE HUERVA    @C489 489 INCI
+OL,7,CN330   SABINANIGO       @C631 631 INCI
+OL,8,FN330   SABINANIGO       @F632 630 INCI
+OL,9,CN420   ESCUCHA          @C643 643 INCI
+OL,10,FA1207  LA SOTONERA      @F  2   3 INCI
+OL,11,CA1207  LUPINEN-ORTILLA  @C  3   2 INCI
+OL,12,FA1401  OLIETE           @F 17  34 INCI
+OL,13,CA1402  ALLOZA           @C  8   0 INCI
+OL,14,EA1402  ALLOZA           EE  8  19 INCI
+OL,15,AA1604  SABINANIGO       EA 13  13 INCI
+OL,16,EHU631  FANLO            EE  5   5 INCI
+OL,17,AHU883  VILLANUEVA SIGENAEA  1   1 INCI
+OL,18,FN260a  SABINANIGO       @F515 516 INCI
+OL,19,CN330a  NUENO            @C585 585 INCI
+OL,20,FVSA2D  ZARAGOZA         @F326 326 INCI
+OL,21,CZP3204 COSUENDA         @C  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgtdJUTgudHQr`
+OL,26,@idJUrg_rdjDIRrgmdISrgoDFLTgMr`pDFLTgMr`
+OL,26,AsDFLTgMrbwDFLTgMr`zDFLTgMr`
 PN,61103
 SC,0003
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/4
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
 OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   29/12 17:40
+OL,3,S########### BActualizado:   29/12 23:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN330   ZARAGOZA         @C504 504 INCI
-OL,8,FN330   VILLANUEVA GALLEG@F509 509 INCI
-OL,9,AN330   ZUERA            EA532 534 INCI
-OL,10,EN330   ZUERA            EE534 532 INCI
-OL,11,CN330   SABINANIGO       @C628 628 INCI
-OL,12,FN330   SABINANIGO       @F631 631 INCI
-OL,13,CN330   SABINANIGO       @C632 630 INCI
-OL,14,FN420   ESCUCHA          @F643 643 INCI
-OL,15,CA1207  LA SOTONERA      @C  2   3 INCI
-OL,16,FA1207  LUPINEN-ORTILLA  @F  3   2 INCI
-OL,17,CA1401  OLIETE           @C 17  34 INCI
-OL,18,FA1402  ALLOZA           @F  8   0 INCI
-OL,19,AA1402  ALLOZA           EA  8  19 INCI
-OL,20,EA1604  SABINANIGO       EE 13  13 INCI
-OL,21,CACZ06  EL FRAGO         @C  0   0 INCI
+OL,7,AHUV6412CHIA             EA  3   3 INCI
+OL,8,FTEV1001CELADAS          @F  3  14 INCI
+OL,9,ATEV1001CELADAS          EA  3  14 INCI
+OL,10,FTEV1121CALAMOCHA        @F  4   5 INCI
+OL,11,CTEV1121CALAMOCHA        @C  5   4 INCI
+OL,12,ETEV9024PERACENSE        EE 13  16 INCI
+OL,13,ATEV9024PERACENSE        EA 16  13 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgpDJTr`sDFLTgMr`tDF
-OL,26,ALTgMr`uDFLTgMr`xDFLTgMrb|DFLTgMr`
-PN,61104
-SC,0004
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  4/4
-OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   29/12 17:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,AHU631  FANLO            EA  5   5 INCI
-OL,8,EHU883  VILLANUEVA SIGENAEE  1   1 INCI
-OL,9,CHU892  FRAGA            @C  0   0 INCI
-OL,10,FN260a  SABINANIGO       @F515 516 INCI
-OL,11,CN330a  AISA             @C675 675 INCI
-OL,12,FZP1302 EL FRAGO         @F  0   0 INCI
-OL,13,CZP1302 EL FRAGO         @C  0   0 INCI
-OL,14,FZP2105 ZARAGOZA         @F  2   2 INCI
-OL,15,AHUV6412CHIA             EA  3   3 INCI
-OL,16,FTEV1001CELADAS          @F  3  14 INCI
-OL,17,ATEV1001CELADAS          EA  3  14 INCI
-OL,18,FTEV1121CALAMOCHA        @F  4   5 INCI
-OL,19,CTEV1121CALAMOCHA        @C  5   4 INCI
-OL,20,ETEV9024PERACENSE        EE 13  16 INCI
-OL,21,ATEV9024PERACENSE        EA 16  13 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrgrDFLTgMr`wDEJrd
-OL,26,A
-PN,61105
-SC,0005
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  5/5
-OL,2,C]T u%e5j  A]CARAGON
-OL,3,S########### BActualizado:   29/12 17:30
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CTEV1121CALAMOCHA        @C  5   4 INCI
-OL,8,ETEV9024PERACENSE        EE 13  16 INCI
-OL,9,ATEV9024PERACENSE        EA 16  13 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjDIRrgmdISrg
+OL,26,@idJUrg_rdjDIRrgmdISrgoDEJrd

@@ -1,41 +1,22 @@
 DE,TVE Internacional HD
-PN,60901
-SC,0001
+PN,60900
+SC,0000
 PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA8: Bilbao - Lugo
-OL,3,S########### BActualizado:   29/12 17:40
+OL,3,S########### BActualizado:   29/12 23:40
+OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CBI ORTUELLA             CC129 129 SEGU
-OL,8,FS  LAREDO               @F168 168 INCI
-OL,9,CS  LAREDO               @C171 171 INCI
-OL,10,FO  VILLAVICIOSA         @F362 365 INCI
-OL,11,CO  VILLAVICIOSA         @C365 366 INCI
-OL,12,FO  VILLAVICIOSA         @F365 362 INCI
-OL,13,CO  VILLAVICIOSA         @C366 365 INCI
-OL,14,FO  GIJON                @F374 375 INCI
-OL,15,CO  GIJON                @C375 374 INCI
-OL,16,FO  GIJON                @F389 389 INCI
-OL,17,CLU BARREIROS            @C519 521 INCI
-OL,18,FLU BARREIROS            @F521 521 INCI
-OL,19,CLU BARREIROS            @C521 521 INCI
-OL,20,FLU MONDONEDO            @F536 536 INCI
-OL,21,CLU ABADIN               @C548 548 INCI
+OL,8,FS  HAZAS CESTO          @F183 183 INCI
+OL,9,CO  VILLAVICIOSA         @C362 365 INCI
+OL,10,FO  VILLAVICIOSA         @F365 366 INCI
+OL,11,CO  VILLAVICIOSA         @C365 362 INCI
+OL,12,FO  VILLAVICIOSA         @F366 365 INCI
+OL,13,CO  GIJON                @C374 375 INCI
+OL,14,FO  GIJON                @F375 374 INCI
+OL,15,CO  GIJON                @C389 389 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdmdHQrgvdCGrgwdCGrgxdCGrg|dDITg
-OL,26,A}DDHrd
-PN,60902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
-OL,2,C]T u%e5j  A]CA8: Bilbao - Lugo
-OL,3,S########### BActualizado:   29/12 17:40
-OL,5, PR       POBLACION       N KMI KMF  C
-OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CLU ABADIN               @C549 549 INCI
-OL,8,FLU VILALBA              @F584 584 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdmdHQrgoDDHrd
+OL,26,@idJUrg]rdmdHQrgudCGrgvdCGrgwdCGrg
+FL,1FF,1FF,1FF,1FF,1FF,1FF

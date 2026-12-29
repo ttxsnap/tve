@@ -20,7 +20,7 @@ OL,14, debiles  en  el Pirineo y en puntos del
 OL,15, interior.  Viento moderado del noroeste
 OL,16, en   el  norte  del  Ampurdan,  sur  de
 OL,17, Tarragona  y  cotas  altas del Pirineo,
-OL,18, con  tendencia  a  amainar a partir del
+OL,18, con  tendencia  a  amainar.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, BarcelonaA14F 10 W5GLleida     A 9F  2
 OL,21, Sabadell A14F  4 W5GS.D'Urgel  A17F  2
@@ -50,12 +50,12 @@ OL,14, de  la  Depresion Central, en la ribera
 OL,15, del  Ebro  y  tercio norte, con cambios
 OL,16, ligeros en el resto. Heladas debiles en
 OL,17, el  Pirineo  y,,  en  el interior de la
-OL,18, mitad  norte. Viento flojo de direccion
+OL,18, mitad  norte. Viento flojo.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, BarcelonaA16F  9 W5GLleida     A 7F  1
 OL,21, Sabadell A15F  4 W5GS.D'Urgel  A16F  5
 OL,22, Figueres A15F  7 W5GReus       A16F  4
 OL,23, Girona   A17F  5 W5GTarragona  A16F  7
 OL,26,@jDSfrgnDMZTwoDGNrzpDSfrwqdM[rprdCGrtsdL
-OL,26,AYrwtdN]rtuDFLrpvDHPrwxdO_rrzDSfrw
+OL,26,AYrwtdN]rtuDFLrpvDHPrwxdO_rr
 FL,100,100,100,100,1FF,1FF

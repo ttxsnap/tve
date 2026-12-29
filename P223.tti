@@ -8,14 +8,14 @@ OL,2,T]Gtve P5DG^TjPE]GTEMPORADA 2025/2026 D]
 OL,3,D]     P5D]P   "######################!
 OL,5,CM       JORNADA 15E 29-12-2026
 OL,7,D]C      Encuentros          Resultados
-OL,9,GAzulmarino     Innova-TSN      -  - A
-OL,10,EC.Zaragoza     Valencia BC     -  - A
-OL,12,GCelta F.       Duran M.E.      -  - A
-OL,13,EHozono G.J.    Lointek G.      -  - A
-OL,15,GImpulso 360    Kutxabank A     -  - A
-OL,16,EP.Avenida      Estudiantes     -  - A
-OL,18,GEuskotren      Cadi La Seu     -  - A
-OL,19,ESpar Girona    Baxi Ferrol     -  - A
+OL,9,GAzulmarino     Innova-TSN     85 81 AF
+OL,10,EC.Zaragoza     Valencia BC    61 90 AF
+OL,12,GCelta F.       Duran M.E.     83 78 AF
+OL,13,EHozono G.J.    Lointek G.     85 56 AF
+OL,15,GImpulso 360    Kutxabank A    73 61 AF
+OL,16,EP.Avenida      Estudiantes    77 55 AF
+OL,18,GEuskotren      Cadi La Seu    72 50 AF
+OL,19,ESpar Girona    Baxi Ferrol    85 55 AF
 OL,21,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
@@ -27,25 +27,25 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,E]GMCLASIFICACION LIGA ENDESA FEMENINA
-OL,3, GFechaC23-12-2026
+OL,3, GFechaC29-12-2026
 OL,5,D]C EQUIPOS          J. G. P. FAV. CON.
-OL,6,E  1EValencia BC     14 13  1 1179  876\
-OL,7,G  2GAzulmarino Mal  14 13  1 1154  924\
-OL,8,E  3EC.Zaragoza      14 13  1 1150  924\
-OL,9,G  4GHozono G.J.     14 11  3 1045  909\
-OL,10,E  5EEuskotren       14  8  6  964  939\
-OL,11,G  6GSpar Girona     14  7  7 1112  984\
-OL,12,E  7EP.Avenida       14  7  7 1007 1028\
-OL,13,G  8GImpulso 360 Es  14  7  7  923  963\
-OL,14,E  9EBaxi Ferrol     14  7  7 1010 1077\
-OL,15,G 10GCadi La Seu     14  6  8  902  961\
-OL,16,E 11ELointek G.      14  6  8 1028 1098\
-OL,17,G 12GInnova-TSN Leg  14  6  8  909  986\
-OL,18,E 13EEstudiantes     14  3 11  969 1078\
-OL,19,G 14GCelta F.        14  2 12  952 1112\
-OL,20,E 15EDuran M.E.      14  2 12  852 1082\
-OL,21,G 16GKutxabank A.    14  1 13  877 1092\
+OL,6,E  1EValencia BC     15 14  1 1269  937\
+OL,7,G  2GAzulmarino Mal  15 14  1 1239 1005\
+OL,8,E  3EC.Zaragoza      15 13  2 1211 1014\
+OL,9,G  4GHozono G.J.     15 12  3 1130  965\
+OL,10,E  5EEuskotren       15  9  6 1036  989\
+OL,11,G  6GSpar Girona     15  8  7 1197 1039\
+OL,12,E  7EP.Avenida       15  8  7 1084 1083\
+OL,13,G  8GImpulso 360 Es  15  8  7  996 1024\
+OL,14,E  9EBaxi Ferrol     15  7  8 1065 1162\
+OL,15,G 10GInnova-TSN Leg  15  6  9  990 1071\
+OL,16,E 11ECadi La Seu     15  6  9  952 1033\
+OL,17,G 12GLointek G.      15  6  9 1084 1183\
+OL,18,E 13EEstudiantes     15  3 12 1024 1155\
+OL,19,G 14GCelta F.        15  3 12 1035 1190\
+OL,20,E 15EDuran M.E.      15  2 13  930 1165\
+OL,21,G 16GKutxabank A.    15  1 14  938 1165\
 OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
 OL,24,ALIGA FEM BALONMANOBCLASIF.DEPORTIVAS
-OL,26,@idGOrgwDDHrt|DDHrp
+OL,26,@idGOrgxDDHrt|DDHrp
 FL,299,200,100,100,1FF,1FF
