@@ -5,28 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
-OL,3, ]P.j=5*m4 jj=5/|j5 j    D28/dic/26
-OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,6, Nuboso  o cubierto, con brumas y bancos
-OL,7, de  niebla  matinales  en  el interior.
-OL,8, Lluvias  debiles  y dispersas que seran
-OL,9, mas  intensas  en  la mitad norte y que
-OL,10, tenderan  a  remitir  al final del dia.
-OL,11, Temperaturas en ascenso, mas acusado en
-OL,12, las  minimas.  Viento  flojo a moderado
-OL,13, del oeste y noroeste.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA12F  7 W5GS.SebastianA14F 11
-OL,23, Vitoria  A10F  7 W5GBilbao     A14F 10
-OL,26,@jDSfrgpdEKrrfrpqDABrprdCGrpertsdM[rptdC
-OL,26,AGrt~DO^rp
-FL,100,100,100,100,1FF,1FF
-PN,32202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D29/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
 OL,5, Nuboso   o   intervalos   nubosos,  con
@@ -44,8 +22,34 @@ OL,16, Viento  flojo  variable, con intervalos
 OL,17, de  moderado  del este en el litoral en
 OL,18, horas centrales del dia..
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA11F  2 W5GS.SebastianA14F  8
-OL,23, Vitoria  A11F  3 W5GBilbao     A14F  5
+OL,22, LaguardiaA11F  3 W5GS.SebastianA14F  7
+OL,23, Vitoria  A11F  2 W5GBilbao     A15F  5
 OL,26,@jDSfrgodKWrtpdEKrpqDGNrzsDKVrrtDQbrtuDL
 OL,26,AXrpwdGOrpzDKVrt~DO^rp
+FL,100,100,100,100,1FF,1FF
+PN,32202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
+OL,3, ]P.j=5*m4 jj=5/|j5 j    D30/dic/26
+OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
+OL,6, Cielos  nubosos  o  cubiertos.  Lluvias
+OL,7, debiles  y chubascos por la tarde en la
+OL,8, mitad  norte.  Temperaturas  minimas en
+OL,9, ligero  descenso.  Temperaturas maximas
+OL,10, en   ligero  aumento  en  Gipuzkoa,  en
+OL,11, ligero descenso en el extremo sur y con
+OL,12, pocos  cambios  en  el  resto.  Heladas
+OL,13, debiles  y  dispersas  en  el interior.
+OL,14, Viento  flojo  de  componente  sur, con
+OL,15, intervalos  de moderado en Araba, en el
+OL,16, litoral  predominara el viento moderado
+OL,17, de componente oeste.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, LaguardiaA 8F  2 W5GS.SebastianA15F  7
+OL,23, Vitoria  A 9F  2 W5GBilbao     A14F  4
+OL,26,@jDSfrgoDABrrpdO_rtqDQbrpuDABrrxDJTrp~DO
+OL,26,A^rp
 FL,100,100,100,100,1FF,1FF

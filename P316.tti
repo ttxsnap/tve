@@ -5,31 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
-OL,3,A]Tjj5,5  , o~5  j=n  G28/dic/26
-OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
-OL,6, Cielo  poco  nuboso  con  intervalos de
-OL,7, nubes   altas  en  general  y,  por  la
-OL,8, manana,  de  nubes bajas en el interior
-OL,9, del  norte  de  Castellon. Temperaturas
-OL,10, con  cambios  ligeros.  Viento moderado
-OL,11, del  noroeste en el norte de Castellon,
-OL,12, ocasionalmente  fuerte y con rachas muy
-OL,13, fuertes  en  el  prelitoral, y flojo de
-OL,14, componente oeste en el resto.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Alicante A19F  7 W5GDenia      A19F  8
-OL,21, CastellonA18F  9 W5GValencia   A20F  7
-OL,22, Elche    A19F  6 W5GVinaros    A18F 12
-OL,23, Gandia   A18F  8 W5GAlcoy      A16F  5
-OL,26,@jDSfrgpdACTwqDLXrwsdRerw|DKVrr}DDHrwdB
-OL,26,AErt
-FL,100,100,100,100,1FF,1FF
-PN,31602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
 OL,3,A]Tjj5,5  , o~5  j=n  G29/dic/26
 OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
 OL,6, Cielo  poco  nuboso,  con nubes de tipo
@@ -49,4 +24,30 @@ OL,22, Elche    A19F  7 W5GVinaros    A16F  8
 OL,23, Gandia   A17F  8 W5GAlcoy      A16F  6
 OL,26,@jDSfrgoDLXrzpdGOrtqDN\rwrdO_rptdDIrpuDD
 OL,26,AHrw|DKVrr}DDHrwdBErt
+FL,100,100,100,100,1FF,1FF
+PN,31602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
+OL,3,A]Tjj5,5  , o~5  j=n  G30/dic/26
+OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
+OL,6, Cielo  poco  nuboso  con  nubes de tipo
+OL,7, alto. Temperaturas minimas sin cambios;
+OL,8, maximas  en  ascenso  en  el  litoral y
+OL,9, prelitoral de Valencia y en el interior
+OL,10, de  Castellon y con pocos cambios en el
+OL,11, resto.   Viento   flojo   de  direccion
+OL,12, variable   que  tiende  a  moderado  de
+OL,13, componente  oeste a partir del mediodia
+OL,14, en Valencia, de sur en Alicante rolando
+OL,15, a oeste a ultimas horas.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Alicante A18F  8 W5GDenia      A20F  7
+OL,21, CastellonA16F  8 W5GValencia   A20F  8
+OL,22, Elche    A18F  6 W5GVinaros    A16F  8
+OL,23, Gandia   A19F  7 W5GAlcoy      A18F  5
+OL,26,@jDSfrgodJUrtpDABrprDFLrwsDSfrwuDSfrtwdE
+OL,26,AKrz|DKVrr}DDHrwdBErt
 FL,100,100,100,100,1FF,1FF

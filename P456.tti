@@ -3,63 +3,62 @@ PN,45601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO EXTERIOR Pj GLunes
-OL,4,G00.05FLo mejor de la semana en Radio
-OL,5,F      Exterior de Espana.
-OL,6,G00.30FAsia hoy.
-OL,8,G01.05FDocumentos RNE.
-OL,9,G02.05FFuturo abierto.
-OL,11,G03.05FLa Iberia verde.
-OL,12,G03.30FDoble helice
-OL,14,G04.00FEl despertador de RNE.
-OL,15,G06.00FLas mananas de RNE.
-OL,17,G09.05FUn idioma sin fronteras.
-OL,18,G09.30FCultura con N.
-OL,19,G10.00FMarca Espana.
+OL,1,A]MGRNE/RADIO EXTERIOR Pj GMartes
+OL,4,G00.00FEspana es musica.
+OL,5,G00.30FClasicos Del Cine Espanol.
+OL,7,G01.00FMarca Espana.
+OL,8,G01.30FEn clave Turismo.
+OL,10,G02.00FHora America.
+OL,11,G03.00FA golpe de bit.
+OL,13,G03.30FEuropa abierta.
+OL,14, 03.55FEspacio iberoamericano.
+OL,15,G04.00FEl despertador de RNE.
+OL,17,G06.00FLas mananas de RNE.
+OL,18,G09.04FEspana es musica.
+OL,19,G09.30FCultura con N.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/3
-OL,26,@mdKWTwtDGNrrwdFMTwzdISTg{dHQTw~DCFrt
-OL,26,A
+OL,26,@ldEKTwRrzmdDIrp]TwodHQTwrDGNrrydFMTwzdE
+OL,26,AKTwRrz{dISTg~DCFrt
 PN,45602
 SC,0002
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO EXTERIOR Pj GLunes
-OL,4, 10.30FA golpe de bit.
-OL,6,G11.04FEn clave turismo.
-OL,7,G11.30FLa hinchada.
-OL,9,G12.04FEmision en sefardi.
-OL,10,G12.30FEmision en chino.
-OL,12,G13.04FEspanoles en la mar.
-OL,13,G14.00FEspana es musica.
-OL,15,G14.30F14 horas.
-OL,16,G15.04FHora America.
-OL,18,G16.04FEuropa abierta.
-OL,19,G16.30FCultura con N.
+OL,1,A]MGRNE/RADIO EXTERIOR Pj GMartes
+OL,4,G10.04FMarca Espana.
+OL,5,G10.30FA golpe de bit.
+OL,7,G11.04FEn clave Turismo.
+OL,8,G11.30FDesde esta orilla.
+OL,10,G12.04FEmission en francais.
+OL,11,G13.04FEspanoles en la mar.
+OL,13,G14.00FEspana en la historia.
+OL,14,G14.30F14 horas.
+OL,15,G15.04FHora America.
+OL,17,G16.04FEuropa abierta en Radio 5.
+OL,18,G16.30FCultura con N.
+OL,19,G17.04FAfrica hoy.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/3
-OL,26,@qDFLrwXrtrDFLrwtdEKTwudEKTwRrzxDGNrr{dI
-OL,26,ASTg~DCFrt
+OL,26,@ldHQTwrdCGrbW{qsdEKTwudEKTwwDGNrrzdISTg
+OL,26,A{dCGr`~DCFrt
 PN,45603
 SC,0003
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO EXTERIOR Pj GLunes
-OL,4,G17.04FAfrica hoy.
-OL,6,G17.30FA golpe de bit.
-OL,7,G18.04FEn clave Turismo.
-OL,9,G18.30FLa hinchada.
-OL,10,G19.04FLa Iberia verde.
-OL,12,G19.30FEspana es musica.
-OL,13,G20.00F24 horas.
-OL,15,G22.00FEmision en sefardi.
-OL,16,G23.00FEmision en chino.
-OL,18,G23.30FEspanoles en la mar.
-OL,19,G23.55FGolosinas.
+OL,1,A]MGRNE/RADIO EXTERIOR Pj GMartes
+OL,4,G17.30FA golpe de bit.
+OL,5,G18.04FEn clave Turismo.
+OL,7,G18.30FDesde esta orilla.
+OL,8,G19.04FUn idioma sin fronteras
+OL,10,G19.30FEspana en la historia.
+OL,11,G20.00F24 horas.
+OL,13,G22.00FDoble helice.
+OL,14,G22.30FLa iberia verde.
+OL,16,G23.00FEspanoles en la mar.
+OL,17,G23.55FGolosinas.
 OL,21,D]C* Boletines RNE de 5' a lo largo del
 OL,22,D]C  dia.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/3
-OL,26,@ldCGr`tdEKTwRrzwDFLrwXrtxDFLrwzdEKTw~DC
-OL,26,AFrt
+OL,26,@rdEKTwuDGNrrxdEKTw~DCFrt

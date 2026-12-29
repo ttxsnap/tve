@@ -5,28 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
-OL,3,B]Q5 jn5 jn155h<j5=  A28/dic/26
-OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
-OL,6, Nuboso  tendiendo a intervalos de nubes
-OL,7, bajas,   con   algunas  precipitaciones
-OL,8, debiles  en la Iberica. Temperaturas en
-OL,9, ascenso,  moderado  o  notable  de  las
-OL,10, minimas  y  ligero  de las maximas, con
-OL,11, alguna  helada  debil  y dispersa en la
-OL,12, sierra.  Soplara cierzo, mas intenso en
-OL,13, la sierra y La Rioja Oriental, donde no
-OL,14, se descartan algunas rachas fuertes.
-OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, CalahorraA14F  9 W5GLogrono    A13F  9
-OL,26,@jDSfrgpDABrrRrrrDABrt]rpsDIRrrtDHPrp[rp
-OL,26,ADMZTw
-FL,100,100,100,100,1FF,1FF
-PN,32002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
 OL,3,B]Q5 jn5 jn155h<j5=  A29/dic/26
 OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
 OL,6, Intervalos   nubosos  de  nubes  bajas,
@@ -44,4 +22,29 @@ OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,23, CalahorraA13F  4 W5GLogrono    A13F  4
 OL,26,@jDSfrgrdHQrtsdN]rpuDN\rrvdACrrDMZTw
 OL,26,A
+FL,100,100,100,100,1FF,1FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
+OL,3,B]Q5 jn5 jn155h<j5=  A30/dic/26
+OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
+OL,6, Intervalos  nubosos,  con nubes altas y
+OL,7, bajas, y con algunas brumas o bancos de
+OL,8, niebla   matinales.   No  se  descartan
+OL,9, precipitaciones  debiles  dispersas  al
+OL,10, final  del  dia  en la Iberica. Cota de
+OL,11, nieve  bajando  hasta unos 1500 metros.
+OL,12, Temperaturas  en  descenso en el valle,
+OL,13, ligero en las minimas y moderado en las
+OL,14, maximas,  y  sin  cambios  o  en ligero
+OL,15, ascenso  en  la  sierra.  Alguna helada
+OL,16, debil  en  zonas de montana. Viento del
+OL,17, oeste y suroeste, flojo a moderado.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, CalahorraA 8F  2 W5GLogrono    A 8F  3
+OL,26,@jDSfrgqdISrrrDGNrtZrruDHPrtvDABrpxDABrr
+OL,26,AZTwDMZTw
 FL,100,100,100,100,1FF,1FF

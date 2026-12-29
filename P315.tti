@@ -5,31 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
-OL,3,A]Sjo~5=njj5=nj,1=fj,5G28/dic/26
-OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,6, Nuboso  o cubierto, con brumas y bancos
-OL,7, de  niebla  matinales  en  el cuadrante
-OL,8, noroccidental.    Lluvias   debiles   y
-OL,9, dispersas  que seran mas intensas en el
-OL,10, tercio  norte  y menos probables cuanto
-OL,11, mas  al  sur, sin llegarse a esperar en
-OL,12, la  Ribera  del  Ebro.  Temperaturas en
-OL,13, ascenso,  mas  acusado  en las minimas.
-OL,14, Heladas debiles en cumbres del Pirineo.
-OL,15, Viento  flojo a moderado con predominio
-OL,16, del norte y noroeste.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 9F  3 W5GPamplona   A11F  7
-OL,23, Lekaroz  A11F  6 W5GTudela     A14F 10
-OL,26,@jDSfrgpDO^rrqdISrpWrpsDABrpuDFLrpartvDE
-OL,26,AJrr
-FL,100,100,100,100,1FF,1FF
-PN,31502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G29/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
 OL,5, Nuboso   o   intervalos   nubosos,  con
@@ -49,8 +24,32 @@ OL,18, Heladas  debiles  en  zonas  altas  del
 OL,19, Pirineo.  Viento  flojo  a moderado del
 OL,20, noroeste,  mas  intenso en la Ribera, y
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A11F  0 W5GPamplona   A11F  3
-OL,23, Lekaroz  A12F  4 W5GTudela     A13F  4
+OL,22, Isaba    A10F  1 W5GPamplona   A11F  3
+OL,23, Lekaroz  A12F  4 W5GTudela     A13F  5
 OL,26,@jDSfrgpDGNrtrDBDrztDEJrruDN\rtvdJUrpxDH
 OL,26,APrpzdEKrr|dFMrp
+FL,100,100,100,100,1FF,1FF
+PN,31502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
+OL,3,A]Sjo~5=njj5=nj,1=fj,5G30/dic/26
+OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
+OL,6, Intervalos  nubosos  o  nuboso. Lluvias
+OL,7, debiles y chubascos al final del dia en
+OL,8, el   norte.   Temperaturas  minimas  en
+OL,9, ligero  descenso.  Temperaturas maximas
+OL,10, en  ligero  ascenso  en  el  norte,  en
+OL,11, descenso  en  la mitad sur, en descenso
+OL,12, notable  en  zonas  de la Ribera, y con
+OL,13, pocos  cambios  en  el  resto.  Heladas
+OL,14, debiles  en  zonas  altas  del Pirineo.
+OL,15, Viento   flojo  con  predominio  de  la
+OL,16, componente sur.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Isaba    A12F  1 W5GPamplona   A 9F  2
+OL,23, Lekaroz  A14F  4 W5GTudela     A 8F  3
+OL,26,@jDSfrgoDABrrcrtpDO^rtqDQbrpvDABrr
 FL,100,100,100,100,1FF,1FF
