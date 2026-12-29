@@ -3,7 +3,7 @@ PN,40100
 SC,0000
 PS,8240
 OL,1,D]     G]  A]G  LA 1    ]      T?905
-OL,2,T]Gtve  ]D    Lunes, 28        T7 j55
+OL,2,T]Gtve  ]D   Martes, 29        T7 j55
 OL,3,D]G     ]  Q,,,,,,,,,,,,       T *y5
 OL,4,
 OL,5,C06.00GNoticias 24h.CSUB.
@@ -20,6 +20,7 @@ OL,15,C14.20GMananeros 360.CNR-16.CSUB.ELSE.
 OL,16,
 OL,17,C14.55GTelediario 1.CSUB.ELSE.
 OL,18,C15.30GDeportes 1CSUB.ELSE.
+OL,19,
 OL,20,C15.35GEl tiempoCSUB.ELSE.
 OL,21,C15.40GInformativo territorial 2.CSUB.
 OL,22,

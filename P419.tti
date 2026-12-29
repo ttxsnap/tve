@@ -4,53 +4,66 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     G]A]GTELEDEPORTE  ]D]W`|0 h4|p j
-OL,2,T]Gtve G]D  Martes, 29     ]W  ~k5j5j
+OL,2,T]Gtve G]D  Miercoles,30   ]W  ~k5j5j
 OL,3,D]G     ]Q,,,,,,,,,,,,,,,D ]W +$+.%/# j
-OL,5,C06.30GJJOO Invierno Milano-CortinaCSUB.
-OL,6,G      -Luge final individual masculina
-OL,7,C06.50G-Esqui alpino supergigante femen.
-OL,8,C08.30G-Esqui alpino descenso masculino
-OL,9,C10.15G-Patinaje artistico equipos danza
-OL,11,C10.30GAtletismo. XXIX San Silvestre de
-OL,12,G      Leon.CSUB:
-OL,13,C11.55GDirecto futbol Torneo Internacio-
-OL,14,G      nal Laliga Futures 1a y 2a semi-
-OL,15,G      finales.CSUB.     F
-OL,17,C13.25GDirecto Ciclocross Copa del Mundo
-OL,18,G      femenina y masculina.CSUB.
-OL,19,C16.30GFutbol. Torneo Internacional La-
-OL,20,C     Gliga Futures
-OL,21,C     G-Encuentros 1/4 de finales.
-OL,22,C17.30G-Encuentros 1a y 2a semifinales
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@oDFLrtpDFLrtqDJTrttdDIrwuDHPrzvdM[oq`oq
-OL,26,A{DDHrz~DJToqYoq
+OL,5,C06.55GBaloncesto en silla de ruedas
+OL,6,G      Fase de cruces Superliga resumen
+OL,7,C07.00GKarate. Final Liga Nacional y fi-
+OL,8,G      nal Liga Iberdrola.CSUB.
+OL,10,C07.10GJudo. Cto. de Espana de Kata.CSUB
+OL,11,C07.25GReportaje 'Chamba Ultramar Hawai'
+OL,12,G     CSUB:
+OL,14,C07.40GPrograma. 'El pebetero.CSUB.
+OL,15,C08.35GBloque deportes TD-Matinal.CSUB.
+OL,17,C09.00GJJOO Invierno Milano-CortinaCSUB.
+OL,18,G      -Slalom gigante masc. 2a manga.
+OL,19,C09.55G-Patinaje artistico danza ritmica
+OL,20,C12.50G-Patinaje artistico equipos.
+OL,21,C13.40G-Patinaje de velocidad final 1000
+OL,22,G       metros masculino.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/3
+OL,26,@jDGNrrrdLYTwsdHQoTerpgo\vdHQoTzDO^oq{DJ
+OL,26,ATrtbrt|DJTrt
 PN,41902
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     G]A]GTELEDEPORTE  ]D]W`|0 h4|p j
-OL,2,T]Gtve G]D  Martes, 29     ]W  ~k5j5j
+OL,2,T]Gtve G]D  Miercoles,30   ]W  ~k5j5j
 OL,3,D]G     ]Q,,,,,,,,,,,,,,,D ]W +$+.%/# j
-OL,5,C18.25GDirecto. Balonmano Liga Guerreras
-OL,6,      GIberdrola 11a jornada:FBM Elche -
-OL,7,GFFFFFFCosta del Sol Malaga.CSUB.
-OL,8,C19.55GDirecto. Baloncesto Liga femenina
-OL,9,G      Endesa 15a jornada:FSPAR Girona -
-OL,10,F F FFFBaxi Ferrol.CSUB.
-OL,11,C21.50GFutbol. Torneo Internac. Laliga
-OL,12,      GFutures 3o puesto y final.CSUB.
-OL,13,C23.00GPrograma. "Vintage a lo grande
-OL,14,      GDream Team" capitulos 1, 2 y 3CSB
-OL,15,C02.25GVoleibol. Supercopa femenina
-OL,16,GFFFFFFFundacion Cajasol Andalucia -
-OL,17,GFFFFFFHeidelberg-Volkswagen.CSUB.
-OL,18,C04.30GBalonmano. Liga Guerreras Iber-
-OL,19,G      drola 11a jornada:FBM Elche -
-OL,20,G      Costa del Sol Malaga.CSUB.
-OL,21,C05.45GCiclocross. Copa del Mundo prueba
-OL,22,       Elite femenina.CSUB.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@ndISoqgOhoDKVrpqDHPoqgOhsDDHrztDHPouvDK
-OL,26,AVrtxDGNrw`rtcOh{dGOoqcOh|DKVrp~dCGrb
-OL,26,B
+OL,5,C14.45GAtletismo. Compactado Mundial de
+OL,6,      GTorun.CSUB.
+OL,7,C16.20GFutbol. Final Copa del Rey 2025
+OL,8,GFFFFFFFC Barcelona - Real Madrid.CSUB.
+OL,10,C18.55GFutbol Torneo Internac. Laliga
+OL,11,       Futures seminales y final.CSUB.
+OL,13,C20.25GDirecto. Futbol sala masculina
+OL,14,G      15a jornada:FElpozo Murcia Costa
+OL,15,G   FFFCalida - O'Parrulo Ferrol.CSUB.
+OL,16,C22.25GInforme Semanal 'De Leo a Messi'
+OL,17,C     CSUB.
+OL,19,C22.40GVintage a lo grande 'Hugo Sanchez
+OL,20,G      en casa' capitulo 1.CSUB.
+OL,21,C23.40GDirecto programa 'Pre-uvas'.CSUB.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/3
+OL,26,@jDGNrroDDHrzpDJTOhrDDHrzudHQrzvdDIoqwDD
+OL,26,AHrpNOhQo\xdKWoTfo\{dM[oTbrp|DGNo\Srt}DL
+OL,26,BXoTao\
+PN,41903
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]     G]A]GTELEDEPORTE  ]D]W`|0 h4|p j
+OL,2,T]Gtve G]D  Miercoles,30   ]W  ~k5j5j
+OL,3,D]G     ]Q,,,,,,,,,,,,,,,D ]W +$+.%/# j
+OL,5,C00.15GVintage a lo grande 'Hugo Sanchez
+OL,6,G      en casa' capitulo 1.CSUB.
+OL,8,C01.20G'Debate de las 2 estrellas'.CSUB.
+OL,9,C03.50GFutbol. Final Copa del Rey 2025
+OL,10,GFFFFFFFC Barcelona - Real Madrid.CSUB.
+OL,12,C06.20GPrograma. 'El pebetero.CSUB.
+OL,13,C07.05GPrograma. Resumen del ano Para-
+OL,14,G      limpicos 2026
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/3
+OL,26,@jDGNrrmdM[oTbrpnDGNo\SrtpdCGoTao\qDDHrz
+OL,26,ArDJTOhtdHQoTuDO^TwvDDHrt

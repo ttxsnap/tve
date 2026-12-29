@@ -4,7 +4,7 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D  Lunes,28    INTERNACIONAL
+OL,2,T]Gtve C]  D Martes,29    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
 OL,5,C06.00GNoticias 24H.CSUB.
 OL,6,C07.00GTelediario Matinal.CSUB.
@@ -12,26 +12,30 @@ OL,7,C08.30GLa Hora De La 1.CNR-16CSUB.
 OL,8,C10.35GMananeros 360.CNR-16CSUB.
 OL,9,C14.55GTelediario 1.CSUB.
 OL,10,C15.35GSaber Y Ganar.BTP.CSUB.
-OL,11,C16.20GCifras Y Letras.BTP.
-OL,12,C16.45GDirecto Al Grano.CNR-16
-OL,13,C18.55GLa Promesa.CNR-12
-OL,14,      Fc965.La Promesa.
-OL,15,C19.50GValle Salvaje.CNR-12
-OL,16,      Fc528.Episodio 528.
-OL,17,C20.30GAqui La Tierra.BTP.
+OL,11,C16.20GCifras Y Letras.BTP.CSUB.
+OL,12,C16.50GDirecto Al Grano.CNR-16CSUB.
+OL,13,C18.55GLa Promesa.CNR-12CSUB.
+OL,14,      Fc966.La Promesa.
+OL,15,C19.45GValle Salvaje.CNR-12CSUB.
+OL,16,      Fc529.Episodio 529.
+OL,17,C20.30GAqui La Tierra.BTP.CSUB.
 OL,18,C20.55GTelediario 2.CSUB.
-OL,19,C21.45GTDP 2.
-OL,20,C21.55GGala Inocente, Inocente 2026.
-OL,21,      BTP.CSUB.
+OL,19,C21.45GTDP 2.CSUB.
+OL,20,C21.55GViaje Al Centro De La Tele.BTP.
+OL,21,      Fc115.70 Reyes De Las Versiones.
 OL,23,A]GComo ver TVE Internacional ]A  D 1/2
-OL,26,@idISr`pdDITwyDEJrtDBDrw
+OL,26,@idISr`pdDITwyDEJrt}dParwDBDrw
 PN,42202
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D  Lunes,28    INTERNACIONAL
+OL,2,T]Gtve C]  D Martes,29    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C02.30GNoticias 24H.
+OL,5,C23.00GLa Cena De Los Idiotas.BNR-7CSUB.
+OL,6,      Fc08.La Formula Del Humor.
+OL,7,C00.20GReyes Contra Santa.BNR-7CSUB.
+OL,8,      Fc01.Reyes Contra Santa.
+OL,9,C02.00GNoticias 24H.CSUB.
 OL,23,A]GComo ver TVE Internacional ]A  D 2/2
-OL,26,@idISr`DBDrw
+OL,26,@idISr`ndGOrwDBDrw

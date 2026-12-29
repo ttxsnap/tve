@@ -1,30 +1,42 @@
 DE,TVE Internacional HD
-PN,60700
-SC,0000
+PN,60701
+SC,0001
 PS,8240
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
 OL,2,C]T u%e5j  A]CA6: Madrid - A Coruna
-OL,3,S########### BActualizado:   29/12 05:00
-OL,4,
+OL,3,S########### BActualizado:   29/12 11:40
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CAV AREVALO              BC123 143 NIEB
-OL,8,FSG MARTIN MUNOZ DEHESA  @F126 126 INCI
-OL,9,CAV AREVALO              @C129 129 INCI
-OL,10,FLE PONFERRADA           BF386 400 NIEB
-OL,11,CLE CARRACEDELO          BC400 410 NIEB
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,7,CM  MADRID               BC 13  17 INCI
+OL,8,FM  LAS ROZAS MADRID     @F 21  33 INCI
+OL,9,CM  GALAPAGAR            @C 35  35 INCI
+OL,10,FM  GALAPAGAR            @F 36  36 INCI
+OL,11,CAV ADANERO              @C111 111 INCI
+OL,12,FAV AREVALO              BF124 190 NIEB
+OL,13,CSG MARTIN MUNOZ DEHESA  @C126 126 INCI
+OL,14,FLE CONGOSTO             BF376 402 NIEB
+OL,15,CLE CONGOSTO             @C378 378 INCI
+OL,16,FLE CONGOSTO             @F379 379 INCI
+OL,17,CLU AS NOGAIS            @C444 444 INCI
+OL,18,FLU BECERREA             @F449 449 INCI
+OL,19,CLU BECERREA             @C456 456 INCI
+OL,20,FLU BARALLA              @F467 467 INCI
+OL,21,CLU BEGONTE              @C521 521 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,
-OL,26,@idJUrg]rdjdPaTwmdHQrgoDCFrbpDDHrdMTgqDC
-OL,26,AFrb
+OL,26,@idJUrg]rdjdPaTwmdHQrgtDCFrbuDDHrdMTgzdE
+OL,26,AKr`{dEKr`
+PN,60702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
+OL,2,C]T u%e5j  A]CA6: Madrid - A Coruna
+OL,3,S########### BActualizado:   29/12 11:40
+OL,5, PR       POBLACION       N KMI KMF  C
+OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CC  COIROS               @C560 559 INCI
+OL,8,FC  BETANZOS             @F569 569 INCI
+OL,9,CC  ARTEIXO              @C591 587 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg]rdjdPaTwmdHQrgoDDHrg

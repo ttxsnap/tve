@@ -4,55 +4,53 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     G]A]GTELEDEPORTE  ]D]W`|0 h4|p j
-OL,2,T]Gtve G]D   Lunes, 28     ]W  ~k5j5j
+OL,2,T]Gtve G]D  Martes, 29     ]W  ~k5j5j
 OL,3,D]G     ]Q,,,,,,,,,,,,,,,D ]W +$+.%/# j
-OL,5,C07.05GNatacion saltos. Cto. de Europa
-OL,6,G      final 10m. sincronizados mixtCSUB
-OL,7,C07.55GNatacion artistica. Campeonato de
-OL,8,G      Europa final libre equipos.CSUB.
-OL,9,C09.00GFutbol sala masculino jornada 14:
-OL,10,F     FBarca - Inter JP Financial.CSUB.
-OL,11,C10.30GDirecto futbol Torneo Internacio-
-OL,12,G      nal Laliga Futures 1a ronda.CSUB:
-OL,13,C15.00GResumenes Copa Mundial 2026 de la
-OL,14,G      FIFA Sub-20 femenina.CSUB.
-OL,15,C    G -1/4 final:FBrasil - Espana.C
-OL,16,C    FG-1a semifinal:FItalia - Espana.
-OL,17,G     G-Final:FEspana - Corea.
-OL,18,C16.00GResumenes Copa Mundial 2026 de la
-OL,19,G      FIFA Sub-17 masculina.CSUB.
-OL,20,G     G-1/4 final:FEspana - Argentina.
-OL,21,C     G-Semifinal:FEspana - Senegal.
-OL,22,G     G-Final:FEspana - Italia.
+OL,5,C06.30GJJOO Invierno Milano-CortinaCSUB.
+OL,6,G      -Luge final individual masculina
+OL,7,C06.50G-Esqui alpino supergigante femen.
+OL,8,C08.30G-Esqui alpino descenso masculino
+OL,9,C10.15G-Patinaje artistico equipos danza
+OL,11,C10.30GAtletismo. XXIX San Silvestre de
+OL,12,G      Leon.CSUB:
+OL,13,C11.55GDirecto futbol Torneo Internacio-
+OL,14,G      nal Laliga Futures 1a y 2a semi-
+OL,15,G      finales.CSUB.     F
+OL,17,C13.25GDirecto Ciclocross Copa del Mundo
+OL,18,G      femenina y masculina.CSUB.
+OL,19,C16.30GFutbol. Torneo Internacional La-
+OL,20,C     Gliga Futures
+OL,21,C     G-Encuentros 1/4 de finales.
+OL,22,C17.30G-Encuentros 1a y 2a semifinales
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@mdFMrwodFMrwSrtqDDHrzrDEJ{qMOhsDHPrztdM
-OL,26,A[oquDEJrzwDMZOh`TwxdDIoqcTwydISTwVOhzDE
-OL,26,BJrz|dKWTw}dKWTw~dISTw
+OL,26,@oDFLrtpDFLrtqDJTrttdDIrwuDHPrzvdM[oq`oq
+OL,26,A{DDHrz~DJToqYoq
 PN,41802
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     G]A]GTELEDEPORTE  ]D]W`|0 h4|p j
-OL,2,T]Gtve G]D   Lunes, 28     ]W  ~k5j5j
+OL,2,T]Gtve G]D  Martes, 29     ]W  ~k5j5j
 OL,3,D]G     ]Q,,,,,,,,,,,,,,,D ]W +$+.%/# j
-OL,5,C18.00GFutbol. Torneo Internacional La-
-OL,6,G      liga Futures 1a ronda.CSUB:
-OL,7,C     FReal Madrid - Atletico de Madrid
-OL,8,C18.30GDirecto futbol Torneo Internacio-
-OL,9,G      nal Laliga Futures 1/ final.CSUB:
-OL,10,C18.55GDirecto, Voleibol Supercopa masc.
-OL,11,G     FCV GUAGUAS - Conectabalear CVCSUB
-OL,13,C21.30GFutbol. Torneo Internacional La-
-OL,14,       liga Futures 1/4 final.CSUB:
-OL,15,C23.00GVintage a lo grande 'Hugo Sanchez
-OL,16,      Gen casa'.CSUB.
-OL,17,C00.05GJJOO Invierno Milano-CortinaCSUB.
-OL,18,      G-Patinaje artistico danza libre.
-OL,19,      G-Hockey hielo final masculina
-OL,20,F       EE.UU. - Canada.
-OL,21,       -Esqui de fondo final sprint
-OL,22,        equipos.
+OL,5,C18.25GDirecto. Balonmano Liga Guerreras
+OL,6,      GIberdrola 11a jornada:FBM Elche -
+OL,7,GFFFFFFCosta del Sol Malaga.CSUB.
+OL,8,C19.55GDirecto. Baloncesto Liga femenina
+OL,9,G      Endesa 15a jornada:FSPAR Girona -
+OL,10,F F FFFBaxi Ferrol.CSUB.
+OL,11,C21.50GFutbol. Torneo Internac. Laliga
+OL,12,      GFutures 3o puesto y final.CSUB.
+OL,13,C23.00GPrograma. "Vintage a lo grande
+OL,14,      GDream Team" capitulos 1, 2 y 3CSB
+OL,15,C02.25GVoleibol. Supercopa femenina
+OL,16,GFFFFFFFundacion Cajasol Andalucia -
+OL,17,GFFFFFFHeidelberg-Volkswagen.CSUB.
+OL,18,C04.30GBalonmano. Liga Guerreras Iber-
+OL,19,G      drola 11a jornada:FBM Elche -
+OL,20,G      Costa del Sol Malaga.CSUB.
+OL,21,C05.45GCiclocross. Copa del Mundo prueba
+OL,22,       Elite femenina.CSUB.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@mDDHrzndJUoqodISOhXrrpDHPrzsDIROhuDDHrz
-OL,26,AwdM[oTbrpxDGNo\zDJTrt|dGOOhVrp}DFLrt
+OL,26,@ndISoqgOhoDKVrpqDHPoqgOhsDDHrztDHPouvDK
+OL,26,AVrtxDGNrw`rtcOh{dGOoqcOh|DKVrp~dCGrb
 OL,26,B
