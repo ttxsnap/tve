@@ -1,30 +1,45 @@
 DE,TVE Internacional HD
-PN,60600
-SC,0000
+PN,60601
+SC,0001
 PS,8240
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
 OL,2,C]T u%e5j  A]CA5: Madrid - Badajoz
-OL,3,S########### BActualizado:   30/12 05:20
-OL,4,
+OL,3,S########### BActualizado:   30/12 11:40
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  MOSTOLES             @C 19  19 INCI
-OL,8,FTO CAZALEGAS            @F107 107 INCI
-OL,9,
-OL,10,
-OL,11,
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,7,CM  MADRID               @C  6   6 INCI
+OL,8,FM  MADRID               @F  6   6 INCI
+OL,9,CM  MADRID               @C 10  10 INCI
+OL,10,FM  ALCORCON             @F 13  13 INCI
+OL,11,CM  MOSTOLES             @C 24  24 INCI
+OL,12,FM  NAVALCARNERO         @F 25  25 INCI
+OL,13,CM  NAVALCARNERO         @C 30  30 INCI
+OL,14,FTO CASARRUBIOS MONTE    @F 36  36 INCI
+OL,15,CTO CASARRUBIOS MONTE    @C 37  37 INCI
+OL,16,FTO CAZALEGAS            @F107 107 INCI
+OL,17,CTO TALAVERA REINA       @C116 116 INCI
+OL,18,FTO PEPINO               @F116 116 INCI
+OL,19,CTO LAGARTERA            @C152 152 INCI
+OL,20,FTO HERRERUELA OROPESA   @F155 155 INCI
+OL,21,CTO CALZADA OROPESA      @C160 215 NIEB
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,
-OL,26,@idJUrg]rdmdHQrgodBErg
-FL,1FF,1FF,1FF,1FF,1FF,1FF
+OL,26,@idJUrg]rdmdHQrgrDEJrgsdBErg
+PN,60602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
+OL,2,C]T u%e5j  A]CA5: Madrid - Badajoz
+OL,3,S########### BActualizado:   30/12 11:40
+OL,5, PR       POBLACION       N KMI KMF  C
+OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CCC PERALEDA MATA        @C169 169 INCI
+OL,8,FCC ESCURIAL             @F290 335 NIEB
+OL,9,CBA TALAVERA LA REAL     @C378 378 INCI
+OL,10,FBA TALAVERA LA REAL     @F383 383 INCI
+OL,11,CBA BADAJOZ              @C394 394 INCI
+OL,12,FBA BADAJOZ              @F395 407 NIEB
+OL,13,CBA BADAJOZ              @C396 396 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg]rdmdHQrg

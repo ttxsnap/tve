@@ -31,6 +31,33 @@ OL,26,@iDABP~CP~DP~EP~mDGNrwoDEJrppdCGrpsDEJrt
 OL,26,AvdISrgydCGrp{DEJrt
 FL,100,100,231,233,1FF,1FF
 PN,23202
+SC,0001
+PS,8240
+CT,8,T
+OL,1,D]     P5       W| |
+OL,2,D]Gtve P5        W/p   ]DMotoGP  ]
+OL,3,T///////*///////////////////////////////
+OL,4,A]CGP Valencia         G]A29-11-2026  A]
+OL,5,A]GClasificacion de Carrera
+OL,6,D]G  PILOTOS   P5GPAIS/EQUIPO   TIEMPO
+OL,7,C 1 R.Fernandez FESP/APRILIA  B40:46.900
+OL,8,C 2 M.Marquez   FESP/DUCATI     B+02.200
+OL,9,C 3 P.Acosta    FESP/KTM        B+02.418
+OL,10,G 4 M.Bezzecchi FITA/APRILIA    B+03.660
+OL,11,C  BREP.CHECA    17/05 Most
+OL,12,C  GARAGON       31/05 Motorland Aragon
+OL,13,C  BE.ROMAGNA    14/06 Misano
+OL,14,C  GREINO UNIDO  12/07 Donington Park
+OL,15,C  BFRANCIA      06/09 Magny-Cours
+OL,16,C  GITALIA       27/09 Cremona
+OL,17,C  BESTORIL      11/10 Estoril
+OL,18,C> GESPANA       18/10 Jerez
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/3
+OL,24,AFormula 1
+OL,26,@iDABP~CP~DP~EP~mDGNrwoDEJrppdCGrpsDEJrt
+OL,26,AvdISrgydCGrp{DEJrt
+FL,100,100,231,233,1FF,1FF
+PN,23203
 SC,0002
 PS,8240
 CT,8,T
@@ -61,7 +88,7 @@ OL,24,A MotoGPB Moto3C CalendarioF Superbikes
 OL,26,@iDABP~CP~DP~EP~mDGNrwsdEKrpvdISrgydEKrp
 OL,26,A{DCFrp
 FL,100,100,231,233,1FF,1FF
-PN,23203
+PN,23204
 SC,0003
 PS,8240
 CT,8,T

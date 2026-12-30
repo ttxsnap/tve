@@ -1,20 +1,41 @@
 DE,TVE Internacional HD
-PN,60400
-SC,0000
+PN,60401
+SC,0001
 PS,8240
-OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
 OL,2,C]T u%e5j  A]CA3: Madrid - Valencia
-OL,3,S########### BActualizado:   30/12 05:40
-OL,4,
+OL,3,S########### BActualizado:   30/12 11:40
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CM  PERALES TAJUNA       @C 38  38 INCI
-OL,8,FM  VILLAREJO SALVANES   @F 50  50 INCI
-OL,9,CV  VILLARGORDO CABRIEL  @C248 247 INCI
-OL,10,FV  VILLARGORDO CABRIEL  @F249 249 INCI
-OL,11,CV  BUNOL                @C314 317 INCI
-OL,12,FV  BUNOL                @F318 315 INCI
+OL,7,CM  MADRID               @C 14  14 INCI
+OL,8,FM  RIVAS-VACIAMADRID    @F 17  17 INCI
+OL,9,CM  RIVAS-VACIAMADRID    @C 19  19 INCI
+OL,10,FM  PERALES TAJUNA       @F 38  38 INCI
+OL,11,CM  VILLAREJO SALVANES   @C 50  50 INCI
+OL,12,FCU GRAJA INIESTA        @F231 230 INCI
+OL,13,CCU GRAJA INIESTA        @C231 231 INCI
+OL,14,FCU MINGLANILLA          @F246 246 INCI
+OL,15,CV  VILLARGORDO CABRIEL  @C248 247 INCI
+OL,16,FV  VILLARGORDO CABRIEL  @F249 249 INCI
+OL,17,CV  CAUDETE LAS FUENTES  @C270 270 INCI
+OL,18,FV  BUNOL                @F314 317 INCI
+OL,19,CV  BUNOL                @C318 315 INCI
+OL,20,FV  BUNOL                @F320 320 INCI
+OL,21,CV  BUNOL                @C321 322 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdmdHQrgoDHPTgpDJTrbsDCFTgtDCFTg
-OL,26,A
-FL,1FF,1FF,1FF,1FF,1FF,1FF
+OL,26,@idJUrg]rdmdHQrgrDHPTgsDJTrbzDCFTg{DCFTg
+OL,26,A|DCFTg}DCFTg
+PN,60402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
+OL,2,C]T u%e5j  A]CA3: Madrid - Valencia
+OL,3,S########### BActualizado:   30/12 11:40
+OL,5, PR       POBLACION       N KMI KMF  C
+OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CV  BUNOL                @C321 321 INCI
+OL,8,FV  RIBA-ROJA TURIA      @F340 340 INCI
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg]rdmdHQrgoDCFTgpdGOrj

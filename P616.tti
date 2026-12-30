@@ -5,7 +5,7 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CCANTABRIA
-OL,3,S########### BActualizado:   30/12 04:40
+OL,3,S########### BActualizado:   30/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA67    POLANCO          @C186 186 INCI
@@ -31,18 +31,24 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CCANTABRIA
-OL,3,S########### BActualizado:   30/12 04:40
+OL,3,S########### BActualizado:   30/12 11:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA67    MIENGO           @C192 191 INCI
 OL,8,FA67    PIELAGOS         @F194 194 INCI
 OL,9,CA67    PIELAGOS         @C194 194 INCI
-OL,10,FCA183  HERMANDAD CAMPOO AF 20  24 NEVA
-OL,11,CCA183  HERMANDAD CAMPOO AC 20  24 NEVA
-OL,12,FCA183  HERMANDAD CAMPOO AF 20  24 NEVA
-OL,13,CCA183  HERMANDAD CAMPOO AC 20  24 NEVA
-OL,14,FCA183  HERMANDAD CAMPOO AF 20  24 NEVA
-OL,15,CCA643  SOBA             @C 13   8 INCI
-OL,16,ECA916  HERMANDAD CAMPOO EE  0   4 NEVA
+OL,10,FN611   TORRELAVEGA      @F183 183 INCI
+OL,11,CN623   LUENA            @C109 109 INCI
+OL,12,FN623   SANTANDER        @F148 148 INCI
+OL,13,CN634   CASTRO-URDIALES  @C148 148 INCI
+OL,14,FN634   CASTRO-URDIALES  @F157 157 INCI
+OL,15,CN634   TORRELAVEGA      @C232 232 INCI
+OL,16,FCA440  RIBAMONTAN AL MAR@F  6   6 INCI
+OL,17,CCA610  S.MARIA CAYON    @C  1   1 INCI
+OL,18,FCA643  SOBA             @F 13   8 INCI
+OL,19,CCA901  SANTANDER        @C  0   0 INCI
+OL,20,ECA916  HERMANDAD CAMPOO EE  0   4 NEVA
+OL,21,CN629a  AMPUERO          @C 83  83 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpDEJrbqDEJrb
+OL,26,@idJUrg_rdmdISrgpDEJrbqDEJrbxDHPr`ydFMrd
+OL,26,ASrg
