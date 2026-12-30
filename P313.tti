@@ -30,10 +30,10 @@ OL,6, Cielos  con intervalos nubosos de nubes
 OL,7, bajas   con  probables  precipitaciones
 OL,8, debiles  ocasionales,  que  tenderan  a
 OL,9, poco nubosos por la tarde. Temperaturas
-OL,10, maximas   en   descenso;   minimas  sin
-OL,11, cambios.  Vientos flojos a moderados de
-OL,12, componente oeste.
+OL,10, minimas   en   descenso;   maximas   en
+OL,11, descenso   ligero.   Vientos  flojos  a
+OL,12, moderados de componente oeste.
 OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, Ceuta    A17F 12 W5G
-OL,26,@jDSfrgpDABrrcrprDABrp]rt
+OL,23, Ceuta    A17F 11 W5G
+OL,26,@jDSfrgpDABrrcrprDABrt]rp
 FL,100,100,100,100,1FF,1FF

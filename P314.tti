@@ -24,7 +24,7 @@ OL,18, sureste.   Viento  flojo  variable  con
 OL,19, predominio  del  suroeste  a partir del
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A13F -1 W5GMadrid     A12F  4
-OL,22, Buitrago A13F  2 W5GNavacerradaA12F  4
+OL,22, Buitrago A12F  2 W5GNavacerradaA12F  4
 OL,23, Getafe   A12F  2 W5G
 OL,26,@jDSfrgnDDHrwodCGrtpDQbrrsdEKrrtDKVrzuDA
 OL,26,ABrtTrtwDIRrpxdN]rr
@@ -38,24 +38,24 @@ OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G31/dic/26
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
 OL,5, Cielos    nubosos    de   nubes   bajas
-OL,6, disminuyendo  a  lo  largo  del  dia  a
-OL,7, intervalos  nubosos  y  a poco nuboso o
-OL,8, despejado.  Brumas  y  bancos de niebla
-OL,9, matinales  en  el  sureste  y  en zonas
-OL,10, altas  de  la  Sierra.  No  se descarta
-OL,11, alguna precipitacion debil en la Sierra
-OL,12, durante   la  primera  mitad  del  dia.
-OL,13, Temperaturas minimas, que se esperan al
-OL,14, final  del  dia, con cambios ligeros en
-OL,15, el  sureste  y en descenso en el resto;
-OL,16, maximas  en  descenso,  que  podra  ser
-OL,17, notable  en  zonas  altas de la Sierra.
-OL,18, Heladas  debiles  en el tercio oriental
-OL,19, de  la  Comunidad y en la Sierra, donde
+OL,6, disminuyendo  a lo largo del dia a poco
+OL,7, nuboso   o  despejado,  excepto  en  la
+OL,8, Sierra.    No    se   descarta   alguna
+OL,9, precipitacion  muy  debil  en la Sierra
+OL,10, norte.   Cota   de   nieve  bajando  de
+OL,11, 1400-1600   metros  a  800-900  por  la
+OL,12, manana  y  subiendo  a 1000-1200 por la
+OL,13, tarde.    Temperaturas   en   descenso,
+OL,14, esperandose  las  minimas  al final del
+OL,15, dia.   Heladas  debiles  en  el  tercio
+OL,16, oriental   de  la  Comunidad  y  en  la
+OL,17, Sierra,  donde se espera sean moderadas
+OL,18, en  cotas  altas  de Guadarrama. Viento
+OL,19, del  noroeste  flojo  a  moderado,  con
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aranjuez A11F -1 W5GMadrid     A10F  6
+OL,21, Aranjuez A11F  3 W5GMadrid     A10F  4
 OL,22, Buitrago A 7F -2 W5GNavacerradaA 6F  0
-OL,23, Getafe   A11F  3 W5G
-OL,26,@jDSfrgndQcrtsdISrwWrrtdRertudGOrtvDGNrt
-OL,26,AxDABrpbrpzdEKrr
+OL,23, Getafe   A11F  4 W5G
+OL,26,@jDSfrgndO_rtqDFLrwVrrtdACTwvDCFrpTrtwDA
+OL,26,ABrtRrr
 FL,100,100,100,100,1FF,1FF

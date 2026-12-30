@@ -34,19 +34,20 @@ OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
 OL,3,A]Tjj5,5  , o~5  j=n  G31/dic/26
 OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
 OL,6, Cielo poco nuboso. Temperaturas minimas
-OL,7, con   ligeros  descensos  o  con  pocos
-OL,8, cambios;  maximas en descenso que puede
-OL,9, ser notable en el interior de Castellon
-OL,10, y   sin   cambios   en  el  litoral  de
-OL,11, Castellon  y  sur  de  Alicante. Viento
-OL,12, moderado  de  componente  oeste. Rachas
-OL,13, muy  fuertes  en  el  interior norte de
-OL,14, Castellon.
+OL,7, con   cambios   ligeros;   maximas   en
+OL,8, descenso  que  puede  ser notable en el
+OL,9, interior  de  Castellon,  salvo  en  el
+OL,10, litoral de Castellon y sur de Alicante,
+OL,11, donde   podrian  ascender  ligeramente.
+OL,12, Viento  moderado  del  noroeste  en  la
+OL,13, mitad  interior norte de Castellon, con
+OL,14, rachas  muy  fuertes;  en el resto, del
+OL,15, oeste y noroeste flojo a moderado.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Alicante A19F 10 W5GDenia      A19F  9
-OL,21, CastellonA18F  7 W5GValencia   A19F  7
-OL,22, Elche    A19F  9 W5GVinaros    A17F  9
-OL,23, Gandia   A18F  8 W5GAlcoy      A14F  4
-OL,26,@jDSfrgnDQbrtpDFLrpqDSfrwsDDHrwvDDHrw|DK
-OL,26,AVrr}DDHrwdBErt
+OL,20, Alicante A20F  8 W5GDenia      A19F  8
+OL,21, CastellonA18F  8 W5GValencia   A19F  7
+OL,22, Elche    A19F  8 W5GVinaros    A17F  9
+OL,23, Gandia   A18F  7 W5GAlcoy      A14F  3
+OL,26,@jDSfrgnDQbrtodN]rpqDKVrwrdISrwsdFMrtudP
+OL,26,Aarw|DKVrr}DDHrwdBErt
 FL,100,100,100,100,1FF,1FF

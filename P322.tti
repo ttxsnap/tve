@@ -24,8 +24,8 @@ OL,18, cuando  se  pueden registrar intervalos
 OL,19, fuertes  y  rachas muy fuertes en zonas
 OL,20, expuestas del litoral de Vizcaya.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA 8F  2 W5GS.SebastianA15F  6
-OL,23, Vitoria  A10F  2 W5GBilbao     A14F  3
+OL,22, LaguardiaA 9F  1 W5GS.SebastianA15F  6
+OL,23, Vitoria  A11F  2 W5GBilbao     A13F  3
 OL,26,@jDSfrgoDQbrrsdCGrptDABrrvDMZrpxDO^rp~DO
 OL,26,A^rp
 FL,100,100,100,100,1FF,1FF
@@ -37,23 +37,26 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D31/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,5, Cielo   nuboso.   Lluvias   debiles   y
-OL,6, chubascos, mas frecuentes e intensos en
-OL,7, el    litoral,    donde    pueden   ser
-OL,8, persistentes   e   ir   acompanados  de
-OL,9, granizo   menudo.   Cota  de  nieve  en
-OL,10, descenso   de   1400   a  1000  metros.
-OL,11, Temperaturas minimas con pocos cambios.
-OL,12, Temperaturas   maximas   en   descenso.
-OL,13, Heladas  debiles  y  dispersas en cotas
-OL,14, altas.  Vientos  de  componente  oeste,
-OL,15, flojos  y  moderados  en  el interior y
-OL,16, moderados  con intervalos fuertes en el
-OL,17, litoral,  con  rachas  muy  fuertes  en
-OL,18, zonas expuestas.
+OL,5, Cielos nubosos con nubes bajas y medias
+OL,6, abriendose claros en Alava al final del
+OL,7, dia.  No  se  descartan brumas en zonas
+OL,8, altas.  Lluvias debiles y chubascos que
+OL,9, estaran  acompanados de tormentas en el
+OL,10, litoral  y que cesaran al final del dia
+OL,11, siendo  mas persistentes las lluvias en
+OL,12, la   mitad   norte   pudiendo  alcanzar
+OL,13, acumulados  de  20  litros en 12 horas.
+OL,14, Cota de nieve en descenso de 1400 a 900
+OL,15, metros.  Se  podran alcanzar acumulados
+OL,16, de  2  cm  en  cotas  superiores a 1100
+OL,17, metros.  Temperaturas minimas con pocos
+OL,18, cambios o ligeros ascensos, mas acusado
+OL,19, en  el  litoral  de Bizkaia. Maximas en
+OL,20, descenso.  Vientos de componente oeste,
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, LaguardiaA 9F  3 W5GS.SebastianA12F  7
-OL,23, Vitoria  A 7F  3 W5GBilbao     A11F  6
-OL,26,@jDSfrgmDO^rrndFMrppdO_TwsdGOrttdHQrpudE
-OL,26,AKrr~DO^rp
+OL,23, Vitoria  A 8F  2 W5GBilbao     A11F  7
+OL,26,@jDSfrgndBErrVr`oDABrtpDIRrrqDCFrpPTwrdJ
+OL,26,AUrpfrtsDEJrpwDIRrpyDLXrtzDO^rp{dO_rp~DO
+OL,26,B^rp
 FL,100,100,100,100,1FF,1FF

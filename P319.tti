@@ -14,7 +14,7 @@ OL,9, flojo  del  suroeste  aumentando por la
 OL,10, tarde a moderado.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Ibiza    A17F  7 W5GP.Mallorca A18F  6
-OL,22, LlucmajorA18F  9 W5GMenorca    A18F 10
+OL,22, LlucmajorA18F  8 W5GMenorca    A18F 10
 OL,23, Mahon    A17F 10 W5GSa Pobla   A19F  4
 OL,26,@jDSfrgndM[rzDBDrw
 FL,100,100,100,100,1FF,1FF
@@ -26,21 +26,20 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
 OL,3,A]Pn1n5  , n5,1, /l4  G31/dic/26
 OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
-OL,6, Intervalos  nubosos,  sin  descartar  a
-OL,7, partir   de   la  tarde  en  Menorca  y
-OL,8, nordeste     de     Mallorca     alguna
-OL,9, precipitacion    debil,   ocasional   y
-OL,10, aislada,  tendiendo  en  el  resto  del
-OL,11, archipielago a predominio de cielo poco
-OL,12, nuboso.   Temperaturas   nocturnas   en
-OL,13, ascenso  y  diurnas con pocos cambios o
-OL,14, en ligero descenso. Viento moderado del
-OL,15, suroeste   girando   por  la  manana  a
-OL,16, noroeste, con rachas de 50 a 70 km/h en
-OL,17, la cara sur de la sierra de Tramontana.
+OL,6, Intervalos  nubosos  tendiendo  por  la
+OL,7, manana   a  predominio  de  cielo  poco
+OL,8, nuboso.  En Menorca por la noche, no se
+OL,9, descarta  alguna  precipitacion  debil,
+OL,10, ocasional   y   aislada.   Temperaturas
+OL,11, nocturnas  en  ascenso  y  diurnas  con
+OL,12, pocos  cambios  o  en  ligero descenso.
+OL,13, Viento  moderado  del  suroeste girando
+OL,14, por la manana a noroeste, con rachas de
+OL,15, 50  a  70  km/h  en  la  cara sur de la
+OL,16, sierra de Tramontana.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Ibiza    A17F 10 W5GP.Mallorca A17F 10
+OL,21, Ibiza    A17F 10 W5GP.Mallorca A17F 11
 OL,22, LlucmajorA17F 10 W5GMenorca    A17F 11
 OL,23, Mahon    A16F 11 W5GSa Pobla   A18F  8
-OL,26,@jDSfrgqDFLrwSrrsDDHrrwdPaTwDBDrw
+OL,26,@jDSfrgodACTwqDO^rwcrrvDEJTwDBDrw
 FL,100,100,100,100,1FF,1FF

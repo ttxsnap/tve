@@ -14,14 +14,14 @@ OL,9, lluvias debiles, moderadas, en el norte
 OL,10, de  las  islas montanosas de madrugada,
 OL,11, sin  descartarlas  durante el resto del
 OL,12, dia    y    en   zonas   de   interior.
-OL,13, Temperaturas    sin   o   con   ligeros
+OL,13, Temperaturas  sin cambios o con ligeros
 OL,14, descensos.  Viento del nordeste flojo a
 OL,15, moderado.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A21F 14 W5GLas Palmas A21F 18
-OL,21, P.RosarioA21F 16 W5GS.S.Gomera A22F 17
-OL,22, S.C.PalmaA21F 17 W5GTenerife   A23F 17
-OL,23, Valverde A17F 13 W5G
+OL,20, Arrecife A20F 15 W5GLas Palmas A22F 19
+OL,21, P.RosarioA20F 15 W5GS.S.Gomera A22F 17
+OL,22, S.C.PalmaA19F 16 W5GTenerife   A22F 17
+OL,23, Valverde A17F 12 W5G
 OL,26,@jDSfrgoDSfrppDMZrtqDEJrrrdJUTwtDABrt
 OL,26,A
 FL,100,100,100,100,1FF,1FF
@@ -33,17 +33,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
 OL,3,D]Qb1n5oj=jn1j=*-|   G31/dic/26
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,6, Nuboso con probables lluvias debiles en
-OL,7, Lanzarote, Fuerteventura, y el norte de
-OL,8, las  demas  islas, e intervalos nubosos
-OL,9, con alguna lluvia debil ocasional en el
-OL,10, resto.  Temperaturas  con pocos cambios
-OL,11, en   general.   Viento   del   nordeste
-OL,12, moderado.
+OL,5, En el norte de las islas montanosas asi
+OL,6, como   en  Lanzarote  y  Fuerteventura,
+OL,7, nuboso con probables lluvias debiles en
+OL,8, general  o  moderada.  En  el  resto de
+OL,9, vertientes,   intervalos   nubosos  que
+OL,10, aumentan  a nuboso durante la tarde con
+OL,11, baja  probabilidad  de  lluvia  debil y
+OL,12, ocasional.   Temperaturas   con   pocos
+OL,13, cambios  o algun ligero descenso de las
+OL,14, maximas.  Viento del nordeste moderado,
+OL,15, arreciando  al  final del dia cuando se
+OL,16, podra  dar algun intervalo de fuerte en
+OL,17, las vertientes sureste y noroeste de la
+OL,18, provincia occidental.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Arrecife A21F 15 W5GLas Palmas A21F 18
 OL,21, P.RosarioA20F 16 W5GS.S.Gomera A22F 18
-OL,22, S.C.PalmaA21F 17 W5GTenerife   A22F 17
-OL,23, Valverde A17F 13 W5G
-OL,26,@jDSfrgndO_rrpdDIrpqDJTrr
+OL,22, S.C.PalmaA20F 17 W5GTenerife   A22F 17
+OL,23, Valverde A18F 14 W5G
+OL,26,@jDSfrgmdO_TwgrtodO_rrsDQbrrudGOrzvDABrp
+OL,26,AwDN\rtxdBErpOrz
 FL,100,100,100,100,1FF,1FF

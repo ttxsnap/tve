@@ -3,148 +3,70 @@ PN,61801
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/6
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CCASTILLA-LA MANCHA
-OL,3,S########### BActualizado:   30/12 11:40
+OL,3,S########### BActualizado:   30/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA2     CABANILLAS CAMPO @C 48  48 INCI
-OL,8,FA2     GUADALAJARA      @F 52  52 INCI
-OL,9,CA2     GUADALAJARA      @C 62  62 INCI
-OL,10,FA2     TORIJA           @F 72  72 INCI
-OL,11,CA3     GRAJA INIESTA    @C231 230 INCI
-OL,12,FA3     GRAJA INIESTA    @F231 231 INCI
-OL,13,CA3     MINGLANILLA      @C246 246 INCI
-OL,14,FA4     EL ROMERAL       @F 87  87 INCI
-OL,15,CA4     PUERTO LAPICE    @C140 170 NIEB
-OL,16,FA4     ALMURADIEL       @F237 237 INCI
-OL,17,CA5     CASARRUBIOS MONTE@C 36  36 INCI
-OL,18,FA5     CASARRUBIOS MONTE@F 37  37 INCI
-OL,19,CA5     CAZALEGAS        @C107 107 INCI
-OL,20,FA5     TALAVERA REINA   @F116 116 INCI
-OL,21,CA5     PEPINO           @C116 116 INCI
+OL,7,CA2     GUADALAJARA      @C 56  56 INCI
+OL,8,FA4     VALDEPENAS       @F199 199 INCI
+OL,9,CA5     CASARRUBIOS MONTE@C 49  49 INCI
+OL,10,FA5     CAZALEGAS        @F107 107 INCI
+OL,11,CA5     CALZADA OROPESA  @C159 159 INCI
+OL,12,FA30    ALBACETE         @F  6   6 INCI
+OL,13,CA30    ALBACETE         @C 35  35 INCI
+OL,14,FA31    ATALAYA CANAVATE @F  1   1 INCI
+OL,15,CA43    S.CLEMENTE       @C142 144 INCI
+OL,16,FA43    S.CLEMENTE       @F144 142 INCI
+OL,17,CAP36   CORRAL ALMAGUER  @C 28  28 INCI
+OL,18,FM305   SESENA           @F  0   0 INCI
+OL,19,AM305   SESENA           EA  0   0 INCI
+OL,20,FN301   S.CLEMENTE       @F182 183 INCI
+OL,21,CN301   S.CLEMENTE       @C183 182 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgwDHPr`
+OL,26,@idJUrg_rdmdISrgpdGOTgvDIRTgzDFLTg{DFLTg
+OL,26,A
 PN,61802
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/6
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CCASTILLA-LA MANCHA
-OL,3,S########### BActualizado:   30/12 11:40
+OL,3,S########### BActualizado:   30/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA5     LAGARTERA        @C152 152 INCI
-OL,8,FA5     HERRERUELA OROPES@F155 155 INCI
-OL,9,CA5     CALZADA OROPESA  @C160 215 NIEB
-OL,10,FA30    ALBACETE         @F 39  39 INCI
-OL,11,CA30    TOBARRA          @C 45  45 INCI
-OL,12,FA30    TOBARRA          @F 48  48 INCI
-OL,13,CA30    HELLIN           @C 75  75 INCI
-OL,14,FA33    CAUDETE          @F 69  69 INCI
-OL,15,CA40    NOBLEJAS         @C190 190 INCI
-OL,16,FA42    YUNCLER          @F 47  47 INCI
-OL,17,CA42    VILLALUENGA SAGRA@C 49  49 INCI
-OL,18,FA42    MAGAN            @F 57  57 INCI
-OL,19,CA42    TOLEDO           @C 74  74 INCI
-OL,20,FA42    TOLEDO           @F 75  75 INCI
-OL,21,CA43    S.CLEMENTE       @C142 144 INCI
+OL,7,CN400   ONTIGOLA         @C 37  37 INCI
+OL,8,FN420   FUENTES          @F449 449 INCI
+OL,9,CN430   CIUDAD REAL      @C307 307 INCI
+OL,10,FTO21   TOLEDO           @F  6   6 INCI
+OL,11,CTO22   TOLEDO           @C  3   3 INCI
+OL,12,FTO23   TOLEDO           @F  0   0 INCI
+OL,13,CAB201  FUENTEALBILLA    @C  7   0 INCI
+OL,14,EAB206  JORQUERA         EE 13  14 INCI
+OL,15,CCM220  ARCAS            @C129 129 INCI
+OL,16,FCM403  PIEDRABUENA      @F 79  79 INCI
+OL,17,ACR201  DAIMIEL          EA  0  13 INCI
+OL,18,ECR201  VILLARRUBIA OJOS EE 13   0 INCI
+OL,19,CGU193  EL CASAR         @C  3   3 INCI
+OL,20,FN430a  ALMANSA          @F590 590 INCI
+OL,21,CCM3217 ELCHE SIERRA     @C  0   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrguDFLrdzdEKr`
+OL,26,@idJUrg_rdmdISrgodEKrd
 PN,61803
 SC,0003
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/6
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
 OL,2,C]T u%e5j  A]CCASTILLA-LA MANCHA
-OL,3,S########### BActualizado:   30/12 11:40
+OL,3,S########### BActualizado:   30/12 17:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA43    S.CLEMENTE       @C144 142 INCI
-OL,8,FM305   SESENA           @F  0   0 INCI
-OL,9,AM305   SESENA           EA  0   0 INCI
-OL,10,FN301   CORRAL ALMAGUER  @F101 101 INCI
-OL,11,CN301   S.CLEMENTE       @C182 183 INCI
-OL,12,FN301   S.CLEMENTE       @F183 182 INCI
-OL,13,CN301   HELLIN           @C322 322 INCI
-OL,14,FN310   S.CLEMENTE       @F155 155 INCI
-OL,15,CN310   SISANTE          @C174 174 INCI
-OL,16,FN320   GUADALAJARA      @F267 267 INCI
-OL,17,CN320   TORREJON REY     @C303 303 INCI
-OL,18,FN320   EL CASAR         @F316 316 INCI
-OL,19,CN322   ALBACETE         @C365 365 INCI
-OL,20,FN400   ONTIGOLA         @F 37  37 INCI
-OL,21,CN420   FUENTES          @C448 448 INCI
+OL,7,CCM3218 JORQUERA         @C 27  31 INCI
+OL,8,FCM4010 SESENA           @F 17  17 INCI
+OL,9,CCM4013 PULGAR           @C 23  23 INCI
+OL,10,FCM5100 PEPINO           @F  4   4 INCI
+OL,11,ACR4124 CORRAL CALATRAVA EA 13  14 INCI
+OL,12,ECR4124 CORRAL CALATRAVA EE 14  13 INCI
+OL,13,CTO1291 NAVALCAN         @C  7   7 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpDFLTgqDFLTguDFLrdyDGNrg
-OL,26,A|dEKrd
-PN,61804
-SC,0004
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  4/6
-OL,2,C]T u%e5j  A]CCASTILLA-LA MANCHA
-OL,3,S########### BActualizado:   30/12 11:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CN420   FUENTES          @C449 449 INCI
-OL,8,FN420   CANETE           @F500 500 INCI
-OL,9,CN430   CIUDAD REAL      @C292 292 INCI
-OL,10,FTO20   TOLEDO           @F  2   2 INCI
-OL,11,CTO23   TOLEDO           @C  1   1 INCI
-OL,12,FTO23   TOLEDO           @F  3   3 INCI
-OL,13,CAB201  FUENTEALBILLA    @C  7   0 INCI
-OL,14,EAB206  JORQUERA         EE 13  14 INCI
-OL,15,CCM401  RETAMOSO JARA    @C 80  80 INCI
-OL,16,FCM401  RETAMOSO JARA    @F 81  81 INCI
-OL,17,CCM412  VALDEPENAS       @C 84  84 INCI
-OL,18,FCM412  ALCUBILLAS       @F111 111 INCI
-OL,19,CCM412  VILLANUEVA FUENTE@C154 154 INCI
-OL,20,FCM412  ELCHE SIERRA     @F235 235 INCI
-OL,21,ACR201  DAIMIEL          EA  0  13 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpDEJTgydGOTg
-PN,61805
-SC,0005
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  5/6
-OL,2,C]T u%e5j  A]CCASTILLA-LA MANCHA
-OL,3,S########### BActualizado:   30/12 11:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,ACR201  VILLARRUBIA OJOS EA 13   0 INCI
-OL,8,FGU215  LORANCA TAJUNA   @F  0   0 INCI
-OL,9,CGU215  HONTOBA          @C  3   3 INCI
-OL,10,FN322a  CASAS-IBANEZ     @F406 406 INCI
-OL,11,CN430c  CIUDAD REAL      @C  1   1 INCI
-OL,12,FN502a  TALAVERA REINA   @F115 115 INCI
-OL,13,CN502a  TALAVERA REINA   @C115 115 INCI
-OL,14,FN502a  TALAVERA REINA   @F117 117 INCI
-OL,15,CVSA4D  ONTIGOLA         @C 52  52 INCI
-OL,16,FVSA4D  ONTIGOLA         @F 52  52 INCI
-OL,17,CCM3218 JORQUERA         @C 27  31 INCI
-OL,18,FCM4001 ALAMEDA SAGRA    @F 20  20 INCI
-OL,19,CCM4010 SESENA           @C 15  15 INCI
-OL,20,FCM412a HELLIN           @F270 270 INCI
-OL,21,CCM9102 AZUQUECA HENARES @C  1   1 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpDJTTgrDHPr`QTgwdEKrdxdE
-OL,26,AKrd{DFLTg|DFLrd
-PN,61806
-SC,0006
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  6/6
-OL,2,C]T u%e5j  A]CCASTILLA-LA MANCHA
-OL,3,S########### BActualizado:   30/12 11:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,ACR4124 CORRAL CALATRAVA EA 13  14 INCI
-OL,8,ECR4124 CORRAL CALATRAVA EE 14  13 INCI
-OL,9,CGU1056 TORREJON REY     @C  1   1 INCI
-OL,10,FTO3927 NOVES            @F  1   1 INCI
-OL,11,CCM4011aHUECAS           @C  0   0 INCI
-OL,12,FCM4124aBOLANOS CALATRAVA@F  4   4 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgqDGNrgrdEKrbtDFLTg
+OL,26,@idJUrg_rdmdISrgpDFLTguDGNr`

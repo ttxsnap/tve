@@ -23,8 +23,8 @@ OL,17, sierras  del  norte y noroeste. Vientos
 OL,18, flojos  del sur que giraran a oeste por
 OL,19, la tarde.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A12F  1 W5GPamplona   A10F  2
-OL,23, Lekaroz  A14F  3 W5GTudela     A 8F  3
+OL,22, Isaba    A13F  2 W5GPamplona   A10F  2
+OL,23, Lekaroz  A14F  3 W5GTudela     A10F  3
 OL,26,@jDSfrgoDQbrrpdRertqDABrprdBErp]rtsDQbrp
 OL,26,AwdEKrrzDMZrp
 FL,100,100,100,100,1FF,1FF
@@ -36,25 +36,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G31/dic/26
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,5, Cielo  nuboso  con abundantes claros en
-OL,6, el  area  de Tudela. Probables brumas y
-OL,7, nieblas   dispersas   en   el  Pirineo.
-OL,8, Lluvias   debiles   y   chubascos,  mas
-OL,9, frecuentes  e  intensos en la vertiente
-OL,10, cantabrica,     donde     pueden    ser
-OL,11, persistentes   e   ir   acompanados  de
-OL,12, granizo  menudo  y poco probables en el
-OL,13, area   de  Tudela.  Cota  de  nieve  en
-OL,14, descenso   de   1400   a   900  metros.
-OL,15, Temperaturas minimas con pocos cambios.
-OL,16, Temperaturas maximas en descenso, salvo
-OL,17, en  la Ribera del Ebro donde aumentaran
-OL,18, de  forma ligera. Heladas debiles en el
-OL,19, Pirineo  y,  dispersas,  en otras cotas
-OL,20, altas  de  la  mitad  norte. Vientos de
+OL,5, Cielos   nubosos   con  nubes  bajas  y
+OL,6, medias,  despejando  en  la  mitad  sur
+OL,7, desde  final  de  la  tarde.  Probables
+OL,8, brumas   y   nieblas  dispersas  en  el
+OL,9, Pirineo  que  podran  ser  mas densas y
+OL,10, extensas   en   el   extremo  oriental.
+OL,11, Lluvias debiles y chubascos en la mitad
+OL,12, norte  que iran acompanados de nieve en
+OL,13, el  pirineo navarro en cotas en torno a
+OL,14, 900 metros pudiendo llegar a acumulados
+OL,15, de  5  cm  en  cotas  a  partir de 1000
+OL,16, metros.   Las  precipitaciones  estaran
+OL,17, acompanadas de tormenta en la vertiente
+OL,18, cantabrica  y  seran persistentes en el
+OL,19, extremo  norte de la comunidad pudiendo
+OL,20, alcanzar  acumulados de 30 litros en 12
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 6F -1 W5GPamplona   A 7F  3
-OL,23, Lekaroz  A 9F  3 W5GTudela     A12F  3
-OL,26,@jDSfrgndBErppDFLrrfrprdBErpsdO_Twud@Arp
-OL,26,AwdGOrtxdGOrpyDSfrpzDN\rr
+OL,22, Isaba    A 7F -1 W5GPamplona   A 7F  2
+OL,23, Lekaroz  A 9F  4 W5GTudela     A13F  3
+OL,26,@jDSfrgqdISrp]rpsDEJrrtDGNrpWTwxDSfrpydC
+OL,26,AGTwzdBErpSrp
 FL,100,100,100,100,1FF,1FF

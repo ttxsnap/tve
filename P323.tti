@@ -23,9 +23,9 @@ OL,17, debiles    en   cotas   altas   de   la
 OL,18, Cordillera.  Vientos flojos de suroeste
 OL,19, que   giraran   a  oeste  aumentando  a
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aviles   A15F  7 W5GLangreo    A14F  4
-OL,22, Cangas   A11F  4 W5GLlanes     A15F  8
-OL,23, Gijon    A16F  7 W5GOviedo     A15F  5
+OL,21, Aviles   A16F  7 W5GLangreo    A14F  3
+OL,22, Cangas   A12F  4 W5GLlanes     A16F  9
+OL,23, Gijon    A17F  7 W5GOviedo     A14F  4
 OL,26,@jDSfrgmDQbrrnDMZrtqDABrtWrrudN]rtvDQbrp
 OL,26,AyDABrr{DFLrp}dBErrDBDrw
 FL,100,100,100,100,1FF,1FF
@@ -37,25 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,D]S|l4|l4||4|h4|l4|h<|h<|  4 SPREDICCION
 OL,3,D]Sn5/l4j j5n1j=*-| (= G31/dic/26
 OL,4,D]S/*%/.%*/ /.%/*%/*%/*-/  % S,,,,,,,,,
-OL,5, Cielo   nuboso.   Probables   brumas  y
-OL,6, nieblas  dispersas en zonas altas de la
-OL,7, Cordillera.     Lluvias    debiles    y
-OL,8, chubascos, mas frecuentes e intensos en
-OL,9, el   litoral   y   durante   las  horas
-OL,10, centrales.  Cota  de  nieve  en torno a
-OL,11, 1000    metros    en   la   Cordillera.
-OL,12, Temperaturas minimas con pocos cambios.
-OL,13, Temperaturas   maximas   en   descenso.
-OL,14, Heladas debiles en la Cordillera. En el
-OL,15, interior, vientos flojos y moderados de
-OL,16, componente   oeste.   En   el  litoral,
-OL,17, vientos   del   oeste   moderados   con
-OL,18, intervalos  fuertes  y  con  rachas muy
-OL,19, fuertes en zonas expuestas.
+OL,5, Cielo  nuboso  con nubes bajas y medias
+OL,6, abriendose  claros  al final del dia en
+OL,7, la  mitad  oriental. Probables brumas y
+OL,8, nieblas  dispersas en zonas altas de la
+OL,9, Cordillera. Lluvias debiles y chubascos
+OL,10, generalizados  que cesaran al final del
+OL,11, dia  y que iran acompanados de nieve en
+OL,12, la   Suroccidental   Asturiana   y   en
+OL,13, Cordillera y Picos en cotas de nieve en
+OL,14, torno a 1000 metros pudiendose alcanzar
+OL,15, acumulados  de  5 cm a partir de 1100 a
+OL,16, 1200  metros.  Temperaturas minimas con
+OL,17, pocos  cambios o ascensos ligeros en la
+OL,18, mitad  occidental  y  en litorales y en
+OL,19, descenso o descenso ligero en el resto.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aviles   A11F  8 W5GLangreo    A10F  5
 OL,22, Cangas   A 7F  5 W5GLlanes     A12F  8
-OL,23, Gijon    A12F  7 W5GOviedo     A10F  6
-OL,26,@jDSfrgodN]rrpdFMrptdGOrtudHQrpvDEJrr}dB
-OL,26,AErrDBDrw
+OL,23, Gijon    A12F  8 W5GOviedo     A10F  7
+OL,26,@jDSfrgndBErrcrtqDKVrrrdLYrpsDABrtNrpWTw
+OL,26,AvdLYrrxDO^rt}dBErrDBDrw
 FL,100,100,100,100,1FF,1FF
