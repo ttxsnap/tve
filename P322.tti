@@ -5,34 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
-OL,3, ]P.j=5*m4 jj=5/|j5 j    D29/dic/26
-OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,5, Nuboso   o   intervalos   nubosos,  con
-OL,6, predominio  de  nubes  bajas durante la
-OL,7, primera  mitad  del  dia,  por la tarde
-OL,8, predominaran las nubes altas. Probables
-OL,9, brumas  y algun banco de niebla matinal
-OL,10, y  vespertina  en  el  interior.  No se
-OL,11, descartan  lluvias  debiles y dispersas
-OL,12, en la mitad norte. Temperaturas minimas
-OL,13, en  descenso,  que podra ser notable en
-OL,14, el   interior   de   la   mitad   este.
-OL,15, Temperaturas maximas con pocos cambios.
-OL,16, Viento  flojo  variable, con intervalos
-OL,17, de  moderado  del este en el litoral en
-OL,18, horas centrales del dia.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA12F  3 W5GS.SebastianA14F  7
-OL,23, Vitoria  A11F  3 W5GBilbao     A14F  5
-OL,26,@jDSfrgodKWrtpdEKrpqDGNrzsDKVrrtDQbrtuDL
-OL,26,AXrpwdGOrpzDKVrt~DO^rp
-FL,100,100,100,100,1FF,1FF
-PN,32202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D30/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
 OL,5, Cielos  nubosos  y cubiertos. Probables
@@ -53,7 +25,35 @@ OL,19, fuertes  y  rachas muy fuertes en zonas
 OL,20, expuestas del litoral de Vizcaya.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, LaguardiaA 8F  2 W5GS.SebastianA15F  6
-OL,23, Vitoria  A10F  2 W5GBilbao     A13F  4
+OL,23, Vitoria  A10F  2 W5GBilbao     A14F  3
 OL,26,@jDSfrgoDQbrrsdCGrptDABrrvDMZrpxDO^rp~DO
 OL,26,A^rp
+FL,100,100,100,100,1FF,1FF
+PN,32202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
+OL,3, ]P.j=5*m4 jj=5/|j5 j    D31/dic/26
+OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
+OL,5, Cielo   nuboso.   Lluvias   debiles   y
+OL,6, chubascos, mas frecuentes e intensos en
+OL,7, el    litoral,    donde    pueden   ser
+OL,8, persistentes   e   ir   acompanados  de
+OL,9, granizo   menudo.   Cota  de  nieve  en
+OL,10, descenso   de   1400   a  1000  metros.
+OL,11, Temperaturas minimas con pocos cambios.
+OL,12, Temperaturas   maximas   en   descenso.
+OL,13, Heladas  debiles  y  dispersas en cotas
+OL,14, altas.  Vientos  de  componente  oeste,
+OL,15, flojos  y  moderados  en  el interior y
+OL,16, moderados  con intervalos fuertes en el
+OL,17, litoral,  con  rachas  muy  fuertes  en
+OL,18, zonas expuestas.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, LaguardiaA 9F  3 W5GS.SebastianA12F  7
+OL,23, Vitoria  A 7F  3 W5GBilbao     A11F  6
+OL,26,@jDSfrgmDO^rrndFMrppdO_TwsdGOrttdHQrpudE
+OL,26,AKrr~DO^rp
 FL,100,100,100,100,1FF,1FF

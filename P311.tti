@@ -5,35 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
-OL,3, ]Pb1  /|/    , j5j?~5   D29/dic/26
-OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
-OL,6, Intervalos  nubosos,  de  nubes bajas y
-OL,7, altas,  con  brumas y bancos de niebla,
-OL,8, que    podran    ser   persistentes   y
-OL,9, engelantes    en   zonas   de   meseta.
-OL,10, Temperaturas  sin cambios o en ligero o
-OL,11, moderado descenso, puede ser notable en
-OL,12, las  maximas  en  el noroeste, salvo en
-OL,13, algunas  zonas  de  montana en ligero o
-OL,14, moderado  ascenso,  sobre  todo  en las
-OL,15, maximas.    Heladas   debiles.   Viento
-OL,16, variable o del noreste, flojo con algun
-OL,17, intervalo de moderado.
-OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,19, Avila    A12F -1 W5GSegovia    A 9F  1
-OL,20, Burgos   A 9F  1 W5GSoria      A12F  0
-OL,21, Leon     A 8F -1 W5GValladolid A10F  2
-OL,22, Palencia A10F  1 W5GZamora     A 9F  1
-OL,23, SalamancaA10F  0 W5G
-OL,26,@jDSfrgpDFLrptdCGrpuDMZTwwDABrpXrrxDSfrz
-OL,26,A{d@Ar`}dACrw
-FL,100,100,100,100,1FF,1FF
-PN,31102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
 OL,3, ]Pb1  /|/    , j5j?~5   D30/dic/26
 OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
 OL,5, Intervalos   nubosos,   con   brumas  y
@@ -48,7 +19,7 @@ OL,13, la    Iberica   al   final   del   dia.
 OL,14, Temperaturas    minimas   con   ligeros
 OL,15, cambios  o  sin  cambios;  y maximas en
 OL,16, ligero  o  moderado  descenso, salvo en
-OL,17, zonas  de  meseta  del  oeste y sur.
+OL,17, zonas  de  meseta  del  oeste y sur sin
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,19, Avila    A13F  2 W5GSegovia    A12F  3
 OL,20, Burgos   A 8F  1 W5GSoria      A11F  0
@@ -57,4 +28,34 @@ OL,22, Palencia A 8F  0 W5GZamora     A 9F  2
 OL,23, SalamancaA11F  0 W5G
 OL,26,@jDSfrgpDO^rrrdParptdBErpudDIrrertvDIRrt
 OL,26,AwdO_rp{d@Ar`}dACrw
+FL,100,100,100,100,1FF,1FF
+PN,31102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
+OL,3, ]Pb1  /|/    , j5j?~5   D31/dic/26
+OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
+OL,5, Intervalos  nubosos,  con nubes bajas y
+OL,6, medias.   Precipitaciones   debiles  en
+OL,7, zonas  de  montana,  sobre  todo  en la
+OL,8, Cantabrica.  Cota  de  nieve  entorno a
+OL,9, 1000  metros  en  la Cantabrica, 1200 y
+OL,10, 1400  metros  en  el  Sistema Central y
+OL,11, bajando  a  1000  y  1200  metros en la
+OL,12, Iberica.    Temperaturas   minimas   en
+OL,13, descenso  en  el  tercio  sur  y este y
+OL,14, pocos  cambios  en el resto; maximas en
+OL,15, descenso  en  montana,  que  puede  ser
+OL,16, notable  en cotas altas, y ligero o sin
+OL,17, cambios  en el resto. Heladas debiles o
+OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,19, Avila    A 7F -1 W5GSegovia    A 6F -2
+OL,20, Burgos   A 7F -1 W5GSoria      A 8F -1
+OL,21, Leon     A 8F  2 W5GValladolid A 7F  0
+OL,22, Palencia A 7F  1 W5GZamora     A 7F  2
+OL,23, SalamancaA 7F -1 W5G
+OL,26,@jDSfrgnDO^rrodHQTwpdBErpqDMZrptdACrr]rt
+OL,26,AvdO_rpwDJTTwyDP`rr{d@Ar`}dACrw
 FL,100,100,100,100,1FF,1FF

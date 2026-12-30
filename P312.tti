@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]P|l4|l4|||h<|h4 h4|hvi4|l4 QPREDICCION
-OL,3,A]Pb1n5  j=j5 j5j?5n5 G29/dic/26
-OL,4,C]P/.%/*% / *%/*-,*-/*%*%/*% Q,,,,,,,,,
-OL,5, Cielo  poco  nuboso  con  intervalos de
-OL,6, nubes altas. Brumas y nieblas matinales
-OL,7, en la Depresion Central, que podran ser
-OL,8, persistentes  en  Lleida.  Temperaturas
-OL,9, minimas  en  descenso  en  Tarragona  y
-OL,10, Pirineos de Lleida, con cambios ligeros
-OL,11, en  el  resto; maximas en ascenso en la
-OL,12, divisoria del Pirineo y Valle de Aran y
-OL,13, en   descenso   en  el  resto.  Heladas
-OL,14, debiles  en  el Pirineo y en puntos del
-OL,15, interior.  Viento moderado del noroeste
-OL,16, en   el  norte  del  Ampurdan,  sur  de
-OL,17, Tarragona  y  cotas  altas del Pirineo,
-OL,18, con  tendencia  a  amainar.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, BarcelonaA14F 10 W5GLleida     A 9F  2
-OL,21, Sabadell A14F  4 W5GS.D'Urgel  A17F  2
-OL,22, Figueres A17F  8 W5GReus       A16F  5
-OL,23, Girona   A15F  6 W5GTarragona  A16F  7
-OL,26,@jDSfrgoDGNrwbrpqDABrtsdHQrptDRdrpvDABrr
-OL,26,AxDN\rp
-FL,100,100,100,100,1FF,1FF
-PN,31202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]P|l4|l4|||h<|h4 h4|hvi4|l4 QPREDICCION
 OL,3,A]Pb1n5  j=j5 j5j?5n5 G30/dic/26
 OL,4,C]P/.%/*% / *%/*-,*-/*%*%/*% Q,,,,,,,,,
 OL,5, Cielo  poco  nuboso  con  intervalos de
@@ -50,12 +20,42 @@ OL,14, de  la  Depresion Central, en la ribera
 OL,15, del  Ebro  y  tercio norte, con cambios
 OL,16, ligeros en el resto. Heladas debiles en
 OL,17, el  Pirineo  y,,  en  el interior de la
-OL,18, mitad  norte. Viento flojo.
+OL,18, mitad  norte. Viento flojo de direccion
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, BarcelonaA16F  9 W5GLleida     A 7F  1
 OL,21, Sabadell A15F  4 W5GS.D'Urgel  A16F  5
 OL,22, Figueres A15F  7 W5GReus       A16F  4
-OL,23, Girona   A17F  5 W5GTarragona  A16F  7
+OL,23, Girona   A17F  5 W5GTarragona  A16F  5
 OL,26,@jDSfrgnDMZTwoDGNrzpDSfrwqdM[rprdCGrtsdL
-OL,26,AYrwtdN]rtuDFLrpvDHPrwxdO_rr
+OL,26,AYrwtdN]rtuDFLrpvDHPrwxdO_rrzDSfrw
+FL,100,100,100,100,1FF,1FF
+PN,31202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]P|l4|l4|||h<|h4 h4|hvi4|l4 QPREDICCION
+OL,3,A]Pb1n5  j=j5 j5j?5n5 G31/dic/26
+OL,4,C]P/.%/*% / *%/*-,*-/*%*%/*% Q,,,,,,,,,
+OL,5, Cielo  con  intervalos  nubosos  por la
+OL,6, manana,  disminuyendo  por  la  tarde a
+OL,7, poco   nuboso,  excepto  en  el  tercio
+OL,8, norte.  Precipitaciones  en  el  tercio
+OL,9, norte, con la cota de nieve en torno de
+OL,10, 1400-1600  m  y  en descenso a lo largo
+OL,11, del  dia  alcanzando  la cota 800-900 m
+OL,12, durante  la tarde. Temperaturas minimas
+OL,13, en  descenso  o sin cambios en la mitad
+OL,14, norte  y en ascenso o sin cambios en la
+OL,15, mitad   sur;  maximas  en  descenso  en
+OL,16, Girona  y en los Pirineos que puede ser
+OL,17, notable,  en  ascenso  en  la Depresion
+OL,18, Central  de  Lleida  y  Tarragona y con
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, BarcelonaA16F 10 W5GLleida     A11F  3
+OL,21, Sabadell A14F  4 W5GS.D'Urgel  A10F  2
+OL,22, Figueres A13F  5 W5GReus       A16F  6
+OL,23, Girona   A13F  3 W5GTarragona  A16F  5
+OL,26,@jDSfrgndACTwsdCGrttDQbrtwDHPrpyDSfrw
+OL,26,A
 FL,100,100,100,100,1FF,1FF

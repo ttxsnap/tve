@@ -5,32 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,B]Wh<|hth4|,0|l4|  |h4|l4xh<|APREDICCION
-OL,3,B]Wj=j?~5 5n5  j5  |j=A29/dic/26
-OL,4,B]W*%/*%+%/,!/*%/,$/.%/.%/*%/ ,,,,,,,,,
-OL,6, Cielos  nubosos  de  nubes altas. Nubes
-OL,7, bajas   en   el  litoral  mediterraneo.
-OL,8, Temperaturas  minimas  en ascenso en el
-OL,9, area  del Estrecho, con cambios ligeros
-OL,10, en  el  resto; maximas en ascenso en el
-OL,11, interior  del  tercio  oriental  y  con
-OL,12, pocos  cambios  en  el  resto.  Heladas
-OL,13, debiles    en   puntos   del   interior
-OL,14, oriental.   Vientos  flojos  variables.
-OL,15, Levante fuerte en el Estrecho.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Almeria  A17F  8 W5GHuelva     A19F  7
-OL,21, Cadiz    A18F  9 W5GJaen       A16F  7
-OL,22, Cordoba  A17F  2 W5GMalaga     A19F  8
-OL,23, Granada  A18F  6 W5GSevilla    A20F  7
-OL,26,@jDSfrgodQcrppDHPrtqd@ArprdHQrpuDABrr|DC
-OL,26,AFrt}DABrpWrr~DABrwVrp
-FL,100,100,100,100,1FF,1FF
-PN,30602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,B]Wh<|hth4|,0|l4|  |h4|l4xh<|APREDICCION
 OL,3,B]Wj=j?~5 5n5  j5  |j=A30/dic/26
 OL,4,B]W*%/*%+%/,!/*%/,$/.%/.%/*%/ ,,,,,,,,,
 OL,5, Cielos    nubosos   de   nubes   altas,
@@ -46,12 +20,42 @@ OL,14, descenso  en  el resto. Heladas debiles
 OL,15, en   puntos   del   interior  oriental.
 OL,16, Vientos  flojos  variables, tendiendo a
 OL,17, soplar   de  componente  oeste  por  la
-OL,18, tarde. Poniente moderado en el litoral.
+OL,18, tarde.  Poniente moderado en el litoral
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Almeria  A17F  9 W5GHuelva     A17F  7
+OL,20, Almeria  A17F 10 W5GHuelva     A17F  7
 OL,21, Cadiz    A17F 12 W5GJaen       A15F  8
 OL,22, Cordoba  A15F  3 W5GMalaga     A19F  9
 OL,23, Granada  A17F  6 W5GSevilla    A18F  5
 OL,26,@jDSfrgpDIRrrqDCFrptDABrt^rpuDP`rpvDQbrr
+OL,26,A|DCFrt}DABrpWrr~DABrwVrp
+FL,100,100,100,100,1FF,1FF
+PN,30602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,B]Wh<|hth4|,0|l4|  |h4|l4xh<|APREDICCION
+OL,3,B]Wj=j?~5 5n5  j5  |j=A31/dic/26
+OL,4,B]W*%/*%+%/,!/*%/,$/.%/.%/*%/ ,,,,,,,,,
+OL,5, Cielos  con intervalos nubosos de nubes
+OL,6, bajas,  tendiendo  a abrirse claros por
+OL,7, la   tarde.  Probables  precipitaciones
+OL,8, debiles   ocasionales  en  las  sierras
+OL,9, orientales  y  en el area del Estrecho.
+OL,10, No  se  descartan  brumas  y  bancos de
+OL,11, niebla   matinales   en   el  interior.
+OL,12, Temperaturas  con  pocos  cambios en el
+OL,13, valle  del Guadalquivir, en descenso en
+OL,14, el  resto. Las minimas se produciran al
+OL,15, final del dia en amplias zonas. Heladas
+OL,16, debiles   a  moderadas  en  puntos  del
+OL,17, interior  oriental.  Vientos  flojos  a
+OL,18, moderados   de   componente  oeste  sin
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Almeria  A17F  9 W5GHuelva     A16F  7
+OL,21, Cadiz    A16F 11 W5GJaen       A12F  6
+OL,22, Cordoba  A15F  4 W5GMalaga     A16F  9
+OL,23, Granada  A14F  2 W5GSevilla    A19F  6
+OL,26,@jDSfrgpDABrrqDKVrpvdHQrtcrpwDFLrtxDABrr
 OL,26,A|DCFrt}DABrpWrr~DABrwVrp
 FL,100,100,100,100,1FF,1FF

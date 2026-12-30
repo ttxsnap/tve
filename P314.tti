@@ -5,29 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
-OL,3,A]Wjmo5=nj 5=fjj 5 !!! G29/dic/26
-OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
-OL,6, Poco  nuboso  con  intervalos  de nubes
-OL,7, altas.  Brumas  matinales en el entorno
-OL,8, de El Pardo, en las Vegas de Aranjuez y
-OL,9, en   puntos   dispersos  del  suroeste.
-OL,10, Temperaturas  sin  cambios  o en ligero
-OL,11, descenso,  salvo algun ascenso local en
-OL,12, cumbres  del  Sistema  Central.  No  se
-OL,13, descartan  heladas  debiles y dispersas
-OL,14, en cumbres. Vientos flojos variables.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aranjuez A15F  2 W5GMadrid     A14F  4
-OL,22, Buitrago A17F  2 W5GNavacerradaA15F  5
-OL,23, Getafe   A14F  3 W5G
-OL,26,@jDSfrgsdJUrzuDKVrr
-FL,100,100,100,100,1FF,1FF
-PN,31402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G30/dic/26
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
 OL,5, Cielos  velados  de  nubes  altas,  con
@@ -44,11 +21,41 @@ OL,15, Temperaturas    maximas   en   descenso
 OL,16, generalizado.    Heladas   debiles   en
 OL,17, Guadarrama  y  en  puntos dispersos del
 OL,18, sureste.   Viento  flojo  variable  con
-OL,19, predominio  del  suroeste.
+OL,19, predominio  del  suroeste  a partir del
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A13F -1 W5GMadrid     A12F  4
-OL,22, Buitrago A12F  1 W5GNavacerradaA12F  4
+OL,22, Buitrago A13F  2 W5GNavacerradaA12F  4
 OL,23, Getafe   A12F  2 W5G
 OL,26,@jDSfrgnDDHrwodCGrtpDQbrrsdEKrrtDKVrzuDA
 OL,26,ABrtTrtwDIRrpxdN]rr
+FL,100,100,100,100,1FF,1FF
+PN,31402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
+OL,3,A]Wjmo5=nj 5=fjj 5 !!! G31/dic/26
+OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
+OL,5, Cielos    nubosos    de   nubes   bajas
+OL,6, disminuyendo  a  lo  largo  del  dia  a
+OL,7, intervalos  nubosos  y  a poco nuboso o
+OL,8, despejado.  Brumas  y  bancos de niebla
+OL,9, matinales  en  el  sureste  y  en zonas
+OL,10, altas  de  la  Sierra.  No  se descarta
+OL,11, alguna precipitacion debil en la Sierra
+OL,12, durante   la  primera  mitad  del  dia.
+OL,13, Temperaturas minimas, que se esperan al
+OL,14, final  del  dia, con cambios ligeros en
+OL,15, el  sureste  y en descenso en el resto;
+OL,16, maximas  en  descenso,  que  podra  ser
+OL,17, notable  en  zonas  altas de la Sierra.
+OL,18, Heladas  debiles  en el tercio oriental
+OL,19, de  la  Comunidad y en la Sierra, donde
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, Aranjuez A11F -1 W5GMadrid     A10F  6
+OL,22, Buitrago A 7F -2 W5GNavacerradaA 6F  0
+OL,23, Getafe   A11F  3 W5G
+OL,26,@jDSfrgndQcrtsdISrwWrrtdRertudGOrtvDGNrt
+OL,26,AxDABrpbrpzdEKrr
 FL,100,100,100,100,1FF,1FF

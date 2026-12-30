@@ -5,32 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
-OL,3,A]Tjj5,5  , o~5  j=n  G29/dic/26
-OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
-OL,6, Cielo  poco  nuboso,  con nubes de tipo
-OL,7, alto,   y   bajo   a   ultimas   horas.
-OL,8, Temperaturas minimas con pocos cambios,
-OL,9, salvo  descenso  en Castellon y ascenso
-OL,10, en  el  norte  de  Alicante; maximas en
-OL,11, descenso   salvo  en  Alicante  que  se
-OL,12, mantendra  sin cambios. Viento flojo de
-OL,13, direccion   variable   que   tiende   a
-OL,14, componente   este,   salvo  de  sur  en
-OL,15, Alicante durante las horas centrales.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Alicante A17F  8 W5GDenia      A18F  8
-OL,21, CastellonA17F  8 W5GValencia   A18F  8
-OL,22, Elche    A19F  7 W5GVinaros    A16F  8
-OL,23, Gandia   A17F  8 W5GAlcoy      A16F  6
-OL,26,@jDSfrgoDLXrzpdGOrtqDN\rwrdO_rptdDIrpuDD
-OL,26,AHrw|DKVrr}DDHrwdBErt
-FL,100,100,100,100,1FF,1FF
-PN,31602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
 OL,3,A]Tjj5,5  , o~5  j=n  G30/dic/26
 OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
 OL,6, Cielo  poco  nuboso  con  nubes de tipo
@@ -50,4 +24,29 @@ OL,22, Elche    A19F  6 W5GVinaros    A16F  9
 OL,23, Gandia   A19F  7 W5GAlcoy      A18F  5
 OL,26,@jDSfrgodJUrtpDABrprDFLrwsDSfrwuDSfrtwdE
 OL,26,AKrz|DKVrr}DDHrwdBErt
+FL,100,100,100,100,1FF,1FF
+PN,31602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
+OL,3,A]Tjj5,5  , o~5  j=n  G31/dic/26
+OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
+OL,6, Cielo poco nuboso. Temperaturas minimas
+OL,7, con   ligeros  descensos  o  con  pocos
+OL,8, cambios;  maximas en descenso que puede
+OL,9, ser notable en el interior de Castellon
+OL,10, y   sin   cambios   en  el  litoral  de
+OL,11, Castellon  y  sur  de  Alicante. Viento
+OL,12, moderado  de  componente  oeste. Rachas
+OL,13, muy  fuertes  en  el  interior norte de
+OL,14, Castellon.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Alicante A19F 10 W5GDenia      A19F  9
+OL,21, CastellonA18F  7 W5GValencia   A19F  7
+OL,22, Elche    A19F  9 W5GVinaros    A17F  9
+OL,23, Gandia   A18F  8 W5GAlcoy      A14F  4
+OL,26,@jDSfrgnDQbrtpDFLrpqDSfrwsDDHrwvDDHrw|DK
+OL,26,AVrr}DDHrwdBErt
 FL,100,100,100,100,1FF,1FF

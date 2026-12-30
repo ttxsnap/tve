@@ -3,93 +3,70 @@ PN,61701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/4
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CCASTILLA Y LEON
-OL,3,S########### BActualizado:   29/12 23:40
+OL,3,S########### BActualizado:   30/12 05:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA1     CEREZO ABAJO     @C101 247 INCI
-OL,8,FA6     PONFERRADA       BF386 402 NIEB
+OL,7,CA6     TORDESILLAS      BC178 250 NIEB
+OL,8,FA6     PONFERRADA       BF386 409 NIEB
 OL,9,CA15    ALMAZAN          @C 41  41 INCI
-OL,10,FA50    AVILA            @F  4   4 INCI
-OL,11,CA52    QUIRUELAS VIDRIAL@C 13  14 INCI
-OL,12,FA52    ASTURIANOS       @F 67  69 INCI
-OL,13,CA62    VALLADOLID       BC120 141 NIEB
-OL,14,FA66    LA ANTIGUA       @F191 191 INCI
-OL,15,CA66    ZAMORA           @C275 277 INCI
-OL,16,FA66    MOZARBEZ         @F356 356 INCI
-OL,17,CAP1    QUINTANAPALLA    @C 12  12 INCI
-OL,18,FAP1    BRIVIESCA        @F 36  36 INCI
-OL,19,CAP1    PANCORBO         @C 57  59 INCI
-OL,20,FAP1    PANCORBO         @F 57  59 INCI
+OL,10,FA52    QUIRUELAS VIDRIAL@F 13  14 INCI
+OL,11,CA52    ASTURIANOS       @C 67  69 INCI
+OL,12,FA62    VILLAVERDE-MOGINABF 40 160 NIEB
+OL,13,CA66    ZAMORA           @C275 277 INCI
+OL,14,FA66    MOZARBEZ         @F356 356 INCI
+OL,15,CAP1    QUINTANAPALLA    @C 12  12 INCI
+OL,16,FAP1    BRIVIESCA        @F 36  36 INCI
+OL,17,CAP1    PANCORBO         @C 57  59 INCI
+OL,18,FAP1    PANCORBO         @F 57  59 INCI
+OL,19,CAP6    EL ESPINAR       @C 56  56 INCI
+OL,20,FAP6    EL ESPINAR       @F 57  57 INCI
 OL,21,CAP6    EL ESPINAR       @C 67  73 NIEB
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdM[rgmdISrgqdFMr`rDDHr`xdEKr`
-OL,26,A
+OL,26,@idJUrg_rdjdM[rgmdISrgqdFMr`vdEKr`
 PN,61702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/4
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CCASTILLA Y LEON
-OL,3,S########### BActualizado:   29/12 23:40
+OL,3,S########### BActualizado:   30/12 05:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CAP6    SANCHIDRIAN      @C 98  98 INCI
-OL,8,FAP61   LA LOSA          @F 76  74 INCI
-OL,9,CLE30   VALVERDE VIRGEN  @C  8   8 INCI
-OL,10,FN110   LA LASTRILLA     @F187 188 INCI
-OL,11,CN120   OSORNO LA MAYOR  @C178 178 INCI
-OL,12,FN120   OSORNO LA MAYOR  @F178 178 INCI
-OL,13,CN120   LEON             @C303 303 INCI
-OL,14,FN120   LEON             @F305 305 INCI
-OL,15,CN120   S.ANDRES RABANEDO@C308 308 INCI
-OL,16,FN601   VALDEFRESNO      @F321 321 INCI
-OL,17,CN601   VALDEFRESNO      @C321 321 INCI
-OL,18,FN621   CREMENES         @F 74  74 INCI
-OL,19,CN623   MERINDAD RIO UBIE@C 17  17 INCI
-OL,20,FN630   LA POLA GORDON   @F102 101 INCI
-OL,21,CBU550  VALLE LOSA       @C 33  34 INCI
+OL,7,CAP61   LA LOSA          @C 76  74 INCI
+OL,8,FN120   OSORNO LA MAYOR  @F178 178 INCI
+OL,9,CN120   OSORNO LA MAYOR  @C178 178 INCI
+OL,10,FN621   CREMENES         @F 74  74 INCI
+OL,11,CN623   MERINDAD RIO UBIE@C 17  17 INCI
+OL,12,FN630   LA POLA GORDON   @F102 101 INCI
+OL,13,CBU550  VALLE LOSA       @C 33  34 INCI
+OL,14,ECVBE2  CANDELARIO       EE  1   1 INCI
+OL,15,CLE164  PUENTE DOMINGO FL@C  0  42 INCI
+OL,16,FLE164  BENUZA           @F 18  19 INCI
+OL,17,CLE473  LA POLA GORDON   @C 13  17 HIEL
+OL,18,FLE723  BALBOA           @F  3   3 INUN
+OL,19,CSA100  VALLEJERA RIOFRIO@C  0   5 HIEL
+OL,20,FSA203  EL CABACO        @F  0   8 HIEL
+OL,21,CSA203  MONSAGRO         @C  8  12 HIEL
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdM[rgmdISrgodHQr`uDEJrgvDEJrg
-OL,26,AwDGNrbzDEJrb{DIRrd|DJTrg
+OL,26,@idJUrg_rdjdM[rgmdISrgrDEJrbsDIRrdtDJTrg
+OL,26,AyDJTrg{dKWrd
 PN,61703
 SC,0003
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/4
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
 OL,2,C]T u%e5j  A]CCASTILLA Y LEON
-OL,3,S########### BActualizado:   29/12 23:40
+OL,3,S########### BActualizado:   30/12 05:40
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,ACVBE2  CANDELARIO       EA  1   1 INCI
-OL,8,FLE164  PUENTE DOMINGO FL@F  0  42 INCI
-OL,9,CLE164  BENUZA           @C 18  19 INCI
-OL,10,FLE473  LA POLA GORDON   @F 13  17 HIEL
-OL,11,CLE723  BALBOA           @C  3   3 INUN
-OL,12,FN122a  ARANDA DUERO     @F269 269 INCI
-OL,13,CSA100  VALLEJERA RIOFRIO@C  0   5 HIEL
-OL,14,FSA203  EL CABACO        @F  0   8 HIEL
-OL,15,CSA203  MONSAGRO         @C  8  12 HIEL
-OL,16,FVA912  MUCIENTES        @F  2   2 INCI
-OL,17,ADSA191 CANDELARIO       EA  7  10 INCI
-OL,18,EDSA291 EL CERRO         EE  0   9 INCI
-OL,19,ALE5238 PONFERRADA       EA  7  13 INCI
-OL,20,ELE7407 VILLAMONTAN VALDUEE  0   0 INCI
-OL,21,CSGP9112BOCEGUILLAS      @C  0   4 INCI
+OL,7,CSO382  AGREDA           @C  0   0 INCI
+OL,8,EDSA191 CANDELARIO       EE  7  10 INCI
+OL,9,ADSA291 EL CERRO         EA  0   9 INCI
+OL,10,ELE5238 PONFERRADA       EE  7  13 INCI
+OL,11,ALE7407 VILLAMONTAN VALDUEA  0   0 INCI
+OL,12,FSGP9112BOCEGUILLAS      @F  0   4 INCI
+OL,13,AZAP2102TORO             EA  1   1 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdM[rgmdISrgrDJTrgudKWrd|dHQr`
-OL,26,A
-PN,61704
-SC,0004
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  4/4
-OL,2,C]T u%e5j  A]CCASTILLA Y LEON
-OL,3,S########### BActualizado:   29/12 23:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CVSA601CCUELLAR          @C 50  50 INCI
-OL,8,EZAP2102TORO             EE  1   1 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdjdM[rgmdISrgoDEJrb
+OL,26,@idJUrg_rdjdM[rgmdISrgoDDHr`sdHQr`
