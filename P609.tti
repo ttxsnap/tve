@@ -4,22 +4,17 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA8: Bilbao - Lugo
-OL,3,S########### BActualizado:   30/12 17:30
+OL,3,S########### BActualizado:   30/12 23:50
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CBI BILBAO               BC116 116 SEGU
-OL,8,FBI MUSKIZ               CF139 139 SEGU
-OL,9,CO  VILLAVICIOSA         @C362 365 INCI
-OL,10,FO  VILLAVICIOSA         @F365 362 INCI
-OL,11,CO  VILLAVICIOSA         @C365 366 INCI
-OL,12,FO  VILLAVICIOSA         @F366 365 INCI
-OL,13,CO  GIJON                @C374 375 INCI
-OL,14,FO  GIJON                @F375 374 INCI
-OL,15,CO  GIJON                @C389 389 INCI
-OL,16,
-OL,17,
-OL,18,
+OL,7,CO  VILLAVICIOSA         @C362 365 INCI
+OL,8,FO  VILLAVICIOSA         @F365 362 INCI
+OL,9,CO  VILLAVICIOSA         @C365 366 INCI
+OL,10,FO  VILLAVICIOSA         @F366 365 INCI
+OL,11,CO  GIJON                @C374 375 INCI
+OL,12,FO  GIJON                @F375 374 INCI
+OL,13,CO  GIJON                @C389 389 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdmdHQrgudCGrgvdCGrgwdCGrg
+OL,26,@idJUrg]rdmdHQrgsdCGrgtdCGrgudCGrg
 FL,1FF,1FF,1FF,1FF,1FF,1FF

@@ -8,24 +8,24 @@ OL,3,T///////*///////////////////////////////
 OL,4,C]D          CUPON DIARIO
 OL,5,A]G   FECHA    PjG NUMERO PjG  SERIE
 OL,6,S,,,,,,,,,,,,,,,$,,,,,,,,,,$,,,,,,,,,,,,
-OL,7,   C28/12GLUN    G 000087       024JA
-OL,8,   C24/12FJUE    F 90.080       034JA
-OL,9,   C23/12GMIE    G 86.411       038JA
-OL,10,   C22/12FMAR    F 69.828       034JA
-OL,11,   C21/12GLUN    G 67.503       022JA
-OL,12,   C17/12FJUE    F 49.867       019JA
-OL,13,   C16/12GMIE    G 13.212       004JA
-OL,14,   C15/12FMAR    F 44.618       049JA
-OL,15,   C14/12GLUN    G 68.756       025JA
-OL,16,   C10/12FJUE    F 87.407       005JA
-OL,17,   C09/12GMIE    G 24.820       029JA
-OL,18,   C08/12FMAR    F 85.562       010JA
-OL,19,   C07/12GLUN    G 31.373       010JA
-OL,20,   C03/12FJUE    F 37.059       047JA
-OL,21,   C02/12GMIE    G 59.805       046JA
-OL,22,   C01/12FMAR    F 93.116       003JA
+OL,7,   C29/12GMAR    G 22.455       020JA
+OL,8,   C28/12FLUN    F 000087       024JA
+OL,9,   C24/12GJUE    G 90.080       034JA
+OL,10,   C23/12FMIE    F 86.411       038JA
+OL,11,   C22/12GMAR    G 69.828       034JA
+OL,12,   C21/12FLUN    F 67.503       022JA
+OL,13,   C17/12GJUE    G 49.867       019JA
+OL,14,   C16/12FMIE    F 13.212       004JA
+OL,15,   C15/12GMAR    G 44.618       049JA
+OL,16,   C14/12FLUN    F 68.756       025JA
+OL,17,   C10/12GJUE    G 87.407       005JA
+OL,18,   C09/12FMIE    F 24.820       029JA
+OL,19,   C08/12GMAR    G 85.562       010JA
+OL,20,   C07/12FLUN    F 31.373       010JA
+OL,21,   C03/12GJUE    G 37.059       047JA
+OL,22,   C02/12FMIE    F 59.805       046JA
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,ACUPONAZO DEL VIERNESBNUEVOS SORTEOS
-OL,26,@lDHPrgmDJTrjqDFLrbuDFLrbyDFLrb}DFLrb
+OL,26,@lDHPrgmDJTrjrDFLrbvDFLrbzDFLrb~DFLrb
 OL,26,A
 FL,482,460,6FF,6FF,7FF,6FF

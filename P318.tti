@@ -21,7 +21,7 @@ OL,15, nieve  por  encima de 1200 metros en la
 OL,16, montana    de   Orense   y   de   Lugo.
 OL,17, Temperaturas    minimas   con   cambios
 OL,18, ligeros.    Temperaturas   maximas   en
-OL,19, descenso  en  el interior y con cambios
+OL,19, descenso  en  el interior.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, A Coruna A14F 10 W5GOurense    A12F  3
 OL,22, Santiago A12F  7 W5GPontevedra A12F  7
@@ -52,11 +52,11 @@ OL,15, en mitad sur de Rias Baixas y con pocos
 OL,16, cambios  en el resto. Maximas con pocos
 OL,17, cambios  en  el  tercio occidental y en
 OL,18, descenso  en  el resto que sera notable
-OL,19, en  montana de Ourense. Heladas debiles
+OL,19, en montana de Ourense. Heladas debiles.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, A Coruna A14F 11 W5GOurense    A11F  5
 OL,22, Santiago A12F  6 W5GPontevedra A12F  8
 OL,23, Lugo     A 7F  4 W5GVigo       A13F 10
 OL,26,@jDSfrgpDABrrbrpqdCGTwbTwsdLYrrtDO^TwvdK
-OL,26,AWrtxDLXrpzdO_rp{DEJTwbrr}dCGTw
+OL,26,AWrtxDLXrpzdO_rp{dDITwarr}dCGTw
 FL,100,100,100,100,1FF,1FF

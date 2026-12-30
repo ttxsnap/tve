@@ -9,14 +9,15 @@ OL,4,
 OL,5,C15.55GSesion de navidad. BTP.CSUB.
 OL,6,      FTu a Londres y yo a California.
 OL,7,F      (p.432)
-OL,9,C17.50GValle Salvaje.CNR-16.CSUB.AAD.
-OL,10,C     Fc.556
-OL,11,C18.40GLa Promesa.CNR-12.CSUB.AAD.
-OL,12,      Fc.981
-OL,13,
-OL,14,C20.25GTelediario 2.CSUB.ELSE.
-OL,15,      G-Incluye:FResumen del ano.
-OL,16,C21.45GHistoria "pa" no vivir.BTP.CSUB.
+OL,8,C17.50GValle Salvaje.CNR-16.CSUB.AAD.
+OL,9,C     Fc.556
+OL,10,C18.40GLa Promesa.CNR-12.CSUB.AAD.
+OL,11,      Fc.981
+OL,12,C20.15GTelediario 2.CSUB.ELSE.
+OL,13,      G-Incluye Teledeporte 2.CSUB.ELSE
+OL,14,
+OL,15,C20.45GResumen del ano 2026.CSUB.ELSE.
+OL,16,C21.50GHistoria "pa" no vivir.BTP.CSUB.
 OL,17,
 OL,18,C23.00G Feliz 2027!CSUB.ELSE.
 OL,19,      FLa casa de la musica.AAD.
@@ -25,6 +26,6 @@ OL,21,      FCampanadas fin de ano 2026 Cana-
 OL,22,      Frias
 OL,23,A]    GMas informacion en RTVE.es
 OL,24,
-OL,26,@mdEKrwnDDHrzwDO^TwzdCGoP{DKVrz|DMZTw}DM
+OL,26,@mdEKrwnDDHrzwDJTTwzdCGoP{DKVrz|DMZTw}DM
 OL,26,AZTwDDHrpTrw
 FL,3FF,3FF,3FF,3FF,3FF,3FF

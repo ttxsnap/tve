@@ -1,16 +1,43 @@
 DE,TVE Internacional HD
 PN,60801
+SC,0000
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
+OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
+OL,3,S########### BActualizado:   30/12 23:50
+OL,4,
+OL,5, PR       POBLACION       N KMI KMF  C
+OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CV  L'OLLERIA            @C410 408 INCI
+OL,8,FA  ELX/ELCHE            @F509 509 INCI
+OL,9,CA  CREVILLENT           @C527 528 INCI
+OL,10,FA  CREVILLENT           @F528 527 INCI
+OL,11,CA  CREVILLENT           @C528 529 INCI
+OL,12,FA  CREVILLENT           @F529 529 INCI
+OL,13,CA  CREVILLENT           @C529 532 INCI
+OL,14,FA  S.ISIDRO             @F532 529 INCI
+OL,15,AA  COX                  EA541 541 INCI
+OL,16,FMU LIBRILLA             @F593 593 INCI
+OL,17,CMA ALHAURIN TORRE       @C995 995 INCI
+OL,18,FCA S.ROQUE              @F1092 1092 IN
+OL,19,CCA S.ROQUE              @C1095 1095 IN
+OL,20,FCA S.ROQUE              @F1102 1120 IN
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg]rdjdO_rpmdHQrgyDEJrd
+FL,1FF,1FF,1FF,1FF,1FF,1FF
+PN,60802
 SC,0001
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  1/2
 OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
-OL,3,S########### BActualizado:   30/12 17:40
+OL,3,S########### BActualizado:   30/12 23:40
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CV  CHIVA                @C339 339 INCI
-OL,8,FV  ALCASSER             @F350 350 INCI
-OL,9,CV  L'OLLERIA            @C410 408 INCI
+OL,7,CV  L'OLLERIA            @C410 408 INCI
+OL,8,FA  ELX/ELCHE            @F509 509 INCI
+OL,9,CA  CREVILLENT           @C525 525 INCI
 OL,10,FA  CREVILLENT           @F527 528 INCI
 OL,11,CA  CREVILLENT           @C528 527 INCI
 OL,12,FA  CREVILLENT           @F528 529 INCI
@@ -18,31 +45,22 @@ OL,13,CA  CREVILLENT           @C529 529 INCI
 OL,14,FA  CREVILLENT           @F529 532 INCI
 OL,15,CA  S.ISIDRO             @C532 529 INCI
 OL,16,EA  COX                  EE541 541 INCI
-OL,17,CMU MURCIA               @C561 561 INCI
-OL,18,FAL HUERCAL-OVERA        @F682 682 INCI
-OL,19,CMA NERJA                @C926 926 INCI
-OL,20,FMA TORROX               @F939 939 INCI
-OL,21,CMA VELEZ-MALAGA         @C944 946 INCI
+OL,17,CMU LIBRILLA             @C593 593 INCI
+OL,18,FMA ALHAURIN TORRE       @F995 995 INCI
+OL,19,CMA ALHAURIN TORRE       @C996 996 INCI
+OL,20,FCA S.ROQUE              @F1092 1092 IN
+OL,21,CCA S.ROQUE              @C1095 1095 IN
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdjdO_rpmdHQrgpdCGq`zDCFrb}dBErb
-OL,26,AKr`
-PN,60802
+OL,26,@idJUrg]rdjdO_rpmdHQrgzDEJrd{DEJrd
+PN,60803
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D  2/2
 OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
-OL,3,S########### BActualizado:   30/12 17:40
+OL,3,S########### BActualizado:   30/12 23:40
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CMA MIJAS                @C1014 1014 IN
-OL,8,FMA MARBELLA             @F1030 1030 IN
-OL,9,CMA MARBELLA             @C1039 1039 IN
-OL,10,FMA MARBELLA             BF1050 1052 IN
-OL,11,CMA MARBELLA             @C1052 1052 IN
-OL,12,FMA MARBELLA             BF1053 1052 IN
-OL,13,CMA ESTEPONA             @C1058 1058 IN
-OL,14,FMA ESTEPONA             @F1063 1064 IN
-OL,15,CCA S.ROQUE              @C1102 1120 IN
+OL,7,CCA S.ROQUE              @C1102 1120 IN
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg]rdjdO_rpmdHQrg

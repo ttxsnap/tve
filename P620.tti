@@ -1,55 +1,31 @@
 DE,TVE Internacional HD
-PN,62001
-SC,0001
+PN,62000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
 OL,2,C]T u%e5j  A]CEXTREMADURA
-OL,3,S########### BActualizado:   30/12 17:40
+OL,3,S########### BActualizado:   30/12 23:40
+OL,4,
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA5     S.AMALIA         @C310 310 INCI
-OL,8,FN5     ESCURIAL         @F287 287 INCI
-OL,9,CA66    CACERES          @C553 557 INCI
-OL,10,FA66    CACERES          @F557 553 INCI
-OL,11,CA66    CACERES          @C569 569 INCI
-OL,12,FCHG1   ALIA             @F  5   5 INCI
-OL,13,CEXA1   NAVALMORAL MATA  @C  0   5 NIEB
-OL,14,FEXA1   GALISTEO         @F 60  62 NIEB
-OL,15,CN110   CABEZUELA VALLE  @C368 403 INCI
-OL,16,FN432   USAGRE           @F 86  86 INCI
-OL,17,CN630   CANAVERAL        @C509 509 INCI
-OL,18,FN630   CACERES          @F553 553 INCI
-OL,19,CN630   MERIDA           @C625 625 INCI
-OL,20,FN630   VILLAFRANCA BARRO@F665 665 INCI
-OL,21,CN630   PUEBLA SANCHO PER@C684 738 INCI
-OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgqdDIr`rdDIr`sdDIr`tDEJrd
-OL,26,AyDEJTgzdDIr`{dDIrb}dKWrb
-PN,62002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
-OL,2,C]T u%e5j  A]CEXTREMADURA
-OL,3,S########### BActualizado:   30/12 17:40
-OL,5,  VIA       POBLACION     N KMI KMF  C
-OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CCC210  GUIJO GRANADILLA @C  0  11 INCI
-OL,8,FCC210  GUIJO GRANADILLA @F  0  11 INCI
-OL,9,CCC210  ZARZA GRANADILLA @C 11   0 INCI
-OL,10,FCC210  ZARZA GRANADILLA @F 11   0 INCI
-OL,11,ACC224  HERVAS           EA  0  31 INCI
-OL,12,FCC227  MALPARTIDA PLASEN@F  4   4 INCI
-OL,13,ACC411  VALDECANAS TAJO  EA 19  19 INCI
-OL,14,FEX100  CACERES          @F  0   1 INCI
-OL,15,CEX100  CACERES          @C  1   0 INCI
-OL,16,FEX101  ZAFRA            @F  9   9 INCI
-OL,17,CEX206  TORREORGAZ       @C 13  15 INCI
-OL,18,FEX206  TORREORGAZ       @F 15  13 INCI
-OL,19,CEX310  BADAJOZ          @C  6   6 INCI
-OL,20,FEX108R MORALEJA         @F  0   0 INCI
+OL,7,CA66    CACERES          @C553 557 INCI
+OL,8,FA66    CACERES          @F557 553 INCI
+OL,9,CCHG1   ALIA             @C  5   5 INCI
+OL,10,FN432   USAGRE           @F 86  86 INCI
+OL,11,CBA038  CALAMONTE        @C  2   2 INCI
+OL,12,FCC210  GUIJO GRANADILLA @F  0  11 INCI
+OL,13,CCC210  GUIJO GRANADILLA @C  0  11 INCI
+OL,14,FCC210  ZARZA GRANADILLA @F 11   0 INCI
+OL,15,CCC210  ZARZA GRANADILLA @C 11   0 INCI
+OL,16,ECC411  VALDECANAS TAJO  EE 19  19 INCI
+OL,17,CEX100  CACERES          @C  0   1 INCI
+OL,18,FEX100  CACERES          @F  1   0 INCI
+OL,19,CEX206  TORREORGAZ       @C 13  15 INCI
+OL,20,FEX206  TORREORGAZ       @F 15  13 INCI
 OL,21,ACV privALMARAZ          EA  0   0 INCI
+OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgsDFLr`udGOTgvdDIr`wdDIr`
-OL,26,A
+OL,24,
+OL,26,@idJUrg_rdmdISrgodDIr`pdDIr`qDEJrdxdGOTg
+OL,26,AydDIr`zdDIr`
+FL,1FF,1FF,1FF,1FF,1FF,1FF

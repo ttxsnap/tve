@@ -5,37 +5,36 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   30/12 17:40
+OL,3,S########### BActualizado:   30/12 23:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA7     MURCIA           @C561 561 INCI
-OL,8,FMU33   MURCIA           @F  7   9 INCI
-OL,9,CRM15   MURCIA           @C  3   3 INCI
-OL,10,FT522   ARCHENA          @F  0   0 INCI
-OL,11,CN340a  LORCA            @C595 595 INCI
-OL,12,FN340a  LORCA            @F600 600 INCI
-OL,13,CRM517  CARAVACA CRUZ    @C  4   5 INCI
-OL,14,FRM517  CARAVACA CRUZ    @F  5   4 INCI
-OL,15,CRM560  ALCANTARILLA     @C  9   9 INCI
-OL,16,FRM560  ALCANTARILLA     @F  9   9 INCI
-OL,17,CRM560  ALCANTARILLA     @C  9   9 INCI
+OL,7,CA7     LIBRILLA         @C593 593 INCI
+OL,8,FMU32   MURCIA           @F  2   2 INCI
+OL,9,CMU33   MURCIA           @C  4   4 INCI
+OL,10,FMU33   MURCIA           @F  7   9 INCI
+OL,11,CN332   LOS ALCAZARES    @C 24  24 INCI
+OL,12,FN344   ALGUAZAS         @F  9   9 INCI
+OL,13,CRM302  MURCIA           @C  6   6 INCI
+OL,14,FRM302  MURCIA           @F 10  10 INCI
+OL,15,CRM302  MURCIA           @C 10  10 INCI
+OL,16,FRM517  CARAVACA CRUZ    @F  4   5 INCI
+OL,17,CRM517  CARAVACA CRUZ    @C  5   4 INCI
 OL,18,FRM560  ALCANTARILLA     @F  9   9 INCI
-OL,19,CRMC17  CARAVACA CRUZ    @C  3   3 INCI
-OL,20,FRMF20  MURCIA           @F  1   1 INCI
-OL,21,CRMF20  MURCIA           @C  1   1 INCI
+OL,19,CRM560  ALCANTARILLA     @C  9   9 INCI
+OL,20,FRM560  ALCANTARILLA     @F  9   9 INCI
+OL,21,CRM560  ALCANTARILLA     @C  9   9 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
+OL,26,@idJUrg_rdmdISrgsdGOr`
 PN,62302
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   30/12 17:40
+OL,3,S########### BActualizado:   30/12 23:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CRMF35  CARTAGENA        @C 22  22 INCI
 OL,8,FRMF35  CARTAGENA        @F 22  22 INCI
-OL,9,CT3323  AGUILAS          @C  1   1 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgqDDHr`
+OL,26,@idJUrg_rdmdISrg

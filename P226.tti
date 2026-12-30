@@ -9,18 +9,18 @@ OL,3,SZ*%YW */,$/-.*/ %/-.*/,$/-.*/#! SZ*%
 OL,4,A]GGrupo A PA]C             GRESULTADO
 OL,5,BJornada 12F29/12/2026
 OL,6, GRostock Seawo- Derthona BaskC 58-86 AF
-OL,7, GRigas Zelli  - Recoletas SalC   -   A
-OL,8, GCedevita     - A.Salonica   C   -   A
-OL,9, GHapoel Bank  - Le Mans      C   -   A
+OL,7, GRigas Zelli  - Recoletas SalC 81-66 AF
+OL,8, GCedevita     - A.Salonica   C 85-78 AF
+OL,9, GHapoel Bank  - Le Mans      C 93-83 AF
 OL,11,D]CClasificacionF J. G. P.  F.   C.  Pt.
-OL,12,GHapoel Bank     11 11  0  966  794   11
-OL,13,GA.Salonica      11  9  2  1002 904    9
-OL,14,GDerthona Baske  12  5  7  996  995    5
-OL,15,GLe Mans         11  5  6  912  897    5
-OL,16,GCedevita        11  4  7  787  825    4
-OL,17,GRigas Zelli     11  4  7  833  933    4
+OL,12,GHapoel Bank     12 12  0  1059 877   12
+OL,13,GA.Salonica      12  9  3  1080 989    9
+OL,14,GLe Mans         12  5  7  995  990    5
+OL,15,GDerthona Baske  12  5  7  996  995    5
+OL,16,GCedevita        12  5  7  872  903    5
+OL,17,GRigas Zelli     12  5  7  914  999    5
 OL,18,GRostock Seawol  12  4  8  972  1055   4
-OL,19,FRecoletas Salu  11  3  8  860  925    3
+OL,19,FRecoletas Salu  12  3  9  926  1006   3
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/4
 OL,24,ALiga EndesaB EuroligaC NBAF Euroliga F
@@ -38,15 +38,15 @@ OL,5,BJornada 12F29/12/2026
 OL,6, GTurk Telekom - London Lions C 92-69 AF
 OL,7, GR.Venezia    - La Laguna TenC 83-79 AF
 OL,8, GRoma Maxima  - BC Siauliai  C124-87 AF
-OL,9, GCluj Napoca  - Fraport Bank C   -   A
+OL,9, GCluj Napoca  - Fraport Bank C 96-90 AF
 OL,11,D]CClasificacionF J. G. P.  F.   C.  Pt.
 OL,12,FLa Laguna Tene  12 10  2  1074 949   10
 OL,13,GR.Venezia       12  8  4  1080 990    8
 OL,14,GLondon Lions    12  7  5  936  921    7
 OL,15,GRoma Maxima     12  6  6  1068 1005   6
-OL,16,GFraport Bank S  11  4  7  959  1033   4
-OL,17,GCluj Napoca     11  4  7  920  1018   4
-OL,18,GTurk Telekom    12  4  8  1000 1010   4
+OL,16,GCluj Napoca     12  5  7  1016 1108   5
+OL,17,GTurk Telekom    12  4  8  1000 1010   4
+OL,18,GFraport Bank S  12  4  8  1049 1129   4
 OL,19,GBC Siauliai     12  4  8  972  1083   4
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/4
@@ -64,12 +64,12 @@ OL,4,A]GGrupo C PA]C             GRESULTADO
 OL,5,BJornada 12F29/12/2026
 OL,7, GBuducnost    -D.Trento      C 99-80 AF
 OL,8, GMincidelice  -Niners Chemni C 89-82 AF
-OL,9, GTofas SC Burs-Slask Wroclaw C   -   A
-OL,10, GNapoli Basket-Neptunas Klai C   -   A
+OL,9, GTofas SC Burs-Slask Wroclaw C105-66 AF
+OL,10, GNapoli Basket-Neptunas Klai C 82-73 AF
 OL,14,D]CClasificacionF J. G. P.  F.   C.  Pt.
-OL,15,GNapoli Basket   11  9  2  998  923   9
-OL,16,GBuducnost       12  8  4  1096  1027
-OL,17,GTofas SC Bursa  11  8  3  982  920   8
+OL,15,GNapoli Basket   12 10  2  1080  996  10
+OL,16,GTofas SC Bursa  12  9  3  1087  986   9
+OL,17,GBuducnost       12  8  4  1096  1027
 OL,18,GNiners Chemnit  12  6  6  1042  1028
 OL,19,GD.Trento        12  6  6  1028  1057
 OL,20,GMincidelice     12  6  6  1003  1010
@@ -89,15 +89,15 @@ OL,4,A]GGrupo D PA]C             GRESULTADO
 OL,5,BJornada 12F29/12/2026
 OL,7, GPAOK mateco  -Bahcesehir    C 72-83 AF
 OL,8, GBAXI Manresa -Balkan Botevg C 77-69 AF
-OL,9, GRatiopharm   -Lietkabelis   C   -   A
-OL,10, GKK Bosna Roya-BC Roma       C   -   A
+OL,9, GRatiopharm   -Lietkabelis   C101-90 AF
+OL,10, GKK Bosna Roya-BC Roma       C 79-80 AF
 OL,14,D]CClasificacionF J. G. P.  F.   C.  Pt.
 OL,15,GBahcesehir      12 10  2  1100  907  10
 OL,16,GPAOK mateco     12  9  3  1035  963   9
-OL,17,FKids and Us Ma  12  6  6  980  993   6
-OL,18,GRatiopharm      11  5  6  950  936   5
-OL,19,GBC Roma         11  5  6  921  943   5
-OL,20,GLietkabelis     11  5  6  865  927   5
+OL,17,GRatiopharm      12  6  6  1051  1026
+OL,18,FKids and Us Ma  12  6  6  980  993   6
+OL,19,GBC Roma         12  6  6  1001  1022
+OL,20,GLietkabelis     12  5  7  955  1028   5
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/4
 OL,24,AEUROLIGA FEMENINA

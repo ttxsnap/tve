@@ -13,11 +13,11 @@ OL,10,GHapoel IBI Te- Maccabi T.A.  C 91-89 AF
 OL,11,GBaskonia     - Valencia B.   C 93-105AF
 OL,13,GPartizan     - Zalguiris K.  C 88-76 AF
 OL,14,GReal Madrid  - Dubai Basketb C 88-102AF
-OL,15,GAnadolu Efes - Barcelona     C   -   A
-OL,17,GLDLC Asvel   - Olympiakos    C   -   A
-OL,18,GB. Munich    - Besiktas J.K. C   -   A
-OL,19,GVirtus S.    - Olimpia Milan C   -   A
-OL,20,GParis B.     - Crvena Zvezda C   -   A
+OL,15,GAnadolu Efes - Barcelona     C101-75 AF
+OL,17,GLDLC Asvel   - Olympiakos    C 83-109AF
+OL,18,GB. Munich    - Besiktas J.K. C 72-74 AF
+OL,19,GVirtus S.    - Olimpia Milan C 84-100AF
+OL,20,GParis B.     - Crvena Zvezda C 73-80 AF
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
 OL,24,A Liga EndesaB EurocupC Euroliga FF NBA
@@ -29,27 +29,27 @@ PS,8240
 CT,8,T
 OL,1,B]@   Euroliga Baloncesto Masculina
 OL,2,D]CClasificacionF J. G. P.  F.   C.  Pt.
-OL,3,GOlympiakos      19 15  4 1644 1480  30
+OL,3,GOlympiakos      20 16  4 1753 1563  32
 OL,4,GFenerbahce      20 15  5 1683 1539  30
 OL,5,FValencia B.     20 14  6 1883 1764  28
 OL,6,GDubai Basketba  20 14  6 1748 1684  28
 OL,7,GPanathinaikos   20 13  7 1673 1561  26
-OL,8,GCrvena Zvezda   19 12  7 1655 1565  24
+OL,8,GCrvena Zvezda   20 13  7 1735 1638  26
 OL,9,GPartizan        20 11  9 1586 1577  22
-OL,10,GVirtus S.       19 10  9 1724 1714  20
-OL,11,GParis B.        19 10  9 1664 1702  20
-OL,12,FReal Madrid     20 10 10 1898 1818  20
-OL,13,GHapoel IBI Tel  20 10 10 1804 1770  20
+OL,10,FReal Madrid     20 10 10 1898 1818  20
+OL,11,GHapoel IBI Tel  20 10 10 1804 1770  20
+OL,12,GOlimpia Milan   20 10 10 1686 1687  20
+OL,13,GVirtus S.       20 10 10 1808 1814  20
 OL,14,GZalguiris K.    20 10 10 1759 1788  20
-OL,15,FBarcelona       19  9 10 1641 1646  18
-OL,16,GOlimpia Milan   19  9 10 1586 1603  18
-OL,17,GAnadolu Efes    19  7 12 1620 1630  14
-OL,18,GBesiktas J.K.   19  6 13 1583 1718  12
+OL,15,GParis B.        20 10 10 1737 1782  20
+OL,16,FBarcelona       20  9 11 1716 1747  18
+OL,17,GAnadolu Efes    20  8 12 1721 1705  16
+OL,18,GBesiktas J.K.   20  7 13 1657 1790  14
 OL,19,FBaskonia        20  6 14 1668 1776  12
-OL,20,GB. Munich       19  5 14 1619 1762  10
-OL,21,GMaccabi T.A.    20  5 15 1675 1819  10
-OL,22,GLDLC Asvel      19  4 15 1642 1839   8
+OL,20,GMaccabi T.A.    20  5 15 1675 1819  10
+OL,21,GB. Munich       20  5 15 1691 1836  10
+OL,22,GLDLC Asvel      20  4 16 1725 1948   8
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
 OL,24,A Liga EndesaB EurocupC Euroliga FF NBA
-OL,26,@jDGNrwldDI{qqdCGrpsDBDrt|dBErz
+OL,26,@jDGNrwldDI{qqdCGrpwDBDrt}dBErz
 FL,221,226,227,228,1FF,1FF

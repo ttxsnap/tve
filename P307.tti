@@ -20,7 +20,7 @@ OL,14, occidental del Pirineo a ultimas horas,
 OL,15, con   la  cota  de  nieve  en  torno  a
 OL,16, 1600-1800  m.  Temperaturas minimas sin
 OL,17, cambios;  maximas  en  descenso  en  el
-OL,18, valle  del  Ebro y Pirineos, en ascenso
+OL,18, valle  del  Ebro y Pirineos.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Huesca   A10F  2 W5GTeruel     A16F  1
 OL,21, Jaca     A12F  2 W5GCalatayud  A14F -1
@@ -37,25 +37,24 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]Pppp`pp ppp`pp0  (%p0`0    PREDICCION
 OL,3,A]Pwjs5wjc1jk5?~5    G31/dic/26
 OL,4,C]P/'/*/#$/'/*/,%*/.%/%+%    Q,,,,,,,,,
-OL,5, Cielo   poco   nuboso,   salvo   en  la
-OL,6, divisoria  de los Pirineos, donde habra
-OL,7, precipitaciones       debiles      pero
-OL,8, persistentes,  con  cota  de  nieve  de
-OL,9, 1400-1600  m durante la manana, bajando
-OL,10, hasta  800-1000  m a ultimas horas, con
-OL,11, acumulaciones           significativas.
-OL,12, Temperaturas  minimas en descenso en el
-OL,13, sistema   Iberico  de  Teruel,  extremo
-OL,14, oeste  del sistema Iberico de Zaragoza,
-OL,15, y  Pirineos,  y sin cambios o en ligero
-OL,16, ascenso   en   el   resto;  maximas  en
-OL,17, descenso  en  los  tercios sur y norte,
-OL,18, que  puede  ser  notable;  en el resto,
+OL,5, Cielo poco nuboso, salvo  en la diviso-
+OL,6, ria de los Pirineos, donde habra preci-
+OL,7, pitaciones  debiles pero  persistentes,
+OL,8, con cota de nieve de 1400-1600m durante
+OL,9, la manana, bajando  hasta  800-1000m  a
+OL,10, ultimas horas, con acumulaciones signi-
+OL,11, ficativas. Temperaturas minimas en des-
+OL,12, censo en el sistema Iberico  de Teruel,
+OL,13, extremo oeste  del sistema  Iberico  de
+OL,14, Zaragoza, y  Pirineos,  y sin cambios o
+OL,15, en ligero ascenso  en el resto; maximas
+OL,16, en descenso en los tercios sur y norte,
+OL,17, que puede ser notable.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Huesca   A 9F  3 W5GTeruel     A 9F -3
 OL,21, Jaca     A 7F  2 W5GCalatayud  A 9F  0
 OL,22, Alcaniz  A13F  4 W5GDaroca     A 8F -1
 OL,23, MontalbanA 9F  0 W5GZaragoza   A13F  4
-OL,26,@jdRergndSgrpoDLXrrqdM[TwrDKVrztDHPrtudF
-OL,26,AMrrvDKVrrxDO^rp~dBETwDDHrp
+OL,26,@jdRergnDP`rpoDGNrrqDCFTwrd@ArzsDMZrttdK
+OL,26,AWrrudO_rrwDQbrp~dBETwDDHrp
 FL,100,100,100,100,1FF,1FF
