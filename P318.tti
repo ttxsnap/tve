@@ -5,37 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
-OL,3,F]T(4n5  j5 j5n5        A30/dic/26
-OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
-OL,5, Cielos  nubosos  y cubiertos abriendose
-OL,6, claros  al  final  del  dia  de oeste a
-OL,7, este.  Brumas  y nieblas, por la manana
-OL,8, en  el  interior  de Coruna y Lugo y en
-OL,9, zonas  elevadas  del  interior al final
-OL,10, del    dia.   Precipitaciones   debiles
-OL,11, durante   la   tarde  que  seran  menos
-OL,12, frecuentes  e intensas en Orense, salvo
-OL,13, en  las  zonas  de  montana,  y que, de
-OL,14, forma  ocasional, puede ser en forma de
-OL,15, nieve  por  encima de 1200 metros en la
-OL,16, montana    de   Orense   y   de   Lugo.
-OL,17, Temperaturas    minimas   con   cambios
-OL,18, ligeros.    Temperaturas   maximas   en
-OL,19, descenso  en  el interior.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A14F 10 W5GOurense    A12F  3
-OL,22, Santiago A12F  7 W5GPontevedra A12F  7
-OL,23, Lugo     A 9F  3 W5GVigo       A13F  7
-OL,26,@jDSfrgmDQbrrnDMZrtoDRdTwpDMZTwrdDIrtbrr
-OL,26,AsdO_rpuDMZTwxDCFTwyDIRrtzdN]rp}dCGTw
-OL,26,B
-FL,100,100,100,100,1FF,1FF
-PN,31802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
 OL,3,F]T(4n5  j5 j5n5        A31/dic/26
 OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
 OL,5, Cielo  nuboso con nubes bajas y medias.
@@ -52,11 +21,42 @@ OL,15, en mitad sur de Rias Baixas y con pocos
 OL,16, cambios  en el resto. Maximas con pocos
 OL,17, cambios  en  el  tercio occidental y en
 OL,18, descenso  en  el resto que sera notable
-OL,19, en montana de Ourense. Heladas debiles.
+OL,19, en  montana de Ourense. Heladas debiles
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A14F 11 W5GOurense    A11F  5
-OL,22, Santiago A12F  6 W5GPontevedra A12F  8
-OL,23, Lugo     A 7F  4 W5GVigo       A13F 10
+OL,21, A Coruna A14F 11 W5GOurense    A10F  5
+OL,22, Santiago A12F  5 W5GPontevedra A11F  8
+OL,23, Lugo     A 7F  3 W5GVigo       A12F 10
 OL,26,@jDSfrgpDABrrbrpqdCGTwbTwsdLYrrtDO^TwvdK
-OL,26,AWrtxDLXrpzdO_rp{dDITwarr}dCGTw
+OL,26,AWrtxDLXrpzdO_rp{DEJTwbrr}dCGTw
+FL,100,100,100,100,1FF,1FF
+PN,31802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
+OL,3,F]T(4n5  j5 j5n5        A01/ene/27
+OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
+OL,5, Cielos  cubiertos.  Probables  brumas y
+OL,6, nieblas  en  zonas altas que podran ser
+OL,7, mas  densas  y  extensas  en montana de
+OL,8, Lugo y Ourense. Precipitaciones debiles
+OL,9, y  chubascos que seran mas persistentes
+OL,10, en   el   norte   pudiendo   llegar   a
+OL,11, acumulados  de  15  litros en 12 horas.
+OL,12, Cota de nieve en ascenso de 1000 a 1800
+OL,13, metros   y   donde  se  podrian  llegar
+OL,14, acumulados   de  2  cm  en  montana  de
+OL,15, Ourense  a  partir  de cotas en torno a
+OL,16, 1500  1600  metros Temperaturas minimas
+OL,17, en   ascenso  ligero  salvo  en  sur  y
+OL,18, montana   de  Ourense  donde  no  habra
+OL,19, cambios.  Maximas en ascenso ligero que
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, A Coruna A15F 12 W5GOurense    A12F  6
+OL,22, Santiago A13F  8 W5GPontevedra A13F 10
+OL,23, Lugo     A10F  5 W5GVigo       A14F 11
+OL,26,@jDSfrgnDQbrpoDABrpcTwpDQbrrqdJUrpYrpudN
+OL,26,A]rtvDQbTwxDQbrtzDCFTwgrp{DFLrp}dCGTw
+OL,26,B
 FL,100,100,100,100,1FF,1FF

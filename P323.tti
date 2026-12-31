@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,D]S|l4|l4||4|h4|l4|h<|h<|  4 SPREDICCION
-OL,3,D]Sn5/l4j j5n1j=*-| (= G30/dic/26
-OL,4,D]S/*%/.%*/ /.%/*%/*%/*-/  % S,,,,,,,,,
-OL,5, Cielos  nubosos  y cubiertos abriendose
-OL,6, claros  al  final  del  dia  de oeste a
-OL,7, este.   Brumas   y   nieblas  en  zonas
-OL,8, elevadas  de la Cordillera al final del
-OL,9, dia. Precipitaciones debiles durante la
-OL,10, tarde  que,  de  forma ocasional, puede
-OL,11, ser  en  forma  de  nieve por encima de
-OL,12, 1200    metros    en    la   Cordillera
-OL,13, occidental.  Temperaturas  minimas  con
-OL,14, cambios  ligeros.  Temperaturas maximas
-OL,15, en  descenso  en  la  Cordillera  y con
-OL,16, cambios  ligeros  en  el resto. Heladas
-OL,17, debiles    en   cotas   altas   de   la
-OL,18, Cordillera.  Vientos flojos de suroeste
-OL,19, que   giraran   a  oeste.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aviles   A16F  7 W5GLangreo    A14F  3
-OL,22, Cangas   A12F  4 W5GLlanes     A16F  9
-OL,23, Gijon    A17F  7 W5GOviedo     A14F  4
-OL,26,@jDSfrgmDQbrrnDMZrtqDABrtWrrudN]rtvDQbrp
-OL,26,AyDABrr{DFLrp}dBErrDBDrw
-FL,100,100,100,100,1FF,1FF
-PN,32302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,D]S|l4|l4||4|h4|l4|h<|h<|  4 SPREDICCION
 OL,3,D]Sn5/l4j j5n1j=*-| (= G31/dic/26
 OL,4,D]S/*%/.%*/ /.%/*%/*%/*-/  % S,,,,,,,,,
 OL,5, Cielo  nuboso  con nubes bajas y medias
@@ -53,9 +23,39 @@ OL,17, pocos  cambios o ascensos ligeros en la
 OL,18, mitad  occidental  y  en litorales y en
 OL,19, descenso o descenso ligero en el resto.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aviles   A11F  8 W5GLangreo    A10F  5
-OL,22, Cangas   A 7F  5 W5GLlanes     A12F  8
-OL,23, Gijon    A12F  8 W5GOviedo     A10F  7
+OL,21, Aviles   A12F  7 W5GLangreo    A10F  5
+OL,22, Cangas   A 7F  4 W5GLlanes     A12F  7
+OL,23, Gijon    A12F  7 W5GOviedo     A10F  6
 OL,26,@jDSfrgndBErrcrtqDKVrrrdLYrpsDABrtNrpWTw
 OL,26,AvdLYrrxDO^rt}dBErrDBDrw
+FL,100,100,100,100,1FF,1FF
+PN,32302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,D]S|l4|l4||4|h4|l4|h<|h<|  4 SPREDICCION
+OL,3,D]Sn5/l4j j5n1j=*-| (= G01/ene/27
+OL,4,D]S/*%/.%*/ /.%/*%/*%/*-/  % S,,,,,,,,,
+OL,5, Intervalos   nubosos   de  madrugada  y
+OL,6, cielos   cubiertos   el   resto  de  la
+OL,7, jornada.  Probables brumas y nieblas en
+OL,8, zonas altas de la Cordillera que podran
+OL,9, ser    densas.    No    se    descartan
+OL,10, precipitaciones  debiles  dispersas que
+OL,11, seran   mas   probables,  frecuentes  e
+OL,12, intensas  en  el  extremo occidental al
+OL,13, final  del  dia  pudiendo  llegar en el
+OL,14, extremo  suroeste  a  acumulados  de 15
+OL,15, litros  en  12  horas. Cota de nieve en
+OL,16, ascenso   de   1000   a   1800  metros.
+OL,17, Temperaturas minimas en ascenso ligero,
+OL,18, mas  acusado  en el litoral. Maximas en
+OL,19, ascenso  que  sera  notable en la mitad
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, Aviles   A15F 10 W5GLangreo    A15F  6
+OL,22, Cangas   A10F  6 W5GLlanes     A18F  9
+OL,23, Gijon    A17F 10 W5GOviedo     A14F  9
+OL,26,@jDSfrgpDSfrprdISrrsDBDrpJrpuDGNrtydGOrt
+OL,26,AzDABrp_rp{DIRrp}dBErrDBDrw
 FL,100,100,100,100,1FF,1FF

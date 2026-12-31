@@ -5,28 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
-OL,3,E]Pjmo55jj,15 jj,5S"22 G30/dic/26
-OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
-OL,6, Cielos  nubosos  de  nubes  altas,  con
-OL,7, intervalos   de   nubes   bajas  en  el
-OL,8, litoral.    Temperaturas    con   pocos
-OL,9, cambios,  en  descenso. Heladas debiles
-OL,10, en   las  sierras.  Vientos  flojos  de
-OL,11, componente     oeste,    ocasionalmente
-OL,12, moderados   en  el  litoral  y  en  las
-OL,13, sierras.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA18F  6 W5GYecla      A18F  3
-OL,23, Murcia   A19F  5 W5GLorca      A17F  2
-OL,24,ATEMPERATURAS EN LAS CC.AA.
-OL,26,@jDSfrgqDQbrr
-FL,325,100,100,100,1FF,1FF
-PN,32402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
 OL,3,E]Pjmo55jj,15 jj,5S"22 G31/dic/26
 OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
 OL,5, Intervalos de cielos nubosos durante la
@@ -34,19 +12,44 @@ OL,6, primera  mitad  del  dia,  tendiendo  a
 OL,7, quedar  poco  nubosos  o  despejados  a
 OL,8, partir   del   mediodia.   Temperaturas
 OL,9, minimas  en  ascenso  en  la  Vega  del
-OL,10, Segura  y  en el Campo de Cartagena, en
-OL,11, descenso en el resto; maximas en ligero
-OL,12, ascenso  en el litoral y en descenso en
-OL,13, el  interior. Las minimas se pueden dar
-OL,14, al   final  del  dia  en  el  interior.
-OL,15, Heladas debiles en las sierras. Vientos
-OL,16, flojos  a  moderados  del noroeste, sin
-OL,17, descartar   rachas  ocasionalmente  muy
-OL,18, fuertes en cotas altas del interior.
+OL,10, Segura  y  en descenso en el resto, mas
+OL,11, acusado  en  el  interior;  maximas con
+OL,12, pocos  cambios  en la Vega del Segura y
+OL,13, valle   del   Guadalentin,   en  ligero
+OL,14, ascenso  en el litoral y en descenso en
+OL,15, el  interior,  notable  en el Noroeste.
+OL,16, Las  minimas se pueden dar al final del
+OL,17, dia  en el interior. Heladas debiles en
+OL,18, las sierras. Vientos flojos a moderados
+OL,19, del   noroeste,  sin  descartar  rachas
+OL,20, ocasionalmente  muy  fuertes  en  cotas
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA19F  6 W5GYecla      A14F  2
-OL,23, Murcia   A18F  7 W5GLorca      A18F  4
+OL,22, CartagenaA19F  5 W5GYecla      A14F  2
+OL,23, Murcia   A19F  6 W5GLorca      A17F  3
 OL,24,ATEMPERATURAS EN LAS CC.AA.
-OL,26,@jDSfrgndKWrtpDKVrtqDABrtsDLXrpuDJTrtvdI
-OL,26,ASrtwDEJrr
+OL,26,@jDSfrgndKWrtpDKVrtqDABrtrDSfrpsDO^rpuDL
+OL,26,AXrtxdCGrtyDABrt_rr
+FL,325,100,100,100,1FF,1FF
+PN,32402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
+OL,3,E]Pjmo55jj,15 jj,5S"22 G01/ene/27
+OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
+OL,6, Cielos  poco nubosos, con intervalos de
+OL,7, nubes  altas. Temperaturas en descenso,
+OL,8, salvo   maximas   en   ascenso   en  el
+OL,9, Noroeste.   Heladas   debiles   en   el
+OL,10, interior,  moderadas  en  el  Noroeste.
+OL,11, Vientos  flojos  variables predominando
+OL,12, la  componente  oeste,  con  intervalos
+OL,13, moderados   en  las  sierras  y  en  el
+OL,14, litoral.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, CartagenaA17F  7 W5GYecla      A14F  0
+OL,23, Murcia   A17F  4 W5GLorca      A15F  0
+OL,24,ATEMPERATURAS EN LAS CC.AA.
+OL,26,@jDSfrgpDEJrpqDLXrr
 FL,325,100,100,100,1FF,1FF

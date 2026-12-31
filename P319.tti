@@ -5,25 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
-OL,3,A]Pn1n5  , n5,1, /l4  G30/dic/26
-OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
-OL,6, Intervalos   nubosos.  Algun  banco  de
-OL,7, niebla  matinal  en Mallorca y Menorca.
-OL,8, Temperaturas  con pocos cambios. Viento
-OL,9, flojo  del  suroeste  aumentando por la
-OL,10, tarde a moderado.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Ibiza    A17F  7 W5GP.Mallorca A18F  6
-OL,22, LlucmajorA18F  8 W5GMenorca    A18F 10
-OL,23, Mahon    A17F 10 W5GSa Pobla   A19F  4
-OL,26,@jDSfrgndM[rzDBDrw
-FL,100,100,100,100,1FF,1FF
-PN,31902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
 OL,3,A]Pn1n5  , n5,1, /l4  G31/dic/26
 OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
 OL,6, Intervalos  nubosos  tendiendo  por  la
@@ -42,4 +23,26 @@ OL,21, Ibiza    A17F 10 W5GP.Mallorca A17F 11
 OL,22, LlucmajorA17F 10 W5GMenorca    A17F 11
 OL,23, Mahon    A16F 11 W5GSa Pobla   A18F  8
 OL,26,@jDSfrgodACTwqDO^rwcrrvDEJTwDBDrw
+FL,100,100,100,100,1FF,1FF
+PN,31902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
+OL,3,A]Pn1n5  , n5,1, /l4  G01/ene/27
+OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
+OL,6, Predominio  de  cielo  poco nuboso, con
+OL,7, algun  intervalo nuboso de madrugada en
+OL,8, Menorca  donde no se descartaria alguna
+OL,9, precipitacion    debil,   ocasional   y
+OL,10, aislada.    Temperaturas    en   ligero
+OL,11, descenso.  Viento moderado del noroeste
+OL,12, girando  por  la tarde a suroeste y con
+OL,13, intervalos de fuerte por la noche.
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, Ibiza    A15F  8 W5GP.Mallorca A16F  9
+OL,22, LlucmajorA16F  9 W5GMenorca    A16F  9
+OL,23, Mahon    A15F  9 W5GSa Pobla   A16F  6
+OL,26,@jDSfrgoDBDrzpdO_rtqDFLrwSrrDBDrw
 FL,100,100,100,100,1FF,1FF

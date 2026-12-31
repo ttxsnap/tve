@@ -5,32 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
-OL,3,B]Q5 jn5 jn155h<j5=  A30/dic/26
-OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
-OL,5, Intervalos  nubosos, con algunas brumas
-OL,6, o  bancos  de  niebla  matinales  en el
-OL,7, valle.    No    se    descarta   alguna
-OL,8, precipitacion debil y dispersa al final
-OL,9, del  dia  en  la Iberica. Cota de nieve
-OL,10, bajando   hasta   unos   1500   metros.
-OL,11, Temperaturas  en  ligero descenso o sin
-OL,12, cambios;  maximas  en  descenso  en  el
-OL,13, valle  y con pocos cambios en el resto.
-OL,14, Alguna  helada  debil en zonas altas de
-OL,15, montana.  Viento  flojo  variable en la
-OL,16, sierra  y flojo o moderado del noroeste
-OL,17, en el valle.
-OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, CalahorraA 9F  2 W5GLogrono    A 8F  2
-OL,26,@jDSfrgpDFLrwPrrqdCGrtTrrtDFLrpvDIRrrwDC
-OL,26,AFTwDMZTw
-FL,100,100,100,100,1FF,1FF
-PN,32002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
 OL,3,B]Q5 jn5 jn155h<j5=  A31/dic/26
 OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
 OL,5, Intervalos    nubosos,    con    alguna
@@ -52,4 +26,29 @@ OL,23, CalahorraA12F  3 W5GLogrono    A11F  4
 OL,26,@jDSfrgnDFLrwQrrodACrrarpqdQcrprDJTrptDA
 OL,26,ABrpSrrudISTw^rtvdDIrp[rtwDKVrpDMZTw
 OL,26,B
+FL,100,100,100,100,1FF,1FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
+OL,3,B]Q5 jn5 jn155h<j5=  A01/ene/27
+OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
+OL,6, Intervalos  nubosos  tendiendo a nuboso
+OL,7, por  el  noroeste, sin descartar alguna
+OL,8, precipitacion  dispersa  al  final  del
+OL,9, dia,   principalmente  en  la  Iberica.
+OL,10, Temperaturas   sin   cambios.   Heladas
+OL,11, debiles,  mas  intensas y generalizadas
+OL,12, en  la  sierra.  Viento  de  componente
+OL,13, oeste, aumentando de intensidad durante
+OL,14, la    tarde,    cuando   podran   darse
+OL,15, intervalos  fuertes,  y  sin  descartar
+OL,16, algunas rachas muy fuertes al final del
+OL,17, dia.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, CalahorraA11F  1 W5GLogrono    A12F  3
+OL,26,@jDSfrgpDFLrwqDABrtbrrsDABrrLrpvDO^rpyDA
+OL,26,ABrtDMZTw
 FL,100,100,100,100,1FF,1FF

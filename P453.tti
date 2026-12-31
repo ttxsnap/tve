@@ -3,24 +3,23 @@ PN,45301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 3        Pj GMiercoles
+OL,1,A]MGRNE/RADIO 3        Pj GJueves
 OL,4,G00.00FFrank T presenta.
 OL,6,G01.00FTodos somos sospechosos.
 OL,8,G02.00FLos conciertos de Radio 3.
 OL,10,G03.00FA lo loco y con patines.
 OL,12,G04.00FSateli 3.
-OL,14,G05.00FEl Radar En Radio 3.
+OL,14,G05.00FEl radar en Radio 3
 OL,16,G06.00FNanana.
-OL,18,G09.00FHoy empieza todo.
+OL,18,G09.00FHoy empieza todo 2.
 OL,20,G11.00F180 grados.
 OL,22,G12.00FBandeja de entrada Radio 3.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@idN]rr
 PN,45302
 SC,0002
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 3        Pj GMiercoles
+OL,1,A]MGRNE/RADIO 3        Pj GJueves
 OL,4,G13.00FAltagama.
 OL,6,G14.00FCuando los elefantes suenan con
 OL,7,G     Fla musica.
@@ -32,5 +31,4 @@ OL,17,G21.00FEl resto es ruido.
 OL,19,G22.00FEl sotano.
 OL,21,G23.00FEl vuelo del Fenix.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@idN]rrndO_TwodEKrzsdGOrw{dEKrw}dJUrr
-OL,26,A
+OL,26,@ndO_TwodEKrzsdGOrw{dEKrw}dJUrr

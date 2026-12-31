@@ -35,17 +35,17 @@ CT,8,T
 OL,1,D]     P5 GCALCIO        G]R|| Q|| T]
 OL,2,D]Gtve P5 GLIGA ITALIANA G]R// Q// T]
 OL,3,T///////*///////////////////////////////
-OL,4,A] GJornada 16 P 5G   Dia 18-12-2026
-OL,5,FFrosinone      - Lazio         C 2-6 AF
-OL,6,GLecce          - Inter M.      C 1-5 AF
-OL,7,FMilan          - Como          C 1-1 AF
-OL,8,GRoma           - Juventus      C 0-3 AF
-OL,9,FSassuolo       - Parma         C 4-1 AF
-OL,10,GAtalanta       - Napoles       C 2-2 AF
-OL,11,FFiorentina     - Bolonia       C 1-3 AF
-OL,12,GGenoa          - Udinese       C 0-2 AF
-OL,13,FTorino         - Cagliari      C 1-0 AF
-OL,14,GVenezia        - Monza         C 1-2 AF
+OL,4,A] GJornada 17 P 5G   Dia 02-01-2027
+OL,5,FCagliari       - Genoa         BS-02A
+OL,6,GFiorentina     - Lazio         BS-02A
+OL,7,FMonza          - Milan         BS-02A
+OL,8,GRoma           - Frosinone     BS-02A
+OL,9,FTorino         - Venezia       BS-02A
+OL,10,GBolonia        - Juventus      BD-03A
+OL,11,FComo           - Lecce         BD-03A
+OL,12,GInter M.       - Sassuolo      BD-03A
+OL,13,FParma          - Napoles       BD-03A
+OL,14,GUdinese        - Atalanta      BD-03A
 OL,16,D]CCLASIFICACIONFJ.GG.FE.GP. FF.GC.BPTS
 OL,17,B1FLazio         16 13  3  0  40 15  42
 OL,18,B2GInter M.      16 11  4  1  48 25  37
@@ -55,7 +55,7 @@ OL,21,B5FComo          16 10  3  3  26 14  33
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/4
 OL,24,A ChampionsB Europa LeagueC Futbol Sala
-OL,26,@ldKWrtrdISrpxDGNrghdN]rz
+OL,26,@ldKWrtudISrpxDGNrghdN]rz
 FL,214,216,219,100,1FF,1FF
 PN,21803
 SC,0003
@@ -93,16 +93,16 @@ CT,8,T
 OL,1,D]     P5 GLIGUE 1      ^G]T|W|Q|| T]
 OL,2,D]Gtve P5 GLIGA FRANCESA^G]T/W/Q// T]
 OL,3,T///////*///////////////////////////////
-OL,4,A] GJornada 14 P 5G   Dia 11-12-2026
-OL,5,FAuxerre        - Toulouse      C 1-1 AF
-OL,6,GAngers         - Strasbourg    C 1-0 AF
-OL,7,FBrest          - Troyes        C 0-1 AF
-OL,8,GLe Havre       - Le Mans       C 2-0 AF
-OL,9,FNice           - Lens          C 1-2 AF
-OL,10,GPSG            - Paris FC      C 2-0 AF
-OL,11,FLorient        - Lille         C 2-0 AF
-OL,12,GLyon           - Marsella      C 1-2 AF
-OL,13,FRennes         - Monaco        C 4-2 AF
+OL,4,A] GJornada 15 P 5G   Dia 02-01-2027
+OL,5,FBrest          - Marsella      BS-02A
+OL,6,GLorient        - Auxerre       BS-02A
+OL,7,FMonaco         - Nice          BS-02A
+OL,8,GToulouse       - Angers        BS-02A
+OL,9,FTroyes         - Rennes        BS-02A
+OL,10,GLe Mans        - Lyon          BD-03A
+OL,11,FLens           - PSG           BD-03A
+OL,12,GLille          - Strasbourg    BD-03A
+OL,13,FParis FC       - Le Havre      BD-03A
 OL,14,G               -                      A
 OL,16,D]CCLASIFICACIONFJ.GG.FE.GP. FF.GC.BPTS
 OL,17,B1FPSG           14 11  2  1  31 12  35

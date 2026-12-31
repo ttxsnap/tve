@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
-OL,3, ]P.j=5*m4 jj=5/|j5 j    D30/dic/26
-OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,5, Cielos  nubosos  y cubiertos. Probables
-OL,6, brumas y nieblas dispersas matinales en
-OL,7, el  interior.  Precipitaciones  debiles
-OL,8, durante la tarde, menos probables en la
-OL,9, mitad  sur.  Temperaturas  con  cambios
-OL,10, ligeros  predominando  los descensos de
-OL,11, las  maximas en el extremo sur. Heladas
-OL,12, debiles  y dispersas en cotas altas del
-OL,13, interior.   En   el  interior,  vientos
-OL,14, flojos  del sur que giraran a oeste por
-OL,15, la tarde. En el litoral, vientos flojos
-OL,16, de oeste y suroeste que giraran a oeste
-OL,17, aumentando  a  moderados  por la tarde,
-OL,18, cuando  se  pueden registrar intervalos
-OL,19, fuertes  y  rachas muy fuertes en zonas
-OL,20, expuestas del litoral de Vizcaya.
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA 9F  1 W5GS.SebastianA15F  6
-OL,23, Vitoria  A11F  2 W5GBilbao     A13F  3
-OL,26,@jDSfrgoDQbrrsdCGrptDABrrvDMZrpxDO^rp~DO
-OL,26,A^rp
-FL,100,100,100,100,1FF,1FF
-PN,32202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D31/dic/26
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
 OL,5, Cielos nubosos con nubes bajas y medias
@@ -52,11 +22,40 @@ OL,16, de  2  cm  en  cotas  superiores a 1100
 OL,17, metros.  Temperaturas minimas con pocos
 OL,18, cambios o ligeros ascensos, mas acusado
 OL,19, en  el  litoral  de Bizkaia. Maximas en
-OL,20, descenso.  Vientos de componente oeste.
+OL,20, descenso.  Vientos de componente oeste,
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, LaguardiaA 9F  3 W5GS.SebastianA12F  7
-OL,23, Vitoria  A 8F  2 W5GBilbao     A11F  7
+OL,23, Vitoria  A 8F  2 W5GBilbao     A11F  6
 OL,26,@jDSfrgndBErrVr`oDABrtpDIRrrqDCFrpPTwrdJ
 OL,26,AUrpfrtsDEJrpwDIRrpyDLXrtzDO^rp{dO_rp~DO
 OL,26,B^rp
+FL,100,100,100,100,1FF,1FF
+PN,32202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
+OL,3, ]P.j=5*m4 jj=5/|j5 j    D01/ene/27
+OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
+OL,5, Intervalos  nubosos  al  comienzo de la
+OL,6, manana   y  cubierto  el  resto  de  la
+OL,7, jornada.      No      se      descartan
+OL,8, precipitaciones  debiles  que seran mas
+OL,9, frecuentes   e  intensas  en  la  mitad
+OL,10, norte.  Temperaturas  minimas con pocos
+OL,11, cambios   o   en  ascenso  ligero,  mas
+OL,12, acusado  en  la  mitad occidental y sin
+OL,13, cambios   en  el  litoral.  Maximas  en
+OL,14, ascenso, mas acusado en la mitad norte.
+OL,15, Vientos del suroeste y oeste, moderados
+OL,16, con  algunos  intervalos  de fuertes en
+OL,17, puntos   altos  de  interior  asi  como
+OL,18, intervalos  de rachas muy fuertes desde
+OL,19, primeras horas de la manana.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, LaguardiaA10F  2 W5GS.SebastianA15F  8
+OL,23, Vitoria  A10F  3 W5GBilbao     A15F  8
+OL,26,@jDSfrgndACTwpdISrrbrpfrprDLXrtsDSfrpuDO
+OL,26,A^rpvdEKrpydPart{DLXTw~DO^rp
 FL,100,100,100,100,1FF,1FF

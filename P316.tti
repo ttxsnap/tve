@@ -5,32 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
-OL,3,A]Tjj5,5  , o~5  j=n  G30/dic/26
-OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
-OL,6, Cielo  poco  nuboso  con  nubes de tipo
-OL,7, alto. Temperaturas minimas sin cambios;
-OL,8, maximas  en  ascenso  en  el  litoral y
-OL,9, prelitoral de Valencia y en el interior
-OL,10, de  Castellon y con pocos cambios en el
-OL,11, resto.   Viento   flojo   de  direccion
-OL,12, variable,  que  tiende  a  moderado  de
-OL,13, componente  oeste a partir del mediodia
-OL,14, en Valencia, de sur en Alicante rolando
-OL,15, a oeste a ultimas horas.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Alicante A18F  8 W5GDenia      A20F  7
-OL,21, CastellonA16F  8 W5GValencia   A20F  7
-OL,22, Elche    A19F  6 W5GVinaros    A16F  9
-OL,23, Gandia   A19F  7 W5GAlcoy      A18F  5
-OL,26,@jDSfrgodJUrtpDABrprDFLrwsDSfrwuDSfrtwdE
-OL,26,AKrz|DKVrr}DDHrwdBErt
-FL,100,100,100,100,1FF,1FF
-PN,31602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
 OL,3,A]Tjj5,5  , o~5  j=n  G31/dic/26
 OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
 OL,6, Cielo poco nuboso. Temperaturas minimas
@@ -50,4 +24,29 @@ OL,22, Elche    A19F  8 W5GVinaros    A17F  9
 OL,23, Gandia   A18F  7 W5GAlcoy      A14F  3
 OL,26,@jDSfrgnDQbrtodN]rpqDKVrwrdISrwsdFMrtudP
 OL,26,Aarw|DKVrr}DDHrwdBErt
+FL,100,100,100,100,1FF,1FF
+PN,31602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
+OL,3,A]Tjj5,5  , o~5  j=n  G01/ene/27
+OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
+OL,6, Cielo   poco  nuboso.  Temperaturas  en
+OL,7, general  en  descenso ligero, salvo las
+OL,8, maximas en el interior del tercio norte
+OL,9, que    podran   ascender   ligeramente.
+OL,10, Heladas  debiles en el interior y zonas
+OL,11, montanosas.    Viento    moderado    de
+OL,12, componente  oeste,  con  algunas rachas
+OL,13, muy  fuertes en el interior al final de
+OL,14, la jornada.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Alicante A18F  7 W5GDenia      A18F  5
+OL,21, CastellonA17F  7 W5GValencia   A18F  5
+OL,22, Elche    A18F  6 W5GVinaros    A16F  8
+OL,23, Gandia   A17F  6 W5GAlcoy      A13F  2
+OL,26,@jDSfrgpDABrpqDFLrprdEKrrsDCFTw|DKVrr}DD
+OL,26,AHrwdBErt
 FL,100,100,100,100,1FF,1FF

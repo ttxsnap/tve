@@ -3,7 +3,7 @@ PN,45701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 4        Pj GMiercoles
+OL,1,A]MGRNE/RADIO 4        Pj GJueves
 OL,4, 00.00FIrrepetibles a Radio 4.
 OL,6,G01.00FCafe d'idees a Radio 4.
 OL,8, 02.00FEl Mati De Radio 4.
@@ -13,16 +13,15 @@ OL,14, 05.00FLa tarda de Radio 4.
 OL,16, 06.00FBon dia i bona sort.
 OL,18, 08.00FCafe d'idees a Radio 4.
 OL,20, 10.05FEl mati de Radio 4.
-OL,21,D]C* Butlletins de noticies de 5' cada
-OL,22,D]C  hora.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@idDIq`]rrldKWqpnDEJqrWqptdEKqpvDJTqpzDE
-OL,26,AJqrWqp|dFMrtSqp}DKVrt
+OL,22,D]C* Butlletins de noticies de 5' cada
+OL,23,D]C  hora.                        G 1/2
+OL,26,@idDIq`ldKWqpnDEJqrWqptdEKqpvDJTqpzDEJqr
+OL,26,AWqp|dFMrtSqp~DKVrt
 PN,45702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO 4        Pj GMiercoles
+OL,1,A]MGRNE/RADIO 4        Pj GJueves
 OL,4, 13.05FLa tactica.
 OL,6,G14.00FEdicio Migdia.
 OL,8,G14.30FEl quart temps.
@@ -31,8 +30,7 @@ OL,12,G16.05FLa tarda de Radio 4.
 OL,14,G19.30FEl pla B.
 OL,16,G22.05FSota sospita.
 OL,18,G23.00FMetropili.
-OL,21,D]C* Butlletins de noticies de 5' cada
-OL,22,D]C  hora.
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@idDIq`]rrldEKqprdKWqptDJTqpzdEKqw}DKVrt
+OL,22,D]C* Butlletins de noticies de 5' cada
+OL,23,D]C  hora.                        G 2/2
+OL,26,@idDIq`ldEKqprdKWqptDJTqpzdEKqw~DKVrt
 OL,26,A
