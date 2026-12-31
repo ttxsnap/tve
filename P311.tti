@@ -19,7 +19,7 @@ OL,13, moderado o notable descenso en montana,
 OL,14, y ligero o sin cambios en el resto. Las
 OL,15, minimas se alcanzaran al final del dia.
 OL,16, Heladas debiles o moderadas. Viento del
-OL,17, oeste y noroeste, tendiendo a suroeste,
+OL,17, oeste y noroeste, tendiendo a suroeste.
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,19, Avila    A 7F -1 W5GSegovia    A 7F  0
 OL,20, Burgos   A 7F -1 W5GSoria      A 8F -1
@@ -48,8 +48,7 @@ OL,12, desde  los 1000 hasta unos 1800 metros.
 OL,13, Temperaturas  sin  cambios o maximas en
 OL,14, ligero   ascenso   en  zonas  altas  de
 OL,15, montana.  Heladas debiles, moderadas en
-OL,16, montana.     Viento    del    suroeste,
-OL,17, aumentando  de  intensidad  durante  la
+OL,16, montana.     Viento    del    suroeste.
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,19, Avila    A 8F -1 W5GSegovia    A 6F  0
 OL,20, Burgos   A 8F -1 W5GSoria      A 6F -1

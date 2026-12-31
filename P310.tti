@@ -20,14 +20,14 @@ OL,14, 1000-1200  metros  en Alcaraz y Segura.
 OL,15, Temperaturas  en  descenso, esperandose
 OL,16, las  minimas  al final del dia. Heladas
 OL,17, debiles  dispersas  en  las  provincias
-OL,18, occidentales  y mas generalizadas en el
+OL,18, occidentales.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Albacete A12F  0 W5GTarancon   A11F  1
 OL,21, C.Real   A12F  1 W5GGuadalajaraA10F  0
 OL,22, Cuenca   A10F -2 W5GToledo     A12F  0
 OL,23, PuertollaA11F  0 W5GTalavera R.A12F  1
 OL,26,@jDSfrgpDJTrw^rrqdCGrttdACTwwDQbrpxdCGrt
-OL,26,A]rtyDABrrzDIRrp|dM[rw
+OL,26,A]rtyDABrr|dM[rw
 FL,100,100,100,100,1FF,1FF
 PN,31002
 SC,0002
@@ -50,12 +50,12 @@ OL,14, un   ligero   descenso  en  los  valles
 OL,15, occidentales.      Heladas      debiles
 OL,16, generalizadas  moderadas en zonas altas
 OL,17, de  la  mitad  oriental.  Viento  flojo
-OL,18, variable  al  principio,  fijandose  de
+OL,18, variable  al  principio.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Albacete A12F -2 W5GTarancon   A10F  0
 OL,21, C.Real   A 9F -2 W5GGuadalajaraA10F -2
 OL,22, Cuenca   A 9F -4 W5GToledo     A12F -1
 OL,23, PuertollaA10F -1 W5GTalavera R.A12F -2
 OL,26,@jDSfrgpDLXrtrDFLrwVrrtDLXrtudFMrpwDQbrr
-OL,26,AzDO^rp|dM[rw
+OL,26,A|dM[rw
 FL,100,100,100,100,1FF,1FF

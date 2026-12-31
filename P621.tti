@@ -5,7 +5,7 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CGALICIA
-OL,3,S########### BActualizado:   31/12 04:50
+OL,3,S########### BActualizado:   31/12 10:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA52    VERIN            @C162 160 INCI
@@ -15,7 +15,7 @@ OL,10,FA52    TRASMIRAS        @F178 170 INCI
 OL,11,CA52    S.CIBRAO DAS VINABC223 253 NIEB
 OL,12,FA52    RIBADAVIA        @F253 254 INCI
 OL,13,CA52    MELON            @C266 264 INCI
-OL,14,FA52    A CANIZA         BF270 295 NIEB
+OL,14,EA55    TUI              EE 28  28 INCI
 OL,15,CAP9    PONTEVEDRA       @C128 129 INCI
 OL,16,FAP9    PONTEVEDRA       @F128 129 INCI
 OL,17,CAP9    PONTEVEDRA       @C129 128 INCI
@@ -24,15 +24,15 @@ OL,19,CAP9    VILABOA          @C147 147 INCI
 OL,20,FAC11   A CORUNA         @F  1   2 INCI
 OL,21,CAG53   MASIDE           @C 80  82 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgodEKrdsdKWTgudEKrgvDFLTg
-OL,26,A|DGNTg
+OL,26,@idJUrg_rdmdISrgodEKrdsdKWTgudEKrg|DGNTg
+OL,26,A
 PN,62102
 SC,0002
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CGALICIA
-OL,3,S########### BActualizado:   31/12 04:50
+OL,3,S########### BActualizado:   31/12 10:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CAG53   MASIDE           @C 80  82 INCI
@@ -45,27 +45,26 @@ OL,13,CAC862  ORTIGUEIRA       @C 52  52 INCI
 OL,14,FCG1.5  ROIS             @F 17  17 INCI
 OL,15,COU533  VIANA DO BOLO    @C  9   9 INCI
 OL,16,FOU533  VIANA DO BOLO    @F  9   9 INCI
-OL,17,CPO403  PONTEAREAS       @C 10  10 INCI
-OL,18,FDP5903 TRAZO            @F 14  14 INCI
-OL,19,CEP0503 MORANA           @C  2   3 INCI
-OL,20,FEP0503 MORANA           @F  3   2 INCI
-OL,21,AEP5001 A CANIZA         EA  0   2 INCI
+OL,17,CDP5903 TRAZO            @C 14  14 INCI
+OL,18,FEP0503 MORANA           @F  2   3 INCI
+OL,19,CEP0503 MORANA           @C  3   2 INCI
+OL,20,EEP5001 A CANIZA         EE  0   2 INCI
+OL,21,AEP5001 A CANIZA         EA  2   0 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpDFLrd{DFLTg|DFLTg}DFLTg
-OL,26,A
+OL,26,@idJUrg_rdmdISrgpDFLrdzDFLTg{DFLTg|DFLTg
+OL,26,A}DFLTg
 PN,62103
 SC,0003
 PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
 OL,2,C]T u%e5j  A]CGALICIA
-OL,3,S########### BActualizado:   31/12 04:50
+OL,3,S########### BActualizado:   31/12 10:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,AEP5001 A CANIZA         EA  2   0 INCI
-OL,8,EOU0904 VIANA DO BOLO    EE  4   8 INCI
-OL,9,AOU0904 VIANA DO BOLO    EA  6   8 INCI
-OL,10,FLUP1611CASTROVERDE      @F109 109 INCI
-OL,11,ALUP1801CHANTADA         EA 14  14 INCI
+OL,7,AOU0904 VIANA DO BOLO    EA  4   8 INCI
+OL,8,EOU0904 VIANA DO BOLO    EE  6   8 INCI
+OL,9,CLUP1611CASTROVERDE      @C109 109 INCI
+OL,10,ELUP1801CHANTADA         EE 14  14 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgoDFLTg
+OL,26,@idJUrg_rdmdISrg

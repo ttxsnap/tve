@@ -1,47 +1,30 @@
 DE,TVE Internacional HD
-PN,42201
-SC,0001
+PN,42200
+SC,0000
 PS,8240
-CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  DMiercoles,30  INTERNACIONAL
+OL,2,T]Gtve C]  D Jueves,31    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
+OL,4,
 OL,5,C06.00GNoticias 24H.CSUB.
 OL,6,C07.00GTelediario Matinal.CSUB.
 OL,7,C08.30GLa Hora De La 1.CNR-16CSUB.
 OL,8,C10.35GMananeros 360.CNR-16CSUB.
-OL,9,C14.55GTelediario 1.CSUB.
-OL,10,C15.35GSaber Y Ganar.BTP.CSUB.
-OL,11,C16.20GCifras Y Letras.BTP.
-OL,12,C16.50GDirecto Al Grano.CNR-16
-OL,13,C18.55GLa Promesa.CNR-12
-OL,14,      Fc967.La Promesa.
-OL,15,C19.45GValle Salvaje.CNR-12
-OL,16,      Fc530.Episodio 570.
-OL,17,C20.30GAqui La Tierra.BTP.
-OL,18,C20.55GTelediario 2.CSUB.
-OL,19,C21.45GTDP 2.
-OL,20,C21.55GViaje Al Centro De La Tele (Clasi
-OL,21,      BTP.CSUB.
-OL,22,      Fc01.Historia De Una Cancion (C...
-OL,23,A]GComo ver TVE Internacional ]A  D 1/2
-OL,26,@idISr`jDGNrrpdDITwyDEJrt|dRerp~DP`rwDB
-OL,26,ADrw
-PN,42202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  DMiercoles,30  INTERNACIONAL
-OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C22.29GViaje Al Centro De La Tele (Expre
-OL,6,      BTP.CSUB.
-OL,7,      Fc45.70 Reyes De Las Versiones ...
-OL,8,C23.00GHitster: El Juego De Los Grandes
-OL,9,      BTP.
-OL,10,C00.35GLa Pequena Suiza.BNR-7
-OL,11,      Fc01.La Pequena Suiza.
-OL,12,C02.00GNoticias 24H.
-OL,23,A]GComo ver TVE Internacional ]A  D 2/2
-OL,26,@idISr`jDGNrroDP`rwrdGOTwsdISTwDBDrw
-OL,26,A
+OL,9,C14.20GTelediario 1.CSUB.
+OL,10,C15.55GSaber Y Ganar.BTP.CSUB.
+OL,11,C16.45GLa Promesa.CNR-12CSUB.
+OL,12,      Fc968.La Promesa.
+OL,13,C17.35Fc969.La Promesa..
+OL,14,C18.35GValle Salvaje.CNR-12CSUB.
+OL,15,      Fc531.Valle Salvaje.
+OL,16,C19.20Fc532.Valle Salvaje..
+OL,17,C20.15GTelediario 2.CSUB.
+OL,18,C21.45GHistorias Para No Vivir.BTP.
+OL,19,C23.00G Feliz 2027!.BTP.CSUB.
+OL,20,
+OL,21,
+OL,22,
+OL,23,A]GComo ver TVE Internacional ]A    459
+OL,24,
+OL,26,@idISr`pdDITw{dCGoPDBDrw
+FL,3FF,3FF,3FF,3FF,3FF,3FF

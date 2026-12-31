@@ -4,76 +4,78 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     G]  A]GSTAR HD   ] D]G        Wj
-OL,2,T]Gtve G]  D Jueves,31     ]Gstar HD Wj
+OL,2,T]Gtve G]  D Viernes,1     ]Gstar HD Wj
 OL,3,D]G     ]  Q,,,,,,,,,,,,D  ]G        Wj
-OL,5,C06.45GSeis Hermanas.BNR-7CSUB.
-OL,6,      Fc310.Seis Hermanas (Serie Diaria)
-OL,7,C07.50GFlash Moda Monograficos.BNR-7CSUB
-OL,8,      Fc03.Flash Moda Monograficos: A...
-OL,9,C08.29Fc04.Flash Moda Monograficos: C...
-OL,10,C08.40GDocumenta Rtve.CNR-16CSUB.
-OL,11,      Fc02.Carbon.
-OL,12,C09.35GAcacias, 38.BNR-7CSUB.
-OL,13,      Fc645.Acacias, 38.
+OL,5,C06.20GSeis Hermanas.BNR-7CSUB.
+OL,6,      Fc311.Seis Hermanas (Serie Diaria)
+OL,7,C07.25GFlash Moda Monograficos.BNR-7CSUB
+OL,8,      Fc09.Flash Moda Monografico.Man...
+OL,9,C07.48Fc10.Flash Moda Monograficos: L...
+OL,10,C08.15GHundidos.BTP.CSUB.
+OL,11,C09.05GZoom Tendencias.BTP.CSUB.
+OL,12,C09.40GAcacias, 38.BNR-7CSUB.
+OL,13,      Fc646.Acacias, 38.
 OL,14,C10.35GLa Promesa.CNR-12CSUB.
-OL,15,      Fc864.La Promesa.
-OL,16,C11.35GMe Meto En Un Jardin.BTP.CSUB.
-OL,17,C12.30GSequia.CNR-16CSUB.
-OL,18,      Fc03.Sequia.
-OL,19,C13.35GViaje Al Centro De La Tele.
-OL,20,      BTP.CSUB.
-OL,21,      Fc57.Bailad, Bailad Benditos Pa...
+OL,15,      Fc865.La Promesa.
+OL,16,C11.35GOrbita Laika.BTP.CSUB.
+OL,17,      Fc03.Viaje Alucinante Al Fondo ...
+OL,18,C12.30GBarrio Esperanza.BNR-7CSUB.
+OL,19,      Fc02.El Mono Que Estaba Solo.
+OL,20,C13.50GViaje Al Centro De La Tele.
+OL,21,      BTP.CSUB.
+OL,22,      Fc91.Especial Nino Bravo.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/3
-OL,26,@oDLXrppDN\rpqDN\rpsdGOrwydEKrtzdGOrt
-OL,26,A
+OL,26,@oDLXrppDN\rpqDN\rp
 PN,42902
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     G]  A]GSTAR HD   ] D]G        Wj
-OL,2,T]Gtve G]  D Jueves,31     ]Gstar HD Wj
+OL,2,T]Gtve G]  D Viernes,1     ]Gstar HD Wj
 OL,3,D]G     ]  Q,,,,,,,,,,,,D  ]G        Wj
-OL,5,C14.10GSeis Hermanas.BNR-7CSUB.
-OL,6,      Fc309.Seis Hermanas (Serie Diaria)
-OL,7,C15.10GAcacias, 38.BNR-7CSUB.
-OL,8,      Fc645.Acacias, 38.
-OL,9,C16.05GHundidos.BTP.CSUB.
-OL,10,C16.55GEsto Es Espana A Coruna.BTP.CSUB.
-OL,11,C17.05GSalon De Te La Moderna.CNR-12CSUB
-OL,12,      Fc253.Salon De Te La Moderna.
-OL,13,C18.05GLa Promesa.CNR-12CSUB.
-OL,14,      Fc863.La Promesa.
-OL,15,C18.55Fc864.La Promesa..
-OL,16,C20.00GBarrio Esperanza.BNR-7CSUB.
-OL,17,      Fc02.El Mono Que Estaba Solo.
-OL,18,C21.15GOrbita Laika.BTP.CSUB.
-OL,19,      Fc03.Viaje Alucinante Al Fondo ...
-OL,20,C22.10GEspana De Barrio.BNR-7CSUB.
-OL,21,      Fc02.La Vina.
+OL,5,C14.30GSeis Hermanas.BNR-7CSUB.
+OL,6,      Fc310.Seis Hermanas (Serie Diaria)
+OL,7,C15.35GAcacias, 38.BNR-7CSUB.
+OL,8,      Fc646.Acacias, 38.
+OL,9,C16.30GEspana De Barrio.BNR-7CSUB.
+OL,10,      Fc02.La Vina.
+OL,11,C17.25GSalon De Te La Moderna.CNR-12CSUB
+OL,12,      Fc254.Salon De Te La Moderna.
+OL,13,C18.30GLa Promesa.CNR-12CSUB.
+OL,14,      Fc864.La Promesa.
+OL,15,C19.20Fc865.La Promesa..
+OL,16,C20.30GEstoy Vivo.CNR-12CSUB.
+OL,17,      Fc43.Estoy Vivo.
+OL,18,C21.30GDocumenta Rtve.CNR-16CSUB.
+OL,19,      Fc02.Carbon.
+OL,20,C22.20GMe Meto En Un Jardin.BTP.CSUB.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/3
-OL,26,@rDN\TwsDEJrwQrrtdGOrwVrr|dEKTw}DHPTw
+OL,26,@qdEKTwrDHPTwsDEJrwQrrtdGOrwVrr{dGOrw
 OL,26,A
 PN,42903
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]     G]  A]GSTAR HD   ] D]G        Wj
-OL,2,T]Gtve G]  D Jueves,31     ]Gstar HD Wj
+OL,2,T]Gtve G]  D Viernes,1     ]Gstar HD Wj
 OL,3,D]G     ]  Q,,,,,,,,,,,,D  ]G        Wj
-OL,5,C23.10GZoom Tendencias.BTP.CSUB.
-OL,6,C23.30GSeis Hermanas.BNR-7CSUB.
-OL,7,      Fc313.Seis Hermanas (Serie Diaria)
-OL,8,C00.30GSalon De Te La Moderna.CNR-12CSUB
-OL,9,      Fc254.Salon De Te La Moderna.
-OL,10,C01.30GAcacias, 38.BNR-7CSUB.
-OL,11,      Fc646.Acacias, 38.
-OL,12,C02.25GLa Promesa.CNR-12CSUB.
-OL,13,      Fc865.La Promesa.
-OL,14,C03.30GEstoy Vivo.CNR-12CSUB.
-OL,15,      Fc43.Estoy Vivo.
-OL,16,C04.30GMe Meto En Un Jardin.BTP.CSUB.
-OL,17,C05.15GSalon De Te La Moderna.CNR-12CSUB
-OL,18,      Fc254.Salon De Te La Moderna.
+OL,5,C23.05GViaje Al Centro De La Tele.
+OL,6,      BTP.CSUB.
+OL,7,      Fc85.Mas 80 Y Pop Parte 1.
+OL,8,C23.40GSeis Hermanas.BNR-7CSUB.
+OL,9,      Fc314.Seis Hermanas (Serie Diaria)
+OL,10,C00.35GSalon De Te La Moderna.CNR-12CSUB
+OL,11,      Fc255.Salon De Te La Moderna.
+OL,12,C01.35GAcacias, 38.BNR-7CSUB.
+OL,13,      Fc647.Acacias, 38.
+OL,14,C02.30GLa Promesa.CNR-12CSUB.
+OL,15,      Fc866.La Promesa.
+OL,16,C03.30GAsuntos Internos.CNR-16CSUB.
+OL,17,      Fc01.Asuntos Internos Capitulo 1.
+OL,18,C04.25GOrbita Laika.BTP.CSUB.
+OL,19,      Fc04.La Ciencia Del Sexo.
+OL,20,C05.20GSalon De Te La Moderna.CNR-12CSUB
+OL,21,      Fc255.Salon De Te La Moderna.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/3
-OL,26,@pDEJrwQrrqdGOrwVrryDEJrwQrrzdGOrwVrr
-OL,26,A
+OL,26,@oDFLrprDEJrwQrrsdGOrwVrrydO_rt|DEJrwQrr
+OL,26,A}dGOrwVrr

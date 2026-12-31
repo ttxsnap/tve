@@ -4,37 +4,43 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D Jueves,31    INTERNACIONAL
+OL,2,T]Gtve C]  D Viernes,1    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C06.00GNoticias 24H.CSUB.
-OL,6,C07.00GTelediario Matinal.CSUB.
-OL,7,C08.30GLa Hora De La 1.CNR-16CSUB.
-OL,8,C10.35GMananeros 360.CNR-16CSUB.
-OL,9,C14.20GTelediario 1.CSUB.
-OL,10,C15.55GSaber Y Ganar.BTP.CSUB.
-OL,11,C16.45GLa Promesa.CNR-12CSUB.
-OL,12,      Fc968.La Promesa.
-OL,13,C17.35Fc969.La Promesa..
-OL,14,C18.35GValle Salvaje.CNR-12CSUB.
-OL,15,      Fc531.Valle Salvaje.
-OL,16,C19.20Fc532.Valle Salvaje..
-OL,17,C20.15GTelediario 2.CSUB.
-OL,18,C21.45GHistorias Para No Vivir.BTP.CSUB.
-OL,19,C23.00GRTVE Casa De La Musica Especial F
-OL,20,      BTP.
-OL,21,C23.35GCampanadas 2026/27.BTP.CSUB.
+OL,5,C06.20GNochevieja A Cachitos 2026.
+OL,6,      BTP.CSUB.
+OL,7,C09.30G Feliz 2027!.BTP.CSUB.
+OL,8,C11.15GConciertos De La Orquesta Filarmo
+OL,9,      BTP.CSUB.
+OL,10,C13.35GIncreible 2026.BTP.CSUB.
+OL,11,      Fc01.Increible 2026.
+OL,12,C14.55GTelediario 1.CSUB.
+OL,13,C15.50GGarcia Y Garcia.BNR-7CSUB.
+OL,14,      Fc01.Garcia Y Garcia.
+OL,15,C17.25GQue Baje Dios Y Lo Vea.BNR-7CSUB.
+OL,16,      Fc01.Que Baje Dios Y Lo Vea.
+OL,17,C19.00GViaje Al Centro De La Tele.
+OL,18,      BTP.CSUB.
+OL,19,      Fc51.A 70 Por Hora.
+OL,20,C19.40GMe Has Invitado A Bailar: Dani Fe
+OL,21,      BTP.CSUB.
 OL,23,A]GComo ver TVE Internacional ]A  D 1/2
-OL,26,@idISr`pdDITwDBDrw
+OL,26,@idISr`odCGoPDBDrw
 PN,42302
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D Jueves,31    INTERNACIONAL
+OL,2,T]Gtve C]  D Viernes,1    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C00.10GFeliz 2027.BTP.CSUB.
-OL,6,C04.10GCampanadas Fin De Ano Canarias 20
+OL,5,C20.55GTelediario 2.CSUB.
+OL,6,C21.55GCifras Y Letras Especiales.
 OL,7,      BTP.CSUB.
-OL,8,C04.40GFeliz 2027.BTP.CSUB.
+OL,8,C22.45GCunados.BNR-7CSUB.
+OL,9,      Fc01.Cunados.
+OL,10,C00.15GLo Nunca Visto.CNR-12CSUB.
+OL,11,      Fc01.Lo Nunca Visto.
+OL,12,C01.45GMaking Of Desposados.CNR-16CSUB.
+OL,13,      Fc01.Making Of Desposados.
+OL,14,C02.00GNoticias 24H.CSUB.
 OL,23,A]GComo ver TVE Internacional ]A  D 2/2
-OL,26,@idISr`nDMZTwDBDrw
+OL,26,@idISr`pdDITwqdFMTwDBDrw

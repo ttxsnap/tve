@@ -20,7 +20,7 @@ OL,14, Central,  especialmente  en la plana de
 OL,15, Lleida.    Temperaturas    minimas   en
 OL,16, descenso  ligero en los Pirineos, y con
 OL,17, cambios ligeros en el resto; maximas en
-OL,18, ligero  ascenso  en  el  suroeste de la
+OL,18, ligero  ascenso  en  el  suroeste.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, BarcelonaA15F  9 W5GLleida     A12F  3
 OL,21, Sabadell A14F  4 W5GS.D'Urgel  A10F  2
@@ -50,12 +50,12 @@ OL,14, ligero   descenso;  maximas  en  ligero
 OL,15, ascenso   en   la   divisoria   de  los
 OL,16, Pirineos, Valle de Aran, Ampurdan y sur
 OL,17, de Tarragona, y sin cambios o en ligero
-OL,18, descenso en el resto. Heladas debiles a
+OL,18, descenso en el resto.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, BarcelonaA15F  9 W5GLleida     A10F  2
 OL,21, Sabadell A13F  3 W5GS.D'Urgel  A 8F  2
 OL,22, Figueres A16F  5 W5GReus       A15F  6
 OL,23, Girona   A15F  2 W5GTarragona  A16F  8
 OL,26,@jDSfrgndACrpoDIRrrpdM[rpfrptdRerpuDHPrt
-OL,26,AvDKVrpxDKVrp`rpzDP`rr
+OL,26,AvDKVrpxDKVrp`rp
 FL,100,100,100,100,1FF,1FF

@@ -51,11 +51,11 @@ OL,15, litros  en  12  horas. Cota de nieve en
 OL,16, ascenso   de   1000   a   1800  metros.
 OL,17, Temperaturas minimas en ascenso ligero,
 OL,18, mas  acusado  en el litoral. Maximas en
-OL,19, ascenso  que  sera  notable en la mitad
+OL,19, ascenso.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aviles   A15F 10 W5GLangreo    A15F  6
 OL,22, Cangas   A10F  6 W5GLlanes     A18F  9
 OL,23, Gijon    A17F 10 W5GOviedo     A14F  9
 OL,26,@jDSfrgpDSfrprdISrrsDBDrpJrpuDGNrtydGOrt
-OL,26,AzDABrp_rp{DIRrp}dBErrDBDrw
+OL,26,AzDABrp_rp}dBErrDBDrw
 FL,100,100,100,100,1FF,1FF
