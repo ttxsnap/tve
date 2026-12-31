@@ -5,7 +5,7 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   31/12 11:30
+OL,3,S########### BActualizado:   31/12 17:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA2     CORNELLA LLOBREGABC609 606 INCI
@@ -32,7 +32,7 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CCATALUNA
-OL,3,S########### BActualizado:   31/12 11:30
+OL,3,S########### BActualizado:   31/12 17:50
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CL500   LA VALL BOI      AC 19  15 NEVA
@@ -40,6 +40,5 @@ OL,8,EGI400  TOSES            EE  3   4 NEVA
 OL,9,AGI400  TOSES            EA  3   4 INCI
 OL,10,FBV1201 OLESA MONTSERRAT @F  2   3 INCI
 OL,11,ABV4031 CASTELLAR N'HUG  EA 11  26 INCI
-OL,12,FC1413a SENTMENAT        @F 31  31 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,26,@idJUrg_rdjDJTTgmdISrgoDIRrd

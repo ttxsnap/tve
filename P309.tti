@@ -20,12 +20,12 @@ OL,14, 12  horas.  Nevadas debiles en cotas en
 OL,15, torno  a 1000 metros en la Cordillera y
 OL,16, donde  se podran alcanzar acumulados de
 OL,17, 2  cm  en cotas en torno a 1100 metros.
-OL,18, Temperaturas  minimas con poco cambio.
+OL,18, Temperaturas  minimas con pocos cambios
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A12F  5 W5GTorrelavegaA12F  8
-OL,21, Potes    A 9F  2 W5GReinosa    A 7F -2
-OL,22, S.VicenteA12F  7 W5GSantander  A13F  9
-OL,23, Castro   A12F  7 W5G
+OL,20, Cabezon  A11F  5 W5GTorrelavegaA12F  8
+OL,21, Potes    A 9F  3 W5GReinosa    A 6F -3
+OL,22, S.VicenteA11F  8 W5GSantander  A13F  9
+OL,23, Castro   A11F  7 W5G
 OL,26,@jDSfrgndBErrertpDSfrprDEJrrfrpsDIRrtarp
 OL,26,AfrpudBErpvDKVrrxdGOrpzDHPrt|DCFrw
 FL,100,100,100,100,1FF,1FF
@@ -38,24 +38,24 @@ OL,2, ]P|l4|l4|0|h||4|l4|l4|l4|h<|QPREDICCION
 OL,3,A]Pb1n5o j5 n5n1n1j=G01/ene/27
 OL,4, ]P/.%/*%/ / *% /*%/.%/*%/*%/Q,,,,,,,,,
 OL,5, Cielos  cubiertos  excepto de madrugada
-OL,6, que habra intervalos nubosos. Probables
-OL,7, brumas   y   nieblas   en   el  extremo
-OL,8, occidental.     No     se     descartan
-OL,9, precipitaciones  debiles que podran ser
-OL,10, mas  probables e intensas en el extremo
-OL,11, oriental al final del dia. Temperaturas
-OL,12, minimas  con pocos cambios o en ascenso
-OL,13, ligero. Maximas en ascenso, mas acusado
-OL,14, en  la  mitad  norte.  Heladas  debiles
-OL,15, extensas   en  el  cuadrante  suroeste.
-OL,16, Vientos del suroeste y oeste, moderados
-OL,17, con   rachas   muy   fuertes  en  zonas
-OL,18, expuestas  del litoral.
+OL,6, que  habra  intervalos  nubosos.  No se
+OL,7, descartan   brumas   y  nieblas  en  el
+OL,8, extremo  sur. Probables precipitaciones
+OL,9, debiles   dispersas   y  chubascos  que
+OL,10, continuan  desde el dia anterior siendo
+OL,11, persistentes  y que de madrugada podran
+OL,12, alcanzar   acumulados   en  el  extremo
+OL,13, oriental  de  20  litros  en  12  horas
+OL,14, siendo  en  general las precipitaciones
+OL,15, mas   probables   e   intensas  en  los
+OL,16, extremos  oriental  y  occidental de la
+OL,17, region  en  la  segunda  mitad del dia.
+OL,18, Cota  de nieve en ascenso de 900 a 2000
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Cabezon  A15F  5 W5GTorrelavegaA16F  7
-OL,21, Potes    A11F  2 W5GReinosa    A 8F -3
-OL,22, S.VicenteA16F  7 W5GSantander  A16F 10
-OL,23, Castro   A15F  8 W5G
-OL,26,@jDSfrgndDIrpqdISrrbrprDABrpsDLXrttDABrt
-OL,26,AuDEJrp^rpvDQbrr|DCFrw
+OL,20, Cabezon  A15F  6 W5GTorrelavegaA15F  8
+OL,21, Potes    A11F  3 W5GReinosa    A 7F -3
+OL,22, S.VicenteA16F  8 W5GSantander  A16F 10
+OL,23, Castro   A15F  9 W5G
+OL,26,@jDSfrgnDEJrpqDABrrrDKVrtsDSfrpwDABrpydB
+OL,26,AErwert|DCFrw
 FL,100,100,100,100,1FF,1FF

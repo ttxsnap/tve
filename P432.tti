@@ -3,11 +3,13 @@ PN,43200
 SC,0000
 PS,8240
 OL,1,C]MDCine en TVE ]C  La 2     ]DJueves
+OL,2,
 OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4, EL WESTERN DE LA 2.
 OL,5,CFECHA EMISION:G31 DICIEMBRECHORA:G11:45
 OL,6,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,7,D]MG     Yo soy vuestro verdugo
+OL,8,
 OL,9,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,10,CANO:G(1969)   (ITALIA)  CDURACION:G99'
 OL,11,CDIRECCION:GAnthony Ascott.
@@ -23,7 +25,5 @@ OL,20,Ges el ladron, mientras  que Sartana en-
 OL,21,Gcuentra al verdadero culpable.
 OL,22,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,BNR-7.CSubtitulada.
-OL,24,
 OL,26,@mDFLrgrDABTg`rgsDDHrgwdISrpyDN\rwzDCFrr
 OL,26,ARrr{DEJrp|dEKrw
-FL,3FF,3FF,3FF,3FF,3FF,3FF

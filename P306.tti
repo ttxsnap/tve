@@ -20,7 +20,7 @@ OL,14, mediterraneo,  en descenso en el resto.
 OL,15, Las  minimas se produciran al final del
 OL,16, dia en amplias zonas. Heladas debiles a
 OL,17, moderadas   en   puntos   del  interior
-OL,18, oriental. Vientos flojos a moderados.
+OL,18, oriental. Vientos flojos a moderados de
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Almeria  A18F  8 W5GHuelva     A17F  7
 OL,21, Cadiz    A16F 11 W5GJaen       A12F  7
@@ -50,11 +50,11 @@ OL,14, oriental,  donde podrian ser moderadas.
 OL,15, Vientos     flojos    variables,    con
 OL,16, predominio   de  la  componente  oeste.
 OL,17, Poniente   moderado   en   el   litoral
-OL,18, mediterraneo  y extremo oriental.
+OL,18, mediterraneo  y extremo oriental por la
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Almeria  A17F  7 W5GHuelva     A17F  4
+OL,20, Almeria  A17F  7 W5GHuelva     A17F  5
 OL,21, Cadiz    A15F  8 W5GJaen       A13F  3
-OL,22, Cordoba  A14F  0 W5GMalaga     A19F  6
+OL,22, Cordoba  A14F -1 W5GMalaga     A19F  6
 OL,23, Granada  A13F  1 W5GSevilla    A17F  4
 OL,26,@jDSfrgpDABrtWrpqDRdrptDABrrvDKVrtzdDIrp
 OL,26,A|DCFrt}DABrpWrr~DABrwVrp

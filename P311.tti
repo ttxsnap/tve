@@ -19,7 +19,7 @@ OL,13, moderado o notable descenso en montana,
 OL,14, y ligero o sin cambios en el resto. Las
 OL,15, minimas se alcanzaran al final del dia.
 OL,16, Heladas debiles o moderadas. Viento del
-OL,17, oeste y noroeste, tendiendo a suroeste.
+OL,17, oeste y noroeste, tendiendo a suroeste,
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,19, Avila    A 7F -1 W5GSegovia    A 7F  0
 OL,20, Burgos   A 7F -1 W5GSoria      A 8F -1
@@ -38,23 +38,24 @@ OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
 OL,3, ]Pb1  /|/    , j5j?~5   D01/ene/27
 OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
 OL,5, Intervalos  nubosos  tendiendo a nuboso
-OL,6, por  el  noroeste,  con precipitaciones
-OL,7, ocasionales    en   la   Cantabrica   y
-OL,8, Sanabria,  sobre todo por la tarde, sin
-OL,9, descartar  alguna dispersa al final del
-OL,10, dia en el resto de sistemas montanosos.
-OL,11, La cota de nieve subira progresivamente
-OL,12, desde  los 1000 hasta unos 1800 metros.
+OL,6, por el noroeste, con precipitaciones en
+OL,7, la  Cantabrica  y  Sanabria, sobre todo
+OL,8, por  la  tarde,  sin  descartar  alguna
+OL,9, dispersa  al  final del dia en el resto
+OL,10, de  sistemas  montanosos.  La  cota  de
+OL,11, nieve  subira progresivamente desde los
+OL,12, 1200    hasta    unos    2000   metros.
 OL,13, Temperaturas  sin  cambios o maximas en
 OL,14, ligero   ascenso   en  zonas  altas  de
 OL,15, montana.  Heladas debiles, moderadas en
-OL,16, montana.     Viento    del    suroeste.
+OL,16, montana.     Viento    del    suroeste,
+OL,17, aumentando  de  intensidad  durante  la
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,19, Avila    A 8F -1 W5GSegovia    A 6F  0
+OL,19, Avila    A 9F -1 W5GSegovia    A 7F -1
 OL,20, Burgos   A 8F -1 W5GSoria      A 6F -1
 OL,21, Leon     A 8F  2 W5GValladolid A 8F  0
 OL,22, Palencia A 8F  0 W5GZamora     A 8F  1
-OL,23, SalamancaA 7F -1 W5G
-OL,26,@jDSfrgoDO^rprDABrtbTwsdKWrpudO_rpwDCFTw
-OL,26,ATrrxDCFTw{d@Ar`}dACrw
+OL,23, SalamancaA 8F -1 W5G
+OL,26,@jDSfrgodDIrpqDMZrtrDJTTwsdFMrpudO_rpwDC
+OL,26,AFTwTrrxDCFTw{d@Ar`}dACrw
 FL,100,100,100,100,1FF,1FF

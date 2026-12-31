@@ -3,11 +3,13 @@ PN,43500
 SC,0000
 PS,8240
 OL,1,C]MDCine en TVE ]C  La 1     ]DViernes
+OL,2,
 OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4, SESION DE TARDE.
 OL,5,CFECHA EMISION:G  G1 ENERO  CHORA:G19:20
 OL,6,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,7,D]MG        Todos estan bien
+OL,8,
 OL,9,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,10,CANO:G(2009)   (EE.UU.)  CDURACION:G100'
 OL,11,CDIRECCION:GKirk Jones.
@@ -23,7 +25,5 @@ OL,20, lidad de  sus vidas  nada tiene que ver
 OL,21, con lo que el imaginaba...
 OL,22,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,CNR-7. Subtitulada.
-OL,24,
 OL,26,@ldBErgmDFLrgodJUrprDABTg`rgsDDHrg}DFLrr
 OL,26,A
-FL,3FF,3FF,3FF,3FF,3FF,3FF

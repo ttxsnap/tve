@@ -7,10 +7,10 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
 OL,3,D]Qb1n5oj=jn1j=*-|   G31/dic/26
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,5, En el norte de las islas montanosas asi
-OL,6, como   en  Lanzarote  y  Fuerteventura,
+OL,5, En  el  norte  de las islas montanosas,
+OL,6, asi  como en Lanzarote y Fuerteventura,
 OL,7, nuboso con probables lluvias debiles en
-OL,8, general  o  moderada.  En  el  resto de
+OL,8, general  o  moderadas.  En  el resto de
 OL,9, vertientes,   intervalos   nubosos  que
 OL,10, aumentan  a nuboso durante la tarde con
 OL,11, baja  probabilidad  de  lluvia  debil y
@@ -22,12 +22,12 @@ OL,16, podra  dar algun intervalo de fuerte en
 OL,17, las vertientes sureste y noroeste de la
 OL,18, provincia occidental.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A21F 15 W5GLas Palmas A21F 18
-OL,21, P.RosarioA20F 16 W5GS.S.Gomera A22F 18
+OL,20, Arrecife A21F 15 W5GLas Palmas A22F 18
+OL,21, P.RosarioA21F 15 W5GS.S.Gomera A22F 19
 OL,22, S.C.PalmaA20F 17 W5GTenerife   A22F 17
-OL,23, Valverde A18F 14 W5G
-OL,26,@jDSfrgmdO_TwgrtodO_rrsDQbrrudGOrzvDABrp
-OL,26,AwDN\rtxdBErpOrz
+OL,23, Valverde A15F 12 W5G
+OL,26,@jDSfrgmDQbTwndACrtodO_rrsDQbrrudGOrzvDA
+OL,26,ABrpwDN\rtxdBErpOrz
 FL,100,100,100,100,1FF,1FF
 PN,30802
 SC,0002
@@ -37,23 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
 OL,3,D]Qb1n5oj=jn1j=*-|   G01/ene/27
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,6, En  el  norte  de las islas montanosas,
-OL,7, nuboso  con  probables  lluvia  debil o
-OL,8, moderada,     principalmente    durante
-OL,9, primera mitad del dia y principio de la
-OL,10, tarde.  En  Lanzarote  y Fuerteventura,
-OL,11, asi  como  en  el  resto de vertientes,
-OL,12, intervalos nubosos sin descartar lluvia
-OL,13, debil.  Temperaturas con pocos cambios.
-OL,14, Viento   del   nordeste   moderado  con
-OL,15, intervalos  de fuerte principalmente en
-OL,16, las  vertientes sureste y noroeste, asi
-OL,17, como en zonas altas.
+OL,5, En  el  norte  de las islas montanosas,
+OL,6, nuboso  con probables lluvias debiles o
+OL,7, moderadas,    principalmente    durante
+OL,8, primera mitad del dia y principio de la
+OL,9, tarde.  En  Lanzarote  y Fuerteventura,
+OL,10, asi  como  en  el  resto de vertientes,
+OL,11, intervalos     nubosos     con     baja
+OL,12, probabilidad  de  alguna lluvia debil y
+OL,13, ocasional.  Temperaturas sin cambios, o
+OL,14, minimas  en ligero ascenso y maximas en
+OL,15, ligero  descenso.  Viento  del nordeste
+OL,16, moderado   con   intervalos  de  fuerte
+OL,17, principalmente    en   las   vertientes
+OL,18, sureste  y  noroeste, asi como en zonas
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A20F 17 W5GLas Palmas A20F 18
-OL,21, P.RosarioA20F 17 W5GS.S.Gomera A22F 18
-OL,22, S.C.PalmaA17F 16 W5GTenerife   A20F 18
-OL,23, Valverde A17F 14 W5G
-OL,26,@jDSfrgnDQbTwoDQbrrqDJTrtsdACrtuDABrrxdS
-OL,26,Agrt
+OL,20, Arrecife A20F 16 W5GLas Palmas A21F 18
+OL,21, P.RosarioA20F 17 W5GS.S.Gomera A22F 17
+OL,22, S.C.PalmaA19F 16 W5GTenerife   A21F 17
+OL,23, Valverde A15F 12 W5G
+OL,26,@jDSfrgmDQbTwnDP`rrpDJTrtrdACrttDQbrrvDA
+OL,26,ABrt_rpzdLYrt
 FL,100,100,100,100,1FF,1FF

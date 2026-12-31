@@ -6,14 +6,10 @@ OL,1,D]P5 R`|,|0|0|h<,$|,, G
 OL,2,T]Gtve P5 R*}p~%+jup0sp G31/12/2026
 OL,3,T///////*///////////////////////////////
 OL,4,C]A         SORTEO TRIPLEX (JUEVES)
-OL,5,A ]GSORTEO 1 \A]G 12:00   \A]G 14:00   \
-OL,6,B ]MD0 2 1   \B]MD- - -   \B]MD- - -   \
-OL,7,
-OL,8,
-OL,9,       A]G 17:00   \A]G 21:15   \
-OL,10,      \B]MD- - -   \B] D- - -   \
-OL,11,
-OL,12,
+OL,5,A ]GSORTEO 1 \A]GSORTEO 2 \A]GSORTEO 3 \
+OL,6,B ]MD0 2 1   \B]MD4 8 8   \B]MD7 6 1   \
+OL,9,       A]GSORTEO 4 \A]G 21:15   \
+OL,10,      \B]MD6 9 3   \B] D- - -   \
 OL,13,D]G     CATEGORIA DE LOS PREMIOS
 OL,14, 1 Tres cifras y mismo orden....150,00 E
 OL,15,F2 Tres cifras y orden distinto..10,00 E
@@ -23,6 +19,7 @@ OL,18,F4 Las dos ultimas cifras y
 OL,19,F  en el mismo orden..............2,00 E
 OL,20, 5 La primera cifra...............0,50 E
 OL,21,F6 La ultima cifra................0,50 E
+OL,22,
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,AEXTRAS DE LA ONCEBNUEVOS SORTEOS
 OL,26,@udGOrdzdEKrz}DCFrz

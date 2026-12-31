@@ -9,20 +9,20 @@ OL,3,A]Pn1n5  , n5,1, /l4  G31/dic/26
 OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
 OL,6, Intervalos  nubosos  tendiendo  por  la
 OL,7, manana   a  predominio  de  cielo  poco
-OL,8, nuboso.  En Menorca por la noche, no se
-OL,9, descarta  alguna  precipitacion  debil,
-OL,10, ocasional   y   aislada.   Temperaturas
-OL,11, nocturnas  en  ascenso  y  diurnas  con
-OL,12, pocos  cambios  o  en  ligero descenso.
-OL,13, Viento  moderado  del  suroeste girando
-OL,14, por la manana a noroeste, con rachas de
-OL,15, 50  a  70  km/h  en  la  cara sur de la
-OL,16, sierra de Tramontana.
+OL,8, nuboso.  Por  la noche, probabilidad de
+OL,9, alguna precipitacion debil, ocasional y
+OL,10, aislada en Menorca y sin descartarla en
+OL,11, Pitiusas.   Temperaturas  nocturnas  en
+OL,12, ascenso  y  diurnas con pocos cambios o
+OL,13, en ligero descenso. Viento moderado del
+OL,14, suroeste   girando   por  la  manana  a
+OL,15, noroeste, con rachas de 50 a 70 km/h en
+OL,16, la sierra de Tramontana.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Ibiza    A17F 10 W5GP.Mallorca A17F 11
 OL,22, LlucmajorA17F 10 W5GMenorca    A17F 11
 OL,23, Mahon    A16F 11 W5GSa Pobla   A18F  8
-OL,26,@jDSfrgodACTwqDO^rwcrrvDEJTwDBDrw
+OL,26,@jDSfrgodACTwqdISrwWrrvdPaTwDBDrw
 FL,100,100,100,100,1FF,1FF
 PN,31902
 SC,0002
@@ -36,13 +36,15 @@ OL,6, Predominio  de  cielo  poco nuboso, con
 OL,7, algun  intervalo nuboso de madrugada en
 OL,8, Menorca  donde no se descartaria alguna
 OL,9, precipitacion    debil,   ocasional   y
-OL,10, aislada.    Temperaturas    en   ligero
-OL,11, descenso.  Viento moderado del noroeste
-OL,12, girando  por  la tarde a suroeste y con
-OL,13, intervalos de fuerte por la noche.
+OL,10, aislada. Temperaturas minimas en ligero
+OL,11, a moderado descenso y maximas con pocos
+OL,12, cambios.  Viento  moderado del noroeste
+OL,13, girando  por  la tarde a suroeste y con
+OL,14, intervalos de fuerte por la noche.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Ibiza    A15F  8 W5GP.Mallorca A16F  9
 OL,22, LlucmajorA16F  9 W5GMenorca    A16F  9
 OL,23, Mahon    A15F  9 W5GSa Pobla   A16F  6
-OL,26,@jDSfrgoDBDrzpdO_rtqDFLrwSrrDBDrw
+OL,26,@jDSfrgoDBDrzpdO_rtqDFLrwSrrrDLXrtsDLXrp
+OL,26,ADBDrw
 FL,100,100,100,100,1FF,1FF

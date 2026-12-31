@@ -20,14 +20,14 @@ OL,14, 1000-1200  metros  en Alcaraz y Segura.
 OL,15, Temperaturas  en  descenso, esperandose
 OL,16, las  minimas  al final del dia. Heladas
 OL,17, debiles  dispersas  en  las  provincias
-OL,18, occidentales.
+OL,18, occidentales  y mas generalizadas en el
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Albacete A12F  0 W5GTarancon   A11F  1
 OL,21, C.Real   A12F  1 W5GGuadalajaraA10F  0
 OL,22, Cuenca   A10F -2 W5GToledo     A12F  0
 OL,23, PuertollaA11F  0 W5GTalavera R.A12F  1
 OL,26,@jDSfrgpDJTrw^rrqdCGrttdACTwwDQbrpxdCGrt
-OL,26,A]rtyDABrr|dM[rw
+OL,26,A]rtyDABrrzDIRrp|dM[rw
 FL,100,100,100,100,1FF,1FF
 PN,31002
 SC,0002
@@ -37,25 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]P|l h4 |l |0xh<4|04|lh44|l UPREDICCION
 OL,3,E]Pb j5 n moj=5o5bj=5n G01/ene/27
 OL,4, ]P/.(*-$/* / **%%/ %/.*%%/* U,,,,,,,,,
-OL,5, Poco  nuboso  con  intervalos  de nubes
-OL,6, altas,  y  de nubes bajas en los valles
-OL,7, occidentales,  aumentando  de  oeste  a
-OL,8, este  al  final  del  dia,  a  nuboso o
-OL,9, cubierto.   No   se   descarta   alguna
-OL,10, precipitacion  muy  debil  en  forma de
-OL,11, nieve   en   zonas  altas  del  Sistema
-OL,12, Central. Temperaturas minimas en ligero
-OL,13, descenso y maximas sin cambios, excepto
-OL,14, un   ligero   descenso  en  los  valles
-OL,15, occidentales.      Heladas      debiles
-OL,16, generalizadas  moderadas en zonas altas
-OL,17, de  la  mitad  oriental.  Viento  flojo
-OL,18, variable  al  principio.
+OL,5, En  los  sistemas  Central  e  Iberico,
+OL,6, cielos nubosos y cubiertos con brumas y
+OL,7, nieblas    matinales    y   vespertinas
+OL,8, asociadas.   En  el  resto,  intervalos
+OL,9, nubosos,  en su mayoria de nubes altas,
+OL,10, aumentando  al final del dia a nuboso y
+OL,11, cubierto. Brumas y nieblas dispersas al
+OL,12, final  del  dia  en  Guadalajara, en el
+OL,13, norte  de  Cuenca  y  en  las  zonas de
+OL,14, montana  del  resto  de  la  Comunidad.
+OL,15, Temperaturas  minimas  en descenso, mas
+OL,16, acusado   en   Toledo  y  Ciudad  Real.
+OL,17, Temperaturas  maximas en aumento en las
+OL,18, sierras   de   Segura   y  Alcaraz,  en
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Albacete A12F -2 W5GTarancon   A10F  0
-OL,21, C.Real   A 9F -2 W5GGuadalajaraA10F -2
-OL,22, Cuenca   A 9F -4 W5GToledo     A12F -1
-OL,23, PuertollaA10F -1 W5GTalavera R.A12F -2
-OL,26,@jDSfrgpDLXrtrDFLrwVrrtDLXrtudFMrpwDQbrr
-OL,26,A|dM[rw
+OL,20, Albacete A13F -1 W5GTarancon   A10F  0
+OL,21, C.Real   A10F  0 W5GGuadalajaraA11F -1
+OL,22, Cuenca   A10F -2 W5GToledo     A12F  0
+OL,23, PuertollaA10F -2 W5GTalavera R.A12F -1
+OL,26,@jDSfrgmDQbrrqDKVrtrdM[rttDGNrtvDCFTwwDH
+OL,26,APrtfrpyDHPrp|dM[rw
 FL,100,100,100,100,1FF,1FF

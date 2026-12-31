@@ -20,7 +20,7 @@ OL,14, oeste  del sistema Iberico de Zaragoza,
 OL,15, y  Pirineos,  y sin cambios o en ligero
 OL,16, ascenso   en   el   resto;  maximas  en
 OL,17, descenso  en  los  tercios sur y norte,
-OL,18, que  puede  ser  notable.
+OL,18, que  puede  ser  notable;  en el resto,
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Huesca   A 9F  3 W5GTeruel     A 9F -3
 OL,21, Jaca     A 7F  2 W5GCalatayud  A 9F  0
@@ -37,25 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]Pppp`pp ppp`pp0  (%p0`0    PREDICCION
 OL,3,A]Pwjs5wjc1jk5?~5    G01/ene/27
 OL,4,C]P/'/*/#$/'/*/,%*/.%/%+%    Q,,,,,,,,,
-OL,5, Cielo nuboso en el tercio norte, y poco
-OL,6, nuboso en el resto, con precipitaciones
-OL,7, debiles  en  el  Pirineo,  que seran en
-OL,8, forma  de  nieve por encima de 900-1000
-OL,9, m,  subiendo  la  cota  por  la tarde a
-OL,10, 1400-1600    m,    con    acumulaciones
-OL,11, significativas    en    la   divisoria.
-OL,12, Temperaturas  minimas  sin cambios o en
-OL,13, ligero   descenso;  maximas  en  ligero
-OL,14, ascenso   en   la   divisoria   de  los
-OL,15, Pirineos,  y  en  el  tercio  sur de la
-OL,16, region,  y  sin  cambios  o  en  ligero
-OL,17, descenso en el resto. Heladas debiles a
-OL,18, moderadas  en  los  Pirineos.
+OL,5, Cielo  nuboso en el tercio norte y poco
+OL,6, nuboso   en   el   resto.   Se  esperan
+OL,7, precipitaciones   en   el   Pirineo   y
+OL,8, Prepirineo, que seran en forma de nieve
+OL,9, por  encima de 900-1100 m, subiendo por
+OL,10, la   tarde   a   1400-1600   m   y  con
+OL,11, acumulaciones   significativas   en  el
+OL,12, Pirineo     occidental.    Temperaturas
+OL,13, minimas   sin   cambios   o  en  ligero
+OL,14, descenso;  maximas en ligero ascenso en
+OL,15, la  mitad sur y sin cambios o en ligero
+OL,16, descenso en el norte. Heladas debiles a
+OL,17, moderadas  en  los  Pirineos  y  en  el
+OL,18, sistema  Iberico,  que  se extenderan a
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Huesca   A 8F  2 W5GTeruel     A12F -4
-OL,21, Jaca     A 6F  2 W5GCalatayud  A 9F  1
+OL,20, Huesca   A 7F  1 W5GTeruel     A12F -3
+OL,21, Jaca     A 6F  1 W5GCalatayud  A10F  0
 OL,22, Alcaniz  A14F  3 W5GDaroca     A10F -1
 OL,23, MontalbanA11F  0 W5GZaragoza   A13F  3
-OL,26,@jdRergoDABrrcrptDHPrtuDKVrpxdBErwyDP`rr
+OL,26,@jdRergpDJTrpuDABrtvdFMrpxDP`rrzDFLrrdrp
 OL,26,A~dBETwDDHrp
 FL,100,100,100,100,1FF,1FF
