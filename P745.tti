@@ -6,7 +6,6 @@ OL,1,D]MGELECCIONES GENERALES  ]A29 NOV 2026
 OL,3,MC                  Lleida   4 Diputados
 OL,5,D]
 OL,6,\MDatos oficiales       100,00 Escrutado
-OL,7,
 OL,8,\  73,19 Partici.        26,80 Abstenc.
 OL,9,\   1,34 Blanco           1,22 Nulo
 OL,10,
@@ -24,4 +23,5 @@ OL,21,AFO           0  0,28FPACMA       0  0,7
 OL,22,APCTC         0  0,15GESCONS EN B 0  0,2
 OL,23,Q,,,,,,,,^,,,S,,,,,,,,,,,,Q,,,,,,,,,,,,,
 OL,24,
+OL,26,@
 FL,100,100,100,100,1FF,1FF

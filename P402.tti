@@ -5,7 +5,6 @@ PS,8240
 OL,1,D]     G]  A]G  LA 1    ]      T?905
 OL,2,T]Gtve  ]D   Jueves, 31        T7 j55
 OL,3,D]G     ]  Q,,,,,,,,,,,,       T *y5
-OL,4,
 OL,5,C15.55GSesion de navidad. BTP.CSUB.
 OL,6,      FTu a Londres y yo a California.
 OL,7,F      (p.432)
@@ -17,7 +16,7 @@ OL,12,C20.15GTelediario 2.CSUB.ELSE.
 OL,13,      G-Incluye Teledeporte 2.CSUB.ELSE
 OL,14,
 OL,15,C20.45GResumen del ano 2026.CSUB.ELSE.
-OL,16,C21.50GHistoria "pa" no vivir.BTP.CSUB.
+OL,16,C21.50GHistoria "pa" no vivir.BTPCSUBAAD
 OL,17,
 OL,18,C23.00G Feliz 2027!CSUB.ELSE.
 OL,19,      FLa casa de la musica.AAD.

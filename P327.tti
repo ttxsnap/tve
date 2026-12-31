@@ -6,25 +6,20 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 31/12 hasta 08:00 UTC del 01/01
+OL,4,D]Cel 31/12 hasta 20:00 UTC del 01/01
 OL,6,FGRAN SOL:
-OL,7,GW o NW 7 o 8, amainando a 6 o 7 por  la
-OL,8,Gtarde, arreciando a 8 o  9,  localmente
-OL,9,G10, desde el oeste, a partir de la  no-
-OL,10,Gche. Muy gruesa o arbolada, disminuyen-
-OL,11,Gdo temporalmente a gruesa o muy gruesa.
-OL,12,GMar de fondo del W o NW de  4  a  6  m.
-OL,13,GAguaceros.
-OL,15,FFINISTERRE:
-OL,16,GW o NW 6 o 7, amainando a 5 o 6 por  la
-OL,17,Gtarde, arreciando a W 7 o 8 en el norte
-OL,18,Gde madrugada. Gruesa o muy gruesa, dis-
-OL,19,Gminuyendo a fuerte marejada en el  sur.
-OL,20,GMar de fondo del NW de 5 a 7 m disminu-
-OL,21,Gyendo a 4 a 5 m. Aguaceros ocasionales.
+OL,7,GCiclonico, principalmente W o NW,  7  a
+OL,8,G10, localmente 11, amainando a NW 5 a 7
+OL,9,Ga partir del mediodia. Muy gruesa o ar-
+OL,10,Gbolada, localmente montanosa,  disminu-
+OL,11,Gyendo gradualmente a  gruesa  o  fuerte
+OL,12,Gmarejada a partir del mediodia.  Tempo-
+OL,13,Gralmente mar de fondo del W o NW de 4 a
+OL,14,G7 m. Aguaceros.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/7
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rphdFMr`
+OL,26,@kdLYrw]rpodBErwqDJTrtrdLYTwtdN]rthdFMr`
+OL,26,A
 FL,329,100,100,100,7FF,6FF
 PN,32702
 SC,0002
@@ -33,23 +28,24 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 31/12 hasta 08:00 UTC del 01/01
-OL,6,FAZORES:
-OL,7,GE o SE 3 a 5, rolando a Componente S, y
-OL,8,Gamainando a Variable Anticiclonico 1  a
-OL,9,G3 en el este a partir de la tarde.  Ma-
-OL,10,Grejadilla o marejada. Mar de fondo  del
-OL,11,GNW de 3 a 4 m en el este. Lluvias.
-OL,13,FCANTABRICO:
-OL,14,GW o NW 6 o 7, localmente 8 en  el  sur,
-OL,15,Garreciando a W  8  o  9  de  madrugada.
-OL,16,GGruesa o muy gruesa, aumentando a arbo-
-OL,17,Glada de madrugada. Mar de fondo del  NW
-OL,18,Gde 4 a 5 m aumentando a 5 a 7 m.  Agua-
-OL,19,Gceros.
+OL,4,D]Cel 31/12 hasta 20:00 UTC del 01/01
+OL,6,FFINISTERRE:
+OL,7,GEn el norte: W 6 o 7 arreciando  tempo-
+OL,8,Gralmente a 8 al avanzar  la  madrugada.
+OL,9,GGruesa aumentando a muy gruesa,  local-
+OL,10,Gmente arbolada en el extremo  nordeste.
+OL,11,GEn el sur: W 4 o 5 arreciando a 6  o  7
+OL,12,Gde norte a sur a partir  de  la  madru-
+OL,13,Ggada.  Fuerte  marejada  aumentando   a
+OL,14,Ggruesa. Ambas zonas: Mar de  fondo  del
+OL,15,GNW de 4 a 6 m. Aguaceros.
+OL,17,FAZORES:
+OL,18,GVariable, anticiclonico, 1 a 4.  Rizada
+OL,19,Ga marejada. Al principio  en  el  este,
+OL,20,Gmar de fondo del N o NW de 3 m.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/7
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rppDO^rwudBEr`hdFMr`
+OL,26,@kdLYrw]rpzdISrwhdFMr`
 FL,329,100,100,100,7FF,6FF
 PN,32703
 SC,0003
@@ -58,22 +54,22 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 31/12 hasta 08:00 UTC del 01/01
-OL,6,FSAO VICENTE:
-OL,7,GComponente N 5 o 6, ocasionalmente 4 en
-OL,8,Gel sureste, amainando a N o NE 4 o 5 de
-OL,9,Gmadrugada. Fuerte marejada, salvo mare-
-OL,10,Gjada en el sureste. Mar de fondo del NW
-OL,11,Gde 3 a 5 m aumentando a 4 a 6 m  en  el
-OL,12,Goeste. Aguaceros ocasionales  al  prin-
-OL,13,Gcipio.
-OL,15,FCADIZ:
-OL,16,GN o NW 4 o 5, amainando a componente  N
-OL,17,G3 o 4 de  madrugada.  Marejada.  Lluvia
-OL,18,Gocasional al principio.
+OL,4,D]Cel 31/12 hasta 20:00 UTC del 01/01
+OL,6,FCANTABRICO:
+OL,7,GW 6 o 7 arreciando a W o SW  8  o  9  a
+OL,8,Gpartir de la madrugada.  Gruesa  aumen-
+OL,9,Gtando a muy gruesa o arbolada a  partir
+OL,10,Gde la madrugada. Mar de fondo del NW de
+OL,11,G4 a 6 m. Aguaceros.
+OL,13,FSAO VICENTE:
+OL,14,GN 5 o 6 amainando a 3 a 5 a  partir  de
+OL,15,Gla madrugada. Marejada o fuerte mareja-
+OL,16,Gda disminuyendo a marejadilla o mareja-
+OL,17,Gda a partir de  la  madrugada.  Mar  de
+OL,18,Gfondo del NW de 4 a 5 m.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/7
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rpwDABr`hdFMr`
+OL,26,@kdLYrw]rpndBEr`hdFMr`
 FL,329,100,100,100,7FF,6FF
 PN,32704
 SC,0004
@@ -82,19 +78,20 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 31/12 hasta 08:00 UTC del 01/01
-OL,6,FESTRECHO:
-OL,7,GW o NW 3 a 5. Marejadilla  o  marejada.
-OL,8,GLluvia ocasional al principio.
-OL,10,FCANARIAS:
-OL,11,GN o NE 4 o 5, localmente 6 entre islas,
-OL,12,Garreciando principalmente a NE 5 o 6  a
-OL,13,Gpartir de madrugada.  Marejada,  aumen-
-OL,14,Gtando a fuerte marejada desde el norte.
-OL,15,GAguaceros ocasionales en el norte.
+OL,4,D]Cel 31/12 hasta 20:00 UTC del 01/01
+OL,6,FCADIZ:
+OL,7,GN o NW 4 o 5 amainando a 3 o 4 a partir
+OL,8,Gde la manana. Marejadilla o marejada.
+OL,10,FESTRECHO:
+OL,11,GComponente W 3 a 5. Marejadilla  o  ma-
+OL,12,Grejada.
+OL,14,FCANARIAS:
+OL,15,GNE 5 o 6. Marejada o  fuerte  marejada.
+OL,16,GMar de fondo del N o NW de 3 m. Aguace-
+OL,17,Gros ocasionales.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/7
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rphdFMr`
+OL,26,@kdLYrw]rpnDABr`pdDITwhdFMr`
 FL,329,100,100,100,7FF,6FF
 PN,32705
 SC,0005
@@ -103,22 +100,22 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 31/12 hasta 08:00 UTC del 01/01
+OL,4,D]Cel 31/12 hasta 20:00 UTC del 01/01
 OL,6,FALBORAN:
-OL,7,GW 5 o 6, desde la noche amainando a 3 a
-OL,8,G5 y localmente Variable al noreste. Ma-
-OL,9,Grejada o fuerte marejada disminuyendo a
-OL,10,Gmarejadilla o marejada. Areas de  regu-
-OL,11,Glar al principio.
+OL,7,GW 3 a 5 y localmente  Variable  al  no-
+OL,8,Greste, todo arreciando a W 5 o 6  desde
+OL,9,Gla tarde. Marejadilla o marejada,  tem-
+OL,10,Gporalmente fuerte marejada al principio
+OL,11,Gy al final.
 OL,13,FPALOS:
-OL,14,GW 4 a 6, desde la noche amainando a W o
-OL,15,GNW 3 a 5 y local  Variable  en  extremo
-OL,16,Geste. Marejada o fuerte marejada dismi-
-OL,17,Gnuyendo a marejadilla o marejada. Agua-
-OL,18,Gceros hasta la tarde.
+OL,14,GW o NW 3 a 5 y local Variable en extre-
+OL,15,Gmo este, rolando todo a SW desde medio-
+OL,16,Gdia y arreciando a 5 o 6 desde la  tar-
+OL,17,Gde. Marejadilla o marejada aumentando a
+OL,18,Gmarejada o fuerte marejada.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 5/7
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rpnDCFr`rdLYr`hdFMr`
+OL,26,@kdLYrw]rpnDCFr`xDABrthdFMr`
 FL,329,100,100,100,7FF,6FF
 PN,32706
 SC,0006
@@ -127,21 +124,20 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 31/12 hasta 08:00 UTC del 01/01
+OL,4,D]Cel 31/12 hasta 20:00 UTC del 01/01
 OL,6,FARGELIA:
-OL,7,GW o SW 5 o 6, amainando a W o NW 3 a  5
-OL,8,Gdesde el oeste desde la tarde. Marejada
-OL,9,Go fuerte marejada.  Localmente  aguace-
-OL,10,Gros.
+OL,7,GW o NW 3 a 5, rolando a W  o  SW  desde
+OL,8,Gmediodia y arreciando a 5 o 6 desde  la
+OL,9,Gtarde. Marejada o fuerte marejada.  Lo-
+OL,10,Gcalmente aguaceros hasta la manana.
 OL,12,FBALEARES:
-OL,13,GW o NW 4 a 6, arreciando  temporalmente
-OL,14,Ga NW 5 a 7 desde la tarde hasta la  ma-
-OL,15,Gdrugada, excepto al suroeste.  Marejada
-OL,16,Go fuerte marejada, temporalmente  grue-
-OL,17,Gsa.
+OL,13,GNW 4 a 6, local 7 al principio, rolando
+OL,14,Ga W o SW 5 o 6 desde mediodia. Marejada
+OL,15,Go fuerte marejada, temporalmente  grue-
+OL,16,Gsa.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 6/7
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rphdFMr`
+OL,26,@kdLYrw]rppdCGrtrdO_TwvDN\rthdFMr`
 FL,329,100,100,100,7FF,6FF
 PN,32707
 SC,0007
@@ -150,12 +146,15 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 31/12 hasta 08:00 UTC del 01/01
+OL,4,D]Cel 31/12 hasta 20:00 UTC del 01/01
 OL,6,FLEON:
 OL,7,GW o NW 5 a 7, amainando a W o SW 4 a  6
-OL,8,Gal final. Fuerte marejada o gruesa dis-
-OL,9,Gminuyendo a marejada al final.
+OL,8,Gdesde  la  madrugada,  desde  la  tarde
+OL,9,Garreciando a 5 o 6 y ocasionalmente  7.
+OL,10,GFuerte marejada o  gruesa  disminuyendo
+OL,11,Gtemporalmente a marejada. Areas de  re-
+OL,12,Ggular.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 7/7
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rpndACrghdFMr`
+OL,26,@kdLYrw]rpndACrgsdM[r`hdFMr`
 FL,329,100,100,100,7FF,6FF

@@ -2,15 +2,16 @@ DE,TVE Internacional HD
 PN,29100
 SC,0000
 PS,8240
+OL,1,
 OL,2,D]G * * * CORDILLERA CANTABRICA * * *
 OL,3,F]DALTO CAMPOO  \       FTel.942 779 222
 OL,4,   RC  PG    KM.C   >   GUso turistico
 OL,5,F]DFUENTES DE INVIERNO \FTel.985 959 106
-OL,6,   RC  PG    KM.C   >   GUso turistico
+OL,6,  5RC10PG   7KM.C 10>40 GPolvo-dura.
 OL,7,F]DLEITARIEGOS  \       FTel.987 490 350
 OL,8,   RC  PG    KM.C   >   GUso turistico
 OL,9,F]DSAN ISIDRO  \C       FTel.902 474 376
-OL,10,  9RC10PG 8,8KM.C 15>50 GDura
+OL,10,  7RC10PG 8,8KM.C 15>50 GPolvo
 OL,11,F]DVALGRANDE-PAJARES  \ FTel.985 957 097
 OL,12,   RC  PG    KM.C   >   GUso turistico
 OL,13,F]DMANZANEDA  \         FTel.988 309 080
@@ -25,6 +26,7 @@ OL,21,   RC  PG    KM.CC  >   GUso turistico
 OL,22,B]AKm:Dkilometros de circuitos marcados
 OL,23,B]DR=RemontesAP=Pistas abiertas
 OL,24,
-OL,26,@jdLYr`lDJTbm`rtnDJTbm`rtpDJTbm`rtrDJTbm
-OL,26,AtDJTbm`rtvDJTbm`rtyDJTbm`rt{DJTbm`rt|dE
-OL,26,BKrd}DJTbm`rt~DEJrw
+OL,26,@jdLYr`lDJTbm`rtnDJTbmpDJTbm`rtrDJTbmtDJ
+OL,26,ATbm`rtvDJTbm`rtyDJTbm`rt{DJTbm`rt|dEKrd
+OL,26,B}DJTbm`rt~DEJrw
+FL,5FF,5FF,5FF,5FF,5FF,5FF

@@ -6,7 +6,6 @@ OL,1,D]MGELECCIONES GENERALES  ]A29 NOV 2026
 OL,3,MC               Tarragona   6 Diputados
 OL,5,D]
 OL,6,\MDatos oficiales       100,00 Escrutado
-OL,7,
 OL,8,\  75,31 Partici.        24,68 Abstenc.
 OL,9,\   1,14 Blanco           1,09 Nulo
 OL,10,
@@ -24,4 +23,5 @@ OL,21,APACMA        0  0,67FPDeCAT-E-Ci 0  0,6
 OL,22,AFO           0  0,27GFO          0  0,1
 OL,23,Q,,,,,,,,^,,,S,,,,,,,,,,,,Q,,,,,,,,,,,,,
 OL,24,
+OL,26,@
 FL,100,100,100,100,1FF,1FF

@@ -6,7 +6,6 @@ OL,1,D]MGELECCIONES GENERALES  ]A29 NOV 2026
 OL,3,MC               Barcelona  32 Diputados
 OL,5,D]
 OL,6,\MDatos oficiales       100,00 Escrutado
-OL,7,
 OL,8,\  78,25 Partici.        21,74 Abstenc.
 OL,9,\   1,21 Blanco           0,84 Nulo
 OL,10,
@@ -24,4 +23,5 @@ OL,21,AD21          0  0,35FPDeCAT-E-Ci 0  0,9
 OL,22,AFO           0  0,33GFO          0  0,2
 OL,23,Q,,,,,,,,^,,,S,,,,,,,,,,,,Q,,,,,,,,,,,,,
 OL,24,
+OL,26,@
 FL,100,100,100,100,1FF,1FF
