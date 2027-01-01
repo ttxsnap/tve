@@ -14,20 +14,20 @@ OL,8, por  la  tarde,  sin  descartar  alguna
 OL,9, dispersa  al  final del dia en el resto
 OL,10, de  sistemas  montanosos.  La  cota  de
 OL,11, nieve  subira progresivamente desde los
-OL,12, 1200    hasta    unos    2000   metros.
-OL,13, Temperaturas  sin  cambios o maximas en
-OL,14, ligero   ascenso   en  zonas  altas  de
-OL,15, montana.  Heladas debiles, moderadas en
-OL,16, montana.     Viento    del    suroeste,
-OL,17, aumentando  de  intensidad.
+OL,12, 1200 hasta unos 2000 metros. Temperatu-
+OL,13, ras sin cambios o maximas en ligero as-
+OL,14, censo en zonas altas  de montana. Hela-
+OL,15, das  debiles,  moderadas  en   montana.
+OL,16, Viento del suroeste, aumentando de  in-
+OL,17, tensidad.
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,19, Avila    A 9F -1 W5GSegovia    A 7F -1
 OL,20, Burgos   A 8F -1 W5GSoria      A 6F -1
 OL,21, Leon     A 8F  2 W5GValladolid A 8F  0
 OL,22, Palencia A 8F  0 W5GZamora     A 8F  1
 OL,23, SalamancaA 8F -1 W5G
-OL,26,@jDSfrgodDIrpqDMZrtrDJTTwsdFMrpudO_rpwDC
-OL,26,AFTwTrrxDCFTw{d@Ar`}dACrw
+OL,26,@jDSfrgodDIrpqDMZrtrDJTTwsdFMrpuDJTrpvdO
+OL,26,A_TwwdCGrreTw{d@Ar`}dACrw
 FL,100,100,100,100,1FF,1FF
 PN,31102
 SC,0002
@@ -37,26 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
 OL,3, ]Pb1  /|/    , j5j?~5   D02/ene/27
 OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
-OL,5, Nuboso    o   cubierto,   tendiendo   a
-OL,6, intervalos  nubosos en el interior, con
-OL,7, precipitaciones     que    seran    mas
-OL,8, frecuentes  en  zonas de montana, sobre
-OL,9, todo en la Cantabrica, donde podran ser
-OL,10, persistentes.    La   cota   de   nieve
-OL,11, descendera  hasta unos 1200-1000 metros
-OL,12, al  final  del dia en la mitad norte, y
-OL,13, hasta   los  1400  metros  en  la  sur.
-OL,14, Temperaturas   en   ligero  o  moderado
-OL,15, ascenso, menos las minimas en el tercio
-OL,16, noroccidental,   que   variaran   poco.
-OL,17, Heladas  debiles  en  zonas de montana.
+OL,5, Nuboso  o  cubierto con precipitaciones
+OL,6, debiles   a   moderadas,   pueden   ser
+OL,7, persistentes   en   zonas  de  montana,
+OL,8, especialmente en las del norte. La cota
+OL,9, de  nieve,  1800 a 2000 metros, bajando
+OL,10, al  final  del  dia a 1100 y 1200 en el
+OL,11, norte   y   1400  y  1600  en  el  sur.
+OL,12, Temperaturas  en  ascenso,  excepto  en
+OL,13, algunas  zonas  del  norte,  puede  ser
+OL,14, notable  en las minimas en el suroeste.
+OL,15, Heladas  debiles  al  final  del dia en
+OL,16, zonas  de montana del norte. Viento del
+OL,17, suroeste  al oeste y noroeste moderado.
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,19, Avila    A10F  2 W5GSegovia    A10F  2
-OL,20, Burgos   A11F  1 W5GSoria      A 9F  2
-OL,21, Leon     A12F  3 W5GValladolid A11F  4
-OL,22, Palencia A12F  2 W5GZamora     A12F  5
-OL,23, SalamancaA11F  2 W5G
-OL,26,@jDSfrgodO_rpfrppdO_TwqDHPrpbrpsDEJrptdH
-OL,26,AQrtwdJUrtxDO^rpydEKrreTw{d@Ar`}dACrw
-OL,26,B
+OL,19, Avila    A11F  4 W5GSegovia    A 9F  4
+OL,20, Burgos   A11F  3 W5GSoria      A10F  3
+OL,21, Leon     A12F  4 W5GValladolid A11F  4
+OL,22, Palencia A12F  3 W5GZamora     A12F  7
+OL,23, SalamancaA11F  5 W5G
+OL,26,@jDSfrgnDABrrodReTwrDIRrtvDIRrtwdEKrrcrt
+OL,26,AxDHPTw{d@Ar`}dACrw
 FL,100,100,100,100,1FF,1FF

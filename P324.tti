@@ -33,18 +33,19 @@ OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
 OL,6, Cielos  muy  nubosos  o  cubiertos, con
 OL,7, probables    precipitaciones    debiles
 OL,8, ocasionales   en  las  sierras  por  la
-OL,9, tarde.  Temperaturas minimas en ascenso
-OL,10, salvo en descenso en el entorno del Mar
-OL,11, Menor; maximas en ascenso en el litoral
-OL,12, y  en  descenso en el interior. Heladas
-OL,13, debiles   en   el   Noroeste.   Vientos
-OL,14, moderados   de  componente  oeste,  con
-OL,15, intervalos    fuertes,    con    rachas
-OL,16, ocasionalmente  muy fuertes en la mitad
-OL,17, occidental y en el Altiplano.
+OL,9, tarde.  Temperaturas  minimas en ligero
+OL,10, descenso  en  el entorno del Mar Menor,
+OL,11, en  ascenso  en el resto, notable en la
+OL,12, mitad  norte;  maximas en ascenso en el
+OL,13, litoral  y  en descenso en el interior.
+OL,14, Heladas debiles en el Noroeste. Vientos
+OL,15, moderados   de  componente  oeste,  con
+OL,16, intervalos   fuertes,  con  rachas  que
+OL,17, podran ser ocasionalmente muy fuertes.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA20F  5 W5GYecla      A13F  4
-OL,23, Murcia   A20F  6 W5GLorca      A17F  4
+OL,22, CartagenaA20F  5 W5GYecla      A14F  4
+OL,23, Murcia   A20F  6 W5GLorca      A17F  5
 OL,24,ATEMPERATURAS EN LAS CC.AA.
-OL,26,@jDSfrgoDQbrrqdKWrtsdDIrpuDABrr
+OL,26,@jDSfrgoDQbrrqDLXrttdHQrpvDEJrrydBErp
+OL,26,A
 FL,325,100,100,100,1FF,1FF

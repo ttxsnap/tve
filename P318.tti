@@ -21,11 +21,11 @@ OL,15, persistente.  Cota  de nieve en ascenso
 OL,16, de 1000 a 2000 metros al final del dia.
 OL,17, Temperaturas  minimas en ascenso ligero
 OL,18, salvo  en  montana  de Ourense donde no
-OL,19, habra   cambios.   Maximas en  ascenso.
+OL,19, habra   cambios.   Maximas  en  ascenso
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A15F 11 W5GOurense    A12F  7
-OL,22, Santiago A13F  8 W5GPontevedra A13F 10
-OL,23, Lugo     A10F  5 W5GVigo       A15F 12
+OL,21, A Coruna A15F 11 W5GOurense    A11F  6
+OL,22, Santiago A12F  8 W5GPontevedra A13F  8
+OL,23, Lugo     A10F  5 W5GVigo       A14F 10
 OL,26,@jDSfrgoDIRrrpDBDrp^rzfrtrdO_rttDSfrwvdI
 OL,26,ASrw]rpxdRertyDHPrtzdHQTw{dBErpUrp}dCGTw
 OL,26,B
@@ -38,25 +38,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
 OL,3,F]T(4n5  j5 j5n5        A02/ene/27
 OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
-OL,5, Cielos  cubiertos  excepto al final del
-OL,6, dia  que  tendremos intervalos de nubes
-OL,7, bajas  y  medias.  Probables  brumas  y
-OL,8, nieblas en zonas altas. Precipitaciones
-OL,9, debiles  y  moderadas generalizadas que
-OL,10, continuan  desde el dia anterior siendo
-OL,11, persistentes    y   pudiendo   alcanzar
-OL,12, acumulados  de  40  a  60  litros en 12
-OL,13, horas  en  la  primera  mitad  del  dia
-OL,14, excepto  en Ourense y Sur de Lugo donde
-OL,15, los     acumulados    seran    menores.
-OL,16, Localmente se podrian llegar a acumular
-OL,17, hasta   100   litros  durante  todo  el
-OL,18, episodio.   Temperaturas   minimas   en
-OL,19, descenso ligero.
+OL,5, Cielos  cubiertos.  Probables  brumas y
+OL,6, nieblas en zonas altas. Precipitaciones
+OL,7, debiles  y  moderadas,  generalizadas y
+OL,8, persistentes,  que  continuan  desde el
+OL,9, dia  anterior.  Acumulados  de hasta 80
+OL,10, litros en 12 horas en el interior de La
+OL,11, Coruna  y Pontevedra y de entre 40 y 60
+OL,12, en el resto de la Comunidad. Localmente
+OL,13, podrian   superarse   los   100  litros
+OL,14, durante  todo el episodio. Por la tarde
+OL,15, la  cota  de  nieve bajara hasta quedar
+OL,16, ubicada  en  unos  1200-1300  metros al
+OL,17, final   del   dia.  La  acumulacion  de
+OL,18, precipitacion   podria   favorecer   el
+OL,19, deshielo en las zonas con acumulaciones
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A16F 11 W5GOurense    A14F  7
-OL,22, Santiago A14F  7 W5GPontevedra A15F  9
-OL,23, Lugo     A11F  5 W5GVigo       A15F 10
-OL,26,@jDSfrgnDABrtqDABrrrdCGrzVrtuDSfrtwDMZrp
-OL,26,AxdISrtzdN]rt}dCGTw
+OL,21, A Coruna A15F 11 W5GOurense    A14F  8
+OL,22, Santiago A14F  8 W5GPontevedra A14F  9
+OL,23, Lugo     A11F  5 W5GVigo       A15F 11
+OL,26,@jDSfrgoDABrrpdM[rzqDABrtsdBETwudBErtwDM
+OL,26,AZrpyDHPrtbrwzDFLrwUrt}dCGTw
 FL,100,100,100,100,1FF,1FF

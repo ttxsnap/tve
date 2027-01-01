@@ -3,6 +3,36 @@ PN,49801
 SC,0001
 PS,8240
 CT,8,T
+OL,1,D]P5 R`|,|0|0|h<,$|,, GVIERNES
+OL,2,T]Gtve P5 R*}p~%+jup0sp G01/01/2027
+OL,3,T///////*///////////////////////////////
+OL,4,W<,,,,,,,,,,,|,,,,,,,,,,,,|,,,,,,,,,,,,|
+OL,5,W5CNUMEROC1oW CNUMEROC2oW CNUMEROC3oW
+OL,6,D]MG98.577  D\]G 29.117  D\]G 10.456
+OL,8,Qppppppppppppppppppppppppppppppppppppppp
+OL,9,A]G  Premios SORTEO EXTRA DE NAVIDAD
+OL,10,D]C5 cifras primer numero...G600.000,00
+OL,11,D]C5   "    segundo numero...G60.000,00
+OL,12,D]C5   "    tercer numero....G30.000,00
+OL,13,D]C5   "  extraciones 4 a 153...G100,00
+OL,14,D]C5   "  ant/post 1er numero...G600,00
+OL,15,D]C5   "  ant/post 2o  numero...G450,00
+OL,16,D]C5   "  ant/post 3er numero...G300,00
+OL,17,D]C4   "    primer numero.......G750,00
+OL,18,D]C3   "    primer numero........G75,00
+OL,19,D]C3   "  ultimas 2o y 3o numero.G30,00
+OL,20,D]C2   "  ultimas 1o,2o,3o numeroG30,00
+OL,21,D]CA la ultima cifra 1er numero..G15,00
+OL,22, ]D ANota:DEn un mismo cupon no son
+OL,23, ]D  acumulables dos o mas premiosD 1/3
+OL,26,@mDBDrjKouQrjXou^rjeourDJTrzsdJUrztDJTrz
+OL,26,AvDLXrzwDJTouXrzxDLXrzyDJTrzzDJTrz{DEJrz
+OL,26,BSouXou[rz|DEJrzSouVouYou\rz}DDHrzZrz~DM
+OL,26,CZrwDLXrp
+PN,49802
+SC,0002
+PS,8240
+CT,8,T
 OL,1,D]P5    R `|,|0 |0h4 |,, h<,$
 OL,2,T]Gtve P5    R *}p~% #o5 pp jwq0
 OL,3,T///////*///////////////////////////////
@@ -18,37 +48,8 @@ OL,16,  46.994    112          77.935    095
 OL,18,  56.204    105          88.571    025
 OL,20,  56.579    003
 OL,22, ]ANota:DEn un mismo cupon no son
-OL,23, ]Dacumulables dos o mas premios.A  1/3
+OL,23, ]Dacumulables dos o mas premios.A  2/3
 OL,26,@ldJUrrmdDIrjqdACrjZrj~DLXrwDKVrp
-PN,49802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]P5R`|,|0 |0h4 |,, h<,$
-OL,2,T]Gtve P5R*}p~% #o5 pp jwq0C11/11/26
-OL,3,T///////*///////////////////////////////
-OL,4,C]AEXTRAORDINARIODRELACION DE PREMIOS
-OL,5,T|||||||||||||||||||||||||||||||||||||||
-OL,6,D]C Al numero + serie..G11.000.000,00
-OL,7,D]  5    "    del 2o    "... 2.500,00
-OL,8,D]C 5 cifras y serie segunda
-OL,9,D]C  extraccion..........G1.000.000,00
-OL,10,D]
-OL,11,D]C 5 cifras a las segundas
-OL,12,D]C  extracciones............G2.000,00
-OL,13,D]
-OL,14,D]C 5 ultimas del 1o premioG50.000,00
-OL,15,D]C 4    "     "   "    "...G1.200,00
-OL,16,D]C 3    "     "   "    ".....G120,00
-OL,17,D]C 2    "     "   "    "......G12,00
-OL,18,D]C Ultima cifra        ".......G6,00
-OL,19,D]  5    "    del 3o    ".   1.200,00
-OL,20,T///////////////////////////////////////
-OL,21, ]ANota:DEn un mismo cupon no son
-OL,22, ]Dacumulables dos o mas premios.A  2/3
-OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@lDLXrgndDIrzoDJTouqdFMrwvdCGrzTouzdBErj
-OL,26,A{DJTou}DLXrw~DKVrp
 PN,49803
 SC,0003
 PS,8240

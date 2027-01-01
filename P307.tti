@@ -37,12 +37,12 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]Pppp`pp ppp`pp0  (%p0`0    PREDICCION
 OL,3,A]Pwjs5wjc1jk5?~5    G02/ene/27
 OL,4,C]P/'/*/#$/'/*/,%*/.%/%+%    Q,,,,,,,,,
-OL,5, Cielo  nuboso  con precipitaciones, que
-OL,6, fuera del Pirineo seran dispersas. Cota
-OL,7, de nieve en 1600-1800 m, que bajara por
-OL,8, la  tarde  hasta situarse en 600-800 m,
+OL,5, Cielo    nuboso   con   precipitaciones
+OL,6, generalizadas.  Cota  de  nieve  en  el
+OL,7, Pirineo  en 1600-1800 m, que bajara por
+OL,8, la  tarde  hasta  situarse  en  900  m,
 OL,9, cuando   la   acumulacion   podra   ser
-OL,10, significativa  por  encima de unos 1200
+OL,10, significativa  por  encima de unos 1400
 OL,11, m.  Temperaturas  minimas  en  ascenso,
 OL,12, salvo  en  el  Pirineo,  y  maximas  en
 OL,13, ascenso,  excepto en el tercio sur. Las
@@ -52,11 +52,10 @@ OL,16, debiles   en   el   Pirineo  y  sistema
 OL,17, Iberico.  Viento moderado en general de
 OL,18, componente  oeste.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Huesca   A10F  3 W5GTeruel     A11F  0
-OL,21, Jaca     A 8F  1 W5GCalatayud  A11F  4
-OL,22, Alcaniz  A16F  5 W5GDaroca     A10F  2
-OL,23, MontalbanA12F  2 W5GZaragoza   A15F  6
-OL,26,@jdRergnDKVrpodQcrpqDLXrwarpsDJTrttDO^rp
-OL,26,AvDHPrtcrpwdO_rpxDABrrydACrr~dBETwDDHrp
-OL,26,B
+OL,20, Huesca   A11F  4 W5GTeruel     A11F  0
+OL,21, Jaca     A 8F  1 W5GCalatayud  A12F  4
+OL,22, Alcaniz  A16F  5 W5GDaroca     A11F  3
+OL,23, MontalbanA12F  2 W5GZaragoza   A15F  7
+OL,26,@jdRergodQcrpqDLXrwarpsDJTrttDO^rpvDHPrt
+OL,26,AcrpwdO_rpxDABrrydACrr~dBETwDDHrp
 FL,100,100,100,100,1FF,1FF

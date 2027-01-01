@@ -4,26 +4,22 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA7: Barcelona - Cadiz
-OL,3,S########### BActualizado:   01/01 11:20
+OL,3,S########### BActualizado:   01/01 17:40
+OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CV  TORRENT              @C344 344 INCI
-OL,8,FV  TORRENT              @F344 344 INCI
-OL,9,CV  L'OLLERIA            @C410 408 INCI
-OL,10,FA  ALCOI/ALCOY          @F449 449 INCI
-OL,11,CA  CREVILLENT           @C527 528 INCI
-OL,12,FA  CREVILLENT           @F528 527 INCI
-OL,13,CA  CREVILLENT           @C528 529 INCI
-OL,14,FA  CREVILLENT           @F529 532 INCI
-OL,15,CA  S.ISIDRO             @C532 529 INCI
-OL,16,EA  COX                  EE541 541 INCI
+OL,7,CV  L'OLLERIA            @C410 408 INCI
+OL,8,FA  CREVILLENT           @F527 528 INCI
+OL,9,CA  CREVILLENT           @C528 527 INCI
+OL,10,FA  CREVILLENT           @F528 529 INCI
+OL,11,CA  CREVILLENT           @C529 532 INCI
+OL,12,FA  S.ISIDRO             @F532 529 INCI
+OL,13,AA  COX                  EA541 541 INCI
+OL,14,FMU LORCA                @F622 622 INCI
+OL,15,CAL ALMERIA              @C792 792 INCI
+OL,16,FMA VELEZ-MALAGA         @F964 964 INCI
 OL,17,CCA S.ROQUE              @C1102 1120 IN
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,24,
-OL,26,@idJUrg]rdjdO_rpmdHQrg
+OL,26,@idJUrg]rdjdO_rpmdHQrgwdDIrdxdBErbKr`
+OL,26,A
 FL,1FF,1FF,1FF,1FF,1FF,1FF

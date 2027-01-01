@@ -42,20 +42,20 @@ OL,6, medias,  con  precipitaciones debiles a
 OL,7, moderadas  dispersas,  mas  probables e
 OL,8, intensas   en   las   sierras  Beticas.
 OL,9, Temperaturas    minimas    en   ascenso
-OL,10, generalizado; maximas en descenso en el
-OL,11, interior  oriental,  en  ascenso  en el
-OL,12, litoral  mediterraneo  occidental y con
-OL,13, pocos  cambios  en  el  resto.  Heladas
-OL,14, debiles   en   el   interior  oriental.
-OL,15, Vientos  moderados de componente oeste,
-OL,16, con   intervalos   fuertes   y   rachas
-OL,17, ocasionalmente muy fuertes en el tercio
-OL,18, oriental.   Poniente   fuerte.
+OL,10, generalizado,   notable  en  el  tercio
+OL,11, norte;   maximas   en  descenso  en  el
+OL,12, interior  oriental  y  en ascenso en el
+OL,13, resto.  Heladas  debiles en el interior
+OL,14, oriental.    Vientos    moderados    de
+OL,15, componente    oeste,   con   intervalos
+OL,16, fuertes  y  rachas  ocasionalmente  muy
+OL,17, fuertes en el tercio oriental. Poniente
+OL,18, fuerte en el Estrecho.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Almeria  A19F  9 W5GHuelva     A19F  8
 OL,21, Cadiz    A17F 13 W5GJaen       A13F  7
 OL,22, Cordoba  A15F  4 W5GMalaga     A19F 10
-OL,23, Granada  A12F  2 W5GSevilla    A20F  7
-OL,26,@jDSfrgnDP`rrodLYrppdParrqDIRrtrDHPrptDI
-OL,26,ARrpvDABrr|DCFrt}DABrpWrr~DABrwVrp
+OL,23, Granada  A12F  3 W5GSevilla    A20F  7
+OL,26,@jDSfrgnDP`rrodLYrppdParrqDIRrtsdEKrpudI
+OL,26,ASrr|DCFrt}DABrpWrr~DABrwVrp
 FL,100,100,100,100,1FF,1FF

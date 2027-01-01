@@ -22,10 +22,10 @@ OL,16, moderado   con   intervalos  de  fuerte
 OL,17, principalmente    en   las   vertientes
 OL,18, sureste  y  noroeste.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A20F 16 W5GLas Palmas A21F 18
-OL,21, P.RosarioA20F 17 W5GS.S.Gomera A22F 17
-OL,22, S.C.PalmaA19F 16 W5GTenerife   A21F 17
-OL,23, Valverde A15F 12 W5G
+OL,20, Arrecife A21F 15 W5GLas Palmas A20F 18
+OL,21, P.RosarioA20F 17 W5GS.S.Gomera A22F 19
+OL,22, S.C.PalmaA19F 15 W5GTenerife   A21F 17
+OL,23, Valverde A17F 13 W5G
 OL,26,@jDSfrgmDQbTwnDP`rrpDJTrtrdACrttDQbrrvDA
 OL,26,ABrt_rp
 FL,100,100,100,100,1FF,1FF
@@ -37,25 +37,24 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
 OL,3,D]Qb1n5oj=jn1j=*-|   G02/ene/27
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,5, En     Lanzarote    y    Fuerteventura,
-OL,6, intervalos    nubosos   de   madrugada,
-OL,7, tendiendo a poco nuboso o despejado. En
-OL,8, el   norte   y   este   de   las  islas
-OL,9, montanosas,   cielo   nuboso  con  baja
-OL,10, probabilidad   de   lluvias  debiles  y
-OL,11, ocasionales  durante  la  primera mitad
-OL,12, del dia, tendiendo a intervalos nuboso.
-OL,13, En   el   resto,   intervalos   nubosos
+OL,5, En Lanzarote y Fuerteventura,  interva-
+OL,6, los  nubosos de  madrugada, tendiendo a
+OL,7, poco nuboso o despejado.  En el norte y
+OL,8, este de  las  islas  montanosas, cielos
+OL,9, nubosos con baja  probabilidad  de llu-
+OL,10, vias  debiles  y ocasionales durante la
+OL,11, primera mitad del dia, mas probables en
+OL,12, La Palma, tendiendo  a intervalos nubo-
+OL,13, sos.  En el  resto, intervalos  nubosos
 OL,14, tendiendo a poco nuboso o despejado por
-OL,15, la   tarde.   Temperaturas  maximas  en
-OL,16, ligero  a moderado ascenso, salvo en El
-OL,17, Hierro  y  La  Palma  donde  se esperan
-OL,18, pocos cambios; minimas sin cambios.
+OL,15, la  tarde. Temperaturas minimas con po-
+OL,16, cos cambios; maximas en ligero ascenso,
+OL,17, moderado en zonas de interior.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A21F 16 W5GLas Palmas A21F 18
-OL,21, P.RosarioA21F 17 W5GS.S.Gomera A22F 17
-OL,22, S.C.PalmaA20F 16 W5GTenerife   A21F 17
-OL,23, Valverde A16F 12 W5G
-OL,26,@jDSfrgqDCFTwrdO_rrtDCFrtwDO^rpzdHQrt
+OL,20, Arrecife A20F 15 W5GLas Palmas A22F 19
+OL,21, P.RosarioA21F 17 W5GS.S.Gomera A23F 18
+OL,22, S.C.PalmaA20F 15 W5GTenerife   A22F 17
+OL,23, Valverde A17F 13 W5G
+OL,26,@jDSfrgpdM[TwrDDHrrsDJTrtYrpwDMZrtxdGOrp
 OL,26,A
 FL,100,100,100,100,1FF,1FF
