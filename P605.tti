@@ -4,11 +4,10 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA4: Madrid - Cadiz
-OL,3,S########### BActualizado:   01/01 05:20
-OL,4,
+OL,3,S########### BActualizado:   01/01 11:20
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CTO SESENA               @C 45  45 INCI
+OL,7,CM  ARANJUEZ             @C 51  51 INCI
 OL,8,FSE SEVILLA              @F531 534 INCI
 OL,9,CSE SEVILLA              @C531 534 INCI
 OL,10,FSE SEVILLA              @F531 534 INCI
@@ -26,4 +25,5 @@ OL,21,
 OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,
-OL,26,@idJUrg]rdjDN\rpmdHQrgoDDHTg
+OL,26,@idJUrg]rdjDN\rpmdHQrg
+FL,1FF,1FF,1FF,1FF,1FF,1FF

@@ -4,43 +4,38 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GAMERICA  C]Dtve
-OL,2,T]Gtve C]  D Jueves,31    INTERNACIONAL
+OL,2,T]Gtve C]  D Viernes,1    INTERNACIONAL
 OL,3,D]G    C]Q  ,,,,,,,,,,,,
-OL,5,C06.30GCine.BNR-7CSUB.
-OL,6,      Fc01.La Pequena Suiza.
-OL,7,C08.00GTelediario Matinal.CSUB.
-OL,8,C08.30GLa Hora De La 1.CNR-16CSUB.
-OL,9,C10.35GMananeros 360.CNR-16CSUB.
-OL,10,C14.20GTelediario 1.CSUB.
-OL,11,C15.55GUn Pais Magico.BTP.CSUB.
-OL,12,C16.55GUn Pais Magico.BTP.CSUB.
-OL,13,C17.55GEl Cazador.BTP.CSUB.
-OL,14,C18.55GSaber Y Ganar.BTP.CSUB.
-OL,15,C19.40GTurismo Rural En El Mundo.BTP.CSU
-OL,16,      Fc05.Madeira.La Isla Dormida.
-OL,17,C20.15GTelediario 2.CSUB.
-OL,18,C21.50GCifras Y Letras.BTP.CSUB.
-OL,19,C22.20GCifras Y Letras.BTP.CSUB.
-OL,20,C22.50GValle Salvaje.CNR-12CSUB.
-OL,21,      Fc553.
+OL,5,C10.15GNochevieja A Cachitos 2026.
+OL,6,      BTP.CSUB.
+OL,7,C13.35GViaje Al Centro De La Tele.
+OL,8,      BTP.CSUB.
+OL,9,      Fc117.70 Superestrellas (Karaoke).
+OL,10,C14.55GTelediario 1.CSUB.
+OL,11,C15.50G Feliz 2027!.BTP.CSUB.
+OL,12,C20.55GTelediario 2.CSUB.
+OL,13,C21.45GTDP 2.CSUB.
+OL,14,C21.55GCine.BNR-7CSUB.
+OL,15,      Fc01.Garcia Y Garcia.
+OL,16,C23.30Fc01.Que Baje Dios Y Lo Vea..
+OL,17,C01.05GViaje Al Centro De La Tele.
+OL,18,      BTP.CSUB.
+OL,19,      Fc54.De Todo Corazon , Corazon.
+OL,20,C02.00GTD Internacional 24H.CSUB.
 OL,23,A]GComo ver TVE Internacional ]A  D 1/2
-OL,26,@iDHPrbndISTwqdDITwsDFLrtPrptDFLrtPrpDB
-OL,26,ADrw
+OL,26,@iDHPrbsdCGoP{DLXrwbrwDBDrw
 PN,42402
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GAMERICA  C]Dtve
-OL,2,T]Gtve C]  D Jueves,31    INTERNACIONAL
+OL,2,T]Gtve C]  D Viernes,1    INTERNACIONAL
 OL,3,D]G    C]Q  ,,,,,,,,,,,,
-OL,5,C23.35GCampanadas 2026/27.BTP.CSUB.
-OL,6,C00.05GLa Promesa.CNR-12CSUB.
-OL,7,      Fc976.
-OL,8,C01.00GViaje Al Centro De La Tele.
-OL,9,      BTP.CSUB.
-OL,10,      Fc110.70 Artistas De Los 90.
-OL,11,C02.00GTD Internacional 24Horas.CSUB.
-OL,12,C02.30GHistorias Pa No Vivir.BTP.
-OL,13,C03.40G Feliz 2027!.BTP.CSUB.
+OL,5,C02.30GCifras Y Letras Especiales.
+OL,6,      BTP.CSUB.
+OL,7,C03.20GCine.BNR-7CSUB.
+OL,8,      Fc01.Cunados.
+OL,9,C04.50GCine.CNR-12CSUB.
+OL,10,      Fc01.Lo Nunca Visto.
 OL,23,A]GComo ver TVE Internacional ]A  D 2/2
-OL,26,@iDHPrbudCGoPDBDrw
+OL,26,@iDHPrbpdFMTwDBDrw

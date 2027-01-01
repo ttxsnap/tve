@@ -21,7 +21,7 @@ OL,15, persistente.  Cota  de nieve en ascenso
 OL,16, de 1000 a 2000 metros al final del dia.
 OL,17, Temperaturas  minimas en ascenso ligero
 OL,18, salvo  en  montana  de Ourense donde no
-OL,19, habra   cambios.   Maximas  en  ascenso
+OL,19, habra   cambios.   Maximas en  ascenso.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, A Coruna A15F 11 W5GOurense    A12F  7
 OL,22, Santiago A13F  8 W5GPontevedra A13F 10
@@ -52,7 +52,7 @@ OL,15, los     acumulados    seran    menores.
 OL,16, Localmente se podrian llegar a acumular
 OL,17, hasta   100   litros  durante  todo  el
 OL,18, episodio.   Temperaturas   minimas   en
-OL,19, descenso ligero excepto en el cuadrante
+OL,19, descenso ligero.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, A Coruna A16F 11 W5GOurense    A14F  7
 OL,22, Santiago A14F  7 W5GPontevedra A15F  9

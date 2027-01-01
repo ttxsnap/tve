@@ -20,14 +20,14 @@ OL,14, minimas  en ligero ascenso y maximas en
 OL,15, ligero  descenso.  Viento  del nordeste
 OL,16, moderado   con   intervalos  de  fuerte
 OL,17, principalmente    en   las   vertientes
-OL,18, sureste  y  noroeste, asi como en zonas
+OL,18, sureste  y  noroeste.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Arrecife A20F 16 W5GLas Palmas A21F 18
 OL,21, P.RosarioA20F 17 W5GS.S.Gomera A22F 17
 OL,22, S.C.PalmaA19F 16 W5GTenerife   A21F 17
 OL,23, Valverde A15F 12 W5G
 OL,26,@jDSfrgmDQbTwnDP`rrpDJTrtrdACrttDQbrrvDA
-OL,26,ABrt_rpzdLYrt
+OL,26,ABrt_rp
 FL,100,100,100,100,1FF,1FF
 PN,30802
 SC,0002
@@ -50,7 +50,7 @@ OL,14, tendiendo a poco nuboso o despejado por
 OL,15, la   tarde.   Temperaturas  maximas  en
 OL,16, ligero  a moderado ascenso, salvo en El
 OL,17, Hierro  y  La  Palma  donde  se esperan
-OL,18, pocos cambios; minimas sin cambios o en
+OL,18, pocos cambios; minimas sin cambios.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Arrecife A21F 16 W5GLas Palmas A21F 18
 OL,21, P.RosarioA21F 17 W5GS.S.Gomera A22F 17

@@ -20,14 +20,14 @@ OL,14, descenso;  maximas en ligero ascenso en
 OL,15, la  mitad sur y sin cambios o en ligero
 OL,16, descenso en el norte. Heladas debiles a
 OL,17, moderadas  en  los  Pirineos  y  en  el
-OL,18, sistema  Iberico,  que  se extenderan a
+OL,18, sistema  Iberico.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Huesca   A 7F  1 W5GTeruel     A12F -3
 OL,21, Jaca     A 6F  1 W5GCalatayud  A10F  0
 OL,22, Alcaniz  A14F  3 W5GDaroca     A10F -1
 OL,23, MontalbanA11F  0 W5GZaragoza   A13F  3
-OL,26,@jdRergpDJTrpuDABrtvdFMrpxDP`rrzDFLrrdrp
-OL,26,A~dBETwDDHrp
+OL,26,@jdRergpDJTrpuDABrtvdFMrpxDP`rrzDFLrr~dB
+OL,26,AETwDDHrp
 FL,100,100,100,100,1FF,1FF
 PN,30702
 SC,0002
@@ -50,7 +50,7 @@ OL,14, temperaturas  minimas se registraran al
 OL,15, final  de  la  jornada  y habra heladas
 OL,16, debiles   en   el   Pirineo  y  sistema
 OL,17, Iberico.  Viento moderado en general de
-OL,18, componente  oeste,  con  intervalos  de
+OL,18, componente  oeste.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,20, Huesca   A10F  3 W5GTeruel     A11F  0
 OL,21, Jaca     A 8F  1 W5GCalatayud  A11F  4
