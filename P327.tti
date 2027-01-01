@@ -6,25 +6,24 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 01/01 hasta 08:00 UTC del 02/01
+OL,4,D]Cel 01/01 hasta 20:00 UTC del 02/01
 OL,6,FGRAN SOL:
-OL,7,GNW 7 a 9 amainando gradualmente a 5 o 6
-OL,8,Ga partir de la tarde. Muy gruesa o  ar-
-OL,9,Gbolada disminuyendo gradualmente a  ma-
-OL,10,Grejada o fuerte marejada a partir de la
-OL,11,Gtarde. Temporalmente mar de fondo del W
-OL,12,Go NW de 4 a 7 m. Aguaceros.
-OL,14,FFINISTERRE:
-OL,15,GEn el norte: W 6 a 8, ocasionalmente 9,
-OL,16,Grolando a NW 4 a 6 al final. Muy gruesa
-OL,17,Go localmente  arbolada  disminuyendo  a
-OL,18,Gfuerte marejada o marejada al final. En
-OL,19,Gel sur: Componente W 6 o 7.  Principal-
-OL,20,Gmente gruesa. Ambas zonas: Mar de fondo
-OL,21,Gdel NW de 4 a 6 m. Aguaceros.
+OL,7,GN o NW 5 o 6. Fuerte  marejada,  local-
+OL,8,Gmente gruesa al principio  en  el  sur.
+OL,9,GMar de fondo del W de 3 a 5 m, disminu-
+OL,10,Gyendo a en torno a 3 m al  final.  Llu-
+OL,11,Gvias.
+OL,13,FFINISTERRE:
+OL,14,GW o SW 6 o 7, localmente W 8 en el nor-
+OL,15,Gte hasta la manana, amainando a NW 4  o
+OL,16,G5 desde el norte a partir de la manana.
+OL,17,GGruesa o muy gruesa, marejada al final.
+OL,18,GMar de fondo del NW de 4 a 6 m,  dismi-
+OL,19,Gnuyendo a de 3 a 4 m  al  final.  Agua-
+OL,20,Gceros.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/6
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rphdFMr`
+OL,26,@kdLYrw]rpwdGOTwxdQcTwhdFMr`
 FL,329,100,100,100,7FF,6FF
 PN,32702
 SC,0002
@@ -33,21 +32,21 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 01/01 hasta 08:00 UTC del 02/01
+OL,4,D]Cel 01/01 hasta 20:00 UTC del 02/01
 OL,6,FAZORES:
-OL,7,GVariable, anticiclonico, 1 a 5.  Rizada
-OL,8,Ga marejada. Al principio  en  el  este,
-OL,9,Gmar de fondo del N o NW de 3 m. Aguace-
-OL,10,Gros ocasionales en el norte.
-OL,12,FCANTABRICO:
-OL,13,GW o SW 7 a 9 rolando a NW 4 a 6 al  fi-
-OL,14,Gnal. Muy gruesa o arbolada disminuyendo
-OL,15,Ga fuerte marejada o marejada al  final.
-OL,16,GMar de fondo del NW de 4 a 6  m.  Agua-
-OL,17,Gceros.
+OL,7,GAnticiclonico 1 a 5. Marejadilla o  ma-
+OL,8,Grejada. Lluvias.
+OL,10,FCANTABRICO:
+OL,11,GW o SW 7 o 8 amainando a NW 5 o 6 desde
+OL,12,Gel norte a partir  de  la  manana.  Muy
+OL,13,Ggruesa o arbolada disminuyendo a fuerte
+OL,14,Gmarejada o gruesa desde la manana.  Mar
+OL,15,Gde fondo del NW de 4 a 6 m, disminuyen-
+OL,16,Gdo a de 3 a 4 m al final. Aguaceros.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/6
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rpodISrwtdBEr`hdFMr`
+OL,26,@kdLYrw]rpodDIrwrdBEr`tDO^TwvDO^TwhdFMr`
+OL,26,A
 FL,329,100,100,100,7FF,6FF
 PN,32703
 SC,0003
@@ -56,21 +55,23 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 01/01 hasta 08:00 UTC del 02/01
+OL,4,D]Cel 01/01 hasta 20:00 UTC del 02/01
 OL,6,FSAO VICENTE:
-OL,7,GPrincipalmente N o NW 3 a 5  arreciando
-OL,8,Ga NW 6 en el norte a partir de  la  ma-
-OL,9,Gdrugada. Marejadilla o marejada  aumen-
-OL,10,Gtando a fuerte marejada en el  norte  a
-OL,11,Gpartir de la tarde. Mar de fondo del NW
-OL,12,Gde 3 a 5 m.
-OL,14,FCADIZ:
-OL,15,GN o NW 3 a 5. Marejadilla o marejada.
-OL,17,FESTRECHO:
-OL,18,GW o NW 3 a 5. Marejadilla o marejada.
+OL,7,GN o NW 3 a 5, localmente  NW  6  en  el
+OL,8,Gnorte a partir de la madrugada. Mareja-
+OL,9,Gda o fuerte marejada, localmente gruesa
+OL,10,Gen el norte. Mar de fondo del NW de 3 a
+OL,11,G4 m. Lluvias.
+OL,13,FCADIZ:
+OL,14,GW o NW 3 a 5, arreciando a W 4 a  6  al
+OL,15,Gfinal. Marejadilla o  marejada,  fuerte
+OL,16,Gmarejada al final.
+OL,18,FESTRECHO:
+OL,19,GW o NW 4 o 5, arreciando a W 5 o 6 des-
+OL,20,Gde el mediodia. Marejada.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/6
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rpvDABr`hdFMr`
+OL,26,@kdLYrw]rpuDABr`|dFMrthdFMr`
 FL,329,100,100,100,7FF,6FF
 PN,32704
 SC,0004
@@ -79,20 +80,21 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 01/01 hasta 08:00 UTC del 02/01
+OL,4,D]Cel 01/01 hasta 20:00 UTC del 02/01
 OL,6,FCANARIAS:
-OL,7,GNE 5 o 6. Marejada o  fuerte  marejada.
-OL,8,GMar de fondo del N o NW de 3 m. Aguace-
-OL,9,Gros ocasionales.
-OL,11,FALBORAN:
-OL,12,GW 3 a 5, variable 2 a 3 en el  nordeste
-OL,13,Gal principio, arreciando a W 5 a 7 des-
-OL,14,Gde la tarde.  Marejadilla  o  marejada,
-OL,15,Gaumentando a fuerte marejada, localmen-
-OL,16,Gte gruesa de madrugada en el este.
+OL,7,GE o NE 5 o 6, localmente  NE  4  en  la
+OL,8,Gcosta africana. Marejada o  fuerte  ma-
+OL,9,Grejada. Mar de fondo del N de 3 m, dis-
+OL,10,Gminuyendo al final.  Aguaceros  ocasio-
+OL,11,Gnales.
+OL,13,FALBORAN:
+OL,14,GW 5 a 6, arreciando a 6 a 8  de  madru-
+OL,15,Ggada.  Fuerte  marejada,  aumentando  a
+OL,16,Ggruesa en el este, localmente muy grue-
+OL,17,Gsa.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/6
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rpsDCFr`hdFMr`
+OL,26,@kdLYrw]rpuDCFr`hdFMr`
 FL,329,100,100,100,7FF,6FF
 PN,32705
 SC,0005
@@ -101,21 +103,24 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 01/01 hasta 08:00 UTC del 02/01
+OL,4,D]Cel 01/01 hasta 20:00 UTC del 02/01
 OL,6,FPALOS:
-OL,7,GVariable 2 a 4, tendiendo a SW y W 4  a
-OL,8,G5 desde mediodia y arreciando a 5  a  7
-OL,9,Gdurante la noche. Marejadilla  o  mare-
-OL,10,Gjada,  aumentando  a  fuerte  marejada,
-OL,11,Gocasionalmente gruesa al final.
-OL,13,FARGELIA:
-OL,14,GNW 3 a 4, rolando a W y SW 4 a 6 por la
-OL,15,Gtarde y arreciando a 6 a 7  durante  la
-OL,16,Gnoche. Marejada,  aumentando  a  fuerte
-OL,17,Gmarejada o gruesa.
+OL,7,GW y SW 5 a 6, arreciando a 6 a 7 de ma-
+OL,8,Gdrugada, localmente 8. Fuerte  marejada
+OL,9,Gaumentando a gruesa, ocasionalmente muy
+OL,10,Ggruesa.
+OL,12,FARGELIA:
+OL,13,GW 6 a 7,  ocasionalmente  8  desde  me-
+OL,14,Gdiodia. Fuerte marejada,  aumentando  a
+OL,15,Ggruesa o muy gruesa.
+OL,17,FBALEARES:
+OL,18,GW y SW 4 a 6, arreciando a 5 a 7 por la
+OL,19,Gnoche y rolando a NW por la tarde.  Ma-
+OL,20,Grejada o  fuerte  marejada,  localmente
+OL,21,Ggruesa por la manana.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 5/6
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rppdGOrthdFMr`
+OL,26,@kdLYrw]rpvdBErt}dHQTwhdFMr`
 FL,329,100,100,100,7FF,6FF
 PN,32706
 SC,0006
@@ -124,20 +129,15 @@ CT,8,T
 OL,1,D]S wj  k!5wjkkj{jk  wjk j w5 jkkjkjk
 OL,2,D]S -*$ * %-**** *.  -** *$%% ****+*)
 OL,3,D]CFUENTE AEMET. Prediccion valida para
-OL,4,D]Cel 01/01 hasta 08:00 UTC del 02/01
-OL,6,FBALEARES:
-OL,7,GComponente W 3 a 5, arreciando a 4 a  6
-OL,8,Gdesde la tarde y a 7, localmente 8 des-
-OL,9,Gde la madrugada. Marejada, aumentando a
-OL,10,Gfuerte marejada, ocasionalmente  gruesa
-OL,11,Gal final.
-OL,13,FLEON:
-OL,14,GS y SW 4 a 5, arreciando a  SW  5  a  7
-OL,15,Gdesde la tarde y amainando a S y SW 3 a
-OL,16,G5 desde medianoche. Marejada  o  fuerte
-OL,17,Gmarejada, ocasionalmente gruesa durante
-OL,18,Gla tarde. Algun aguacero de madrugada.
+OL,4,D]Cel 01/01 hasta 20:00 UTC del 02/01
+OL,6,FLEON:
+OL,7,GSW 5 a 7, amainando a S y SW 3 a 5 des-
+OL,8,Gde medianoche, con W 5 a 6 en el norte,
+OL,9,Gy rolando a NW 6 a  7  desde  mediodia.
+OL,10,GRachas.  Marejada  o  fuerte  marejada,
+OL,11,Gocasionalmente gruesa al  final.  Algun
+OL,12,Gaguacero de madrugada en el norte.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 6/6
 OL,24,ARESERVA HIDRAULICA
-OL,26,@kdLYrw]rpudACrgzDGNrzhdFMr`
+OL,26,@kdLYrw]rpndACrgqdRertsDSfrzhdFMr`
 FL,329,100,100,100,7FF,6FF

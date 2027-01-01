@@ -15,6 +15,21 @@ OL,18,G09.00FHoy empieza todo 2.
 OL,20,G11.00F180 grados.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
 PN,45302
+SC,0001
+PS,8240
+CT,8,T
+OL,12,G13.35FInformativo Local.
+OL,13,G13.40FRueda De Emisoras Territoriales.
+OL,14,G14.00F14 horas:
+OL,15,G15.04F-Trafico. / El tiempo.
+OL,16,G15.05FCuidate con Radio 5.
+OL,17,G15.34F-Trafico. / El tiempo.
+OL,18,G15.36FCuidate con Radio 5.
+OL,19,G16.04FInformativo Territorial.
+OL,21,D]C* Boletines RNE de 5' a lo largo del
+OL,22,D]C  dia.
+OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/4
+PN,45303
 SC,0002
 PS,8240
 CT,8,T

@@ -3,30 +3,28 @@ PN,49000
 SC,0000
 PS,8240
 OL,1,D]P5 R`|,|0|0|h<,$|,, G
-OL,2,T]Gtve P5 R*}p~%+jup0sp G31/12/2026
+OL,2,T]Gtve P5 R*}p~%+jup0sp G01/01/2027
 OL,3,T///////*///////////////////////////////
-OL,4,C]A         SORTEO MI DIA A(JUEVES)
+OL,4,C]A         SORTEO MI DIA A(VIERNES)
 OL,5,
-OL,6,B]MDFecha G]A27 OCT 1930 C]DSuerteG]A04
+OL,6,B]MDFecha G]A22 MAY 1927 C]DSuerteG]A04
 OL,7,
 OL,8,
 OL,9,D]GCATEGORIA  ]AACERTANTES D]GPREMIOS
 OL,10,
 OL,11, 1a (Dia+Mes+Ano)........0.......CBOTE
-OL,12,F2a (Dia+Ano)............9.......65,00 E
-OL,13, 3a (Mes+Ano)...........33.......32,00 E
-OL,14,F4a (Dia+Mes)..........287.......16,00 E
-OL,15,
-OL,16, 5a (Ano)..............386........8,00 E
-OL,17,F6a (Dia)............3.359........4,00 E
-OL,18,G7a (Mes)............9.829........2,00 E
-OL,19,F8a (No Suerte)......9.078........1,00 E
-OL,20,
-OL,21,C    RECAUDACION: 112.991,00 Euros
+OL,12,F2a (Dia+Ano)............2.......65,00 E
+OL,13, 3a (Mes+Ano)...........29.......32,00 E
+OL,14,F4a (Dia+Mes)..........143.......16,00 E
+OL,16, 5a (Ano)..............163........8,00 E
+OL,17,F6a (Dia)............1.638........4,00 E
+OL,18,G7a (Mes)............4.768........2,00 E
+OL,19,F8a (No Suerte)......4.669........1,00 E
+OL,21,C     RECAUDACION: 58.123,00 Euros
 OL,22,
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,ASORTEO MI DIA JUEVESBNUEVOS SORTEOS
 OL,26,@ldKWrdqDEJrdsDABoqFrtNTwtDABoqFrtJTwuDA
 OL,26,ABoqJTwvDABoqFrtxDABoqFTwyDABoqFrtzDABoq
-OL,26,B{DABoqFou}DGNrghDFLrd
+OL,26,B{DABoqFou}dGOrghDFLrd
 FL,491,460,6FF,6FF,7FF,100

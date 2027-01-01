@@ -7,27 +7,26 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D01/ene/27
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,5, Cielos       cubiertos.       Probables
-OL,6, precipitaciones  debiles  que continuan
-OL,7, desde    el    dia    anterior   siendo
-OL,8, persistentes    y   pudiendo   alcanzar
-OL,9, durante  la  madrugada acumulados de 20
-OL,10, litros  en  el  extremo  occidental  de
-OL,11, Bizkaia y que continuaran por la tarde.
-OL,12, Cota  de nieve en ascenso de 900 a 2000
-OL,13, metros.  Temperaturas minimas con pocos
-OL,14, cambios   salvo   ligeros  ascensos  en
-OL,15, Bizkaia  interior.  Maximas en ascenso.
-OL,16, Vientos del suroeste y oeste, moderados
-OL,17, con  intervalos  de  fuertes  en puntos
-OL,18, altos  de interior que iran acompanados
-OL,19, de  rachas  muy  fuertes desde primeras
-OL,20, horas de la manana.
+OL,5, Cielos cubiertos. Probables  precipita-
+OL,6, ciones debiles  que continuan  desde el
+OL,7, dia anterior siendo persistentes  y pu-
+OL,8, diendo  alcanzar durante  la  madrugada
+OL,9, acumulados de 20 litros  en el  extremo
+OL,10, occidental de Bizkaia y que continuaran
+OL,11, por la tarde. Cota  de nieve en ascenso
+OL,12, de 900 a 2000 metros. Temperaturas  mi-
+OL,13, nimas con pocos  cambios  salvo ligeros
+OL,14, ascensos en  Bizkaia  interior. Maximas
+OL,15, en ascenso. Vientos del suroeste y oes-
+OL,16, te, moderados con intervalos de fuertes
+OL,17, en puntos  altos de  interior  que iran
+OL,18, acompanados de rachas muy fuertes desde
+OL,19, primeras horas de la manana.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, LaguardiaA11F  2 W5GS.SebastianA14F  8
 OL,23, Vitoria  A10F  3 W5GBilbao     A13F  7
-OL,26,@jDSfrgndISrrodHQrtsDLXrpuDLXrtwDKVrpzDM
-OL,26,AZrpcTw|dGOTw~DO^rp
+OL,26,@jDSfrgndDIrr[rzoDABrtrDSfrptDSfrtvDQbrp
+OL,26,AyDSfrpzdCGTw{DLXTw~DO^rp
 FL,100,100,100,100,1FF,1FF
 PN,32202
 SC,0002
@@ -37,25 +36,24 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D02/ene/27
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,5, Cielos    cubiertos.    Precipitaciones
-OL,6, debiles    y    moderadas   que   seran
-OL,7, generalizadas      y      persistentes,
-OL,8, especialmente  en  la mitad norte. Cota
-OL,9, de  nieve  en  descenso,  hasta  quedar
-OL,10, ubicada  en  torno a 900-1000 metros al
-OL,11, final   del   dia.  Los  acumulados  de
-OL,12, precipitacion   podrian   favorecer  el
-OL,13, deshielo  en aquellas zonas de interior
-OL,14, con acumulaciones de nieve previas. Las
-OL,15, temperaturas    experimentaran    pocos
-OL,16, cambios.   Los   valores   minimos   se
-OL,17, registraran  a  ultimas  horas,  cuando
-OL,18, podran   formarse   heladas  debiles  y
-OL,19, dispersas   en   puntos   elevados  del
-OL,20, interior.    Vientos    moderados   del
+OL,5, Cielos cubiertos. Precipitaciones debi-
+OL,6, les y moderadas que seran generalizadas
+OL,7, y persistentes, especialmente en la mi-
+OL,8, tad norte. Cota de  nieve  en descenso,
+OL,9, hasta quedar  ubicada en torno  a  900-
+OL,10, 1000 metros al  final del dia. Los acu-
+OL,11, mulados de precipitacion podrian  favo-
+OL,12, recer el deshielo  en aquellas zonas de
+OL,13, interior  con  acumulaciones  de  nieve
+OL,14, previas. Las temperaturas  experimenta-
+OL,15, ran pocos cambios. Los valores  minimos
+OL,16, se registraran  a ultimas horas, cuando
+OL,17, podran formarse heladas  debiles y dis-
+OL,18, persas en puntos elevados del interior.
+OL,19, Vientos moderados.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, LaguardiaA11F  4 W5GS.SebastianA14F  7
 OL,23, Vitoria  A 9F  4 W5GBilbao     A14F  7
-OL,26,@jDSfrgnDABrrfrpsDHPrttDFLrwUrtwdN]rpxdN
-OL,26,A]rtyDEJrpQrzzdBErp_rr~DO^rp
+OL,26,@jDSfrgmDRdrrnDLXrprDN\rtsdKWrw^rtwDABrp
+OL,26,AbrtxdFMrpSrzydBErp[rr~DO^rp
 FL,100,100,100,100,1FF,1FF

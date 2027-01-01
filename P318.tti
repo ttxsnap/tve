@@ -21,13 +21,13 @@ OL,15, persistente.  Cota  de nieve en ascenso
 OL,16, de 1000 a 2000 metros al final del dia.
 OL,17, Temperaturas  minimas en ascenso ligero
 OL,18, salvo  en  montana  de Ourense donde no
-OL,19, habra   cambios.   Maximas  en  ascenso
+OL,19, habra   cambios.  Maximas  en  ascenso.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, A Coruna A15F 11 W5GOurense    A11F  6
 OL,22, Santiago A12F  8 W5GPontevedra A13F  8
 OL,23, Lugo     A10F  5 W5GVigo       A14F 10
 OL,26,@jDSfrgoDIRrrpDBDrp^rzfrtrdO_rttDSfrwvdI
-OL,26,ASrw]rpxdRertyDHPrtzdHQTw{dBErpUrp}dCGTw
+OL,26,ASrw]rpxdRertyDHPrtzdHQTw{dBErpTrp}dCGTw
 OL,26,B
 FL,100,100,100,100,1FF,1FF
 PN,31802
@@ -46,17 +46,17 @@ OL,9, dia  anterior.  Acumulados  de hasta 80
 OL,10, litros en 12 horas en el interior de La
 OL,11, Coruna  y Pontevedra y de entre 40 y 60
 OL,12, en el resto de la Comunidad. Localmente
-OL,13, podrian   superarse   los   100  litros
-OL,14, durante  todo el episodio. Por la tarde
-OL,15, la  cota  de  nieve bajara hasta quedar
-OL,16, ubicada  en  unos  1200-1300  metros al
-OL,17, final   del   dia.  La  acumulacion  de
-OL,18, precipitacion   podria   favorecer   el
-OL,19, deshielo en las zonas con acumulaciones
+OL,13, podrian superarse los 100 litros duran-
+OL,14, te  todo  el  episodio. Por la tarde la
+OL,15, cota de nieve bajara hasta quedar  ubi-
+OL,16, cada en unos 1200-1300  metros al final
+OL,17, del dia.  La acumulacion de  precipita-
+OL,18, cion  podria  favorecer el deshielo  en
+OL,19, las zonas con acumulaciones.
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, A Coruna A15F 11 W5GOurense    A14F  8
 OL,22, Santiago A14F  8 W5GPontevedra A14F  9
 OL,23, Lugo     A11F  5 W5GVigo       A15F 11
-OL,26,@jDSfrgoDABrrpdM[rzqDABrtsdBETwudBErtwDM
-OL,26,AZrpyDHPrtbrwzDFLrwUrt}dCGTw
+OL,26,@jDSfrgoDABrrpdM[rzqDABrtsdBETwudBErtwDJ
+OL,26,ATrpyDCFrtWrwzdACrwKrt}dCGTw
 FL,100,100,100,100,1FF,1FF

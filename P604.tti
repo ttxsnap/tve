@@ -4,15 +4,25 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTOVIAS  D
 OL,2,C]T u%e5j  A]CA3: Madrid - Valencia
-OL,3,S########### BActualizado:   01/01 17:40
+OL,3,S########### BActualizado:   01/01 23:20
 OL,4,
 OL,5, PR       POBLACION       N KMI KMF  C
 OL,6,Q,, ,,,,,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CM  VILLAREJO SALVANES   @C 50  50 INCI
-OL,8,FCU TARANCON             @F 80  80 INCI
-OL,9,CV  VILLARGORDO CABRIEL  @C248 247 INCI
-OL,10,FV  VILLARGORDO CABRIEL  @F249 249 INCI
-OL,11,CV  BUNOL                @C314 317 INCI
+OL,8,FV  VILLARGORDO CABRIEL  @F248 247 INCI
+OL,9,CV  VILLARGORDO CABRIEL  @C249 249 INCI
+OL,10,FV  BUNOL                @F314 317 INCI
+OL,11,CV  BUNOL                @C315 315 INCI
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg]rdmdHQrgoDJTrbpDEJrgsDCFTg
+OL,24,
+OL,26,@idJUrg]rdmdHQrgoDJTrbrDCFTgsDCFTg
 FL,1FF,1FF,1FF,1FF,1FF,1FF

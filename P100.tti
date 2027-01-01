@@ -14,7 +14,7 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDNueva huelga riders este 1 enero105@
+OL,12,G]MDNueva huelga riders este 1 enero106@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -46,7 +46,7 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDAitana y Vera,primeros bebes ano108@
+OL,12,G]MDAitana y Vera,primeros bebes ano109@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -110,7 +110,7 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDConcierto A.Nuevo Filarm. Viena.132@
+OL,12,G]MDConcierto A.Nuevo Filarm. Viena.133@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -142,7 +142,7 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDEl Barca destituye a Sekulic....136@
+OL,12,G]MDGalbiati, sustituto de Sekulic..136@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -156,8 +156,8 @@ OL,22,G]MDProgramacion diaria de RNE......451
 OL,23,
 OL,24,APag.+BInternacionalCDeportesFP.Pagina
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@idFMrwnDCFrpWrdoDLXrztDEJ{qxdACrdzdM[rt
-OL,26,A|dBErpWrd~DGNrwhDABrparp
+OL,26,@idFMrwnDCFrpWrdoDLXrzxdACrdzdM[rt|dBErp
+OL,26,AWrd~DGNrwhDABrparp
 FL,103,120,135,101,7FF,100
 PN,10006
 SC,0000
@@ -174,7 +174,7 @@ OL,8,A]GInternacional.120B]DQuiniela.....210
 OL,9,A]GDeportes......135B]DBaloncesto...220
 OL,10,A]CComicios 29-N.700B]DMotor........230
 OL,11,Q/^/////////////////R///////////////////
-OL,12,G]MDS.Silvestre: Garcia gana 3a vez.142@
+OL,12,G]MDDeschwanden gana en Garmisch....141@
 OL,13,
 OL,14,S||||||||||||||||||^V|||||||||||||||||||
 OL,15,C]@   SERVICIOS     F]A ACCESIBILIDAD
@@ -188,9 +188,9 @@ OL,22,C]MDEstrenos de Cine............]G337
 OL,23,
 OL,24,APag.+BInternacionalCDeportesFP.Pagina
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@idFMrwnDCFrpWrdoDLXrztdJUrt^oqxdACrdzdM
-OL,26,A[rt|dBErpWrdhDABrparp
-FL,103,120,135,101,7FF,100
+OL,26,@idFMrwnDCFrpWrdoDLXrzxdACrdzdM[rt|dBErp
+OL,26,AWrdhDABrparp
+FL,101,200,300,888,7FF,100
 PN,10007
 SC,0000
 PS,8240
