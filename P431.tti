@@ -3,6 +3,7 @@ PN,43100
 SC,0000
 PS,8240
 OL,1,C]MDCine en TVE ]C  La 1     ]DJueves
+OL,2,
 OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4, SESION DE NAVIDAD.
 OL,5,CFECHA EMISION:G31 DICIEMBRECHORA:G15:55
@@ -24,5 +25,7 @@ OL,20, con su padre que  es viticultor y Annie
 OL,21, en Londres con su madre disenadora.
 OL,22,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,BTP.CSubtitulada.
+OL,24,
 OL,26,@ldBErgmDFLrgodCGrzrDABTg`rgsDDHrgxDSfrr
 OL,26,A}dN]Tw
+FL,3FF,3FF,3FF,3FF,3FF,3FF

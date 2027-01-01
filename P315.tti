@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
-OL,3,A]Sjo~5=njj5=nj,1=fj,5G31/dic/26
-OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,5, Cielos   nubosos   con  nubes  bajas  y
-OL,6, medias,  despejando  en  la  mitad  sur
-OL,7, desde  final  de  la  tarde.  Probables
-OL,8, brumas   y   nieblas  dispersas  en  el
-OL,9, Pirineo  que  podran  ser  mas densas y
-OL,10, extensas   en   el   extremo  oriental.
-OL,11, Lluvias debiles y chubascos en la mitad
-OL,12, norte  que iran acompanados de nieve en
-OL,13, el  Pirineo navarro en cotas en torno a
-OL,14, 900 metros pudiendo llegar a acumulados
-OL,15, de  5  cm  en  cotas  a  partir de 1000
-OL,16, metros.   Las  precipitaciones  estaran
-OL,17, acompanadas de tormenta en la vertiente
-OL,18, cantabrica  y  seran persistentes en el
-OL,19, extremo  norte de la comunidad pudiendo
-OL,20, alcanzar  acumulados de 30 litros en 12
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 7F -2 W5GPamplona   A 7F  3
-OL,23, Lekaroz  A 9F  3 W5GTudela     A11F  3
-OL,26,@jDSfrgqdISrp]rpsDEJrrtDGNrpWTwxDSfrpydC
-OL,26,AGTwzdBErpSrp
-FL,100,100,100,100,1FF,1FF
-PN,31502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G01/ene/27
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
 OL,5, Cielos  cubiertos  excepto de madrugada
@@ -54,8 +24,38 @@ OL,18, ascenso  ligero en la mitad occidental,
 OL,19, mas  acusado en la vertiente cantabrica
 OL,20, y  sin  cambios  en  el  resto. Heladas
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 6F -1 W5GPamplona   A 8F  1
-OL,23, Lekaroz  A10F  4 W5GTudela     A11F  3
+OL,22, Isaba    A 6F -1 W5GPamplona   A 9F  2
+OL,23, Lekaroz  A11F  3 W5GTudela     A12F  2
 OL,26,@jDSfrgpdParpqDN\rrrDBDrpJrpudCGTwwDHPrt
 OL,26,AyDO^rp{DABrpbrp
+FL,100,100,100,100,1FF,1FF
+PN,31502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
+OL,3,A]Sjo~5=njj5=nj,1=fj,5G02/ene/27
+OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
+OL,5, Cielos  cubiertos  excepto al final del
+OL,6, dia que habra intervalos nubosos. No se
+OL,7, descartan brumas y nieblas dispersas en
+OL,8, zonas  altas. Precipitaciones debiles y
+OL,9, moderadas    generalizadas   asi   como
+OL,10, chubascos que podrian estar acompanados
+OL,11, de  tormentas  al  final  del dia en el
+OL,12, cuadrante noroeste. Las precipitaciones
+OL,13, seran   persistentes   pudiendo   dejar
+OL,14, acumulados  de 40 litros en 12 horas en
+OL,15, el tercio norte y hasta 60 litros en el
+OL,16, Pirineo   siendo   menos  frecuentes  e
+OL,17, intensas en la mitad sur. Cota de nieve
+OL,18, en  descenso  de  2000  a 900 metros al
+OL,19, final del dia. Temperaturas minimas con
+OL,20, pocos  cambios  salvo  en la Ribera que
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, Isaba    A 7F -2 W5GPamplona   A 9F  2
+OL,23, Lekaroz  A11F  2 W5GTudela     A13F  6
+OL,26,@jDSfrgnDABrtMrppDP`rrqDP`rtrdISrtcTwsDP
+OL,26,A`rtuDBDrp{DFLrt^rt
 FL,100,100,100,100,1FF,1FF

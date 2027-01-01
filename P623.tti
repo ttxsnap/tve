@@ -4,7 +4,7 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
 OL,2,C]T u%e5j  A]CMURCIA
-OL,3,S########### BActualizado:   31/12 23:40
+OL,3,S########### BActualizado:   01/01 05:20
 OL,4,
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
@@ -18,6 +18,12 @@ OL,13,CRM560  ALCANTARILLA     @C  9   9 INCI
 OL,14,FRM560  ALCANTARILLA     @F  9   9 INCI
 OL,15,CRMF35  CARTAGENA        @C 22  22 INCI
 OL,16,FRMF35  CARTAGENA        @F 22  22 INCI
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,24,
 OL,26,@idJUrg_rdmdISrg
-FL,1FF,1FF,1FF,1FF,1FF,1FF

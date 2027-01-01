@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
-OL,3, ]Pb1  /|/    , j5j?~5   D31/dic/26
-OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
-OL,5, Intervalos    nubosos.    Se    esperan
-OL,6, precipitaciones  en  zonas  de montana,
-OL,7, sobre  todo  del norte, mientras que en
-OL,8, el  resto  seran  mas dispersas, con la
-OL,9, cota  de  nieve  en  torno  a  los 1000
-OL,10, metros.    Temperaturas    minimas   en
-OL,11, descenso  en el tercio sur y este y con
-OL,12, pocos cambios en el resto; y maximas en
-OL,13, moderado o notable descenso en montana,
-OL,14, y ligero o sin cambios en el resto. Las
-OL,15, minimas se alcanzaran al final del dia.
-OL,16, Heladas debiles o moderadas. Viento del
-OL,17, oeste y noroeste, tendiendo a suroeste,
-OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,19, Avila    A 7F -1 W5GSegovia    A 7F  0
-OL,20, Burgos   A 7F -1 W5GSoria      A 8F -1
-OL,21, Leon     A 8F  1 W5GValladolid A 7F  0
-OL,22, Palencia A 7F  1 W5GZamora     A 7F  2
-OL,23, SalamancaA 7F -1 W5G
-OL,26,@jDSfrgndReTwpdGOrpTrprdN]rttdO_rpudReTw
-OL,26,AwDABrtTrpertxDEJrr{d@Ar`}dACrw
-FL,100,100,100,100,1FF,1FF
-PN,31102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
 OL,3, ]Pb1  /|/    , j5j?~5   D01/ene/27
 OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
 OL,5, Intervalos  nubosos  tendiendo a nuboso
@@ -58,4 +28,35 @@ OL,22, Palencia A 8F  0 W5GZamora     A 8F  1
 OL,23, SalamancaA 8F -1 W5G
 OL,26,@jDSfrgodDIrpqDMZrtrDJTTwsdFMrpudO_rpwDC
 OL,26,AFTwTrrxDCFTw{d@Ar`}dACrw
+FL,100,100,100,100,1FF,1FF
+PN,31102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
+OL,3, ]Pb1  /|/    , j5j?~5   D02/ene/27
+OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
+OL,5, Nuboso    o   cubierto,   tendiendo   a
+OL,6, intervalos  nubosos en el interior, con
+OL,7, precipitaciones     que    seran    mas
+OL,8, frecuentes  en  zonas de montana, sobre
+OL,9, todo en la Cantabrica, donde podran ser
+OL,10, persistentes.    La   cota   de   nieve
+OL,11, descendera  hasta unos 1200-1000 metros
+OL,12, al  final  del dia en la mitad norte, y
+OL,13, hasta   los  1400  metros  en  la  sur.
+OL,14, Temperaturas   en   ligero  o  moderado
+OL,15, ascenso, menos las minimas en el tercio
+OL,16, noroccidental,   que   variaran   poco.
+OL,17, Heladas  debiles  en  zonas de montana.
+OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,19, Avila    A10F  2 W5GSegovia    A10F  2
+OL,20, Burgos   A11F  1 W5GSoria      A 9F  2
+OL,21, Leon     A12F  3 W5GValladolid A11F  4
+OL,22, Palencia A12F  2 W5GZamora     A12F  5
+OL,23, SalamancaA11F  2 W5G
+OL,26,@jDSfrgodO_rpfrppdO_TwqDHPrpbrpsDEJrptdH
+OL,26,AQrtwdJUrtxDO^rpydEKrreTw{d@Ar`}dACrw
+OL,26,B
 FL,100,100,100,100,1FF,1FF

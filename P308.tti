@@ -5,36 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
-OL,3,D]Qb1n5oj=jn1j=*-|   G31/dic/26
-OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,5, En  el  norte  de las islas montanosas,
-OL,6, asi  como en Lanzarote y Fuerteventura,
-OL,7, nuboso con probables lluvias debiles en
-OL,8, general  o  moderadas.  En  el resto de
-OL,9, vertientes,   intervalos   nubosos  que
-OL,10, aumentan  a nuboso durante la tarde con
-OL,11, baja  probabilidad  de  lluvia  debil y
-OL,12, ocasional.   Temperaturas   con   pocos
-OL,13, cambios  o algun ligero descenso de las
-OL,14, maximas.  Viento del nordeste moderado,
-OL,15, arreciando  al  final del dia cuando se
-OL,16, podra  dar algun intervalo de fuerte en
-OL,17, las vertientes sureste y noroeste de la
-OL,18, provincia occidental.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A21F 15 W5GLas Palmas A22F 18
-OL,21, P.RosarioA21F 15 W5GS.S.Gomera A22F 19
-OL,22, S.C.PalmaA20F 17 W5GTenerife   A22F 17
-OL,23, Valverde A15F 12 W5G
-OL,26,@jDSfrgmDQbTwndACrtodO_rrsDQbrrudGOrzvDA
-OL,26,ABrpwDN\rtxdBErpOrz
-FL,100,100,100,100,1FF,1FF
-PN,30802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
 OL,3,D]Qb1n5oj=jn1j=*-|   G01/ene/27
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
 OL,5, En  el  norte  de las islas montanosas,
@@ -58,4 +28,34 @@ OL,22, S.C.PalmaA19F 16 W5GTenerife   A21F 17
 OL,23, Valverde A15F 12 W5G
 OL,26,@jDSfrgmDQbTwnDP`rrpDJTrtrdACrttDQbrrvDA
 OL,26,ABrt_rpzdLYrt
+FL,100,100,100,100,1FF,1FF
+PN,30802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
+OL,3,D]Qb1n5oj=jn1j=*-|   G02/ene/27
+OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
+OL,5, En     Lanzarote    y    Fuerteventura,
+OL,6, intervalos    nubosos   de   madrugada,
+OL,7, tendiendo a poco nuboso o despejado. En
+OL,8, el   norte   y   este   de   las  islas
+OL,9, montanosas,   cielo   nuboso  con  baja
+OL,10, probabilidad   de   lluvias  debiles  y
+OL,11, ocasionales  durante  la  primera mitad
+OL,12, del dia, tendiendo a intervalos nuboso.
+OL,13, En   el   resto,   intervalos   nubosos
+OL,14, tendiendo a poco nuboso o despejado por
+OL,15, la   tarde.   Temperaturas  maximas  en
+OL,16, ligero  a moderado ascenso, salvo en El
+OL,17, Hierro  y  La  Palma  donde  se esperan
+OL,18, pocos cambios; minimas sin cambios o en
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Arrecife A21F 16 W5GLas Palmas A21F 18
+OL,21, P.RosarioA21F 17 W5GS.S.Gomera A22F 17
+OL,22, S.C.PalmaA20F 16 W5GTenerife   A21F 17
+OL,23, Valverde A16F 12 W5G
+OL,26,@jDSfrgqDCFTwrdO_rrtDCFrtwDO^rpzdHQrt
+OL,26,A
 FL,100,100,100,100,1FF,1FF

@@ -4,12 +4,13 @@ SC,0000
 PS,8240
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD
 OL,2,C]T u%e5j  A]CPRINCIPADO DE ASTURIAS
-OL,3,S########### BActualizado:   31/12 23:20
+OL,3,S########### BActualizado:   01/01 05:10
+OL,4,
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA8     VILLAVICIOSA     @C362 365 INCI
-OL,8,FA8     VILLAVICIOSA     @F365 366 INCI
-OL,9,CA8     VILLAVICIOSA     @C365 362 INCI
+OL,8,FA8     VILLAVICIOSA     @F365 362 INCI
+OL,9,CA8     VILLAVICIOSA     @C365 366 INCI
 OL,10,FA8     VILLAVICIOSA     @F366 365 INCI
 OL,11,CA8     GIJON            @C374 375 INCI
 OL,12,FA8     GIJON            @F375 374 INCI

@@ -5,37 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
-OL,3,E]Pjmo55jj,15 jj,5S"22 G31/dic/26
-OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
-OL,5, Intervalos de cielos nubosos durante la
-OL,6, primera  mitad  del  dia,  tendiendo  a
-OL,7, quedar  poco  nubosos  o  despejados  a
-OL,8, partir   del   mediodia.   Temperaturas
-OL,9, minimas  en  ascenso  en  la  Vega  del
-OL,10, Segura  y  en descenso en el resto, mas
-OL,11, acusado  en  el  interior;  maximas con
-OL,12, pocos  cambios  en la Vega del Segura y
-OL,13, valle   del   Guadalentin,   en  ligero
-OL,14, ascenso  en el litoral y en descenso en
-OL,15, el  interior,  notable  en el Noroeste.
-OL,16, Las  minimas se pueden dar al final del
-OL,17, dia  en el interior. Heladas debiles en
-OL,18, las sierras. Vientos flojos a moderados
-OL,19, del   noroeste,  sin  descartar  rachas
-OL,20, ocasionalmente  muy  fuertes  en  cotas
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, CartagenaA19F  5 W5GYecla      A14F  2
-OL,23, Murcia   A19F  6 W5GLorca      A17F  3
-OL,24,ATEMPERATURAS EN LAS CC.AA.
-OL,26,@jDSfrgndKWrtpDKVrtqDABrtrDSfrpsDO^rpuDL
-OL,26,AXrtxdCGrtyDABrt_rr
-FL,325,100,100,100,1FF,1FF
-PN,32402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
 OL,3,E]Pjmo55jj,15 jj,5S"22 G01/ene/27
 OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
 OL,6, Cielos  poco nubosos, con intervalos de
@@ -49,7 +18,33 @@ OL,13, moderados   en  las  sierras  y  en  el
 OL,14, litoral.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, CartagenaA17F  6 W5GYecla      A15F -1
-OL,23, Murcia   A18F  4 W5GLorca      A16F  0
+OL,23, Murcia   A18F  4 W5GLorca      A16F  1
 OL,24,ATEMPERATURAS EN LAS CC.AA.
 OL,26,@jDSfrgpdKWrpqDN\rr
+FL,325,100,100,100,1FF,1FF
+PN,32402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,E]Ph|0x4|4hh|,0|<,(,h|,4S (  PPREDICCION
+OL,3,E]Pjmo55jj,15 jj,5S"22 G02/ene/27
+OL,4,E]P*/ *%/-.*/ %/-,*/*/ %S (  P,,,,,,,,,
+OL,6, Cielos  muy  nubosos  o  cubiertos, con
+OL,7, probables    precipitaciones    debiles
+OL,8, ocasionales   en  las  sierras  por  la
+OL,9, tarde.  Temperaturas minimas en ascenso
+OL,10, salvo en descenso en el entorno del Mar
+OL,11, Menor; maximas en ascenso en el litoral
+OL,12, y  en  descenso en el interior. Heladas
+OL,13, debiles   en   el   Noroeste.   Vientos
+OL,14, moderados   de  componente  oeste,  con
+OL,15, intervalos    fuertes,    con    rachas
+OL,16, ocasionalmente  muy fuertes en la mitad
+OL,17, occidental y en el Altiplano.
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, CartagenaA20F  5 W5GYecla      A13F  4
+OL,23, Murcia   A20F  6 W5GLorca      A17F  4
+OL,24,ATEMPERATURAS EN LAS CC.AA.
+OL,26,@jDSfrgoDQbrrqdKWrtsdDIrpuDABrr
 FL,325,100,100,100,1FF,1FF

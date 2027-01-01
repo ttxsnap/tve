@@ -5,31 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
-OL,3,A]Pn1n5  , n5,1, /l4  G31/dic/26
-OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
-OL,6, Intervalos  nubosos  tendiendo  por  la
-OL,7, manana   a  predominio  de  cielo  poco
-OL,8, nuboso.  Por  la noche, probabilidad de
-OL,9, alguna precipitacion debil, ocasional y
-OL,10, aislada en Menorca y sin descartarla en
-OL,11, Pitiusas.   Temperaturas  nocturnas  en
-OL,12, ascenso  y  diurnas con pocos cambios o
-OL,13, en ligero descenso. Viento moderado del
-OL,14, suroeste   girando   por  la  manana  a
-OL,15, noroeste, con rachas de 50 a 70 km/h en
-OL,16, la sierra de Tramontana.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Ibiza    A17F 10 W5GP.Mallorca A17F 11
-OL,22, LlucmajorA17F 10 W5GMenorca    A17F 11
-OL,23, Mahon    A16F 11 W5GSa Pobla   A18F  8
-OL,26,@jDSfrgodACTwqdISrwWrrvdPaTwDBDrw
-FL,100,100,100,100,1FF,1FF
-PN,31902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
 OL,3,A]Pn1n5  , n5,1, /l4  G01/ene/27
 OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
 OL,6, Predominio  de  cielo  poco nuboso, con
@@ -47,4 +22,28 @@ OL,22, LlucmajorA16F  9 W5GMenorca    A16F  9
 OL,23, Mahon    A15F  9 W5GSa Pobla   A16F  6
 OL,26,@jDSfrgoDBDrzpdO_rtqDFLrwSrrrDLXrtsDLXrp
 OL,26,ADBDrw
+FL,100,100,100,100,1FF,1FF
+PN,31902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]P|l4|l4|  |,$|l4|,0|,$|,$   PREDICCION
+OL,3,A]Pn1n5  , n5,1, /l4  G02/ene/27
+OL,4,C]P/.%/*%/,$/,$/*%/ %/,$,.%   ,,,,,,,,,$
+OL,6, Intervalos  de  nubes  altas aumentando
+OL,7, por  la  manana a muy nuboso con alguna
+OL,8, precipitacion  ocasional.  Temperaturas
+OL,9, nocturnas   en   ascenso,   notable,  y
+OL,10, diurnas  con  pocos cambios o en ligero
+OL,11, ascenso.  Viento  moderado a fuerte del
+OL,12, oeste y suroeste girando por la noche a
+OL,13, noroeste.  Rachas  de  50  a 70 km/h en
+OL,14, general  y  de  90  km/h  en  cumbres y
+OL,15, cabos.
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, Ibiza    A18F 12 W5GP.Mallorca A18F 13
+OL,22, LlucmajorA18F 13 W5GMenorca    A18F 12
+OL,23, Mahon    A16F 12 W5GSa Pobla   A17F 10
+OL,26,@jDSfrgoDFLTwpDFLrwDBDrw
 FL,100,100,100,100,1FF,1FF

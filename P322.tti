@@ -5,37 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
-OL,3, ]P.j=5*m4 jj=5/|j5 j    D31/dic/26
-OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
-OL,5, Cielos nubosos con nubes bajas y medias
-OL,6, abriendose claros en Alava al final del
-OL,7, dia.  No  se  descartan brumas en zonas
-OL,8, altas.  Lluvias debiles y chubascos que
-OL,9, estaran  acompanados de tormentas en el
-OL,10, litoral  y que cesaran al final del dia
-OL,11, siendo  mas persistentes las lluvias en
-OL,12, la   mitad   norte   pudiendo  alcanzar
-OL,13, acumulados  de  20  litros en 12 horas.
-OL,14, Cota de nieve en descenso de 1400 a 900
-OL,15, metros.  Se  podran alcanzar acumulados
-OL,16, de  2  cm  en  cotas  superiores a 1100
-OL,17, metros.  Temperaturas minimas con pocos
-OL,18, cambios o ligeros ascensos, mas acusado
-OL,19, en  el  litoral  de Bizkaia. Maximas en
-OL,20, descenso.  Vientos de componente oeste,
-OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA 9F  3 W5GS.SebastianA11F  7
-OL,23, Vitoria  A 8F  3 W5GBilbao     A10F  6
-OL,26,@jDSfrgndBErrVr`oDABrtpDIRrrqDCFrpPTwrdJ
-OL,26,AUrpfrtsDEJrpwDIRrpyDLXrtzDO^rp{dO_rp~DO
-OL,26,B^rp
-FL,100,100,100,100,1FF,1FF
-PN,32202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
 OL,3, ]P.j=5*m4 jj=5/|j5 j    D01/ene/27
 OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
 OL,5, Cielos       cubiertos.       Probables
@@ -55,8 +24,38 @@ OL,18, altos  de interior que iran acompanados
 OL,19, de  rachas  muy  fuertes desde primeras
 OL,20, horas de la manana.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, LaguardiaA10F  3 W5GS.SebastianA15F  8
-OL,23, Vitoria  A10F  3 W5GBilbao     A15F  8
+OL,22, LaguardiaA11F  2 W5GS.SebastianA14F  8
+OL,23, Vitoria  A10F  3 W5GBilbao     A14F  8
 OL,26,@jDSfrgndISrrodHQrtsDLXrpuDLXrtwDKVrpzDM
 OL,26,AZrpcTw|dGOTw~DO^rp
+FL,100,100,100,100,1FF,1FF
+PN,32202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]P|lh<4|h<4 |hh<4|lh<$|l    PPREDICCION
+OL,3, ]P.j=5*m4 jj=5/|j5 j    D02/ene/27
+OL,4,B]P/ *%%/*.% +&*%%-/*-$/.    P,,,,,,,,,
+OL,5, Cielos    cubiertos.    Precipitaciones
+OL,6, debiles  y moderadas asi como chubascos
+OL,7, que   podrian   estar   acompanados  de
+OL,8, tormentas   al   final   del   dia   en
+OL,9, Guipuzkoa.  Las  precipitaciones  seran
+OL,10, generalizadas  y  persistentes pudiendo
+OL,11, dar  lugar a acumulados de 30 litros en
+OL,12, 12  horas  en la mitad norte siendo los
+OL,13, acumulados  menores  en el extremo sur.
+OL,14, Temperaturas  minimas con pocos cambios
+OL,15, salvo  ligeros  descensos en el litoral
+OL,16, de  Guipuzkoa  y  en  Bizkaia interior.
+OL,17, Maximas  sin  cambios.  Heladas debiles
+OL,18, dispersas  en  el  extremo  oriental de
+OL,19, Alava.  Vientos moderados de componente
+OL,20, oeste  con  intervalos  de fuerte y que
+OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,22, LaguardiaA11F  4 W5GS.SebastianA14F  7
+OL,23, Vitoria  A 9F  3 W5GBilbao     A14F  7
+OL,26,@jDSfrgnDABrrXrtodEKrt_TwpdPartqDSfrpvDH
+OL,26,APrtyDABrpbrr{d@Ar`~DO^rp
 FL,100,100,100,100,1FF,1FF

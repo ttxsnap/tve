@@ -5,34 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
-OL,3,B]Q5 jn5 jn155h<j5=  A31/dic/26
-OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
-OL,5, Intervalos    nubosos,    con    alguna
-OL,6, precipitacion  debil  y  dispersa en la
-OL,7, Iberica.  La cota de nieve bajara hasta
-OL,8, unos   1000   metros.  Temperaturas  en
-OL,9, descenso  en  la  sierra, que podra ser
-OL,10, notable  en  las  maximas,  y en ligero
-OL,11, ascenso  en  el  valle, moderado en las
-OL,12, maximas. Heladas debiles o moderadas en
-OL,13, zonas   de   montana.  Las  minimas  se
-OL,14, alcanzaran  al final del dia. Viento de
-OL,15, componente  oeste,  mas intenso durante
-OL,16, las   horas  centrales,  cuando  no  se
-OL,17, descartan    algunos    intervalos   de
-OL,18, intensidad fuerte.
-OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, CalahorraA12F  3 W5GLogrono    A11F  4
-OL,26,@jDSfrgnDFLrwQrrodACrrarpqdQcrprDJTrptDA
-OL,26,ABrpSrrudISTw^rtvdDIrp[rtwDKVrpDMZTw
-OL,26,B
-FL,100,100,100,100,1FF,1FF
-PN,32002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
 OL,3,B]Q5 jn5 jn155h<j5=  A01/ene/27
 OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
 OL,5, Intervalos  nubosos  tendiendo a nuboso
@@ -52,4 +24,31 @@ OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,23, CalahorraA10F  1 W5GLogrono    A12F  3
 OL,26,@jDSfrgoDFLrwpDABrt^rrsDFLrrWrpwdBErpDM
 OL,26,AZTw
+FL,100,100,100,100,1FF,1FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
+OL,3,B]Q5 jn5 jn155h<j5=  A02/ene/27
+OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
+OL,5, Nuboso  o cubierto, con precipitaciones
+OL,6, debiles  o moderadas, mas frecuentes en
+OL,7, la  Iberica.  La  cota  de nieve bajara
+OL,8, progresivamente   hasta   alcanzar  los
+OL,9, 1200-1000  metros  al  final  del  dia.
+OL,10, Temperaturas  minimas con pocos cambios
+OL,11, y  maximas  en ligero ascenso, moderado
+OL,12, en  La  Rioja  Oriental.  Alguna helada
+OL,13, debil  en  cotas  altas  de la Iberica.
+OL,14, Viento del suroeste griando a noroeste,
+OL,15, con  intervalos  de intensidad fuerte y
+OL,16, probables  rachas  muy  fuertes,  sobre
+OL,17, todo  durante  la primera mitad del dia
+OL,18, en la sierra y La Rioja Alta.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, CalahorraA15F  5 W5GLogrono    A13F  5
+OL,26,@jDSfrgnDABrrXrpodCGrrgrpqdRertrDHPrtsdB
+OL,26,AErpuDABrrbrryDSfrtDMZTw
 FL,100,100,100,100,1FF,1FF

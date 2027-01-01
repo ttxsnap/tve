@@ -6,13 +6,13 @@ CT,8,T
 OL,1,Suppp0T      tWs?Qs       S`ppp5
 OL,2,WZo?YT      //"/W//,/Q// /       WZo?Y
 OL,3,WZ*%YA]GFASE REGULAR 2026/2027 \W Z*%Y
-OL,5,D]GENCUENTROSG]A31/12/2026A]GRESULTADOS
-OL,6,GPistons      - Hornets       115-97 A F
-OL,7,FRaptors      - Wizards       113-100A F
-OL,8,GBulls        - Celtics       100-115A F
-OL,9,FJazz         - Knicks        111-115A F
-OL,10,GSuns         - Sixers        123-117A F
-OL,11,FWarriors     - Rockets       106-105A F
+OL,5,D]GENCUENTROSG]A01/01/2027A]GRESULTADOS
+OL,6,GWizards      - Spurs          V-01A
+OL,7,FPistons      - Magic          S-02A
+OL,8,GRaptors      - Clippers       S-02A
+OL,9,FBucks        - Sixers         S-02A
+OL,10,GRockets      - Mavericks      S-02A
+OL,11,FJazz         - Celtics        S-02A
 OL,12,G             -              A
 OL,13,F             -              A
 OL,14,G             -              A
@@ -34,16 +34,16 @@ CT,8,T
 OL,1,Suppp0T      tWs?Qs       S`ppp5
 OL,2,WZo?YT      //"/W//,/Q// /       WZo?Y
 OL,3,WZ*%YA]GFASE REGULAR 2026/2027  \WZ*%Y
-OL,5,D]GENCUENTROSG]A30/12/2026A]GRESULTADOS
-OL,6,GHawks        - Bulls        G 112-111AF
-OL,7,FBobcats      - Magic        F 102-79 AF
-OL,8,GPacers       - Clippers     G 120-118AF
-OL,9,FMavericks    - Heat         F 115-99 AF
-OL,10,GGrizzlies    - Spurs        G 104-123AF
-OL,11,FThunder      - Bucks        F 116-104AF
-OL,12,GKings        - Sixers       G  85-128AF
-OL,13,FBlazers      - Nets         F 132-118AF
-OL,14,GLakers       - Rockets      G 131-113AF
+OL,5,D]GENCUENTROSG]A01/01/2027A]GRESULTADOS
+OL,6,GKings        - Nets         G 105-129AF
+OL,7,FHornets      - Lakers       F 111-116AF
+OL,8,GThunder      - Heat         G 114-109AF
+OL,9,FSuns         - Knicks       F  V-01A
+OL,10,GBobcats      - Spurs        G  93-115AF
+OL,11,FHawks        - Bucks        F 128-111AF
+OL,12,GCavaliers    - Clippers     G 135-123AF
+OL,13,FPacers       - Magic        F 110-135AF
+OL,14,GTimberwolves - Nuggets      G 114-123AF
 OL,15,F             -              FA
 OL,16,G             -              GA
 OL,17,F             -              FA

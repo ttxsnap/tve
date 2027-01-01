@@ -3,6 +3,7 @@ PN,43800
 SC,0000
 PS,8240
 OL,1,C]MDCine en TVE ]C  La 2     ]DViernes
+OL,2,
 OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4, EL WESTERN DE LA 2.
 OL,5,CFECHA EMISION:  G1 ENERO   CHORA:G12:25
@@ -24,5 +25,7 @@ OL,20, Mexico. El sheriff Pat-Garrett sera  el
 OL,21, encargado de darle caza.
 OL,22,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,CNR-12. Subtitulado.
+OL,24,
 OL,26,@mDFLrgoDP`TwrDABTg`rgsDDHrgwDN\TwxDO^rr
 OL,26,A|DABrrcrp
+FL,3FF,3FF,3FF,3FF,3FF,3FF

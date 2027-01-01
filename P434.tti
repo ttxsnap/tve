@@ -3,6 +3,7 @@ PN,43400
 SC,0000
 PS,8240
 OL,1,C]MDCine en TVE ]C  La 1     ]DViernes
+OL,2,
 OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4, SESION DE TARDE.
 OL,5,CFECHA EMISION:G  G1 ENERO  CHORA:G17:25
@@ -14,7 +15,6 @@ OL,10,CANO:G(1998)   (EE.UU.)  CDURACION:G121'
 OL,11,CDIRECCION:GAndy Tennant.
 OL,12,CINTERPRETES:GDrew Barrumore, Anjelica
 OL,13, Huston, Dougray Scott, Jeanne Moreau...
-OL,14,
 OL,15,CARGUMENTO:GEdad Media. La  pequena  Da-
 OL,16, nielle,huerfana de madre, ha encontrado
 OL,17, en  los libros y en el amor de su padre
@@ -24,5 +24,7 @@ OL,20, una madrastra  obsesionada por  casar a
 OL,21, su hija con el alocado Principe Henry.
 OL,22,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,BTP.CSubtitulada.
+OL,24,
 OL,26,@ldBErgmDFLrgodM[rprDABTg`rgsDDHrgwdPaTw
 OL,26,AxDEJrrzdN]rp{dCGrrUrzZTw}DMZrt
+FL,3FF,3FF,3FF,3FF,3FF,3FF
