@@ -5,33 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
-OL,3,A]Tjj5,5  , o~5  j=n  G01/ene/27
-OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
-OL,6, Cielo    poco   nuboso   o   despejado.
-OL,7, Temperaturas minimas en descenso en las
-OL,8, provincias de Valencia y Alicante y sin
-OL,9, cambios   en   Castellon;   maximas  en
-OL,10, ascenso   ligero   en  el  interior  de
-OL,11, Castellon  y  con  pocos  cambios en el
-OL,12, resto  de la comunidad. Heladas debiles
-OL,13, en   el   interior.   Viento  flojo  de
-OL,14, componente oeste aumentando a moderado,
-OL,15, con  intervalos  de fuerte y rachas muy
-OL,16, fuertes en el interior y prelitoral.
-OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Alicante A18F  6 W5GDenia      A19F  6
-OL,21, CastellonA17F  6 W5GValencia   A18F  6
-OL,22, Elche    A18F  5 W5GVinaros    A16F  8
-OL,23, Gandia   A17F  6 W5GAlcoy      A14F  2
-OL,26,@jDSfrgodGOrtqdKWrw^rpsDDHrwtDQbrr|DKVrr
-OL,26,A}DDHrwdBErt
-FL,100,100,100,100,1FF,1FF
-PN,31602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
 OL,3,A]Tjj5,5  , o~5  j=n  G02/ene/27
 OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
 OL,6, Cielo   con  intervalos  nubosos.  Baja
@@ -50,4 +23,28 @@ OL,22, Elche    A18F  9 W5GVinaros    A18F 10
 OL,23, Gandia   A18F 11 W5GAlcoy      A13F  6
 OL,26,@jDSfrgoDQbrrpdRerwqDIRrtrdFMrpsdKWrw|DK
 OL,26,AVrr}DDHrwdBErt
+FL,100,100,100,100,1FF,1FF
+PN,31602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
+OL,3,A]Tjj5,5  , o~5  j=n  G03/ene/27
+OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
+OL,6, Cielo   con  intervalos  nubosos.  Baja
+OL,7, probabilidad de precipitaciones debiles
+OL,8, y  dispersas.  Temperaturas en descenso
+OL,9, en la mitad norte y con cambios ligeros
+OL,10, en  la  mitad  sur. Viento moderado del
+OL,11, noroeste,  con rachas muy fuertes en el
+OL,12, interior   del  norte  de  Castellon  y
+OL,13, tendencia a amainar al final del dia.
+OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,20, Alicante A19F 12 W5GDenia      A18F  9
+OL,21, CastellonA17F  8 W5GValencia   A19F  8
+OL,22, Elche    A19F 11 W5GVinaros    A16F  9
+OL,23, Gandia   A18F 10 W5GAlcoy      A14F  7
+OL,26,@jDSfrgoDQbrrtdQcrwudQcrt|DKVrr}DDHrwdB
+OL,26,AErt
 FL,100,100,100,100,1FF,1FF

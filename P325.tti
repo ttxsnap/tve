@@ -6,20 +6,20 @@ CT,8,T
 OL,1,D]      \ W`||t            CTEMPERATURAS
 OL,2,T]Gtve  \^G]Q,,,,,H,,_IPs\C    POR
 OL,3,T  W"//'            CCOMUNIDADES
-OL,5,F            G     DIA  01    DIA  02
+OL,5,F            G     DIA  02    DIA  03
 OL,6,C]DANDALUCIA D DDDMAX. MIN.A MAX. MIN.A
-OL,8,G  Almeria         17    8   19     9
-OL,9,F  Cadiz           15    8   17    13
-OL,10,G  Cordoba         14   -1   15     4
-OL,11,F  Granada         13    1   12     3
-OL,12,G  Huelva          17    5   19     8
-OL,13,F  Jaen            12    4   13     7
-OL,14,G  Malaga          18    6   19    10
-OL,15,F  Sevilla         18    4   20     7
+OL,8,G  Almeria         19    9   20    11
+OL,9,F  Cadiz           17   13   17    15
+OL,10,G  Cordoba         15    4   19    10
+OL,11,F  Granada         12    3   15     7
+OL,12,G  Huelva          19    8   20    13
+OL,13,F  Jaen            13    7   15    11
+OL,14,G  Malaga          19   10   20    14
+OL,15,F  Sevilla         20    7   23    12
 OL,17,C]DARAGON
-OL,19,G  Huesca           7    1   11     4
-OL,20,F  Teruel          12   -3   11     0
-OL,21,G  Zaragoza        13    3   15     7
+OL,19,G  Huesca          11    4    9     2
+OL,20,F  Teruel          11    0    9     0
+OL,21,G  Zaragoza        15    7   11     5
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/7
 OL,24,ATemperaturas Europa y Mundo
 OL,26,@nDEJrdpDDHrtqDBDrprDBDrwudBErrvDBDrpydC
@@ -32,16 +32,16 @@ CT,8,T
 OL,1,D]      \ W`||t            CTEMPERATURAS
 OL,2,T]Gtve  \^G]Q,,,,,H,,_IPs\C    POR
 OL,3,T  W"//'            CCOMUNIDADES
-OL,5,F            G     DIA  01    DIA  02
+OL,5,F            G     DIA  02    DIA  03
 OL,6,C]DASTURIAS    DDMAX. MIN. DAMAX. MIN.
-OL,8,G  Oviedo          14    8   12     7
+OL,8,G  Oviedo          13    7   14     6
 OL,10,C]DBALEARES
-OL,12,F  P.Mallorca      16   10   17    13
+OL,12,F  P.Mallorca      17   13   16     8
 OL,14,C]DCANTABRIA
-OL,16,G  Santander       16    9   15    10
+OL,16,G  Santander       15    9   11     8
 OL,18,C]DCANARIAS
-OL,20,F  Las Palmas      20   18   22    19
-OL,21,G  Tenerife        21   17   22    17
+OL,20,F  Las Palmas      22   19   21    18
+OL,21,G  Tenerife        22   17   22    17
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/7
 OL,24,ATemperaturas Europa y Mundo
 FL,326,100,100,100,1FF,1FF
@@ -52,17 +52,17 @@ CT,8,T
 OL,1,D]      \ W`||t            CTEMPERATURAS
 OL,2,T]Gtve  \^G]Q,,,,,H,,_IPs\C    POR
 OL,3,T  W"//'            CCOMUNIDADES
-OL,6,F            G     DIA  01    DIA  02
+OL,6,F            G     DIA  02    DIA  03
 OL,7,C]DC.Y LEON    DD MAX. MIN. AMAX. MIN. A
-OL,9,G  Avila            9   -1   11     4
-OL,10,F  Burgos           8   -1   11     3
-OL,11,G  Leon             8    2   12     4
-OL,13,F  Palencia         8    0   12     3
-OL,14,G  Salamanca        8   -1   11     5
-OL,15,F  Segovia          7   -1    9     4
-OL,17,G  Soria            6   -1   10     3
-OL,18,F  Valladolid       8    0   11     4
-OL,19,G  Zamora           8    1   12     7
+OL,9,G  Avila           11    4   10     1
+OL,10,F  Burgos          11    3    7     1
+OL,11,G  Leon            12    4    9     2
+OL,13,F  Palencia        12    3   10     1
+OL,14,G  Salamanca       11    5   11     1
+OL,15,F  Segovia         11    4   10     1
+OL,17,G  Soria           10    3    7     0
+OL,18,F  Valladolid      11    4   11     3
+OL,19,G  Zamora          12    7   11     3
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/7
 OL,24,ATemperaturas Europa y Mundo
 OL,26,@odDIrgqdACr`sdBErw
@@ -74,18 +74,18 @@ CT,8,T
 OL,1,D]      \ W`||t            CTEMPERATURAS
 OL,2,T]Gtve  \^G]Q,,,,,H,,_IPs\C    POR
 OL,3,T  W"//'            CCOMUNIDADES
-OL,6,F            G     DIA  01    DIA  02
+OL,6,F            G     DIA  02    DIA  03
 OL,7,C]DC.LA MANCHA DDD MAX. MIN.AMAX. MIN.
-OL,9,G  Albacete        13   -1   13     7
-OL,10,F  C.Real          10    0   12     7
-OL,11,G  Cuenca          10   -2   11     3
-OL,12,F  Guadalajara     11   -1   11     6
-OL,13,G  Toledo          12    0   15     7
+OL,9,G  Albacete        13    7   12     7
+OL,10,F  C.Real          12    7   12     8
+OL,11,G  Cuenca          11    3   10     0
+OL,12,F  Guadalajara     11    6   10     3
+OL,13,G  Toledo          15    7   15     4
 OL,15,C]DCATALUNA    AA                      A
-OL,17,F  Barcelona       14   10   18    13
-OL,18,G  Girona          15    0   17     5
-OL,19,F  Lleida          10    2   15     5
-OL,20,G  Tarragona       16    8   19    11
+OL,17,F  Barcelona       18   13   15    10
+OL,18,G  Girona          17    5   14     1
+OL,19,F  Lleida          15    5   11     4
+OL,20,G  Tarragona       19   11   16     8
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/7
 OL,24,ATemperaturas Europa y Mundo
 OL,26,@wdDITg
@@ -97,20 +97,20 @@ CT,8,T
 OL,1,D]      \ W`||t            CTEMPERATURAS
 OL,2,T]Gtve  \^G]Q,,,,,H,,_IPs\C    POR
 OL,3,T  W"//'            CCOMUNIDADES
-OL,5,F            G     DIA  01    DIA  02
+OL,5,F            G     DIA  02    DIA  03
 OL,6,C]DEXTREMADURA  D MAX. MIN. AMAX. MIN.
-OL,7,G  Badajoz         15    2   17     9
-OL,8,F  Caceres         11    2   14     9
-OL,9,G  Plasencia       12    2   15     8
+OL,7,G  Badajoz         17    9   18    10
+OL,8,F  Caceres         14    9   15     9
+OL,9,G  Plasencia       15    8   14     7
 OL,11, C]DGALICIA
-OL,12,F  A Coruna        15   11   15    11
-OL,13,G  Lugo            10    5   11     5
-OL,14,F  Ourense         11    6   14     8
-OL,15,G  Pontevedra      13    8   14     9
+OL,12,F  A Coruna        15   11   16    10
+OL,13,G  Lugo            10    4   13     4
+OL,14,F  Ourense         14    7   14     6
+OL,15,G  Pontevedra      14   10   15     8
 OL,17,C]DMADRID        A                     A
-OL,18,G  Madrid          10    4   12     7
+OL,18,G  Madrid          12    7   12     7
 OL,20,C]DMURCIA        A                     A
-OL,21,F  Murcia          18    4   20     6
+OL,21,F  Murcia          20    6   19    10
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 5/7
 OL,24,ATemperaturas Europa y Mundo
 OL,26,@pDBDrptdDITw
@@ -122,19 +122,19 @@ CT,8,T
 OL,1,D]      \ W`||t            CTEMPERATURAS
 OL,2,T]Gtve  \^G]Q,,,,,H,,_IPs\C    POR
 OL,3,T  W"//'            CCOMUNIDADES
-OL,5,F            G     DIA  01    DIA  02
+OL,5,F            G     DIA  02    DIA  03
 OL,6,C]DNAVARRA     DDDMAX. MIN. AMAX. MIN.
-OL,7,G  Pamplona         8    1   10     3
+OL,7,G  Pamplona        10    2    7     1
 OL,9,C]DPAIS VASCO  A                       A
-OL,10,F  Bilbao          13    7   14     7
-OL,11,G  S.Sebastian     14    8   14     7
-OL,12,F  Vitoria         10    3    9     4
+OL,10,F  Bilbao          15    7   10     6
+OL,11,G  S.Sebastian     14    7   11     6
+OL,12,F  Vitoria         10    3    7     3
 OL,14,C]DLA RIOJA    A                       A
-OL,15,G  Logrono         12    2   12     6
+OL,15,G  Logrono         12    6   10     4
 OL,17,C]DC.VALENCIANA
-OL,18,F  Alicante        18    6   18    10
-OL,19,G  Castellon       17    6   19    11
-OL,20,F  Valencia        18    6   19    11
+OL,18,F  Alicante        18   10   19    12
+OL,19,G  Castellon       19   11   17     8
+OL,20,F  Valencia        19   11   19     8
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 6/7
 OL,24,ATemperaturas Europa y Mundo
 OL,26,@qdBErdsDFLrpwDDHTw{DEJrw
@@ -146,10 +146,10 @@ CT,8,T
 OL,1,D]      \ W`||t            CTEMPERATURAS
 OL,2,T]Gtve  \^G]Q,,,,,H,,_IPs\C    POR
 OL,3,T  W"//'            CCOMUNIDADES
-OL,6,F            G     DIA  01    DIA  02
+OL,6,F            G     DIA  02    DIA  03
 OL,7,C]DC.AUTONOMAS DD MAX. MIN.A MAX. MIN.
-OL,9,G  Ceuta           16   10   18    13
-OL,11,F  Melilla         17   12   18    13
+OL,9,G  Ceuta           18   13   19    15
+OL,11,F  Melilla         18   13   19    15
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 7/7
 OL,24,ATemperaturas Europa y Mundo
 OL,26,@oDDHrg

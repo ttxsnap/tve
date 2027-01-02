@@ -5,29 +5,29 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
-OL,3, ]Pb1  /|/    , j5j?~5   D01/ene/27
+OL,3, ]Pb1  /|/    , j5j?~5   D02/ene/27
 OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
-OL,5, Intervalos  nubosos  tendiendo a nuboso
-OL,6, por el noroeste, con precipitaciones en
-OL,7, la  Cantabrica  y  Sanabria, sobre todo
-OL,8, por  la  tarde,  sin  descartar  alguna
-OL,9, dispersa  al  final del dia en el resto
-OL,10, de  sistemas  montanosos.  La  cota  de
-OL,11, nieve  subira progresivamente desde los
-OL,12, 1200 hasta unos 2000 metros. Temperatu-
-OL,13, ras sin cambios o maximas en ligero as-
-OL,14, censo en zonas altas  de montana. Hela-
-OL,15, das  debiles,  moderadas  en   montana.
-OL,16, Viento del suroeste, aumentando de  in-
-OL,17, tensidad.
+OL,5, Nuboso  o  cubierto con precipitaciones
+OL,6, debiles   a   moderadas,   pueden   ser
+OL,7, persistentes   en   zonas  de  montana,
+OL,8, especialmente  en  las  del norte, y en
+OL,9, las  del este. La cota de nieve, 1800 a
+OL,10, 2000 metros, bajando al final del dia a
+OL,11, 1100  y  1200 en el norte y 1400 y 1600
+OL,12, en  el  sur.  Temperaturas  en ascenso,
+OL,13, excepto  en  algunas  zonas  del norte,
+OL,14, puede  ser notable en las minimas en el
+OL,15, suroeste.  Heladas debiles al final del
+OL,16, dia  en  zonas  de  montana  del norte.
+OL,17, Viento   del   suroeste   al   oeste  y
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,19, Avila    A 9F -1 W5GSegovia    A 7F -1
-OL,20, Burgos   A 8F -1 W5GSoria      A 6F -1
-OL,21, Leon     A 8F  2 W5GValladolid A 8F  0
-OL,22, Palencia A 8F  0 W5GZamora     A 8F  1
-OL,23, SalamancaA 8F -1 W5G
-OL,26,@jDSfrgodDIrpqDMZrtrDJTTwsdFMrpuDJTrpvdO
-OL,26,A_TwwdCGrreTw{d@Ar`}dACrw
+OL,19, Avila    A11F  4 W5GSegovia    A11F  4
+OL,20, Burgos   A11F  3 W5GSoria      A10F  3
+OL,21, Leon     A12F  4 W5GValladolid A11F  4
+OL,22, Palencia A12F  3 W5GZamora     A12F  7
+OL,23, SalamancaA11F  5 W5G
+OL,26,@jDSfrgnDABrrodReTwrDRdrtvDN\rtwdJUrrxDA
+OL,26,ABrtZTw{d@Ar`}dACrw
 FL,100,100,100,100,1FF,1FF
 PN,31102
 SC,0002
@@ -35,27 +35,27 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
-OL,3, ]Pb1  /|/    , j5j?~5   D02/ene/27
+OL,3, ]Pb1  /|/    , j5j?~5   D03/ene/27
 OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
 OL,5, Nuboso  o  cubierto con precipitaciones
-OL,6, debiles   a   moderadas,   pueden   ser
-OL,7, persistentes   en   zonas  de  montana,
-OL,8, especialmente en las del norte. La cota
-OL,9, de  nieve,  1800 a 2000 metros, bajando
-OL,10, al  final  del  dia a 1100 y 1200 en el
-OL,11, norte   y   1400  y  1600  en  el  sur.
-OL,12, Temperaturas  en  ascenso,  excepto  en
-OL,13, algunas  zonas  del  norte,  puede  ser
-OL,14, notable  en las minimas en el suroeste.
-OL,15, Heladas  debiles  al  final  del dia en
-OL,16, zonas  de montana del norte. Viento del
-OL,17, suroeste  al oeste y noroeste moderado.
+OL,6, debiles dispersas, que se generalizaran
+OL,7, e  intensificaran  en  la segunda mitad
+OL,8, del  dia,  en  el norte montanoso seran
+OL,9, persistentes.  Cota  de  nieve,  1000 a
+OL,10, 1400  metros,  subiendo  por la tarde y
+OL,11, noche  de  oeste  a este a 1800 y 2000.
+OL,12, Probabilidad  de  brumas  y  bancos  de
+OL,13, niebla,  sobre  todo  en  zonas  altas.
+OL,14, Temperaturas en descenso o sin cambios,
+OL,15, con    heladas    debiles    dispersas,
+OL,16, generalizadas  en el este y en zonas de
+OL,17, montana.   Viento   del   noroeste   al
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,19, Avila    A11F  4 W5GSegovia    A 9F  4
-OL,20, Burgos   A11F  3 W5GSoria      A10F  3
-OL,21, Leon     A12F  4 W5GValladolid A11F  4
-OL,22, Palencia A12F  3 W5GZamora     A12F  7
-OL,23, SalamancaA11F  5 W5G
-OL,26,@jDSfrgnDABrrodReTwrDIRrtvDIRrtwdEKrrcrt
-OL,26,AxDHPTw{d@Ar`}dACrw
+OL,19, Avila    A10F  1 W5GSegovia    A10F  1
+OL,20, Burgos   A 7F  1 W5GSoria      A 7F  0
+OL,21, Leon     A 9F  2 W5GValladolid A11F  3
+OL,22, Palencia A10F  1 W5GZamora     A11F  3
+OL,23, SalamancaA11F  1 W5G
+OL,26,@jDSfrgnDABrrfrpoDHPrppdCGrt^TwfrpwDJTrr
+OL,26,AyDCFTw{d@Ar`}dACrw
 FL,100,100,100,100,1FF,1FF

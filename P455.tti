@@ -3,34 +3,33 @@ PN,45501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO CLASICA  Pj GViernes
-OL,4,G00.00FSolo jazz.
-OL,6, 01.00FSegundo plano.
-OL,8,G02.00FClasicos populares.
-OL,9,G03.00FSiglo XX.
-OL,11,G04.00FLa guitarra.
-OL,12,G05.00FNo solo jazz.
-OL,14,G06.00FLa hora azul.
-OL,15,G07.00FAl amanecer.
-OL,17,G08.00FSinfonia de la manana.
-OL,18,G09.30FMusica a la carta.
-OL,20,G11.00FLa guitarra.
-OL,21,G12.00FRadar clasico.
+OL,1,A]MGRNE/RADIO CLASICA  Pj GSabado
+OL,4,G00.00FClasica y mas.
+OL,6,G01.00FViaje al centro de la opera.
+OL,8,G02.00FGrandes directores.
+OL,10,G03.00FReflejos en el agua.
+OL,12,G07.00FInterpretes con mayusculas.
+OL,14,G08.00FTemas de musica.
+OL,16,G09.00FAlbum de la juventud.
+OL,18,G10.00FAmerica magica.
+OL,20,G11.00FLa vida semibreve.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@iDHPr`lDDHrwpdDIrpydFMrtXTwzDDHrz}dGOrp
-OL,26,A
+OL,26,@iDHPr`\rpldDIrpRrpndN]rwtDEJrrZrzvdHQrz
+OL,26,AxdCGr`zdDIrrPrp
 PN,45502
 SC,0002
 PS,8240
 CT,8,T
-OL,1,A]MGRNE/RADIO CLASICA  Pj GViernes
-OL,4,G13.00FNo solo jazz.
-OL,6,G14.00FLa hora azul.
-OL,8,G15.00FClasico populares.
-OL,9,G16.00FSiglo XX.
-OL,11,G17.00FPrograma de mano - Radio Clasica.
-OL,12,G18.30FEl pentagrama.
-OL,14,G19.25FOrquesta y Coro RTVE.
-OL,15,G22.00FGospel.
+OL,1,A]MGRNE/RADIO CLASICA  Pj GSabado
+OL,4,G12.00FAgenda de verano.
+OL,6,G13.00FMusicas a vuelapluma.
+OL,8,G10.00FEl arbol de la musica.
+OL,10, 15.00FClasicos Populares.
+OL,12, 16.00F78 RPM.
+OL,14, 17.00FGrandes directores.
+OL,16,G18.00FInterpretes con mayusculas.
+OL,18,G19.00FLa trastienda.
+OL,20,G20.00FFestivales de verano.
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@iDHPr`pdDIrpsDQbrptDGNrp
+OL,26,@iDHPr`\rpnDDHrzpDEJrpWrzrdDIrpxDEJrrZrz
+OL,26,A

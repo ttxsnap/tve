@@ -5,29 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
-OL,3,B]Q5 jn5 jn155h<j5=  A01/ene/27
-OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
-OL,6, Intervalos nubosos tendiendo a nuboso o
-OL,7, cubierto,    sin    descartar   algunas
-OL,8, precipitaciones  debiles  por la noche,
-OL,9, mas  probables  en el oeste, que podran
-OL,10, ser de nieve por encima de 1800 metros.
-OL,11, Temperaturas  sin  cambios.  Viento del
-OL,12, suroeste  moderado a fuerte, con rachas
-OL,13, muy  fuertes,  en el valle medio y bajo
-OL,14, del  Ebro  soplara  mas  variable y con
-OL,15, menos intensidad.
-OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,23, CalahorraA10F  1 W5GLogrono    A12F  2
-OL,26,@jDSfrgpdISrrqDABrpfrpvDIRrpVrpDMZTw
-OL,26,A
-FL,100,100,100,100,1FF,1FF
-PN,32002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
 OL,3,B]Q5 jn5 jn155h<j5=  A02/ene/27
 OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
 OL,6, Nuboso  o cubierto, con precipitaciones
@@ -45,4 +22,27 @@ OL,17, durante la tarde.
 OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,23, CalahorraA14F  5 W5GLogrono    A12F  6
 OL,26,@jDSfrgoDABrrXrptdHQrtuDABrpDMZTw
+FL,100,100,100,100,1FF,1FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]Q|4 h|l4 h|l0|4|<|  h4|<|   PREDICCION
+OL,3,B]Q5 jn5 jn155h<j5=  A03/ene/27
+OL,4,C]Q/-,*/*% */*%/%/-/*-.%/%/   ,,,,,,,,,$
+OL,6, Nuboso  o cubierto, con precipitaciones
+OL,7, debiles dispersas, que se generalizaran
+OL,8, e  intensificaran  en  la segunda mitad
+OL,9, del  dia.  Cota de la nieve 1000 a 1200
+OL,10, metros,  subiendo por la noche a 1600 y
+OL,11, 1800.  Temperaturas en descenso, ligero
+OL,12, en  las  minimas. Heladas debiles en la
+OL,13, Iberica.  Viento del noroeste tendiendo
+OL,14, a  suroeste  y sureste, flojo con algun
+OL,15, intervalo de moderado.
+OL,22,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,23, CalahorraA10F  4 W5GLogrono    A10F  4
+OL,26,@jDSfrgoDABrrfrppDHPrpqdCGrttdEKrt\rrudA
+OL,26,ACrrvDSfrzDMZTw
 FL,100,100,100,100,1FF,1FF

@@ -5,29 +5,29 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
-OL,3,D]Qb1n5oj=jn1j=*-|   G01/ene/27
+OL,3,D]Qb1n5oj=jn1j=*-|   G02/ene/27
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,5, En  el  norte  de las islas montanosas,
-OL,6, nuboso  con probables lluvias debiles o
-OL,7, moderadas,    principalmente    durante
-OL,8, primera mitad del dia y principio de la
-OL,9, tarde.  En  Lanzarote  y Fuerteventura,
-OL,10, asi  como  en  el  resto de vertientes,
-OL,11, intervalos     nubosos     con     baja
-OL,12, probabilidad  de  alguna lluvia debil y
-OL,13, ocasional.  Temperaturas sin cambios, o
-OL,14, minimas  en ligero ascenso y maximas en
-OL,15, ligero  descenso.  Viento  del nordeste
-OL,16, moderado   con   intervalos  de  fuerte
-OL,17, principalmente    en   las   vertientes
-OL,18, sureste  y  noroeste.
+OL,5, En     Lanzarote    y    Fuerteventura,
+OL,6, intervalos    nubosos   de   madrugada,
+OL,7, tendiendo a poco nuboso o despejado. En
+OL,8, el   norte   y   este   de   las  islas
+OL,9, montanosas,  cielos  nubosos  con  baja
+OL,10, probabilidad   de   lluvias  debiles  y
+OL,11, ocasionales  durante  la  primera mitad
+OL,12, del  dia,  mas  probables  en La Palma,
+OL,13, tendiendo  a  intervalos nubosos. En el
+OL,14, resto,  intervalos  nubosos tendiendo a
+OL,15, poco  nuboso  o despejado por la tarde.
+OL,16, Temperaturas minimas con pocos cambios;
+OL,17, maximas  en ligero ascenso, moderado en
+OL,18, zonas  de  interior  y  cumbres  de las
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A21F 15 W5GLas Palmas A20F 18
-OL,21, P.RosarioA20F 17 W5GS.S.Gomera A22F 19
-OL,22, S.C.PalmaA19F 15 W5GTenerife   A21F 17
+OL,20, Arrecife A20F 15 W5GLas Palmas A22F 19
+OL,21, P.RosarioA21F 17 W5GS.S.Gomera A23F 18
+OL,22, S.C.PalmaA20F 15 W5GTenerife   A22F 17
 OL,23, Valverde A17F 13 W5G
-OL,26,@jDSfrgmDQbTwnDP`rrpDJTrtrdACrttDQbrrvDA
-OL,26,ABrt_rp
+OL,26,@jDSfrgqDCFTwrdO_rrtdCGrtMrpxdGOrtyDABrp
+OL,26,A
 FL,100,100,100,100,1FF,1FF
 PN,30802
 SC,0002
@@ -35,26 +35,26 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]Q|l4|l4|0|h<|h|l4|h<|h<|   QPREDICCION
-OL,3,D]Qb1n5oj=jn1j=*-|   G02/ene/27
+OL,3,D]Qb1n5oj=jn1j=*-|   G03/ene/27
 OL,4,C]Q/.%/*%/ /*%/*/*%/*%/*-/   Q,,,,,,,,,
-OL,5, En Lanzarote y Fuerteventura,  interva-
-OL,6, los  nubosos de  madrugada, tendiendo a
-OL,7, poco nuboso o despejado.  En el norte y
-OL,8, este de  las  islas  montanosas, cielos
-OL,9, nubosos con baja  probabilidad  de llu-
-OL,10, vias  debiles  y ocasionales durante la
-OL,11, primera mitad del dia, mas probables en
-OL,12, La Palma, tendiendo  a intervalos nubo-
-OL,13, sos.  En el  resto, intervalos  nubosos
-OL,14, tendiendo a poco nuboso o despejado por
-OL,15, la  tarde. Temperaturas minimas con po-
-OL,16, cos cambios; maximas en ligero ascenso,
-OL,17, moderado en zonas de interior.
+OL,5, Poco    nuboso   o   despejado,   salvo
+OL,6, intervalos  nubosos o cielos nubosos en
+OL,7, el   norte  y  nordeste  de  las  islas
+OL,8, montanosas,  con  baja  probabilidad de
+OL,9, lluvias  debiles  y  ocasionales  en la
+OL,10, segunda  mitad  del  dia, excepto en El
+OL,11, Hierro.   En   Lanzarote   y  norte  de
+OL,12, Fuerteventura,   aumento  a  intervalos
+OL,13, nubosos.    Temperaturas    con   pocos
+OL,14, cambios,  con  ligeros  ascensos de las
+OL,15, maximas  en  cumbres.  Heladas  debiles
+OL,16, probables   en   cumbres  de  Tenerife.
+OL,17, Viento   del   nordeste  moderado,  con
+OL,18, intervalos   de  fuerte  en  vertientes
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Arrecife A20F 15 W5GLas Palmas A22F 19
-OL,21, P.RosarioA21F 17 W5GS.S.Gomera A23F 18
-OL,22, S.C.PalmaA20F 15 W5GTenerife   A22F 17
-OL,23, Valverde A17F 13 W5G
-OL,26,@jDSfrgpdM[TwrDDHrrsDJTrtYrpwDMZrtxdGOrp
-OL,26,A
+OL,20, Arrecife A21F 16 W5GLas Palmas A21F 18
+OL,21, P.RosarioA21F 17 W5GS.S.Gomera A22F 18
+OL,22, S.C.PalmaA21F 15 W5GTenerife   A22F 17
+OL,23, Valverde A17F 14 W5G
+OL,26,@jDSfrgpDCFTwqdEKrrrdKWrtwDABrpbrr
 FL,100,100,100,100,1FF,1FF

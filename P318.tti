@@ -5,37 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
-OL,3,F]T(4n5  j5 j5n5        A01/ene/27
-OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
-OL,5, Cielos   cubiertos.   No  se  descartan
-OL,6, brumas   y   nieblas  en  zonas  altas.
-OL,7, Precipitaciones debiles y chubascos que
-OL,8, seran  persistentes  y continuan el dia
-OL,9, siguiente  pudiendo llegar a acumulados
-OL,10, importantes  al  final  del  dia  y que
-OL,11, durante el episodio alcanzar acumulados
-OL,12, de  40  a  60  litros en toda la region
-OL,13, excepto  en  el cuadrante sureste donde
-OL,14, la     precipitacion     sera     menos
-OL,15, persistente.  Cota  de nieve en ascenso
-OL,16, de 1000 a 2000 metros al final del dia.
-OL,17, Temperaturas  minimas en ascenso ligero
-OL,18, salvo  en  montana  de Ourense donde no
-OL,19, habra   cambios.  Maximas  en  ascenso.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A15F 11 W5GOurense    A11F  6
-OL,22, Santiago A12F  8 W5GPontevedra A13F  8
-OL,23, Lugo     A10F  5 W5GVigo       A14F 10
-OL,26,@jDSfrgoDIRrrpDBDrp^rzfrtrdO_rttDSfrwvdI
-OL,26,ASrw]rpxdRertyDHPrtzdHQTw{dBErpTrp}dCGTw
-OL,26,B
-FL,100,100,100,100,1FF,1FF
-PN,31802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
 OL,3,F]T(4n5  j5 j5n5        A02/ene/27
 OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
 OL,5, Cielos  cubiertos.  Probables  brumas y
@@ -46,17 +15,47 @@ OL,9, dia  anterior.  Acumulados  de hasta 80
 OL,10, litros en 12 horas en el interior de La
 OL,11, Coruna  y Pontevedra y de entre 40 y 60
 OL,12, en el resto de la Comunidad. Localmente
-OL,13, podrian superarse los 100 litros duran-
-OL,14, te  todo  el  episodio. Por la tarde la
-OL,15, cota de nieve bajara hasta quedar  ubi-
-OL,16, cada en unos 1200-1300  metros al final
-OL,17, del dia.  La acumulacion de  precipita-
-OL,18, cion  podria  favorecer el deshielo  en
-OL,19, las zonas con acumulaciones.
+OL,13, podrian   superarse   los   100  litros
+OL,14, durante  todo el episodio. Por la tarde
+OL,15, la  cota  de  nieve bajara hasta quedar
+OL,16, ubicada  en  unos  1200-1300  metros al
+OL,17, final   del   dia.  La  acumulacion  de
+OL,18, precipitacion   podria   favorecer   el
+OL,19, deshielo en las zonas con acumulaciones
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A15F 11 W5GOurense    A14F  8
-OL,22, Santiago A14F  8 W5GPontevedra A14F  9
-OL,23, Lugo     A11F  5 W5GVigo       A15F 11
-OL,26,@jDSfrgoDABrrpdM[rzqDABrtsdBETwudBErtwDJ
-OL,26,ATrpyDCFrtWrwzdACrwKrt}dCGTw
+OL,21, A Coruna A15F 11 W5GOurense    A14F  7
+OL,22, Santiago A14F  8 W5GPontevedra A14F 10
+OL,23, Lugo     A10F  4 W5GVigo       A15F 11
+OL,26,@jDSfrgoDABrrpdM[rzqDABrtsdBETwudBErtwDM
+OL,26,AZrpyDHPrtbrwzDFLrwUrt}dCGTw
+FL,100,100,100,100,1FF,1FF
+PN,31802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
+OL,3,F]T(4n5  j5 j5n5        A03/ene/27
+OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
+OL,5, Cielos       cubiertos.       Probables
+OL,6, precipitaciones,  debiles  y moderadas.
+OL,7, Seran   generalizadas   y  persistentes
+OL,8, durante  la  jornada,  en foma de nieve
+OL,9, durante  la  primera  mitad  del  dia a
+OL,10, partir   de  1200-1300  metros.  No  se
+OL,11, descarta,  puntualmente,  precipitacion
+OL,12, engelante en zonas altas de montana. En
+OL,13, el  interior  de  Coruna  y  Pontevedra
+OL,14, podrian   acumularse  hasta  40  litros
+OL,15, durante  el episodio. Los acumulados de
+OL,16, precipitacion   podrian   favorecer  el
+OL,17, deshielo  rapido  en aquellas zonas con
+OL,18, acumulaciones  de  nieve  en  las horas
+OL,19, previas.    Temperaturas    con   pocos
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, A Coruna A16F 10 W5GOurense    A14F  6
+OL,22, Santiago A15F  7 W5GPontevedra A15F  8
+OL,23, Lugo     A13F  4 W5GVigo       A15F 10
+OL,26,@jDSfrgnDJTrroDBDrpqDRdrtsDSfrwtDQbTwudK
+OL,26,AWTwvdBErtxDFLrwUrtyDFLrp}dCGTw
 FL,100,100,100,100,1FF,1FF

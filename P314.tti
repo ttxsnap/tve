@@ -5,35 +5,6 @@ PS,8240
 CT,8,T
 OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  1/2
 OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
-OL,3,A]Wjmo5=nj 5=fjj 5 !!! G01/ene/27
-OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
-OL,5, En   la   Sierra,   cielos   nubosos  y
-OL,6, cubiertos    con   brumas   y   nieblas
-OL,7, matinales  y  vespertinas asociadas. En
-OL,8, el  resto,  intervalos  de  nubes altas
-OL,9, aumentando  a  nuboso  y  cubierto, con
-OL,10, brumas y nieblas dispersas al final del
-OL,11, dia.     No    se    descarta    alguna
-OL,12, precipitacion   debil   y  dispersa  en
-OL,13, cumbres de la Sierra, en forma de nieve
-OL,14, a    partir   de   los   1700   metros.
-OL,15, Temperaturas    minimas   con   cambios
-OL,16, ligeros  predominando  los  aumentos en
-OL,17, zonas   bajas   de   la  Sierra  y  los
-OL,18, descensos  en  el  resto.  Temperaturas
-OL,19, maximas   con  pocos  cambios.
-OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, Aranjuez A11F -1 W5GMadrid     A10F  4
-OL,22, Buitrago A 7F -2 W5GNavacerradaA 6F -1
-OL,23, Getafe   A10F  1 W5G
-OL,26,@jDSfrgsDABrttDFLrwRrrwDIRrt{DABrp
-FL,100,100,100,100,1FF,1FF
-PN,31402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
-OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
 OL,3,A]Wjmo5=nj 5=fjj 5 !!! G02/ene/27
 OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
 OL,5, Cielos   cubiertos.  Brumas  y  nieblas
@@ -50,11 +21,41 @@ OL,15, en las horas centrales y descendiendo a
 OL,16, 1400 al final. Temperaturas en aumento,
 OL,17, mas acusado en las minimas para las que
 OL,18, el  aumento  puede  ser  notable  en el
-OL,19, valle   del  Tajo.  Heladas  debiles.
+OL,19, valle   del  Tajo.  Heladas  debiles  y
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,21, Aranjuez A14F  6 W5GMadrid     A12F  7
-OL,22, Buitrago A 9F  3 W5GNavacerradaA 8F  4
+OL,22, Buitrago A10F  2 W5GNavacerradaA 9F  3
 OL,23, Getafe   A13F  7 W5G
 OL,26,@jDSfrgpdISrrqDFLTwarpfrpsdGOrtyDABrpUrt
 OL,26,A{dO_rr
+FL,100,100,100,100,1FF,1FF
+PN,31402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
+OL,2,A]Wh|0x4|<lh|,0|<d(,h|,0((((  PREDICCION
+OL,3,A]Wjmo5=nj 5=fjj 5 !!! G03/ene/27
+OL,4,A]W*/ *%/%**/,!/%**/*/,!      ,,,,,,,,,
+OL,5, Intervalos  nubosos aumentando a nuboso
+OL,6, y  cubierto. Probables brumas y nieblas
+OL,7, dispersas matinales y vespertinas en la
+OL,8, Sierra  que  se pueden extender a otras
+OL,9, zonas   bajas   al   final   del   dia.
+OL,10, Probabilidad  de  alguna  precipitacion
+OL,11, debil  y  dispersa  de  madrugada en la
+OL,12, Sierra  que  cesaran  por  la  manana y
+OL,13, volveran  a reactivarse a por la tarde.
+OL,14, Cota  de  nieve  en torno a 1100 - 1200
+OL,15, metros  ascendiendo  por la tarde a mas
+OL,16, de   2000.   Temperaturas  con  cambios
+OL,17, ligeros   predominando  los  descensos.
+OL,18, Heladas  debiles  en  zonas altas de la
+OL,19, Sierra.  Vientos  flojos y moderados de
+OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
+OL,21, Aranjuez A13F  4 W5GMadrid     A12F  7
+OL,22, Buitrago A10F -1 W5GNavacerradaA10F  0
+OL,23, Getafe   A12F  7 W5G
+OL,26,@jDSfrgqdRertrDSfrwsDABrrtdISrpbTwudCGrp
+OL,26,AwDSfrpzdEKrr
 FL,100,100,100,100,1FF,1FF
