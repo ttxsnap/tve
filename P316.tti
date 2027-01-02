@@ -32,19 +32,21 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,C]Th|h4|,4|  |,$|0h4|,$|h<l   PREDICCION
 OL,3,A]Tjj5,5  , o~5  j=n  G03/ene/27
 OL,4,C]T"+.!/ %/,$/,$/ +%/,$/*%*   ,,,,,,,,,$
-OL,6, Cielo   con  intervalos  nubosos.  Baja
-OL,7, probabilidad de precipitaciones debiles
-OL,8, y  dispersas.  Temperaturas en descenso
-OL,9, en la mitad norte y con cambios ligeros
-OL,10, en  la  mitad  sur. Viento moderado del
-OL,11, noroeste,  con rachas muy fuertes en el
-OL,12, interior   del  norte  de  Castellon  y
-OL,13, tendencia a amainar al final del dia.
+OL,6, Poco  nuboso,  aumentando  a muy nuboso
+OL,7, por   la  tarde,  con  probabilidad  de
+OL,8, precipitaciones  debiles y dispersas en
+OL,9, la  mitad  norte  a  ultimas horas, sin
+OL,10, descartar de manera aislada en la mitad
+OL,11, sur.  Temperaturas en descenso; heladas
+OL,12, debiles  en puntos del interior. Viento
+OL,13, flojo  a moderado del oeste y noroeste,
+OL,14, con  rachas  muy fuertes en el interior
+OL,15, del norte de Castellon por la manana.
 OL,19,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,20, Alicante A19F 12 W5GDenia      A18F  9
-OL,21, CastellonA17F  8 W5GValencia   A19F  8
+OL,20, Alicante A19F 10 W5GDenia      A19F  8
+OL,21, CastellonA17F  7 W5GValencia   A18F  7
 OL,22, Elche    A19F 11 W5GVinaros    A16F  9
-OL,23, Gandia   A18F 10 W5GAlcoy      A14F  7
-OL,26,@jDSfrgoDQbrrtdQcrwudQcrt|DKVrr}DDHrwdB
-OL,26,AErt
+OL,23, Gandia   A18F  8 W5GAlcoy      A14F  5
+OL,26,@jDSfrgpdISrrqDKVrztDABrrwdJUrwaTw|DKVrr
+OL,26,A}DDHrwdBErt
 FL,100,100,100,100,1FF,1FF

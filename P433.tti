@@ -3,7 +3,6 @@ PN,43300
 SC,0000
 PS,8240
 OL,1,C]MDCine en TVE ]C  La 1     ]DSabado
-OL,2,
 OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4, PLAN DE C1NE.
 OL,5,CFECHA EMISION:G  2 ENERO   CHORA:G22:00
@@ -27,4 +26,3 @@ OL,22,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,CNR.12.CSubtitulada.
 OL,26,@iDP`rpmDFLrgrDABTg`rgsDDHrgwdQcrr|dLYrw
 OL,26,A}DCFrp
-FL,3FF,3FF,3FF,3FF,3FF,3FF

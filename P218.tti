@@ -8,21 +8,21 @@ OL,2,D]Gtve P5GINGLESA       G]Q####/#### D]
 OL,3,T///////*///////////////////////////////
 OL,4,A] GJornada 19 P 5G   Dia 01-01-2027
 OL,5,FLeeds United   - Everton       C 3-1 AF
-OL,6,GArsenal        - Ipswich Town  BS-02A
+OL,6,GArsenal        - Ipswich Town  C 1-0 AV
 OL,7,FBournemouth    - Aston Villa   BS-02A
-OL,8,GBrentford      - Crystal P.    BS-02A
-OL,9,FBrighton       - M. United     BS-02A
-OL,10,GLiverpool      - Coventry City BS-02A
-OL,11,FNottingham F.  - Fulham        BS-02A
-OL,12,GSunderland     - Hull City     BS-02A
+OL,8,GBrentford      - Crystal P.    C 4-2 AV
+OL,9,FBrighton       - M. United     C 4-2 AF
+OL,10,GLiverpool      - Coventry City C 1-1 AV
+OL,11,FNottingham F.  - Fulham        C 1-0 AV
+OL,12,GSunderland     - Hull City     C 0-1 AV
 OL,13,FChelsea        - Newcastle U.  BD-03A
 OL,14,GM. City        - Tottenham H.  BD-03A
 OL,16,D]CCLASIFICACIONFJ.GG.FE.GP. FF.GC.BPTS
-OL,17,B1FArsenal       18 12  5  1  31 16  41
-OL,18,B2GM. City       18 10  5  3  34 22  35
-OL,19,B3FBrighton      18 10  4  4  37 12  34
-OL,20,B4GLeeds United  19  9  6  4  30 15  33
-OL,21,B5FLiverpool     18  9  6  3  29 19  33
+OL,17,B1FArsenal       19 13  5  1  32 16  44
+OL,18,B2GBrighton      19 11  4  4  41 14  37
+OL,19,B3FM. City       18 10  5  3  34 22  35
+OL,20,B4GLiverpool     19  9  7  3  30 20  34
+OL,21,B5FLeeds United  19  9  6  4  30 15  33
 OL,22, ]AVDEn Vivo P5ADDDescanso P5 AFDFinal
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/4
 OL,24,A ChampionsB Europa LeagueC Futbol Sala
@@ -36,18 +36,18 @@ OL,1,D]     P5 GCALCIO        G]R|| Q|| T]
 OL,2,D]Gtve P5 GLIGA ITALIANA G]R// Q// T]
 OL,3,T///////*///////////////////////////////
 OL,4,A] GJornada 17 P 5G   Dia 02-01-2027
-OL,5,FCagliari       - Genoa         BS-02A
-OL,6,GFiorentina     - Lazio         BS-02A
+OL,5,FCagliari       - Genoa         C 2-1 AF
+OL,6,GFiorentina     - Lazio         C 5-2 AF
 OL,7,FMonza          - Milan         BS-02A
 OL,8,GRoma           - Frosinone     BS-02A
-OL,9,FTorino         - Venezia       BS-02A
+OL,9,FTorino         - Venezia       C 2-1 AF
 OL,10,GBolonia        - Juventus      BD-03A
 OL,11,FComo           - Lecce         BD-03A
 OL,12,GInter M.       - Sassuolo      BD-03A
 OL,13,FParma          - Napoles       BD-03A
 OL,14,GUdinese        - Atalanta      BD-03A
 OL,16,D]CCLASIFICACIONFJ.GG.FE.GP. FF.GC.BPTS
-OL,17,B1FLazio         16 13  3  0  40 15  42
+OL,17,B1FLazio         17 13  3  1  42 20  42
 OL,18,B2GInter M.      16 11  4  1  48 25  37
 OL,19,B3FMilan         16 10  5  1  32 16  35
 OL,20,B4GRoma          16 10  3  3  41 17  33
@@ -94,7 +94,7 @@ OL,1,D]     P5 GLIGUE 1      ^G]T|W|Q|| T]
 OL,2,D]Gtve P5 GLIGA FRANCESA^G]T/W/Q// T]
 OL,3,T///////*///////////////////////////////
 OL,4,A] GJornada 15 P 5G   Dia 02-01-2027
-OL,5,FBrest          - Marsella      BS-02A
+OL,5,FBrest          - Marsella      C 0-0 AV
 OL,6,GLorient        - Auxerre       BS-02A
 OL,7,FMonaco         - Nice          BS-02A
 OL,8,GToulouse       - Angers        BS-02A
@@ -106,7 +106,7 @@ OL,13,FParis FC       - Le Havre      BD-03A
 OL,14,G               -                      A
 OL,16,D]CCLASIFICACIONFJ.GG.FE.GP. FF.GC.BPTS
 OL,17,B1FPSG           14 11  2  1  31 12  35
-OL,18,B2GMarsella      14  9  0  5  29 18  26
+OL,18,B2GMarsella      15  9  1  5  29 18  27
 OL,19,B3FParis FC      14  7  3  4  21 13  24
 OL,20,B4GLyon          14  7  2  5  20 15  23
 OL,21,B5FMonaco        14  6  5  3  21 18  23

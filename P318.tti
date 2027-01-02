@@ -23,9 +23,9 @@ OL,17, final   del   dia.  La  acumulacion  de
 OL,18, precipitacion   podria   favorecer   el
 OL,19, deshielo en las zonas con acumulaciones
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A15F 11 W5GOurense    A14F  7
-OL,22, Santiago A14F  8 W5GPontevedra A14F 10
-OL,23, Lugo     A10F  4 W5GVigo       A15F 11
+OL,21, A Coruna A15F 10 W5GOurense    A14F  5
+OL,22, Santiago A13F  7 W5GPontevedra A14F  9
+OL,23, Lugo     A11F  3 W5GVigo       A15F 10
 OL,26,@jDSfrgoDABrrpdM[rzqDABrtsdBETwudBErtwDM
 OL,26,AZrpyDHPrtbrwzDFLrwUrt}dCGTw
 FL,100,100,100,100,1FF,1FF
@@ -37,25 +37,25 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2, ]T|l4|l4|  |h<,h4|l4         PREDICCION
 OL,3,F]T(4n5  j5 j5n5        A03/ene/27
 OL,4, ]T/,%/*%/,$/*-,*%/*%         ,,,,,,,,,$
-OL,5, Cielos       cubiertos.       Probables
-OL,6, precipitaciones,  debiles  y moderadas.
-OL,7, Seran   generalizadas   y  persistentes
-OL,8, durante  la  jornada,  en foma de nieve
-OL,9, durante  la  primera  mitad  del  dia a
-OL,10, partir   de  1200-1300  metros.  No  se
-OL,11, descarta,  puntualmente,  precipitacion
-OL,12, engelante en zonas altas de montana. En
-OL,13, el  interior  de  Coruna  y  Pontevedra
-OL,14, podrian   acumularse  hasta  40  litros
-OL,15, durante  el episodio. Los acumulados de
-OL,16, precipitacion   podrian   favorecer  el
-OL,17, deshielo  rapido  en aquellas zonas con
-OL,18, acumulaciones  de  nieve  en  las horas
-OL,19, previas.    Temperaturas    con   pocos
+OL,5, Cielos    cubiertos.    Precipitaciones
+OL,6, moderadas  que  seran  generalizadas  y
+OL,7, persistentes  durante la jornada. En el
+OL,8, interior  de  Coruna  y  Pontevedra, el
+OL,9, centro y montana de Lugo, la montana de
+OL,10, Ourense,  el  suroeste de A Coruna y el
+OL,11, litoral  de Pontevedra podrian acumular
+OL,12, hasta  40  litros  durante el episodio.
+OL,13, Temperaturas con pocos cambios. Heladas
+OL,14, debiles  de madrugada en zonas altas de
+OL,15, Lugo y Orense. Viento flojo variable en
+OL,16, el    interior,   con   intervalos   de
+OL,17, intensidad   moderada   por  la  tarde,
+OL,18, cuando predominara la componente oeste;
+OL,19, en   litorales   soplara  del  oeste  y
 OL,20,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,21, A Coruna A16F 10 W5GOurense    A14F  6
-OL,22, Santiago A15F  7 W5GPontevedra A15F  8
-OL,23, Lugo     A13F  4 W5GVigo       A15F 10
-OL,26,@jDSfrgnDJTrroDBDrpqDRdrtsDSfrwtDQbTwudK
-OL,26,AWTwvdBErtxDFLrwUrtyDFLrp}dCGTw
+OL,21, A Coruna A16F 10 W5GOurense    A14F  4
+OL,22, Santiago A15F  6 W5GPontevedra A15F  9
+OL,23, Lugo     A12F  3 W5GVigo       A15F 11
+OL,26,@jDSfrgnDJTrppdISTwqdGOTwcTwrdPaTwsDN\rt
+OL,26,AvDABrrzDIRrp{DLXrp}dCGTw
 FL,100,100,100,100,1FF,1FF

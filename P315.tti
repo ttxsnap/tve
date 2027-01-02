@@ -24,8 +24,8 @@ OL,18, Temperaturas  con  pocos  cambios en la
 OL,19, Vertiente  Cantabrica  y  Pirineos y en
 OL,20, ligero  o moderado ascenso en el resto;
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,22, Isaba    A 7F -2 W5GPamplona   A10F  2
-OL,23, Lekaroz  A11F  3 W5GTudela     A13F  6
+OL,22, Isaba    A 6F -2 W5GPamplona   A10F  2
+OL,23, Lekaroz  A11F  3 W5GTudela     A13F  5
 OL,26,@jDSfrgnDABrroDBDrpqDO^rprd@ArrJrzXrpvDH
 OL,26,APrtwDFLrwUrt{DHPrp
 FL,100,100,100,100,1FF,1FF
@@ -37,24 +37,24 @@ OL,1,D]G EL TIEMPO EN LAS CC.AA.      C  2/2
 OL,2,A]Sh|0h4|<lh|h4|<lh|,0|<dh|,4 PREDICCION
 OL,3,A]Sjo~5=njj5=nj,1=fj,5G03/ene/27
 OL,4,A]S*/ +%/%*"+&!/%**/ %/%**/ % ,,,,,,,,,$
-OL,5, Cielos       cubiertos.       Probables
-OL,6, precipitaciones,  debiles  y moderadas.
-OL,7, Seran   generalizadas   y  persistentes
-OL,8, durante  la  jornada.  Cota de nieve en
-OL,9, torno   a  900  metros,  pudiendo  caer
-OL,10, puntualmente  por debajo de esa altitud
-OL,11, de  madrugada,  concidiendo  con  algun
-OL,12, chubasco  tormentoso  ocasional,  en la
-OL,13, Vertiente  Cantabrica y area pirenaica.
-OL,14, A ultimas horas la cota podria ascender
-OL,15, de  forma  ligera  hasta  los 1300-1400
-OL,16, metros.    Temperaturas   minimas   sin
-OL,17, cambios  y maximas en ligero o moderado
-OL,18, descenso.  Heladas  en Pirineos. Viento
-OL,19, del noroeste, flojo o moderado.
+OL,5, Cielos    cubiertos.    Precipitaciones
+OL,6, debiles      y     moderadas.     Seran
+OL,7, generalizadas y persistentes durante la
+OL,8, jornada,  especialmente  a  partir  del
+OL,9, mediodia.  Cota de nieve en torno a 900
+OL,10, metros,  que  subira  por encima de los
+OL,11, 1200 metros en las ultimas horas del la
+OL,12, tarde.  Se  esperan acumulados de nieve
+OL,13, en  24  horas  de  5  cm  en la zona de
+OL,14, Pirineos.   Temperaturas   minimas  sin
+OL,15, cambios    y    maximas   en   descenso
+OL,16, generalizado.    Heladas    debiles   y
+OL,17, moderadas  en Pirineos. Viento moderado
+OL,18, del  noroeste, que evolucionara a flojo
+OL,19, variable durante la tarde.
 OL,21,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
 OL,22, Isaba    A 4F -3 W5GPamplona   A 7F  1
-OL,23, Lekaroz  A 8F  2 W5GTudela     A10F  5
-OL,26,@jDSfrgnDJTrroDBDrpsDSfrzuDHPrpYrpvdACrz
-OL,26,A]rtxDN\rtydFMrp
+OL,23, Lekaroz  A 8F  2 W5GTudela     A 9F  4
+OL,26,@jDSfrgnDABrrfrpqdCGrtrDJTrpsDJTrzvdN]rt
+OL,26,AwDIRrpxDO^rrzdO_rp
 FL,100,100,100,100,1FF,1FF

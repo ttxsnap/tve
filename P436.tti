@@ -3,7 +3,6 @@ PN,43600
 SC,0000
 PS,8240
 OL,1,C]MDCine en TVE ]C  La 2     ]DSabado
-OL,2,
 OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4, CINE DE BARRIO.
 OL,5,CFECHA EMISION:G  2 ENERO   CHORA:G18:05
@@ -27,4 +26,3 @@ OL,22,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,BTP.CSubtitulada.
 OL,26,@iDP`rpmDFLrgrDABTgTTg`rgsDDHrgOrwtDO^r`
 OL,26,AudBErrxdBErpzdJUrp{dHQrzdrw
-FL,3FF,3FF,3FF,3FF,3FF,3FF

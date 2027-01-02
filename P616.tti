@@ -3,50 +3,65 @@ PN,61601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/3
 OL,2,C]T u%e5j  A]CCANTABRIA
-OL,3,S########### BActualizado:   02/01 11:30
+OL,3,S########### BActualizado:   02/01 17:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA67    POLANCO          @C186 186 INCI
-OL,8,FA67    MIENGO           @F188 189 INCI
-OL,9,CA67    MIENGO           @C188 189 INCI
-OL,10,FA67    MIENGO           @F188 189 INCI
-OL,11,CA67    MIENGO           @C188 187 INCI
-OL,12,FA67    MIENGO           @F188 187 INCI
-OL,13,CA67    POLANCO          @C188 188 INCI
-OL,14,FA67    MIENGO           @F188 187 INCI
-OL,15,CA67    MIENGO           @C190 190 INCI
-OL,16,FA67    MIENGO           @F190 191 INCI
-OL,17,CA67    MIENGO           @C191 191 INCI
-OL,18,FA67    MIENGO           @F191 191 INCI
-OL,19,CA67    MIENGO           @C191 191 INCI
-OL,20,FA67    MIENGO           @F191 192 INCI
-OL,21,CA67    MIENGO           @C192 191 INCI
+OL,7,CA8     RIBAMONTAN AL MON@C189 189 INCI
+OL,8,FA8     TORRELAVEGA      @F230 230 INCI
+OL,9,CA8     TORRELAVEGA      @C230 230 INCI
+OL,10,FA67    CAMPOO ENMEDIO   @F138 138 INCI
+OL,11,CA67    CARTES           @C174 174 INCI
+OL,12,FA67    POLANCO          @F186 186 INCI
+OL,13,CA67    MIENGO           @C188 189 INCI
+OL,14,FA67    MIENGO           @F188 189 INCI
+OL,15,CA67    MIENGO           @C188 189 INCI
+OL,16,FA67    MIENGO           @F188 187 INCI
+OL,17,CA67    MIENGO           @C188 187 INCI
+OL,18,FA67    POLANCO          @F188 188 INCI
+OL,19,CA67    MIENGO           @C188 187 INCI
+OL,20,FA67    MIENGO           @F190 190 INCI
+OL,21,CA67    MIENGO           @C190 191 INCI
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrg
+OL,26,@idJUrg_rdmdISrgoDHPr`
 PN,61602
 SC,0002
 PS,8240
 CT,8,T
-OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/3
 OL,2,C]T u%e5j  A]CCANTABRIA
-OL,3,S########### BActualizado:   02/01 11:30
+OL,3,S########### BActualizado:   02/01 17:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
-OL,7,CA67    MIENGO           @C192 191 INCI
-OL,8,FA67    MIENGO           BF193 194 INCI
-OL,9,CA67    PIELAGOS         @C194 194 INCI
-OL,10,FA67    PIELAGOS         @F194 194 INCI
-OL,11,CA67    SANTANDER        @C204 204 INCI
-OL,12,FCA131  SANTILLANA MAR   @F  3   3 INCI
-OL,13,CCA142  VILLAESCUSA      @C  4   4 INCI
-OL,14,FCA280  HERMANDAD CAMPOO AF 22  30 NEVA
-OL,15,CCA280  HERMANDAD CAMPOO AC 22  30 NEVA
-OL,16,FCA280  HERMANDAD CAMPOO AF 22  30 NEVA
-OL,17,CCA280  HERMANDAD CAMPOO AC 22  30 NEVA
+OL,7,CA67    MIENGO           @C191 191 INCI
+OL,8,FA67    MIENGO           @F191 191 INCI
+OL,9,CA67    MIENGO           @C191 191 INCI
+OL,10,FA67    MIENGO           @F191 192 INCI
+OL,11,CA67    MIENGO           @C192 191 INCI
+OL,12,FA67    MIENGO           @F192 191 INCI
+OL,13,CA67    PIELAGOS         @C194 194 INCI
+OL,14,FA67    PIELAGOS         @F194 194 INCI
+OL,15,CN611   REINOSA          @C137 137 INCI
+OL,16,FN634   ENTRAMBASAGUAS   @F194 194 INCI
+OL,17,CN634   MEDIO CUDEYO     @C199 199 INCI
 OL,18,FCA280  HERMANDAD CAMPOO AF 22  30 NEVA
-OL,19,CCA643  SOBA             @C 13   8 INCI
-OL,20,ECA916  HERMANDAD CAMPOO EE  0   4 NEVA
+OL,19,CCA280  HERMANDAD CAMPOO AC 22  30 NEVA
+OL,20,FCA280  HERMANDAD CAMPOO AF 22  30 NEVA
+OL,21,CCA280  HERMANDAD CAMPOO AC 22  30 NEVA
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgqDEJrbrDEJrb
+OL,26,@idJUrg_rdmdISrguDEJrbvDEJrb
+PN,61603
+SC,0003
+PS,8240
+CT,8,T
+OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  3/3
+OL,2,C]T u%e5j  A]CCANTABRIA
+OL,3,S########### BActualizado:   02/01 17:30
+OL,5,  VIA       POBLACION     N KMI KMF  C
+OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
+OL,7,CCA280  HERMANDAD CAMPOO AC 22  30 NEVA
+OL,8,FCA643  SOBA             @F 13   8 INCI
+OL,9,ACA916  HERMANDAD CAMPOO EA  0   4 NEVA
+OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,26,@idJUrg_rdmdISrg

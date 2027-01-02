@@ -38,24 +38,24 @@ OL,2,A]P|l4  | |  |  |,$h<|hth4   PPREDICCION
 OL,3, ]Pb1  /|/    , j5j?~5   D03/ene/27
 OL,4,A]P/.%$  /   /,$/,$*-/*%+%   P,,,,,,,,,
 OL,5, Nuboso  o  cubierto con precipitaciones
-OL,6, debiles dispersas, que se generalizaran
-OL,7, e  intensificaran  en  la segunda mitad
-OL,8, del  dia,  en  el norte montanoso seran
-OL,9, persistentes.  Cota  de  nieve,  1000 a
-OL,10, 1400  metros,  subiendo  por la tarde y
-OL,11, noche  de  oeste  a este a 1800 y 2000.
-OL,12, Probabilidad  de  brumas  y  bancos  de
-OL,13, niebla,  sobre  todo  en  zonas  altas.
-OL,14, Temperaturas en descenso o sin cambios,
-OL,15, con    heladas    debiles    dispersas,
-OL,16, generalizadas  en el este y en zonas de
-OL,17, montana.   Viento   del   noroeste   al
+OL,6, debiles,  mas frecuentes y moderadas en
+OL,7, zonas  de montana, principalmente en la
+OL,8, segunda  mitad  del  dia, sin descartar
+OL,9, que  sean  persistentes  en  zonas  del
+OL,10, noroeste  y  Sistema  Central.  Cota de
+OL,11, nieve    800-1000    metros,   subiendo
+OL,12, progresivamente   desde  el  oeste  por
+OL,13, encima  de 2000 metros. No se descartan
+OL,14, brumas y bancos de niebla. Temperaturas
+OL,15, minimas en ligero descenso, moderado, y
+OL,16, maximas  con  ligeros  cambios. Heladas
+OL,17, debiles, mas generalizadas en el este y
 OL,18,B]DPROV.  MAX MIN W5D PROV.     MAX MIN
-OL,19, Avila    A10F  1 W5GSegovia    A10F  1
-OL,20, Burgos   A 7F  1 W5GSoria      A 7F  0
-OL,21, Leon     A 9F  2 W5GValladolid A11F  3
-OL,22, Palencia A10F  1 W5GZamora     A11F  3
-OL,23, SalamancaA11F  1 W5G
-OL,26,@jDSfrgnDABrrfrpoDHPrppdCGrt^TwfrpwDJTrr
-OL,26,AyDCFTw{d@Ar`}dACrw
+OL,19, Avila    A10F  1 W5GSegovia    A11F  1
+OL,20, Burgos   A 9F  0 W5GSoria      A 9F  0
+OL,21, Leon     A10F  0 W5GValladolid A11F  1
+OL,22, Palencia A11F  0 W5GZamora     A12F  1
+OL,23, SalamancaA11F -1 W5G
+OL,26,@jDSfrgnDABrrLrpoDHPTwpdKWrtwDABrtxDABrp
+OL,26,AyDABrrKrp{d@Ar`}dACrw
 FL,100,100,100,100,1FF,1FF

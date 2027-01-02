@@ -11,8 +11,8 @@ OL,6,
 OL,7,D]C  Encuentros          Resultados
 OL,8,
 OL,9,GEspanyol    Barcelona    -  -     S-02
-OL,10,FLevante     Valencia     -  -     S-02
-OL,11,GR.Vallecano At.Madrid    -  -     S-02
+OL,10,FLevante     Valencia     0  0      2oT
+OL,11,GR.Vallecano At.Madrid    1  2      FIN
 OL,12,FR.Sociedad  Osasuna      -  -     S-02
 OL,13,GCelta       Deportivo    -  -     D-03
 OL,14,FMalaga      Elche        -  -     D-03
@@ -20,10 +20,12 @@ OL,15,GRacing S.   Athletic C.  -  -     D-03
 OL,16,FR.Madrid    Getafe       -  -     D-03
 OL,17,GVillarreal  Sevilla      -  -     D-03
 OL,18,FReal Betis  Alaves       -  -     L-04
+OL,19,
 OL,20,A]GMas informacion en RTVE.es deportes
 OL,21,D]CLa Quiniela.....................212
 OL,22,F]DEl Tiempo en las CC.AA.      G]D305
 OL,23,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,24,AClasificacionBLiga HypermotionCQuiniela
-OL,26,@iDIRrjvDABrpzdHQrr|DBDrpPrwhDFLrw
+OL,26,@iDIRrjrdReouvDABrpzdHQrr|DBDrpPrwhDFLrw
+OL,26,A
 FL,203,204,212,6FF,7FF,100

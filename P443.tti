@@ -3,7 +3,6 @@ PN,44300
 SC,0000
 PS,8240
 OL,1,C]MDCine en TVE ]C  La 1     ]DDomingo
-OL,2,
 OL,3,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,4, CINE.
 OL,5,CFECHA EMISION:G  3 ENERO   CHORA:G01:25
@@ -27,4 +26,3 @@ OL,22,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,23,CNR-12. Subtitulada.
 OL,26,@mDFLrgrDABTg`rgsDDHrgwDABrpVrtzdGOrp|dF
 OL,26,AMrp
-FL,3FF,3FF,3FF,3FF,3FF,3FF
