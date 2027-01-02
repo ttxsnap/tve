@@ -5,7 +5,7 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  1/2
 OL,2,C]T u%e5j  A]CCANTABRIA
-OL,3,S########### BActualizado:   02/01 04:40
+OL,3,S########### BActualizado:   02/01 11:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA67    POLANCO          @C186 186 INCI
@@ -31,18 +31,22 @@ PS,8240
 CT,8,T
 OL,1,C]T <08$l$ F]DSITUACION AUTONOMIASD  2/2
 OL,2,C]T u%e5j  A]CCANTABRIA
-OL,3,S########### BActualizado:   02/01 04:40
+OL,3,S########### BActualizado:   02/01 11:30
 OL,5,  VIA       POBLACION     N KMI KMF  C
 OL,6,Q,,,,,, ,,,,,,,,,,,,,,,,, , ,,, ,,, ,,,,
 OL,7,CA67    MIENGO           @C192 191 INCI
-OL,8,FA67    PIELAGOS         @F194 194 INCI
+OL,8,FA67    MIENGO           BF193 194 INCI
 OL,9,CA67    PIELAGOS         @C194 194 INCI
-OL,10,FCA280  HERMANDAD CAMPOO AF 22  30 NEVA
-OL,11,CCA280  HERMANDAD CAMPOO AC 22  30 NEVA
-OL,12,FCA280  HERMANDAD CAMPOO AF 22  30 NEVA
-OL,13,CCA280  HERMANDAD CAMPOO AC 22  30 NEVA
+OL,10,FA67    PIELAGOS         @F194 194 INCI
+OL,11,CA67    SANTANDER        @C204 204 INCI
+OL,12,FCA131  SANTILLANA MAR   @F  3   3 INCI
+OL,13,CCA142  VILLAESCUSA      @C  4   4 INCI
 OL,14,FCA280  HERMANDAD CAMPOO AF 22  30 NEVA
-OL,15,CCA643  SOBA             @C 13   8 INCI
-OL,16,ECA916  HERMANDAD CAMPOO EE  0   4 NEVA
+OL,15,CCA280  HERMANDAD CAMPOO AC 22  30 NEVA
+OL,16,FCA280  HERMANDAD CAMPOO AF 22  30 NEVA
+OL,17,CCA280  HERMANDAD CAMPOO AC 22  30 NEVA
+OL,18,FCA280  HERMANDAD CAMPOO AF 22  30 NEVA
+OL,19,CCA643  SOBA             @C 13   8 INCI
+OL,20,ECA916  HERMANDAD CAMPOO EE  0   4 NEVA
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,26,@idJUrg_rdmdISrgpDEJrbqDEJrb
+OL,26,@idJUrg_rdmdISrgqDEJrbrDEJrb

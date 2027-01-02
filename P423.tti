@@ -4,47 +4,65 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D  Sabado,2    INTERNACIONAL
+OL,2,T]Gtve C]  D Domingo,3    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
 OL,5,C06.00GNoticias 24H.CSUB.
 OL,6,C07.00GNoticias 24H.CSUB.
-OL,7,C10.30GViaje Al Centro De La Tele.
-OL,8,      BTP.CSUB.
-OL,9,      Fc54.De Todo Corazon , Corazon.
-OL,10,C10.55GViaje Al Centro De La Tele.
-OL,11,C10.55Fc48.Salto A La Fama..
-OL,12,C11.22GViaje Al Centro De La Tele.
-OL,13,C11.22Fc91.Especial Nino Bravo..
-OL,14,C13.05GD Corazon.CNR-12CSUB.
-OL,15,C14.55GTelediario 1.CSUB.
-OL,16,C15.55GSaber Y Ganar Fin De Semana.
-OL,17,      BTP.CSUB.
-OL,18,C16.45GLa Cena De Los Idiotas.BNR-7CSUB.
-OL,19,      Fc08.La Formula Del Humor.
-OL,20,C18.05GIncreible 2026.BTP.CSUB.
-OL,21,      Fc01.Increible 2026.
-OL,23,A]GComo ver TVE Internacional ]A  D 1/2
-OL,26,@idISr`jdGOrpqDLXrwbrwvDGNrw{dGOrwDBDrw
-OL,26,A
+OL,7,C07.30GShalom.BTP.CSUB.
+OL,8,C07.45GMedina En Tve.BTP.
+OL,9,C08.00GBuenas Noticias Tv.BTP.CSUB.
+OL,10,C08.15GUltimas Preguntas.BTP.CSUB.
+OL,11,C08.45GPueblo De Dios.BTP.CSUB.
+OL,12,C09.15GGuardianes Del Patrimonio.BTP.CSU
+OL,13,C09.40GEscarabajo Verde.BTP.CSUB.
+OL,14,C10.05GPagina Dos.BTP.CSUB.
+OL,15,C10.35GDe Seda Y Hierro.BNR-7CSUB.
+OL,16,C11.05GBaserri Gourmet.BTP.CSUB.
+OL,17,      Fc01.Halty - Boroa.
+OL,18,C12.10GBeatus Ille.BTP.CSUB.
+OL,19,C12.35GFlash Moda.BTP.CSUB.
+OL,20,C13.05GD Corazon.CNR-12CSUB.
+OL,21,C15.05GTelediario 1.CSUB.
+OL,23,A]GComo ver TVE Internacional ]A  D 1/3
+OL,26,@idISr`rdCGrjvDDHrp|DGNrwDBDrw
 PN,42302
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D  Sabado,2    INTERNACIONAL
+OL,2,T]Gtve C]  D Domingo,3    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C19.05GCosas Nuestras.CNR-12CSUB.
-OL,6,C20.55GTelediario 2.CSUB.
-OL,7,C21.25GInforme Semanal.BNR-7CSUB.
-OL,8,C22.00GHistorias Para No Contar.
-OL,9,      CNR-12CSUB.
-OL,10,      Fc01.Historias Para No Contar.
-OL,11,C23.33GVersion Espanola.CNR-12CSUB.
-OL,12,C00.00GGarcia Y Garcia.BNR-7CSUB.
-OL,13,      Fc01.Garcia Y Garcia.
-OL,14,C01.35GDias De Cine.BNR-7CSUB.
-OL,15,      Fc489.Dias De Cine_Especial Raf...
-OL,16,C02.30GNoticias 24H.CSUB.
-OL,23,A]GComo ver TVE Internacional ]A  D 2/2
-OL,26,@idISr`jdGOrpsDFLrwSTwvDDHrtwdFMrtDBDrw
-OL,26,A
+OL,5,C16.05GSaber Y Ganar Fin De Semana.
+OL,6,      BTP.CSUB.
+OL,7,C16.55GDe Tapas Por Espana.BTP.CSUB.
+OL,8,C17.40GDe Tapas Por Espana.BTP.CSUB.
+OL,9,C18.25GDe Tapas Por Espana.BTP.CSUB.
+OL,10,C19.20GCosas Nuestras.CNR-12CSUB.
+OL,11,C20.35GAqui La Tierra.BTP.CSUB.
+OL,12,C20.55GTelediario 2.CSUB.
+OL,13,C21.55G200 Vidas. Paco Rabal.BTP.CSUB.
+OL,14,      Fc01.200 Vidas. Paco Rabal.
+OL,15,C22.50GCachitos De Hierro Y Cromo.
+OL,16,      BTP.CSUB.
+OL,17,C23.50GCachitos De Hierro Y Cromo.
+OL,18,      BTP.CSUB.
+OL,19,C00.48GCachitos De Hierro Y Cromo.
+OL,20,      BTP.CSUB.
+OL,21,C02.00GMetropolis.BTP.CSUB.
+OL,22,      Fc375.100 Anos Del Circulo.
+OL,23,A]GComo ver TVE Internacional ]A  D 2/3
+OL,26,@idISr`oDLXTwpDLXTwqDLXTwsDEJrt~dHQTwZrt
+OL,26,ADBDrw
+PN,42303
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]     C]  A]GEUR--AFR C]Dtve
+OL,2,T]Gtve C]  D Domingo,3    INTERNACIONAL
+OL,3,D]G    C]  Q,,,,,,,,,,,,
+OL,5,C02.35GDias De Cine.BNR-7CSUB.
+OL,6,      Fc489.Dias De Cine_Especial Raf...
+OL,7,C03.30GPagina Dos.BTP.CSUB.
+OL,8,C04.00GNoticias 24H.CSUB.
+OL,23,A]GComo ver TVE Internacional ]A  D 3/3
+OL,26,@idISr`mDDHrtndFMrtoDDHrpDBDrw

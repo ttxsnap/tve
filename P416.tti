@@ -4,35 +4,39 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     G]  A]G24 HORAS  ] Q `<l0xl4h4
-OL,2,T]Gtve  ]D   Viernes,1    Q "a>!uzuj7k4
+OL,2,T]Gtve  ]D    Sabado,2    Q "a>!uzuj7k4
 OL,3,D]G     ]  Q,,,,,,,,,,,,  Q */,$#+'*%*%
-OL,5,C06.00GTD Internacional 24H.
+OL,5,C06.00GTD Internacional 24Horas.
 OL,6,C07.00GNoticias 24H.
-OL,7,C11.00GDiario 24.
-OL,8,C14.00GNoticias 24H.
+OL,7,C07.30GRTVE Responde.BTP.
+OL,8,C08.00GNoticias 24H.
 OL,9,C14.55GTelediario 1.
 OL,10,C15.41GTDP 1.
-OL,11,C15.49GNoticias 24H.
-OL,12,C16.30GObjetivo Planeta.BTP.
-OL,13,C17.00GLa Tarde En 24H.BTP.
-OL,14,C20.00GNoticias 24H.
+OL,11,C15.49GPagina Dos.BTP.
+OL,12,C16.19GObjetivo Planeta.BTP.
+OL,13,C16.49GPalabra Rozalen 21 Jun Ajustes 2.
+OL,14,C17.00GNoticias 24H.
 OL,15,C20.58GTelediario 2.
-OL,16,C21.50GTDP 2.
-OL,17,C22.00GNoticias 24H.
-OL,18,C23.30GLa Hora Cultural.BTP.
+OL,16,C21.31GInforme Semanal.BNR-7
+OL,17,C22.04GNoticias 24H.
+OL,18,C23.30GSecuencias En 24.BTP.
 OL,19,C00.00GNoticias 24H.
-OL,20,C00.30GConversatorios En Casa De America
-OL,21,      BTP.
+OL,20,C00.30GAtencion Obras.BTP.
+OL,21,      Fc375.Marwan.
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@|dQcrr
+OL,26,@jdGOrpsDDHrp|dFMrw}DHPrp
 FL,100,101,300,230,1FF,1FF
 PN,41602
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     G]  A]G24 HORAS  ] Q `<l0xl4h4
-OL,2,T]Gtve  ]D   Viernes,1    Q "a>!uzuj7k4
+OL,2,T]Gtve  ]D    Sabado,2    Q "a>!uzuj7k4
 OL,3,D]G     ]  Q,,,,,,,,,,,,  Q */,$#+'*%*%
 OL,5,C01.00GNoticias 24H.
-OL,6,C02.00GTD Internacional 24H.
+OL,6,C01.30GPagina Dos.BTP.
+OL,7,C02.00GTD Internacional 24Horas.
+OL,8,C05.30GConversatorios En Casa De America
+OL,9,      BTP.
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
+OL,26,@jdGOrpnDDHrppdQcrr

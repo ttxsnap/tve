@@ -4,43 +4,47 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D Viernes,1    INTERNACIONAL
+OL,2,T]Gtve C]  D  Sabado,2    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C06.20GNochevieja A Cachitos 2026.
-OL,6,      BTP.CSUB.
-OL,7,C09.30G Feliz 2027!.BTP.CSUB.
-OL,8,C11.15GConciertos De La Orquesta Filarmo
-OL,9,      BTP.CSUB.
-OL,10,C13.35GIncreible 2026.BTP.CSUB.
-OL,11,      Fc01.Increible 2026.
-OL,12,C14.55GTelediario 1.CSUB.
-OL,13,C15.50GGarcia Y Garcia.BNR-7CSUB.
-OL,14,      Fc01.Garcia Y Garcia.
-OL,15,C17.25GQue Baje Dios Y Lo Vea.BNR-7CSUB.
-OL,16,      Fc01.Que Baje Dios Y Lo Vea.
-OL,17,C19.00GViaje Al Centro De La Tele.
-OL,18,      BTP.CSUB.
-OL,19,      Fc51.A 70 Por Hora.
-OL,20,C19.40GMe Has Invitado A Bailar: Dani Fe
-OL,21,      BTP.CSUB.
+OL,5,C06.00GNoticias 24H.CSUB.
+OL,6,C07.00GNoticias 24H.CSUB.
+OL,7,C10.30GViaje Al Centro De La Tele.
+OL,8,      BTP.CSUB.
+OL,9,      Fc54.De Todo Corazon , Corazon.
+OL,10,C10.55GViaje Al Centro De La Tele.
+OL,11,C10.55Fc48.Salto A La Fama..
+OL,12,C11.22GViaje Al Centro De La Tele.
+OL,13,C11.22Fc91.Especial Nino Bravo..
+OL,14,C13.05GD Corazon.CNR-12CSUB.
+OL,15,C14.55GTelediario 1.CSUB.
+OL,16,C15.55GSaber Y Ganar Fin De Semana.
+OL,17,      BTP.CSUB.
+OL,18,C16.45GLa Cena De Los Idiotas.BNR-7CSUB.
+OL,19,      Fc08.La Formula Del Humor.
+OL,20,C18.05GIncreible 2026.BTP.CSUB.
+OL,21,      Fc01.Increible 2026.
 OL,23,A]GComo ver TVE Internacional ]A  D 1/2
-OL,26,@idISr`odCGoPDBDrw
+OL,26,@idISr`jdGOrpqDLXrwbrwvDGNrw{dGOrwDBDrw
+OL,26,A
 PN,42202
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     C]  A]GEUR--AFR C]Dtve
-OL,2,T]Gtve C]  D Viernes,1    INTERNACIONAL
+OL,2,T]Gtve C]  D  Sabado,2    INTERNACIONAL
 OL,3,D]G    C]  Q,,,,,,,,,,,,
-OL,5,C20.55GTelediario 2.CSUB.
-OL,6,C21.55GCifras Y Letras Especiales.
-OL,7,      BTP.CSUB.
-OL,8,C22.45GCunados.BNR-7CSUB.
-OL,9,      Fc01.Cunados.
-OL,10,C00.15GLo Nunca Visto.CNR-12CSUB.
-OL,11,      Fc01.Lo Nunca Visto.
-OL,12,C01.45GMaking Of Desposados.CNR-16CSUB.
-OL,13,      Fc01.Making Of Desposados.
-OL,14,C02.00GNoticias 24H.CSUB.
+OL,5,C19.05GCosas Nuestras.CNR-12CSUB.
+OL,6,C20.55GTelediario 2.CSUB.
+OL,7,C21.25GInforme Semanal.BNR-7CSUB.
+OL,8,C22.00GHistorias Para No Contar.
+OL,9,      CNR-12CSUB.
+OL,10,      Fc01.Historias Para No Contar.
+OL,11,C23.33GVersion Espanola.CNR-12CSUB.
+OL,12,C00.00GGarcia Y Garcia.BNR-7CSUB.
+OL,13,      Fc01.Garcia Y Garcia.
+OL,14,C01.35GDias De Cine.BNR-7CSUB.
+OL,15,      Fc489.Dias De Cine_Especial Raf...
+OL,16,C02.30GNoticias 24H.CSUB.
 OL,23,A]GComo ver TVE Internacional ]A  D 2/2
-OL,26,@idISr`pdDITwqdFMTwDBDrw
+OL,26,@idISr`jdGOrpsDFLrwSTwvDDHrtwdFMrtDBDrw
+OL,26,A

@@ -4,89 +4,95 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     E]  G]E  CLAN    ]G]E]W8$5(l`l j
-OL,2,T]Gtve E]  G  Sabado,2    ]E]Wu0uj{jj j
+OL,2,T]Gtve E]  G Domingo,3    ]E]Wu0uj{jj j
 OL,3,D]G    E]  W,,,,,,,,,,,,  ]E]G   rtveWj
 OL,5,C06.29GBluey.BTP.CSUB.
-OL,6,      Fc15.Ejercito.
-OL,7,C06.36Fc16.Restaurante Fino..
-OL,8,C06.43Fc17.A Caballito..
-OL,9,C06.50Fc18.El Show..
-OL,10,C06.57Fc19.Cangrejos De Las Cosquillas..
-OL,11,C07.04GEquipo Rubble.BTP.CSUB.
-OL,12,      Fc06.El Equipo Disfruta De Una ...
-OL,13,C07.26Fc08.El Equipo Construye Un Par...
-OL,14,C07.48GBluey.BTP.CSUB.
-OL,15,      Fc36.Don Monitin.
-OL,16,C07.55Fc37.Dos Canguros..
-OL,17,C08.02GIron Man Y Su Superequipo.BTP.CSU
-OL,18,C08.25GSpidey Y Su Superequipo.BTP.CSUB.
-OL,19,      Fc08.Una Pausa En Las Fiestas -...
-OL,20,C08.49GLa Princesa Sofia.BTP.CSUB.
-OL,21,      Fc15.El Regalo De Invierno.
+OL,6,      Fc20.Huida.
+OL,7,C06.36Fc21.Autobus..
+OL,8,C06.43Fc22.Reinas..
+OL,9,C06.50Fc23.Montar Muebles..
+OL,10,C06.57Fc24.Helicoptero..
+OL,11,C07.04GLa Casa De Munecas De Gabby.
+OL,12,      BTP.CSUB.
+OL,13,C07.26GLa Casa De Munecas De Gabby.
+OL,14,C07.26Fc01.Felinas Navidades..
+OL,15,C07.48GBluey.BTP.CSUB.
+OL,16,      Fc38.Mal Humor.
+OL,17,C07.55Fc39.Pulpo..
+OL,18,C08.02Fc50.Navidad En La Piscina..
+OL,19,C08.09GLa Casa De Mickey Mouse+.BTP.CSUB
+OL,20,      Fc08.Los Doce Pasteles De Navidad.
+OL,21,C08.32GSpidey Y Su Superequipo.BTP.CSUB.
 OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/4
-OL,26,@jdGOrp
+OL,26,@sDJTTwuDJTTw
 PN,42102
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     E]  G]E  CLAN    ]G]E]W8$5(l`l j
-OL,2,T]Gtve E]  G  Sabado,2    ]E]Wu0uj{jj j
+OL,2,T]Gtve E]  G Domingo,3    ]E]Wu0uj{jj j
 OL,3,D]G    E]  W,,,,,,,,,,,,  ]E]G   rtveWj
-OL,5,C09.12GBluey.BTP.CSUB.
-OL,6,      Fc27.Estatuas Musicales.
-OL,7,C09.19Fc28.Cuentos..
-OL,8,C09.26GSpidey Y Su Superequipo.BTP.CSUB.
-OL,9,      Fc08.Un Dia De Nieve Para La Ti...
-OL,10,C09.50GSuperkitties.BTP.CSUB.
-OL,11,      Fc06.Los Superkitties Y El Arbo...
-OL,12,C10.13GBluey.BTP.CSUB.
-OL,13,      Fc52.El Papa Noel De La Terraza.
-OL,14,C10.20Fc32.Tornado Y El Viejo Perro L...
-OL,15,C10.27Fc33.La Cama Elastica..
-OL,16,C10.38GUna Casa De Locos.BTP.CSUB.
-OL,17,      Fc11.El Efecto Mariposa/Todo Po...
-OL,18,C11.01Fc12.La Hora De La Hermana/Tare...
-OL,19,C11.23GShrek.BTP.CSUB.AAD.
-OL,20,C12.44GShrek 2.BTP.CSUB.AAD.
-OL,21,C14.07GShrek Tercero.BTP.CSUB.AAD.
+OL,5,C08.56GLa Princesa Sofia. Escuela De Mag
+OL,6,      BTP.CSUB.
+OL,7,      Fc09.Fiesta En Charmswell Parte...
+OL,8,C09.19GBluey.BTP.CSUB.
+OL,9,      Fc29.La Marioneta.
+OL,10,C09.26Fc30.El Nino Tortuga..
+OL,11,C09.33GSuperkitties.BTP.CSUB.
+OL,12,      Fc06.Los Superkitties Y El Arbo...
+OL,13,C09.57GSpidey Y Su Superequipo.BTP.CSUB.
+OL,14,      Fc08.Una Pausa En Las Fiestas -...
+OL,15,C10.20GBluey.BTP.CSUB.
+OL,16,      Fc35.El Zoo.
+OL,17,C10.27Fc36.Mochileros..
+OL,18,C10.34Fc37.La Aventura..
+OL,19,C10.41Fc52.El Papa Noel De La Terraza..
+OL,20,C10.48GUna Casa De Locos.BTP.CSUB.
+OL,21,      Fc10.Fallo Lapidario/Bordando E...
+OL,22,C11.11Fc13.Larga Vida A Los Rockanrol...
 OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/4
-OL,26,@jdGOrpudHQrp
+OL,26,@rDHPTw{dHQrp
 PN,42103
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]     E]  G]E  CLAN    ]G]E]W8$5(l`l j
-OL,2,T]Gtve E]  G  Sabado,2    ]E]Wu0uj{jj j
+OL,2,T]Gtve E]  G Domingo,3    ]E]Wu0uj{jj j
 OL,3,D]G    E]  W,,,,,,,,,,,,  ]E]G   rtveWj
-OL,5,C15.27GShrek, Felices Para Siempre.
-OL,6,      BTP.CSUB.AAD.
-OL,7,C16.48GLos Pitufos.BTP.CSUB.AAD.
-OL,8,C18.19GMision Panda En Africa.
-OL,9,      BTP.CSUB.AAD.
-OL,10,C19.41GLos Minions.BTP.CSUB.AAD.
-OL,11,C21.00GRompe Ralph!.BTP.CSUB.
-OL,12,C22.30GEntre Fantasmas.CNR-12CSUB.
-OL,13,      Fc15.El Primer Fantasma De Melinda
-OL,14,C23.13Fc16.La Pena Del Muerto..
-OL,15,C23.54GMiss Agente Especial 2.CNR-12CSUB
-OL,16,C01.37GCuentame Como Paso..BNR-7CSUB.AAD
-OL,17,      Fc226.(225)La Ultima Batalla De...
-OL,18,C02.56Fc227.(226)La Mujer Y La Tierra..
-OL,19,C04.09Fc228.(227)Un Secreto Y Muchas ...
-OL,20,C05.18GBakugan.BNR-7CSUB.
-OL,21,      Fc16.Lo Mejor De Lo Mejor/ Todo...
+OL,5,C11.33Fc14.Sapos Y Diademas/Dos Hombr...
+OL,6,C11.55GMision Panda En Africa.
+OL,7,      BTP.CSUB.AAD.
+OL,8,C13.17GEmoji, La Pelicula.BTP.CSUB.AAD.
+OL,9,C14.32GNico, El Reno Que Queria Volar.
+OL,10,      BTP.CSUB.AAD.
+OL,11,C15.46GLos Minions.BTP.CSUB.AAD.
+OL,12,C17.05GShrek.BTP.CSUB.AAD.
+OL,13,C18.26GShrek 2.BTP.CSUB.AAD.
+OL,14,C19.49GShrek Tercero.BTP.CSUB.AAD.
+OL,15,C21.09GShrek, Felices Para Siempre.
+OL,16,      BTP.CSUB.AAD.
+OL,17,C22.30GEntre Fantasmas.CNR-12CSUB.
+OL,18,      Fc17.Nino Demonio.
+OL,19,C23.12GTu A Londres Y Yo A California.
+OL,20,      BTP.CSUB.
+OL,21,C01.10GCuentame Como Paso..BNR-7CSUB.AAD
+OL,22,      Fc229.(228)La Hora De La Verdad.
 OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 3/4
-OL,26,@jdGOrpvDHPTwxdDIrrQrwXrwyDJTrj
+OL,26,@zdFMTw}dDIrrQrwXrw
 PN,42104
 SC,0004
 PS,8240
 CT,8,T
 OL,1,D]     E]  G]E  CLAN    ]G]E]W8$5(l`l j
-OL,2,T]Gtve E]  G  Sabado,2    ]E]Wu0uj{jj j
+OL,2,T]Gtve E]  G Domingo,3    ]E]Wu0uj{jj j
 OL,3,D]G    E]  W,,,,,,,,,,,,  ]E]G   rtveWj
-OL,5,C05.41GMya Go.BTP.CSUB.AAD.
-OL,6,      Fc22.Mya Go Y La Carrera De Kar...
-OL,7,C05.48Fc23.Mya Go Y Rusty (023)..
-OL,8,C05.54Fc24.Mya Go Y Las Pompas Mister...
+OL,5,C02.22Fc231.(230)Sorpresas..
+OL,6,C03.52Fc232.(231)Todo Pasa Factura..
+OL,7,C05.02GBakugan.BNR-7CSUB.
+OL,8,      Fc17.Acerto De Lleno/ Esta Que ...
+OL,9,C05.24Fc18.Broma A La Bromista/ Graci...
+OL,10,C05.47GMya Go.BTP.CSUB.AAD.
+OL,11,      Fc25.Mya Go Va De Excursion (025).
+OL,12,C05.54Fc26.Mya Go Y La Cabana (026)..
 OL,23,U,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 4/4
-OL,26,@jdGOrp
+OL,26,@sdO_rwtdM[Tw

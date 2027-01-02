@@ -4,39 +4,46 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]     G]  A]G24 HORAS  ] Q `<l0xl4h4
-OL,2,T]Gtve  ]D    Sabado,2    Q "a>!uzuj7k4
+OL,2,T]Gtve  ]D   Domingo,3    Q "a>!uzuj7k4
 OL,3,D]G     ]  Q,,,,,,,,,,,,  Q */,$#+'*%*%
-OL,5,C06.00GTD Internacional 24H.
-OL,6,C07.00GNoticias 24H.
-OL,7,C07.30GRTVE Responde.BTP.
-OL,8,C08.00GNoticias 24H.
-OL,9,C14.55GTelediario 1.
-OL,10,C15.41GTDP 1.
-OL,11,C15.49GPagina Dos.BTP.
-OL,12,C16.19GObjetivo Planeta.BTP.
-OL,13,C16.49GPalabra Rozalen 21 Jun Ajustes 2.
+OL,5,C06.00GTD Internacional 24Horas.
+OL,6,C06.30GPlano General.BNR-7
+OL,7,C07.00GNoticias 24H.
+OL,8,C07.17GAgrosfera.BTP.
+OL,9,C08.00GNoticias 24H.
+OL,10,C14.55GTelediario 1.
+OL,11,C15.41GTDP 1.
+OL,12,C15.49GEn Primicia.BTP.
+OL,13,C16.43GObjetivo Igualdad.CNR-12
 OL,14,C17.00GNoticias 24H.
 OL,15,C20.58GTelediario 2.
-OL,16,C21.31GInforme Semanal.BNR-7
-OL,17,C22.04GNoticias 24H.
-OL,18,C23.30GSecuencias En 24.BTP.
-OL,19,C00.00GNoticias 24H.
-OL,20,C00.30GAtencion Obras.BTP.
-OL,21,      Fc375.Marwan.
+OL,16,C21.45GTDP 2.
+OL,17,C22.00GNoticias 24H.
+OL,18,C22.30GEscarabajo Verde.BTP.
+OL,19,C23.00GNoticias 24H.
+OL,20,C23.30GLa Hora Cultural.BTP.
+OL,21,C00.00GNoticias 24H.
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 1/2
-OL,26,@jdGOrpsDDHrp|dFMrw}DHPrp
 FL,100,101,300,230,1FF,1FF
 PN,41702
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]     G]  A]G24 HORAS  ] Q `<l0xl4h4
-OL,2,T]Gtve  ]D    Sabado,2    Q "a>!uzuj7k4
+OL,2,T]Gtve  ]D   Domingo,3    Q "a>!uzuj7k4
 OL,3,D]G     ]  Q,,,,,,,,,,,,  Q */,$#+'*%*%
-OL,5,C01.00GNoticias 24H.
-OL,6,C01.30GPagina Dos.BTP.
-OL,7,C02.00GTD Internacional 24H.
-OL,8,C05.30GConversatorios En Casa De America
-OL,9,      BTP.
+OL,5,C00.30GDe Seda Y Hierro.BTP.
+OL,6,C01.00GNoticias 24H.
+OL,7,C01.30GEn Lengua De Signos.BTP.
+OL,8,C02.00GTD Internacional 24Horas.
+OL,9,C02.30GPlano General.BNR-7
+OL,10,C03.00GTD Internacional 24Horas.
+OL,11,C03.30GMetropolis.BTP.
+OL,12,      Fc375.100 Anos Del Circulo.
+OL,13,C04.00GTD Internacional 24Horas.
+OL,14,C04.30GSecuencias En 24.BTP.
+OL,15,C05.00GTD Internacional 24Horas.
+OL,16,C05.30GObjetivo Igualdad.CNR-12
+OL,17,C05.49G**Ajuste Compositoras (Objetivo I
 OL,23,Q,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,G 2/2
-OL,26,@jdGOrpnDDHrppdQcrr
+OL,26,@tdHQTwZrt

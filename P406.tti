@@ -3,27 +3,24 @@ PN,40600
 SC,0000
 PS,8240
 OL,1,D]     G]  A]G  LA 1    ]      T?905
-OL,2,T]Gtve  ]D   Sabado, 2         T7 j55
+OL,2,T]Gtve  ]D   Domingo, 3        T7 j55
 OL,3,D]G     ]  Q,,,,,,,,,,,,       T *y5
 OL,4,
-OL,5,C01.55GCine.CNR-16.CSUB.
-OL,6,      FMatrimonio compulsivo (p.445)
+OL,5,C01.25GCine.CNR-12.CSUB.
+OL,6,     FFUna terapia peligrosa (p.443)
 OL,7,
-OL,8,C03.40GNoticias 24h.CSUB
+OL,8,C03.05GNoticias 24h. CSUB.
 OL,9,
 OL,10,C]DCATALUNYA
 OL,11,
-OL,12,C09.15GCatalunya fantastica
+OL,12,C10.05GPla seq}encia:
 OL,13,
-OL,14,C13.55GL'informatiu. El temps.
+OL,14,C13.55GL'Informatiu.GEl temps.
 OL,15,
 OL,16,
 OL,17,C]DCANARIAS        Pj DHorario insular
-OL,18,
 OL,19,C12.55GTelecanarias-1.C
-OL,21,C13.10GSomos 8.
-OL,22,
+OL,21,C13.15GSomos 8.
 OL,23,A]    GMas informacion en RTVE.es
-OL,24,
-OL,26,@jDGNrptdJUqpDDHrpTrw
+OL,26,@tdGOqrDDHrpTrw
 FL,3FF,3FF,3FF,3FF,3FF,3FF
